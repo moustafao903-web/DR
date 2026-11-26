@@ -1,0 +1,46 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G5_02B_05_CULTURAL_CLAIMS_AUDIT.xlsx
+SIZE: 5599 bytes
+MTIME: 2026-11-13T21:51:26.733223
+================================================================================
+{
+  "sheets": [
+    {
+      "name": "CulturalClaimsAudit",
+      "max_row": 5,
+      "max_column": 4,
+      "sample": [
+        [
+          "ConceptName",
+          "Status",
+          "EvidenceBasis",
+          "AssessmentDate"
+        ],
+        [
+          "النسق التوحيدي وتفكيك الأنساق الجاهلية",
+          "GROUNDED",
+          "Paragraphs 184-221 repeatedly invoke 'النسق التوحيدي', 'تفكيك الأنساق', 'الجاهلية'.",
+          "2026-11-13"
+        ],
+        [
+          "نفي الوساطة والارتهان بالبشر",
+          "GROUNDED",
+          "Paragraphs 188-199 discuss 'نفي الوساطة', 'المباشرة', 'عبد غيرك / جعللك الله حراً'.",
+          "2026-11-13"
+        ],
+        [
+          "السيادة الوجدانية وتحرير الذات",
+          "PARTIALLY_GROUNDED",
+          "Paragraphs 192-199 link 'إجعلناك حراً' to self-liberation and 'الذات المؤمنة'.",
+          "2026-11-13"
+        ],
+        [
+          "تفكيك نسق القوة واستبدال أخلاق القيمة بأخلاق الغلبة",
+          "GROUNDED",
+          "Paragraphs 210-213 discuss 'قيمة كل امرئ ما أحسنه', 'العدالة المعرفية', 'السيادة'.",
+          "2026-11-13"
+        ]
+      ]
+    }
+  ],
+  "error": null
+}

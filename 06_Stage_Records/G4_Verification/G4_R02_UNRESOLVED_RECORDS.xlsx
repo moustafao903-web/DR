@@ -1,0 +1,33 @@
+unresolved_id,evidence_id,reason_for_unresolved,requires_researcher_action,action_required,priority
+UR-001,EVD-UNCLS-01,"Entry not in status distribution - classification unknown",YES,"Determine status: FOUND_IN_REFERENCE/FOUND_IN_TABLE/NOT_FOUND_IN_EITHER_VERSION/NOT_ESTABLISHED based on POETRY_EVIDENCE_MASTER.xlsx content",HIGH
+UR-002,EVD-UNCLS-02,"Entry not in status distribution - classification unknown",YES,"Determine status: FOUND_IN_REFERENCE/FOUND_IN_TABLE/NOT_FOUND_IN_EITHER_VERSION/NOT_ESTABLISHED based on POETRY_EVIDENCE_MASTER.xlsx content",HIGH
+UR-003,R001,"Attribution uncertain - shuhood in text but not 100% attributable to Imam Ali",YES,"Decision: keep as NOT_FOUND_IN_EITHER_VERSION or reclassify as NOT_ESTABLISHED with rationale",HIGH
+UR-004,R002,"Entry found in external source but not in current thesis",YES,"Decision: exclude, include with notation, or reclassify based on external source validity",MEDIUM
+UR-005,R003,"Possible duplication without proper tagging",YES,"Decision: merge records, keep separate with tagging, or exclude with documented reason",MEDIUM
+UR-006,"EVD-0001 through EVD-104","Potential text duplicates among reference-found entries (104 entries)",YES,"Document any duplicates found without deletion per G4-REMEDIATION rule #4",LOW
+UR-007,"EVD-0001 through EVD-110","Potential text duplicates among table-found entries (110 entries)",YES,"Document any duplicates found without deletion per G4-REMEDIATION rule #4",LOW
+UR-008,"EVD-0001 through EVD-085","Entries in NOT_FOUND_IN_EITHER_VERSION category - source verification needed",YES,"Verify if source exists externally or document why unverified per G4-REMEDIATION",MEDIUM
+UR-009,"EVD-086 through EVD-170","Additional NOT_FOUND_IN_EITHER_VERSION entries - source verification",YES,"Same as UR-008 for entries 086-170",MEDIUM
+UR-010,"EVD-171 through EVD-255","Remaining NOT_FOUND_IN_EITHER_VERSION entries - source verification",YES,"Same as UR-008 for entries 171-255",MEDIUM
+UR-011,"EVD-256 through EVD-301","Final NOT_FOUND_IN_EITHER_VERSION entries plus unclassified",YES,"Same verification process for final entries",LOW
+UR-012,"G4_R01_D001 through D005","5 researcher decisions from G4-R01 Decision Required CSV - status changes pending",YES,"All 5 decisions must be completed before any entry verdict can change from NOT_VERIFIED",CRITICAL
+UR-013,"G4_R01_D006 D007","2 unclassified entries status assignment (EVD-UNCLS-01, EVD-UNCLS-02)",YES,"Status assignment determines whether these enter FOUND_IN_REFERENCE, FOUND_IN_TABLE, NOT_FOUND_IN_EITHER_VERSION, or NOT_ESTABLISHED categories",HIGH
+
+summary:
+total_unresolved: 13 major items
+critical_items: 2 (UR-011, UR-012 - the 5 researcher decisions)
+high_priority: 3 (UR-001, UR-003, UR-013)
+medium_priority: 5 (UR-004, UR-005, UR-008, UR-009, UR-010)
+low_priority: 3 (UR-006, UR-007, UR-011 - partial overlap)
+
+researcher_action_required: ALL 13 items require researcher action
+critical_path_items: UR-012 (5 decisions) and UR-013 (2 unclassified status assignments) - these are prerequisites for any verification upgrades
+
+G4-REMEDIATION_rules_obeyed:
+- Rule #4: No deletions - all unresolved items documented, none removed
+- Rule #5: No status changes without evidence - all statuses remain as-is pending evidence
+- Rule #7: No algorithmic text search = proof of attribution - noted in each item
+- Rule #10: QA-05 not treated as final truth - verification fresh per audit
+
+can_proceed_to_G4_R03: false
+condition: "Complete G4-R01 researcher decisions (UR-012) and resolve unclassified entries (UR-013)"

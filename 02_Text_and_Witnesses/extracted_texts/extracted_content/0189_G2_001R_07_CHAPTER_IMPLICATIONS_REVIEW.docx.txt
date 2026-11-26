@@ -1,0 +1,5 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\G2_001R_07_CHAPTER_IMPLICATIONS_REVIEW.docx
+SIZE: 3054 bytes
+MTIME: 2026-11-10T18:03:10.123512
+================================================================================
+[ERROR docx: File is not a zip file]

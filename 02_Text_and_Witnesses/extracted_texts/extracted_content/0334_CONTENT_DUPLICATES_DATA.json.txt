@@ -1,0 +1,60 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\CONTENT_DUPLICATES_DATA.json
+SIZE: 1502 bytes
+MTIME: 2026-11-17T16:17:52.557138
+================================================================================
+{
+  "scan_date": "2026-11-17T16:17:52.556117",
+  "base_dir": "c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه/النسخة العاملة المعتمدة - مرحلة الإقفال",
+  "total_files_scanned": 402,
+  "size_candidate_groups": 10,
+  "content_duplicate_groups": 3,
+  "total_duplicate_files": 10,
+  "duplicates": {
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855": [
+      {
+        "path": "'import os",
+        "size": 0
+      },
+      {
+        "path": "=",
+        "size": 0
+      },
+      {
+        "path": "list.txt",
+        "size": 0
+      },
+      {
+        "path": "map_shamela_books.py",
+        "size": 0
+      },
+      {
+        "path": "05_THESIS_FULL_REFERENCES_AUDIT\\SAMPLE_10_FINAL_VERIFICATION.csv",
+        "size": 0
+      }
+    ],
+    "2b433311aa95b621745af69dfd2aeab9ee9ea811154218166e12b12ddd9d95a8": [
+      {
+        "path": "FILE_INVENTORY.csv",
+        "size": 101394
+      },
+      {
+        "path": "FILE_INVENTORY_DEDUPED.csv",
+        "size": 101394
+      }
+    ],
+    "7ddda368495127b09a36c6f545310d551b9db25fb940b5c5dd8d0e20aee39e9e": [
+      {
+        "path": "00_PROJECT_BASELINE\\BIBLIOGRAPHY_AUDIT_REPORT.md",
+        "size": 62
+      },
+      {
+        "path": "00_PROJECT_BASELINE\\FOOTNOTES_AUDIT_REPORT.md",
+        "size": 62
+      },
+      {
+        "path": "00_PROJECT_BASELINE\\POETRY_EVIDENCE_AUDIT_REPORT.md",
+        "size": 62
+      }
+    ]
+  }
+}

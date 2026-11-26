@@ -1,0 +1,13 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\04_DATA_REGISTERS\POETIC_CITATIONS_CLASSIFICATION_REPORT.md
+SIZE: 277 bytes
+MTIME: 2026-11-18T15:47:15.658688
+================================================================================
+# تقرير تصنيف الشواهد الشعرية ومطابقة التوثيق
+
+إجمالي الشواهد: 300
+
+## إحصائيات التصنيف:
+- **fully_documented**: 114
+- **missing_direct_marginalia**: 185
+- **conflicting_attribution**: 1
+- **other**: 0

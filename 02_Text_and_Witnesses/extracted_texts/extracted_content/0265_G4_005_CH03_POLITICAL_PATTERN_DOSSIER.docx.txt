@@ -1,0 +1,5 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_005_CH03_POLITICAL_PATTERN_DOSSIER.docx
+SIZE: 1306 bytes
+MTIME: 2026-11-12T18:46:58.869964
+================================================================================
+[ERROR docx: File is not a zip file]

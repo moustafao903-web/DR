@@ -1,0 +1,5 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\THESIS_LIBRARY_SHA256_MANIFEST.csv
+SIZE: 14 bytes
+MTIME: 2026-11-07T16:03:32.579350
+================================================================================
+﻿ID,SHA256

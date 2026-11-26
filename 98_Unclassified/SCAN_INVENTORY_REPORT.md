@@ -1,0 +1,500 @@
+# تقرير المسح والتوثيق - نسخة العمل المعتمدة - مرحلة الإقفال
+تاريخ الإنشاء: 2026-11-17 16:15:37
+المسار: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه/النسخة العاملة المعتمدة - مرحلة الإقفال
+
+## ملخص تنفيذي
+- إجمالي الملفات: 403
+- مجموعات مكررة محتملاً: 0
+- ملفات بحجم 0: 5
+- مجلدات مشابهة في المجلد الأب: 0
+
+⚠️ توثيق فقط - لم يتم تعديل أو حذف أي ملف.
+
+## الملفات بحجم 0 (تتطلب مراجعة)
+- `'import os` - 0 بايت - 2026-11-11 11:55:34
+- `=` - 0 بايت - 2026-11-13 21:01:05
+- `list.txt` - 0 بايت - 2026-11-12 14:08:52
+- `map_shamela_books.py` - 0 بايت - 2026-11-06 21:28:57
+- `05_THESIS_FULL_REFERENCES_AUDIT\SAMPLE_10_FINAL_VERIFICATION.csv` - 0 بايت - 2026-11-07 20:56:59
+
+## الملفات المكررة محتملاً (نفس الاسم ونفس الحجم)
+لا توجد مكررات محتملاً.
+
+## المجلدات المتشابهة في المجلد الأب
+لا توجد مجلدات متشابهة.
+
+## قائمة جميع الملفات
+### 📁 (الجذر)
+- `'import os` - 0 بايت - 2026-11-11 11:55:34
+- `01_SCAN_AND_INVENTORY.py` - 7,514 بايت - 2026-11-17 16:15:23
+- `01_التمهيد_التوثيقي_والمنهجي.docx` - 57,026 بايت - 2026-10-15 13:07:57
+- `02_الفصل_الأول_النسق_الديني.docx` - 67,437 بايت - 2026-10-15 13:07:42
+- `03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx` - 68,943 بايت - 2026-10-15 13:08:21
+- `04_الفصل_الثالث_النسق_السياسي.docx` - 124,901 بايت - 2026-10-15 13:08:38
+- `05_الفصل_الرابع_النسق_الاقتصادي.docx` - 100,152 بايت - 2026-10-15 13:08:30
+- `06_الفصل_الخامس_النسق_القبلي_المضمر.docx` - 13,036,548 بايت - 2026-08-30 14:55:15
+- `07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx` - 91,083 بايت - 2026-10-15 12:29:55
+- `08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx` - 165,094 بايت - 2026-11-03 19:21:39
+- `=` - 0 بايت - 2026-11-13 21:01:05
+- `AGENTS.md` - 1,014 بايت - 2026-11-06 15:21:37
+- `ENVIRONMENT_CHECK.txt` - 1,693 بايت - 2026-11-14 16:41:15
+- `EXECUTION_REPORT_G0-001.txt` - 1,126 بايت - 2026-11-08 10:44:53
+- `FILE_INVENTORY.csv` - 101,394 بايت - 2026-11-14 16:41:15
+- `FILE_INVENTORY.json` - 156,149 بايت - 2026-11-14 16:41:15
+- `FILE_INVENTORY_DEDUPED.csv` - 101,394 بايت - 2026-11-16 06:16:58
+- `FILE_SHA256.csv` - 18,809 بايت - 2026-11-14 16:41:15
+- `FILE_SHA256.json` - 24,905 بايت - 2026-11-14 16:41:15
+- `FILE_SHA256_DEDUPED.csv` - 23,434 بايت - 2026-11-16 06:17:01
+- `G0-002_ASSET01.txt` - 1,150 بايت - 2026-11-08 10:53:38
+- `G0-002_ASSET02.txt` - 931 بايت - 2026-11-08 10:53:42
+- `G0-002_ASSET03.txt` - 1,077 بايت - 2026-11-08 10:53:50
+- `G0-002_ASSET04.txt` - 1,583 بايت - 2026-11-08 10:53:55
+- `G0-002_ASSET05.txt` - 1,349 بايت - 2026-11-08 10:54:01
+- `G0-002_ASSET06.txt` - 1,194 بايت - 2026-11-08 10:54:05
+- `G0-002_ASSET07.txt` - 1,177 بايت - 2026-11-08 10:54:11
+- `G0-002_ASSET08.txt` - 1,645 بايت - 2026-11-08 10:54:17
+- `G0-002_ASSET09.txt` - 2,288 بايت - 2026-11-08 10:54:25
+- `G0-002_EXEC_SUMMARY.txt` - 635 بايت - 2026-11-08 10:54:54
+- `G0-002_HEADERS.txt` - 447 بايت - 2026-11-08 10:53:30
+- `G0_FINAL_CLOSURE_SUMMARY.txt` - 6,002 بايت - 2026-11-08 11:00:47
+- `G0_GATE_CLOSURE_REPORT.txt` - 5,009 بايت - 2026-11-08 11:00:21
+- `G0_GATE_STATUS.txt` - 930 بايت - 2026-11-08 10:45:26
+- `G1-001_ASSET_IDENTITY_AUDIT.xlsx` - 1,802 بايت - 2026-11-08 11:08:29
+- `G1-001_BASELINE_AND_STRUCTURE.xlsx` - 2,888 بايت - 2026-11-08 14:58:29
+- `G1-001_EXECUTION_LOG.txt` - 5,385 بايت - 2026-11-08 11:09:52
+- `G1-001_EXECUTION_REPORT.txt` - 1,442 بايت - 2026-11-08 15:01:32
+- `G1-001_EXEC_SUMMARY.txt` - 1,097 بايت - 2026-11-08 11:11:10
+- `G1-002_EXECUTION_LOG.md` - 3,734 بايت - 2026-11-09 16:14:17
+- `G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx` - 4,720 بايت - 2026-11-08 17:02:46
+- `G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx` - 1,397 بايت - 2026-11-09 11:32:12
+- `G1_002_GENERAL_THESIS_DIAGNOSIS.docx` - 1,710 بايت - 2026-11-08 14:59:15
+- `G1_003_CHAPTER_EIGHT_DIAGNOSIS.docx` - 2,708 بايت - 2026-11-08 17:09:47
+- `G1_004_FOOTNOTES_AND_EVIDENCE_SAMPLE_AUDIT.xlsx` - 5,197 بايت - 2026-11-08 14:59:52
+- `G1_005_SCIENTIFIC_GAPS_REGISTER.xlsx` - 820 بايت - 2026-11-08 15:00:40
+- `G1_MANUSCRIPT_STRUCTURE_REPORT.docx` - 1,601 بايت - 2026-11-08 11:08:48
+- `G1_MISSING_EVIDENCE_REGISTER.xlsx` - 808 بايت - 2026-11-08 11:09:40
+- `G1_POETRY_EVIDENCE_STRUCTURE_REPORT.xlsx` - 5,320 بايت - 2026-11-08 17:09:38
+- `G1_RESEARCH_PLAN_DIAGNOSTIC_REPORT.docx` - 2,578 بايت - 2026-11-08 11:09:21
+- `G4_001_VERIFICATION_REPORT.json` - 740 بايت - 2026-11-16 06:33:21
+- `G4_AUDIT_01_FILE_MANIFEST.csv` - 5,764 بايت - 2026-11-16 08:20:04
+- `G4_AUDIT_01_FILE_MANIFEST.json` - 349 بايت - 2026-11-16 08:20:22
+- `G4_AUDIT_02_EVIDENCE_STATISTICS.json` - 3,533 بايت - 2026-11-16 08:20:29
+- `G4_AUDIT_02_RECORD_VALIDATION.csv` - 1,357 بايت - 2026-11-16 08:20:35
+- `G4_AUDIT_03_UNRESOLVED_RECONCILIATION.xlsx` - 2,585 بايت - 2026-11-16 08:20:42
+- `G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.csv` - 1,224 بايت - 2026-11-16 08:20:57
+- `G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.json` - 4,173 بايت - 2026-11-16 08:20:51
+- `G4_AUDIT_05_REFERENCES_VERIFICATION.json` - 3,929 بايت - 2026-11-16 08:21:08
+- `G4_AUDIT_06_CULTURAL_ANALYSIS.json` - 4,437 بايت - 2026-11-16 08:21:16
+- `G4_AUDIT_07_CHAPTER_EVIDENCE_PACKAGES.json` - 3,752 بايت - 2026-11-16 08:21:23
+- `G4_AUDIT_08_PRE_ISSUES.json` - 4,407 بايت - 2026-11-16 08:21:30
+- `G4_AUDIT_09_QA_RECONCILIATION.json` - 908 بايت - 2026-11-16 08:21:46
+- `G4_AUDIT_10_INVENTORY_SHA256.json` - 3,301 بايت - 2026-11-16 08:21:55
+- `G4_CLOSURE_AUDIT_FINAL_REPORT.docx` - 3,279 بايت - 2026-11-16 08:22:28
+- `G4_CLOSURE_AUDIT_FINAL_REPORT.json` - 1,840 بايت - 2026-11-16 08:22:20
+- `MANIFEST_SUMMARY.txt` - 1,543 بايت - 2026-11-08 10:45:36
+- `MASTER_THESIS_COMPLETE_DRAFT.docx` - 574,006 بايت - 2026-11-08 11:41:03
+- `METHODOLOGY_CLARIFICATION.txt` - 1,520 بايت - 2026-11-08 11:30:23
+- `POETRY_EVIDENCE_MASTER.xlsx` - 89,314 بايت - 2026-11-16 06:33:21
+- `PRE-001_ASSET_INTEGRITY.txt` - 142 بايت - 2026-11-16 20:26:38
+- `PRE-001_ASSET_INTEGRITY_FIXED.txt` - 717 بايت - 2026-11-16 06:23:47
+- `PRE-002_REF_CONSISTENCY.txt` - 400 بايت - 2026-11-14 16:59:35
+- `PRE-003_CHAPTER_COMPLETE.txt` - 1,863 بايت - 2026-11-16 06:03:07
+- `PRE-004_SHA_AUDIT.txt` - 330 بايت - 2026-11-14 17:00:13
+- `PRE-005_NO_MODIFICATION.txt` - 2,543 بايت - 2026-11-16 05:59:06
+- `PRE-006_METADATA.txt` - 134 بايت - 2026-11-16 06:00:38
+- `PRE-007_TRACEABILITY.txt` - 311 بايت - 2026-11-16 06:01:04
+- `PRE-008_EVIDENCE.txt` - 366 بايت - 2026-11-16 06:01:14
+- `PRE-009_MERGE.txt` - 286 بايت - 2026-11-16 06:01:32
+- `PRE-010_ENV.txt` - 410 بايت - 2026-11-16 06:02:26
+- `PRE_CLOSURE_JSON.json` - 8,126 بايت - 2026-11-16 06:03:44
+- `PRE_CLOSURE_SUMMARY.txt` - 4,734 بايت - 2026-11-16 06:03:44
+- `PRE_CLOSURE_TABLE.csv` - 5,024 بايت - 2026-11-16 06:03:44
+- `QA-01_SCIENTIFIC_REVIEW.json` - 2,554 بايت - 2026-11-16 07:57:41
+- `QA-02_REFERENCES_AUDIT.json` - 203 بايت - 2026-11-16 07:57:41
+- `QA-03_LANGUAGE_REVIEW.json` - 224 بايت - 2026-11-16 07:57:41
+- `QA-04_TECHNICAL_FORMATTING.json` - 246 بايت - 2026-11-16 07:57:41
+- `QA-05_FINAL_REPORT.json` - 4,064 بايت - 2026-11-16 07:57:41
+- `REFERENCE_CANDIDATES.csv` - 414 بايت - 2026-11-14 16:55:12
+- `SHA256_AUDIT.py` - 1,268 بايت - 2026-11-14 16:01:55
+- `SHA256_AUDIT_BASELINE.csv` - 8,591 بايت - 2026-11-14 16:03:10
+- `SHA256_REFERENCE_CANDIDATES.csv` - 297 بايت - 2026-11-14 16:55:12
+- `UPDATED_MISSING_REGISTER_G0-002.txt` - 3,705 بايت - 2026-11-08 10:54:34
+- `VERIFY_PHASE0.txt` - 940 بايت - 2026-11-14 16:53:04
+- `antigravity.yaml` - 49 بايت - 2026-11-06 17:32:20
+- `book_mapping.json` - 42,806 بايت - 2026-11-07 16:24:03
+- `build_g4_001.py` - 39,239 بايت - 2026-11-11 16:39:04
+- `build_master_references.py` - 30,753 بايت - 2026-11-06 19:55:36
+- `build_research_library.py` - 2,220 بايت - 2026-11-07 16:02:31
+- `chapter_structure.json` - 7,567 بايت - 2026-11-14 16:07:11
+- `check_g4_cols.py` - 951 بايت - 2026-11-13 21:34:52
+- `check_refs.py` - 54 بايت - 2026-11-07 21:20:30
+- `classify_sources.py` - 2,771 بايت - 2026-11-07 15:57:08
+- `convert_footnotes.py` - 3,990 بايت - 2026-11-13 22:09:42
+- `convert_footnotes_part2.py` - 3,939 بايت - 2026-11-13 22:10:09
+- `convert_footnotes_v2.py` - 3,703 بايت - 2026-11-13 22:13:12
+- `create_master_v2.py` - 692 بايت - 2026-11-07 16:11:14
+- `debug_schema.py` - 536 بايت - 2026-11-07 15:25:46
+- `debug_verses.py` - 459 بايت - 2026-11-13 21:49:21
+- `expand_shamela_verification.py` - 8,047 بايت - 2026-11-05 23:46:56
+- `export_thesis_refs.py` - 1,297 بايت - 2026-11-07 20:04:46
+- `extract_real_refs.py` - 2,169 بايت - 2026-11-06 19:48:08
+- `extract_refs.py` - 30 بايت - 2026-11-07 21:01:18
+- `extraction_output.txt` - 13,518 بايت - 2026-11-07 20:54:05
+- `final_review.py` - 1,316 بايت - 2026-11-07 15:59:12
+- `final_review_v2.py` - 1,263 بايت - 2026-11-07 15:59:21
+- `find_abnormal.py` - 948 بايت - 2026-11-13 22:12:16
+- `find_files.py` - 177 بايت - 2026-11-13 22:06:45
+- `fix_pre001_duplicates.py` - 3,543 بايت - 2026-11-16 06:16:50
+- `g4_001_both_versions.pkl` - 56,883 بايت - 2026-11-16 06:30:37
+- `g4_001_data.pkl` - 1,286,472 بايت - 2026-11-16 06:28:24
+- `g4_001_final_data.pkl` - 209,014 بايت - 2026-11-16 06:29:52
+- `g4_001_final_report.json` - 61,195 بايت - 2026-11-16 06:29:52
+- `g4_001_part1.py` - 1,603 بايت - 2026-11-16 06:28:12
+- `g4_001_part2.py` - 4,602 بايت - 2026-11-16 06:28:42
+- `g4_001_part3.py` - 4,024 بايت - 2026-11-16 06:29:08
+- `g4_001_part4.py` - 5,955 بايت - 2026-11-16 06:29:41
+- `g4_001_part5.py` - 3,322 بايت - 2026-11-16 06:30:26
+- `g4_001_part6a.py` - 3,624 بايت - 2026-11-16 06:31:23
+- `g4_001_part6b.py` - 4,319 بايت - 2026-11-16 06:33:11
+- `g4_001_results.pkl` - 311,478 بايت - 2026-11-16 06:28:48
+- `g4_001_results_v2.pkl` - 315,882 بايت - 2026-11-16 06:29:18
+- `g4_001_verification_lookup.pkl` - 62,669 بايت - 2026-11-16 06:31:30
+- `g4_cols_output.txt` - 3,335 بايت - 2026-11-13 21:35:17
+- `generate_catalog.py` - 983 بايت - 2026-11-07 15:53:16
+- `inspect2.py` - 2,687 بايت - 2026-11-13 21:21:41
+- `inspect2_report.txt` - 32,107 بايت - 2026-11-13 21:21:49
+- `inspect3.py` - 2,227 بايت - 2026-11-13 21:22:36
+- `inspect3_report.txt` - 23,900 بايت - 2026-11-13 21:22:47
+- `inspect4.py` - 1,616 بايت - 2026-11-13 21:23:35
+- `inspect4_report.txt` - 28,975 بايت - 2026-11-13 21:23:44
+- `inspect5.py` - 1,450 بايت - 2026-11-13 21:24:25
+- `inspect5_report.txt` - 14,542 بايت - 2026-11-13 21:24:32
+- `inspect_ch7.py` - 1,431 بايت - 2026-11-13 22:07:45
+- `inspect_env.py` - 3,904 بايت - 2026-11-13 21:18:54
+- `inspect_master.py` - 411 بايت - 2026-11-07 15:53:07
+- `inspect_records.py` - 1,742 بايت - 2026-11-11 16:35:13
+- `inventory_scanner.py` - 2,227 بايت - 2026-11-07 15:21:20
+- `investigate_dup_paths.py` - 855 بايت - 2026-11-16 06:16:19
+- `investigate_duplicates.py` - 1,299 بايت - 2026-11-16 06:15:51
+- `list.txt` - 0 بايت - 2026-11-12 14:08:52
+- `map_shamela_books.py` - 0 بايت - 2026-11-06 21:28:57
+- `map_shamela_core.py` - 4,912 بايت - 2026-11-06 21:33:58
+- `merge_auto.py` - 3,191 بايت - 2026-11-05 20:19:37
+- `merge_chapters.py` - 1,694 بايت - 2026-11-05 19:49:01
+- `merge_chapters_debug.py` - 3,484 بايت - 2026-11-05 20:16:24
+- `merge_chapters_no_pkg.py` - 3,250 بايت - 2026-11-05 20:06:20
+- `merge_word_com.ps1` - 2,028 بايت - 2026-11-05 20:26:45
+- `merge_word_com_utf8.ps1` - 1,859 بايت - 2026-11-05 20:32:36
+- `perform_verification_stub.py` - 1,039 بايت - 2026-11-07 16:06:43
+- `phase0_inventory.py` - 6,019 بايت - 2026-11-14 16:40:45
+- `plan_text.txt` - 11,712 بايت - 2026-11-09 23:07:49
+- `pre000_compare_refs.py` - 2,844 بايت - 2026-11-14 16:54:20
+- `pre001_asset_integrity.py` - 2,885 بايت - 2026-11-16 06:21:44
+- `pre001_fixed_final.py` - 2,742 بايت - 2026-11-16 06:23:40
+- `pre002_ref_consistency.py` - 2,710 بايت - 2026-11-14 16:59:32
+- `pre003_chapter_complete.py` - 3,755 بايت - 2026-11-16 06:02:57
+- `pre004_sha_audit.py` - 2,132 بايت - 2026-11-14 17:00:09
+- `pre005_no_mod.py` - 1,472 بايت - 2026-11-16 05:57:33
+- `pre006_metadata.py` - 1,940 بايت - 2026-11-16 05:57:54
+- `pre007_traceability.py` - 1,994 بايت - 2026-11-16 05:58:12
+- `pre008_evidence.py` - 2,259 بايت - 2026-11-16 05:58:22
+- `pre009_merge.py` - 1,696 بايت - 2026-11-16 05:58:29
+- `pre010_env.py` - 1,530 بايت - 2026-11-16 05:58:37
+- `pre_closure_report.py` - 5,772 بايت - 2026-11-16 06:03:39
+- `process_batch_1.py` - 2,188 بايت - 2026-11-07 17:13:12
+- `repair_glyphs.py` - 3,552 بايت - 2026-11-13 22:07:17
+- `results.txt` - 12,702 بايت - 2026-11-07 21:19:22
+- `run_qas.py` - 12,730 بايت - 2026-11-16 07:36:43
+- `run_qqa.py` - 7,955 بايت - 2026-11-16 07:57:01
+- `run_qqa_enhanced.py` - 10,755 بايت - 2026-11-16 07:49:27
+- `shamela_local_engine.py` - 4,192 بايت - 2026-11-07 13:06:30
+- `summary.txt` - 60 بايت - 2026-11-08 14:49:07
+- `summary_final.txt` - 2,942 بايت - 2026-11-07 21:26:21
+- `task1_glyph_audit.py` - 5,965 بايت - 2026-11-13 21:28:10
+- `task2_part1.py` - 3,267 بايت - 2026-11-13 21:35:51
+- `task2_part2.py` - 5,085 بايت - 2026-11-13 21:36:38
+- `task2_part2b.py` - 5,797 بايت - 2026-11-13 21:37:09
+- `task_g5_08.py` - 4,600 بايت - 2026-11-13 21:56:25
+- `task_g5_09.py` - 5,068 بايت - 2026-11-13 21:58:22
+- `task_g5_10_protocol.py` - 7,898 بايت - 2026-11-13 22:00:13
+- `task_g5_10_schema.py` - 3,783 بايت - 2026-11-13 21:59:14
+- `task_g5_11.py` - 3,940 بايت - 2026-11-13 21:57:13
+- `task_g5_12.py` - 7,220 بايت - 2026-11-13 22:01:18
+- `task_g5_13.py` - 4,032 بايت - 2026-11-13 22:02:20
+- `task_g5_part1.py` - 3,595 بايت - 2026-11-13 21:47:21
+- `task_g5_part2.py` - 1,760 بايت - 2026-11-13 21:48:55
+- `task_g5_part2b.py` - 6,991 بايت - 2026-11-13 21:50:13
+- `task_g5_part3.py` - 4,637 بايت - 2026-11-13 21:51:10
+- `test_edit.py` - 13 بايت - 2026-11-16 07:47:33
+- `test_footnotes.py` - 1,187 بايت - 2026-11-13 21:29:26
+- `verify_ch7.py` - 1,790 بايت - 2026-11-13 22:11:53
+- `verify_evidences.py` - 1,584 بايت - 2026-11-07 16:21:06
+- `verify_g5_outputs.py` - 964 بايت - 2026-11-13 21:51:51
+- `verify_output.py` - 1,142 بايت - 2026-11-13 21:37:36
+- `verify_outputs.py` - 4,277 بايت - 2026-11-13 22:10:53
+- `verify_phase0.py` - 3,723 بايت - 2026-11-14 16:48:06
+- `الباب الثاني الفصل السابع.docx` - 97,755 بايت - 2026-10-31 19:23:01
+- `الخطة والاطروحه كامله.docx` - 713,941 بايت - 2026-11-11 17:35:41
+- `خريطة_أوعية_الشاملة_المعتمدة.json` - 33,033 بايت - 2026-11-07 12:32:26
+- `سجل_المصادر_والمراجع_المعتمدة_الشامل.md` - 23,282 بايت - 2026-11-06 19:55:50
+- `سجل_النسخة_العاملة_المعتمدة.json` - 8,056 بايت - 2026-11-05 17:29:38
+- `سجل_النسخة_العاملة_وحالة_الفصول.md` - 7,977 بايت - 2026-11-05 17:30:22
+- `سجل_حصر_الشواهد_الشعرية_للأطروحة.csv` - 246,393 بايت - 2026-11-09 23:07:44
+- `سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx` - 57,816 بايت - 2026-11-05 17:54:55
+
+### 📁 00_PROJECT_BASELINE
+- `BASELINE_VERIFICATION_REPORT.md` - 1,863 بايت - 2026-11-08 12:28:21
+- `BIBLIOGRAPHY_AUDIT_REPORT.md` - 62 بايت - 2026-11-07 15:17:48
+- `CHAPTER_STATUS_REPORT.md` - 822 بايت - 2026-11-07 15:17:57
+- `FOOTNOTES_AUDIT_REPORT.md` - 62 بايت - 2026-11-07 15:17:48
+- `POETRY_EVIDENCE_AUDIT_REPORT.md` - 62 بايت - 2026-11-07 15:17:48
+- `PROJECT_BASELINE_SUMMARY.md` - 5,448 بايت - 2026-11-08 12:22:28
+- `PROJECT_DISCREPANCIES_REPORT.md` - 513 بايت - 2026-11-07 15:11:29
+- `PROJECT_INVENTORY.csv` - 5,013 بايت - 2026-11-07 15:10:55
+- `PROJECT_INVENTORY.xlsx` - 8,899 بايت - 2026-11-07 15:10:55
+- `PROJECT_SHA256_MANIFEST.csv` - 4,005 بايت - 2026-11-07 15:10:55
+- `docx_analysis.json` - 1,346 بايت - 2026-11-07 15:11:07
+
+### 📁 00_مراجع_ووثائق_تأطيرية_مساندة
+- `-خطة البحث عبدالرحمن سليمان - قابلة للتعديل-١.docx` - 135,328 بايت - 2026-10-15 13:08:09
+- `تقرير توثيق المراجع الشامل والموحد لأطروحة الدكتوراه.odt` - 62,741 بايت - 2026-10-25 13:21:17
+- `تقسيم الرسالة.docx` - 10,491 بايت - 2026-11-09 22:54:04
+- `مراجع الفصل السادس .docx` - 23,899 بايت - 2026-10-14 13:29:39
+
+### 📁 01_SHAMELA_INVENTORY
+- `BIBLIOGRAPHY_MATCH_REPORT.csv` - 1,820 بايت - 2026-11-07 15:53:33
+- `MISSING_REFERENCES.csv` - 7,313 بايت - 2026-11-07 15:53:33
+- `SHAMELA_INVENTORY_SUMMARY.md` - 647 بايت - 2026-11-07 15:53:45
+- `SHAMELA_MASTER_CATALOG.csv` - 1,049,821 بايت - 2026-11-07 15:53:24
+
+### 📁 02_RESEARCH_LIBRARY_SELECTION
+- `APPROVED_LIBRARY_CANDIDATES.xlsx` - 71,533 بايت - 2026-11-07 15:59:30
+- `CORE_RESEARCH_SOURCES.xlsx` - 63,600 بايت - 2026-11-07 15:57:31
+- `FINAL_LIBRARY_SELECTION_REVIEW.md` - 903 بايت - 2026-11-07 15:59:34
+- `SOURCE_PRIORITY_CLASSIFICATION.xlsx` - 526,418 بايت - 2026-11-07 15:57:30
+
+### 📁 03_METHODOLOGY_APPROVAL_GATE
+- `APPROVAL_GATE_CHECKLIST.csv` - 1,138 بايت - 2026-11-07 20:27:10
+- `APPROVAL_GATE_FILE_MANIFEST.csv` - 1,729 بايت - 2026-11-07 20:27:17
+- `METHODOLOGY_V2_APPROVAL_DOSSIER.md` - 7,355 بايت - 2026-11-07 20:27:02
+
+### 📁 03_THESIS_RESEARCH_LIBRARY
+- `THESIS_LIBRARY_COMPLETION_REPORT.md` - 209 بايت - 2026-11-07 16:03:44
+- `THESIS_LIBRARY_COPY_LOG.csv` - 23,199 بايت - 2026-11-07 16:03:32
+- `THESIS_LIBRARY_SHA256_MANIFEST.csv` - 14 بايت - 2026-11-07 16:03:32
+- `THESIS_LIBRARY_STRUCTURE_REPORT.md` - 206 بايت - 2026-11-07 16:03:44
+
+### 📁 04_POETRY_EVIDENCE_VERIFICATION
+- `POETRY_EVIDENCE_METHODOLOGY.md` - 535 بايت - 2026-11-07 16:07:37
+- `POETRY_EVIDENCE_PROGRESS_REPORT.md` - 347 بايت - 2026-11-07 16:07:37
+- `THESIS_MARGINALIA_REFERENCES.csv` - 62,838 بايت - 2026-11-07 20:04:57
+
+### 📁 04_POETRY_EVIDENCE_VERIFICATION\01_SAMPLE_AUDIT
+- `METHODOLOGY_APPROVAL_RECOMMENDATION.md` - 465 بايت - 2026-11-07 16:08:59
+- `METHODOLOGY_GAPS_REPORT.md` - 664 بايت - 2026-11-07 16:08:59
+- `SAMPLE_10_SCIENTIFIC_AUDIT.csv` - 601 بايت - 2026-11-07 16:08:59
+
+### 📁 04_POETRY_EVIDENCE_VERIFICATION\02_MARGINALIA_AUDIT
+- `MARGINALIA_ANOMALIES.csv` - 3,049 بايت - 2026-11-07 20:17:40
+- `MARGINALIA_COMPLETENESS_SUMMARY.md` - 1,230 بايت - 2026-11-07 20:17:59
+- `MARGINALIA_EXACT_MATCH_AUDIT.csv` - 3,280 بايت - 2026-11-07 20:17:55
+- `MARGINALIA_VALIDATION_REPORT.md` - 2,405 بايت - 2026-11-07 20:17:16
+
+### 📁 04_POETRY_EVIDENCE_VERIFICATION\02_REVISED_AUDIT
+- `ATTRIBUTION_EVIDENCE_REGISTER.xlsx` - 6,980 بايت - 2026-11-07 16:36:51
+- `METHODOLOGY_FINAL_APPROVAL_REQUEST.md` - 249 بايت - 2026-11-07 16:11:30
+- `NARRATIVE_VARIANTS_REGISTER_V2.xlsx` - 7,302 بايت - 2026-11-07 16:36:51
+- `POETRY_EVIDENCE_MASTER_V2.xlsx` - 14,577 بايت - 2026-11-07 17:14:41
+- `REVISED_METHODOLOGY_V2.md` - 333 بايت - 2026-11-07 16:11:30
+- `SAMPLE_10_REAUDIT_REPORT.md` - 1,116 بايت - 2026-11-07 16:12:59
+- `SOURCE_INDEPENDENCE_ANALYSIS.xlsx` - 6,669 بايت - 2026-11-07 16:36:51
+
+### 📁 05_THESIS_FULL_REFERENCES_AUDIT
+- `ANOMALIES_REPORT.md` - 1,870 بايت - 2026-11-07 20:55:18
+- `APPROVAL_GATE_CHECKLIST.csv` - 826 بايت - 2026-11-07 20:56:02
+- `FULL_REFERENCES_AUDIT_REPORT.md` - 4,708 بايت - 2026-11-07 20:54:55
+- `MARGINALIA_FINAL_STATISTICS.csv` - 192 بايت - 2026-11-07 20:55:03
+- `METHODOLOGY_V2_FINAL_APPROVAL_REQUEST.md` - 2,835 بايت - 2026-11-07 20:55:55
+- `REFERENCES_DETAILED.csv` - 134 بايت - 2026-11-07 21:02:26
+- `REFERENCES_EXTRACTED.csv` - 626,184 بايت - 2026-11-07 21:20:54
+- `REFERENCES_SUMMARY.txt` - 786 بايت - 2026-11-07 21:02:26
+- `SAMPLE_10_FINAL_VERIFICATION.csv` - 0 بايت - 2026-11-07 20:56:59
+- `STATISTICAL_CONSISTENCY_REPORT.md` - 2,422 بايت - 2026-11-07 20:55:42
+- `WITNESS_2_FINAL_REVIEW.md` - 3,865 بايت - 2026-11-07 20:55:27
+- `WITNESS_53_FINAL_REVIEW.md` - 1,698 بايت - 2026-11-07 20:55:34
+- `summary_final.txt` - 2,926 بايت - 2026-11-07 21:03:42
+
+### 📁 G4_REMEDIATION\01_EVIDENCE_RECONCILIATION
+- `G4_R01_DECISION_REQUIRED.csv` - 3,283 بايت - 2026-11-16 08:28:09
+- `G4_R01_RECONCILIATION.xlsx` - 3,067 بايت - 2026-11-16 08:27:46
+- `G4_R01_RECONCILIATION_REPORT.json` - 4,974 بايت - 2026-11-16 08:27:58
+- `G4_R01_SUMMARY.json` - 2,744 بايت - 2026-11-16 08:28:21
+
+### 📁 G4_REMEDIATION\02_TEXTUAL_HISTORICAL_VERIFICATION
+- `G4_R02_SUMMARY.json` - 4,465 بايت - 2026-11-16 08:30:02
+- `G4_R02_TEXTUAL_HISTORICAL_MASTER.xlsx` - 3,480 بايت - 2026-11-16 08:29:20
+- `G4_R02_UNRESOLVED_RECORDS.xlsx` - 3,596 بايت - 2026-11-16 08:29:43
+- `G4_R02_VERIFICATION_REPORT.json` - 5,683 بايت - 2026-11-16 08:29:31
+
+### 📁 G4_REMEDIATION\03_REFERENCE_VERIFICATION
+- `G4_R03_REFERENCE_AUDIT.json` - 853 بايت - 2026-11-16 08:37:32
+- `G4_R03_REFERENCE_MASTER.xlsx` - 5,127 بايت - 2026-11-16 08:30:27
+- `G4_R03_SUMMARY.json` - 1,448 بايت - 2026-11-16 08:37:37
+
+### 📁 G4_REMEDIATION\04_CULTURAL_ANALYSIS
+- `G4_R04_CULTURAL_ANALYSIS_AUDIT.xlsx` - 5,777 بايت - 2026-11-16 08:41:11
+- `G4_R04_CULTURAL_ANALYSIS_REPORT.json` - 5,791 بايت - 2026-11-16 08:41:33
+- `G4_R04_DOCUMENTATION_GAPS.xlsx` - 3,686 بايت - 2026-11-16 08:41:20
+- `G4_R04_RESEARCHER_DECISIONS.xlsx` - 5,708 بايت - 2026-11-16 08:41:49
+- `G4_R04_SOURCE_TRACEABILITY.csv` - 5,139 بايت - 2026-11-16 08:42:26
+- `G4_R04_SUMMARY.json` - 3,156 بايت - 2026-11-16 08:42:37
+
+### 📁 MASTER_RESEARCH_PROJECT
+- `WORK_SUMMARY.md` - 6,604 بايت - 2026-11-13 22:35:12
+- `build_g4_001_master.py` - 6,696 بايت - 2026-11-13 15:47:32
+- `check_g4_dirs.py` - 426 بايت - 2026-11-12 14:26:34
+- `create_g4_dirs.py` - 1,046 بايت - 2026-11-12 14:26:11
+- `find_inventory.py` - 542 بايت - 2026-11-12 14:28:01
+- `g4_001_part1.py` - 3,178 بايت - 2026-11-12 14:43:42
+- `g4_001_part2a.py` - 5,683 بايت - 2026-11-12 14:48:27
+- `g4_001_part2b.py` - 3,182 بايت - 2026-11-12 14:48:51
+- `g4_002_analyze.py` - 801 بايت - 2026-11-12 15:20:07
+- `read_inventory.py` - 1,199 بايت - 2026-11-12 14:27:19
+- `run_check.bat` - 205 بايت - 2026-11-12 14:27:00
+
+### 📁 MASTER_RESEARCH_PROJECT\00_CONTROL
+- `G0_ASSET_MANIFEST_V1.txt` - 691 بايت - 2026-11-08 10:43:53
+- `MASTER_AUDIT_V1.docx` - 1,945 بايت - 2026-11-08 10:43:28
+
+### 📁 MASTER_RESEARCH_PROJECT\00_CONTROL\DECISION_LOG
+- `README.txt` - 2,625 بايت - 2026-11-08 10:43:33
+
+### 📁 MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION
+- `FINAL_THESIS_STRUCTURE_AND_CHAPTER_MAP.xlsx` - 8,078 بايت - 2026-11-11 15:06:41
+- `G1_G2_G3_CROSS_GATE_TRACEABILITY.xlsx` - 8,419 بايت - 2026-11-11 15:06:41
+- `G2_FINAL_CORRECTED_COMPARATIVE_MATRIX.xlsx` - 9,111 بايت - 2026-11-11 15:05:16
+- `G2_FINAL_CORRECTED_DIRECT_STUDIES_ANALYSIS.docx` - 44,354 بايت - 2026-11-11 15:04:24
+- `G2_FINAL_EVIDENCE_AND_LIMITATIONS_LOG.md` - 6,534 بايت - 2026-11-11 15:05:16
+- `PROJECT_ACTUAL_FILE_INVENTORY.xlsx` - 29,312 بايت - 2026-11-11 15:06:41
+- `PROJECT_FINAL_ACCEPTANCE_REGISTER.xlsx` - 33,762 بايت - 2026-11-11 15:08:21
+- `PROJECT_FINAL_VALIDATION_EXECUTION_LOG.md` - 5,895 بايت - 2026-11-11 15:09:27
+- `PROJECT_FINAL_VALIDATION_REPORT.docx` - 41,531 بايت - 2026-11-11 15:09:27
+- `REFERENCE_VERSION_FINAL_VERIFICATION.docx` - 37,993 بايت - 2026-11-11 15:06:41
+- `build_phase1.py` - 18,060 بايت - 2026-11-11 12:58:52
+
+### 📁 MASTER_RESEARCH_PROJECT\00_G4_READINESS
+- `G4_000_READINESS_AND_PREREQUISITES_AUDIT.md` - 8,988 بايت - 2026-11-12 14:25:18
+
+### 📁 MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\02_G1_002_THESIS_DIAGNOSIS
+- `G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx` - 2,816 بايت - 2026-11-09 16:24:13
+- `G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx` - 4,807 بايت - 2026-11-09 16:25:10
+- `G1_002_03_RESEARCH_PLAN_EXECUTION_MATRIX.xlsx` - 2,543 بايت - 2026-11-09 16:25:33
+- `G1_002_04_THESIS_LOGICAL_STRUCTURE_MAP.docx` - 2,048 بايت - 2026-11-09 16:25:46
+- `G1_002_05_POETRY_EVIDENCE_DIAGNOSTIC.xlsx` - 3,316 بايت - 2026-11-09 16:26:10
+- `G1_002_06_FOOTNOTES_BIBLIOGRAPHY_DIAGNOSTIC.xlsx` - 2,717 بايت - 2026-11-09 16:26:39
+- `G1_002_07_SCIENTIFIC_GAPS_REGISTER.xlsx` - 5,198 بايت - 2026-11-09 16:28:39
+- `G1_002_08_CHAPTER_COMPLETENESS_MATRIX.xlsx` - 2,621 بايت - 2026-11-09 16:29:06
+- `G1_002_09_EXECUTION_AND_EVIDENCE_LOG.md` - 5,251 بايت - 2026-11-10 14:01:50
+
+### 📁 MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION
+- `G1_002R_01_REFERENCE_VERSION_VERIFICATION.xlsx` - 4,056 بايت - 2026-11-10 14:20:46
+- `G1_002R_02_PREVIOUS_DIAGNOSIS_REVALIDATION.docx` - 4,990 بايت - 2026-11-10 14:21:10
+- `G1_002R_03_CHAPTER_EIGHT_COMPLETENESS_AUDIT.docx` - 5,562 بايت - 2026-11-10 14:22:35
+- `G1_002R_04_CHAPTER_CONSISTENCY_MATRIX.xlsx` - 4,267 بايت - 2026-11-10 14:22:58
+- `G1_002R_05_EVIDENCE_AND_CITATION_RECONCILIATION.xlsx` - 4,628 بايت - 2026-11-10 14:24:17
+
+### 📁 MASTER_RESEARCH_PROJECT\04_LOGS\CHANGE_HISTORY
+- `CHANGE_HISTORY_LOG.txt` - 975 بايت - 2026-11-08 10:44:27
+
+### 📁 MASTER_RESEARCH_PROJECT\04_LOGS\FILE_INVENTORY
+- `FILE_INTEGRITY_REPORT.txt` - 5,089 بايت - 2026-11-08 10:44:02
+
+### 📁 MASTER_RESEARCH_PROJECT\04_LOGS\VALIDATION
+- `MISSING_ASSETS_REGISTER.txt` - 4,354 بايت - 2026-11-08 10:44:09
+
+### 📁 MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\02_G3_002_FINAL_METHODOLOGY
+- `G3_002_01_FINAL_METHODOLOGICAL_PROTOCOL.docx` - 42,124 بايت - 2026-11-11 15:29:36
+- `G3_002_02_OPERATIONAL_METHODOLOGY_MATRIX.xlsx` - 24,792 بايت - 2026-11-11 15:30:55
+- `G3_002_03_STANDARD_EVIDENCE_ANALYSIS_TEMPLATE.xlsx` - 14,546 بايت - 2026-11-11 15:32:53
+- `G3_002_04_METHODOLOGY_PILOT_VALIDATION_REPORT.docx` - 47,356 بايت - 2026-11-11 15:40:55
+- `G3_002_05_METHOD_TO_CHAPTER_TRACEABILITY.xlsx` - 9,204 بايت - 2026-11-11 15:41:33
+- `G3_002_06_METHOD_DECISIONS_AND_LIMITATIONS_LOG.md` - 6,444 بايت - 2026-11-11 15:42:11
+- `G3_002_07_G3_GATE_FINAL_COMPLETION_REPORT.docx` - 38,895 بايت - 2026-11-11 15:42:53
+
+### 📁 MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\00_G4_READINESS
+- `G4_000_READINESS_AND_PREREQUISITES_AUDIT.md` - 10,344 بايت - 2026-11-11 16:25:18
+
+### 📁 MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\01_G4_001_EVIDENCE_BASELINE
+- `G4_001_01_POETRY_EVIDENCE_MASTER.xlsx` - 116,908 بايت - 2026-11-12 14:48:37
+- `G4_001_02_MANUSCRIPT_EVIDENCE_INVENTORY.xlsx` - 91,653 بايت - 2026-11-12 14:48:37
+- `G4_001_03_EVIDENCE_MATCHING_AND_DUPLICATION_REPORT.xlsx` - 8,364 بايت - 2026-11-12 14:48:37
+- `G4_001_04_CHAPTER_EVIDENCE_DISTRIBUTION.xlsx` - 5,617 بايت - 2026-11-12 14:49:14
+- `G4_001_05_G4_001_COMPLETION_REPORT.md` - 592 بايت - 2026-11-12 14:49:14
+- `g4_001_data.json` - 578,554 بايت - 2026-11-12 14:44:07
+
+### 📁 MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\02_G4_002_TEXTUAL_HISTORICAL_VERIFICATION\BATCH_01_EVD0001_TO_0025
+- `G4_002_03_VARIANTS_AND_READINGS_REGISTER.xlsx` - 6,686 بايت - 2026-11-12 15:21:02
+- `G4_002_04_ATTRIBUTION_ASSESSMENT_REGISTER.xlsx` - 7,088 بايت - 2026-11-12 15:21:16
+
+### 📁 MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS
+- `G4_005_CH00_PRELIMINARY_DOSSIER.docx` - 2,012 بايت - 2026-11-12 18:46:28
+- `G4_005_CH01_RELIGIOUS_PATTERN_DOSSIER.docx` - 1,488 بايت - 2026-11-12 18:46:42
+- `G4_005_CH02_SOCIAL_ETHICAL_DOSSIER.docx` - 1,162 بايت - 2026-11-12 18:46:50
+- `G4_005_CH03_POLITICAL_PATTERN_DOSSIER.docx` - 1,306 بايت - 2026-11-12 18:46:58
+- `G4_005_CH04_ECONOMIC_PATTERN_DOSSIER.docx` - 1,046 بايت - 2026-11-12 18:47:08
+- `G4_005_CH05_TRIBAL_PATTERN_DOSSIER.docx` - 1,039 بايت - 2026-11-12 18:47:17
+- `G4_005_CH06_GENDER_POWER_DOSSIER.docx` - 1,049 بايت - 2026-11-12 18:47:26
+- `G4_005_CH07_SYMBOLIC_IMAGINARY_DOSSIER.docx` - 1,689 بايت - 2026-11-12 18:47:41
+- `G4_005_CH08_MARTIAL_DISCOURSE_DOSSIER.docx` - 1,032 بايت - 2026-11-12 18:47:49
+- `G4_005_COMPLETION_REPORT.md` - 5,025 بايت - 2026-11-12 18:48:25
+
+### 📁 MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\06_G4_FINAL_QUALITY_CONTROL
+- `G4-QA01_SPOT_CHECK_REPORT.md` - 3,661 بايت - 2026-11-12 18:52:51
+- `G4_QUALITY_CONTROL_AND_CORRECTION_LOG.xlsx` - 5,438 بايت - 2026-11-12 19:17:51
+
+### 📁 MASTER_RESEARCH_PROJECT\07_PRODUCTION_PHASE
+- `01_النسخة_المرجعية_المطهرة_لغوياً.docx` - 610,460 بايت - 2026-11-13 22:07:32
+- `02_الفصل_السابع_بهوامش_سفلية_رسمية.docx` - 126,377 بايت - 2026-11-13 22:10:18
+- `Microsoft Word Document جديد.docx` - 420,454 بايت - 2026-11-13 22:58:57
+
+### 📁 MASTER_RESEARCH_PROJECT\G5_001_DEVELOPMENTAL_DIAGNOSTIC
+- `G5_001_00_READINESS_GATE_REPORT.docx` - 35,386 بايت - 2026-11-13 19:18:31
+- `G5_001_01_PARAGRAPH_INVENTORY.xlsx` - 91,643 بايت - 2026-11-13 19:18:31
+- `G5_001_02_PARAGRAPH_DECISION_MATRIX.xlsx` - 4,853 بايت - 2026-11-13 19:18:31
+- `G5_001_03_CHAPTER_DIAGNOSTIC_REPORT.docx` - 35,389 بايت - 2026-11-13 19:18:31
+- `G5_001_04_REBUILD_QUEUE.xlsx` - 4,856 بايت - 2026-11-13 19:18:31
+- `G5_001_05_APPROVED_CONTENT_TO_RETAIN.xlsx` - 4,848 بايت - 2026-11-13 19:18:31
+- `G5_001_06_REDUNDANCY_AND_CONFLICT_REGISTER.xlsx` - 4,859 بايت - 2026-11-13 19:18:31
+- `G5_001_07_FINAL_DIAGNOSTIC_REPORT.docx` - 35,361 بايت - 2026-11-13 19:18:31
+
+### 📁 MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN
+- `G5-02B_01_PROJECT_ARTIFACT_AUDIT.py` - 3,772 بايت - 2026-11-13 20:19:21
+- `G5-02B_02_REFERENCE_AUTHORITY.py` - 8,718 بايت - 2026-11-13 20:50:28
+- `G5-02B_03_PILOT_REEXTRACT.py` - 8,536 بايت - 2026-11-13 20:51:40
+- `G5-02B_GLYPH_SHIFT_AUDIT.py` - 6,674 بايت - 2026-11-13 20:53:52
+- `G5_02B_01_EXECUTION_LOG.md` - 530 بايت - 2026-11-13 20:35:55
+- `G5_02B_01_GLYPH_SHIFT_AUDIT_REPORT.txt` - 6,387 بايت - 2026-11-13 21:28:20
+- `G5_02B_01_PROJECT_ARTIFACT_AUDIT.xlsx` - 10,403 بايت - 2026-11-13 20:35:55
+- `G5_02B_02_REFERENCE_AUTHORITY_REPORT.docx` - 35,968 بايت - 2026-11-13 20:50:44
+- `G5_02B_02_REFERENCE_COMPARISON.xlsx` - 5,134 بايت - 2026-11-13 20:50:44
+- `G5_02B_03_PARAGRAPH_CROSSWALK.xlsx` - 162,992 بايت - 2026-11-13 20:51:54
+- `G5_02B_03_PILOT_SECTION_REEXTRACTION.xlsx` - 422,524 بايت - 2026-11-13 20:51:54
+- `G5_02B_04_EVIDENCE_SCIENTIFIC_AUDIT.xlsx` - 18,787 بايت - 2026-11-13 21:37:22
+- `G5_02B_04_intermediate.json` - 344,264 بايت - 2026-11-13 21:35:59
+- `G5_02B_05_CULTURAL_CLAIMS_AUDIT.xlsx` - 5,599 بايت - 2026-11-13 21:51:26
+- `G5_02B_05_intermediate.json` - 1,144 بايت - 2026-11-13 21:47:30
+- `G5_02B_06_VALIDATED_DECISION_MATRIX.xlsx` - 18,050 بايت - 2026-11-13 21:51:26
+- `G5_02B_06_intermediate.json` - 53,134 بايت - 2026-11-13 21:50:19
+- `G5_02B_07_STATISTICS_RECONCILIATION.xlsx` - 7,276 بايت - 2026-11-13 21:51:27
+- `G5_02B_07_intermediate.json` - 419 بايت - 2026-11-13 21:50:19
+- `G5_02B_08_G4_DEPENDENCY_AUDIT.xlsx` - 6,081 بايت - 2026-11-13 21:56:39
+- `G5_02B_09_METHODOLOGY_STRESS_TEST.docx` - 37,065 بايت - 2026-11-13 21:58:45
+- `G5_02B_10_DIAGNOSTIC_SCHEMA.xlsx` - 6,110 بايت - 2026-11-13 21:59:36
+- `G5_02B_10_UNIFIED_DIAGNOSTIC_PROTOCOL.docx` - 37,844 بايت - 2026-11-13 22:00:28
+- `G5_02B_11_ISSUES_AND_BLOCKERS_REGISTER.xlsx` - 5,927 بايت - 2026-11-13 21:57:19
+- `G5_02B_12_FINAL_VALIDATION_REPORT.docx` - 38,007 بايت - 2026-11-13 22:01:25
+- `G5_02B_13_EXECUTION_LOG.md` - 3,510 بايت - 2026-11-13 22:02:30
+- `G5_02B_paras_intermediate.json` - 25,209 بايت - 2026-11-13 21:49:05
+
+### 📁 work
+- `chapter_structure.py` - 548 بايت - 2026-11-14 16:06:21

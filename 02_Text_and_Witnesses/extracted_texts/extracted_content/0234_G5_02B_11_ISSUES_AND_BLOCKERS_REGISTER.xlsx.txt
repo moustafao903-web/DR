@@ -1,0 +1,56 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G5_02B_11_ISSUES_AND_BLOCKERS_REGISTER.xlsx
+SIZE: 5927 bytes
+MTIME: 2026-11-13T21:57:19.436560
+================================================================================
+{
+  "sheets": [
+    {
+      "name": "Issues_Blockers_Register",
+      "max_row": 8,
+      "max_column": 6,
+      "sample": [
+        [
+          "IssueID",
+          "Category",
+          "Issue",
+          "Severity",
+          "Status",
+          "Resolution"
+        ],
+        [
+          "ISS-001",
+          "Data Integrity",
+          "Reference thesis paragraph count is 2,402 (not 1,634 as previously assumed).",
+          "High",
+          "OPEN",
+          "NOT_ESTABLISHED — document actual count and update all downstream references."
+        ],
+        [
+          "ISS-002",
+          "Data Integrity",
+          "Clean plan file is also corrupted (66/152 paragraphs with glyph shift).",
+          "High",
+          "OPEN",
+          "NOT_ESTABLISHED — no clean alternative plan file available on disk."
+        ],
+        [
+          "ISS-003",
+          "Evidence Attribution",
+          "34/38 paragraphs have EvidenceState = NOT_ESTABLISHED; attribution of poetic verses not confirmed.",
+          "High",
+          "OPEN",
+          "NOT_ESTABLISHED — requires external scholarly verification of poet attribution."
+        ],
+        [
+          "ISS-004",
+          "Shamela Database",
+          "No book in F:\\\\shamela\\\\database\\\\master.db matches footnotes from pilot paragraphs.",
+          "Medium",
+          "OPEN",
+          "NOT_ESTABLISHED — Shamela local cross-reference yielded no matches."
+        ]
+      ]
+    }
+  ],
+  "error": null
+}

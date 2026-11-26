@@ -1,0 +1,8 @@
+.venv/
+shamela-mcp/
+__pycache__/
+*.pyc
+
+90_Archive/
+
+03_Sources_and_References/shamela_data/

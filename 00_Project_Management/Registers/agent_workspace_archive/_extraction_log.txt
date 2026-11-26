@@ -1,0 +1,480 @@
+Key files to extract: 478
+Extracted [1/478]: AGENT_GATEWAY.md (.md) -> 1561 chars
+Extracted [2/478]: README.md (.md) -> 2435 chars
+Extracted [3/478]: thesis_structure.txt (.txt) -> 1771 chars
+Extracted [4/478]: AGENTS.md (.md) -> 568 chars
+Extracted [5/478]: AGENT_EXECUTION_PLAN.md (.md) -> 2775 chars
+Extracted [6/478]: ANOMALIES_REPORT.md (.md) -> 1101 chars
+Extracted [7/478]: APPROVAL_GATE_CHECKLIST.csv (.csv) -> 819 chars
+Extracted [8/478]: APPROVAL_GATE_FILE_MANIFEST.csv (.csv) -> 1718 chars
+Extracted [9/478]: BASELINE_VERIFICATION_REPORT.md (.md) -> 1230 chars
+Extracted [10/478]: BIBLIOGRAPHY_AUDIT_REPORT.md (.md) -> 62 chars
+Extracted [11/478]: BIBLIOGRAPHY_MATCH_REPORT.csv (.csv) -> 1052 chars
+Extracted [12/478]: book_mapping.json (.json) -> 42806 chars
+Extracted [13/478]: CHAPTER_STATUS_REPORT.md (.md) -> 556 chars
+Extracted [14/478]: chapter_structure.json (.json) -> 5946 chars
+Extracted [15/478]: CONTENT_DUPLICATES_DATA.json (.json) -> 1402 chars
+Extracted [16/478]: CONTENT_DUPLICATES_REPORT.md (.md) -> 1131 chars
+Extracted [17/478]: DELETE_DUPLICATES_DATA.json (.json) -> 1508 chars
+Extracted [18/478]: DELETE_DUPLICATES_REPORT.md (.md) -> 2001 chars
+Extracted [19/478]: docx_analysis.json (.json) -> 1070 chars
+Extracted [20/478]: FILE_INVENTORY.csv (.csv) -> 85529 chars
+Extracted [21/478]: FILE_INVENTORY.json (.json) -> 100000 chars
+Extracted [22/478]: file_inventory_raw.csv (.csv) -> 100000 chars
+Extracted [23/478]: FILE_SHA256.csv (.csv) -> 15592 chars
+Extracted [24/478]: FILE_SHA256.json (.json) -> 21380 chars
+Extracted [25/478]: FILE_SHA256_DEDUPED.csv (.csv) -> 19747 chars
+Extracted [26/478]: FINAL_LIBRARY_SELECTION_REVIEW.md (.md) -> 546 chars
+Extracted [27/478]: FULL_REFERENCES_AUDIT_REPORT.md (.md) -> 2859 chars
+Extracted [28/478]: G1-002_EXECUTION_LOG.md (.md) -> 3619 chars
+Extracted [29/478]: G1_002R_08_EXECUTION_LOG.md (.md) -> 5125 chars
+Extracted [30/478]: G1_002_09_EXECUTION_AND_EVIDENCE_LOG.md (.md) -> 4974 chars
+Extracted [31/478]: g1_inventory.csv (.csv) -> 5704 chars
+Extracted [32/478]: G2_001R_10_COPY.md (.md) -> 3750 chars
+Extracted [33/478]: G2_001_09_COPY.md (.md) -> 3905 chars
+Extracted [34/478]: G2_001_13_COPY.md (.md) -> 5311 chars
+Extracted [35/478]: G2_FINAL_EVIDENCE_AND_LIMITATIONS_LOG.md (.md) -> 3905 chars
+Extracted [36/478]: g2_inventory.csv (.csv) -> 220 chars
+Extracted [37/478]: G3_001_06_G3_GATE_COMPLETION_REPORT.md (.md) -> 2033 chars
+Extracted [38/478]: G3_002_06_METHOD_DECISIONS_AND_LIMITATIONS_LOG.md (.md) -> 3749 chars
+Extracted [39/478]: g3_inventory.csv (.csv) -> 2000 chars
+Extracted [40/478]: G4-QA01_SPOT_CHECK_REPORT.md (.md) -> 3180 chars
+Extracted [41/478]: G4-QA02_TECHNICAL_INTEGRITY_AUDIT.md (.md) -> 1829 chars
+Extracted [42/478]: G4-QA03_QUALITY_DATA_VERIFICATION.md (.md) -> 2408 chars
+Extracted [43/478]: G4_000_READINESS_AND_PREREQUISITES_AUDIT.md (.md) -> 6753 chars
+Extracted [44/478]: G4_001_05_G4_001_COMPLETION_REPORT.md (.md) -> 441 chars
+Extracted [45/478]: g4_001_data.json (.json) -> 100000 chars
+Extracted [46/478]: g4_001_final_report.json (.json) -> 40959 chars
+Extracted [47/478]: G4_001_VERIFICATION_REPORT.json (.json) -> 610 chars
+Extracted [48/478]: G4_005_COMPLETION_REPORT.md (.md) -> 3244 chars
+Extracted [49/478]: G4_AUDIT_01_FILE_MANIFEST.csv (.csv) -> 4244 chars
+Extracted [50/478]: G4_AUDIT_01_FILE_MANIFEST.json (.json) -> 341 chars
+Extracted [51/478]: G4_AUDIT_02_EVIDENCE_STATISTICS.json (.json) -> 2970 chars
+Extracted [52/478]: G4_AUDIT_02_RECORD_VALIDATION.csv (.csv) -> 1095 chars
+Extracted [53/478]: G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.csv (.csv) -> 1081 chars
+Extracted [54/478]: G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.json (.json) -> 3723 chars
+Extracted [55/478]: G4_AUDIT_05_REFERENCES_VERIFICATION.json (.json) -> 3642 chars
+Extracted [56/478]: G4_AUDIT_06_CULTURAL_ANALYSIS.json (.json) -> 3865 chars
+Extracted [57/478]: G4_AUDIT_07_CHAPTER_EVIDENCE_PACKAGES.json (.json) -> 3475 chars
+Extracted [58/478]: G4_AUDIT_08_PRE_ISSUES.json (.json) -> 4321 chars
+Extracted [59/478]: G4_AUDIT_09_QA_RECONCILIATION.json (.json) -> 895 chars
+Extracted [60/478]: G4_AUDIT_10_INVENTORY_SHA256.json (.json) -> 3253 chars
+Extracted [61/478]: G4_CLOSURE_AUDIT_FINAL_REPORT.json (.json) -> 1804 chars
+Extracted [62/478]: G4_R01_DECISION_REQUIRED.csv (.csv) -> 3162 chars
+Extracted [63/478]: G4_R01_RECONCILIATION_REPORT.json (.json) -> 4890 chars
+Extracted [64/478]: G4_R01_SUMMARY.json (.json) -> 2672 chars
+Extracted [65/478]: G4_R02_SUMMARY.json (.json) -> 4149 chars
+Extracted [66/478]: G4_R02_VERIFICATION_REPORT.json (.json) -> 5254 chars
+Extracted [67/478]: G4_R03_REFERENCE_AUDIT.json (.json) -> 830 chars
+Extracted [68/478]: G4_R03_SUMMARY.json (.json) -> 1415 chars
+Extracted [69/478]: G4_R04_CULTURAL_ANALYSIS_REPORT.json (.json) -> 5666 chars
+Extracted [70/478]: G4_R04_SOURCE_TRACEABILITY.csv (.csv) -> 4946 chars
+Extracted [71/478]: G4_R04_SUMMARY.json (.json) -> 3072 chars
+Extracted [72/478]: G5_001_01_CLASSIFICATION_REPORT.md (.md) -> 505 chars
+Extracted [73/478]: G5_001_07_FINAL_DIAGNOSTIC_REPORT.md (.md) -> 1013 chars
+Extracted [74/478]: G5_02B_01_EXECUTION_LOG.md (.md) -> 426 chars
+Extracted [75/478]: G5_02B_04_intermediate.json (.json) -> 100000 chars
+Extracted [76/478]: G5_02B_05_intermediate.json (.json) -> 856 chars
+Extracted [77/478]: G5_02B_06_intermediate.json (.json) -> 35166 chars
+Extracted [78/478]: G5_02B_07_intermediate.json (.json) -> 352 chars
+Extracted [79/478]: G5_02B_13_EXECUTION_LOG.md (.md) -> 2596 chars
+Extracted [80/478]: G5_02B_paras_intermediate.json (.json) -> 15671 chars
+Extracted [81/478]: inventory_raw.json (.json) -> 77004 chars
+Extracted [82/478]: MARGINALIA_ANOMALIES.csv (.csv) -> 1705 chars
+Extracted [83/478]: MARGINALIA_COMPLETENESS_SUMMARY.md (.md) -> 799 chars
+Extracted [84/478]: MARGINALIA_EXACT_MATCH_AUDIT.csv (.csv) -> 1883 chars
+Extracted [85/478]: MARGINALIA_FINAL_STATISTICS.csv (.csv) -> 185 chars
+Extracted [86/478]: MARGINALIA_VALIDATION_REPORT.md (.md) -> 1554 chars
+Extracted [87/478]: METHODOLOGY_APPROVAL_RECOMMENDATION.md (.md) -> 267 chars
+Extracted [88/478]: METHODOLOGY_FINAL_APPROVAL_REQUEST.md (.md) -> 136 chars
+Extracted [89/478]: METHODOLOGY_GAPS_REPORT.md (.md) -> 382 chars
+Extracted [90/478]: METHODOLOGY_V2_APPROVAL_DOSSIER.md (.md) -> 4660 chars
+Extracted [91/478]: METHODOLOGY_V2_FINAL_APPROVAL_REQUEST.md (.md) -> 1748 chars
+Extracted [92/478]: MISSING_REFERENCES.csv (.csv) -> 3977 chars
+Extracted [93/478]: new-rule.md (.md) -> 66 chars
+Extracted [94/478]: PARENT_FOLDERS_COMPARE_DATA.json (.json) -> 100000 chars
+Extracted [95/478]: PARENT_FOLDERS_COMPARE_REPORT.md (.md) -> 5886 chars
+Extracted [96/478]: PHASE2_SEARCH_REPORT.md (.md) -> 5325 chars
+Extracted [97/478]: PHASE3_DOCUMENTATION_REPORT.md (.md) -> 1428 chars
+Extracted [98/478]: PHASE4_AUDIT_REPORT.md (.md) -> 5202 chars
+Extracted [99/478]: PHASE4_FINAL_REPORT.md (.md) -> 745 chars
+Extracted [100/478]: POETIC_CITATIONS_CLASSIFICATION_REPORT.md (.md) -> 202 chars
+Extracted [101/478]: POETIC_CITATIONS_EXTRACTION_PLAN.md (.md) -> 2898 chars
+Extracted [102/478]: POETIC_CITATIONS_FINAL_OUTPUT.md (.md) -> 100000 chars
+Extracted [103/478]: POETIC_CITATIONS_VERIFICATION_PLAN.md (.md) -> 5840 chars
+Extracted [104/478]: POETIC_CITATIONS_VERIFIED_REPORT.md (.md) -> 63673 chars
+Extracted [105/478]: POETRY_EVIDENCE_METHODOLOGY.md (.md) -> 322 chars
+Extracted [106/478]: POETRY_EVIDENCE_PROGRESS_REPORT.md (.md) -> 197 chars
+Extracted [107/478]: PRE_CLOSURE_JSON.json (.json) -> 7117 chars
+Extracted [108/478]: PRE_CLOSURE_TABLE.csv (.csv) -> 3861 chars
+Extracted [109/478]: PROJECT_BASELINE_SUMMARY.md (.md) -> 3500 chars
+Extracted [110/478]: PROJECT_DISCREPANCIES_REPORT.md (.md) -> 301 chars
+Extracted [111/478]: PROJECT_FINAL_VALIDATION_EXECUTION_LOG.md (.md) -> 3905 chars
+Extracted [112/478]: PROJECT_INVENTORY.csv (.csv) -> 3818 chars
+Extracted [113/478]: PROJECT_SHA256_MANIFEST.csv (.csv) -> 3437 chars
+Extracted [114/478]: QA-01_SCIENTIFIC_REVIEW.json (.json) -> 2240 chars
+Extracted [115/478]: QA-02_REFERENCES_AUDIT.json (.json) -> 196 chars
+Extracted [116/478]: QA-03_LANGUAGE_REVIEW.json (.json) -> 217 chars
+Extracted [117/478]: QA-04_TECHNICAL_FORMATTING.json (.json) -> 238 chars
+Extracted [118/478]: QA-05_FINAL_REPORT.json (.json) -> 3716 chars
+Extracted [119/478]: REFERENCES_DETAILED.csv (.csv) -> 134 chars
+Extracted [120/478]: REFERENCES_EXTRACTED.csv (.csv) -> 100000 chars
+Extracted [121/478]: REFERENCE_CANDIDATES.csv (.csv) -> 390 chars
+Extracted [122/478]: ref_thesis.csv (.csv) -> 208 chars
+Extracted [123/478]: REVISED_METHODOLOGY_V2.md (.md) -> 195 chars
+Extracted [124/478]: SAMPLE_10_REAUDIT_REPORT.md (.md) -> 670 chars
+Extracted [125/478]: SAMPLE_10_SCIENTIFIC_AUDIT.csv (.csv) -> 588 chars
+Extracted [126/478]: SCAN_INVENTORY_DATA.json (.json) -> 88724 chars
+Extracted [127/478]: SCAN_INVENTORY_REPORT.md (.md) -> 29950 chars
+Extracted [128/478]: SHA256_AUDIT_BASELINE.csv (.csv) -> 8069 chars
+Extracted [129/478]: SHA256_REFERENCE_CANDIDATES.csv (.csv) -> 273 chars
+Extracted [130/478]: SHAMELA_DISSERTATION_RELEVANT_BOOKS.md (.md) -> 100000 chars
+Extracted [131/478]: SHAMELA_INVENTORY_SUMMARY.md (.md) -> 409 chars
+Extracted [132/478]: SHAMELA_MASTER_CATALOG.csv (.csv) -> 100000 chars
+Extracted [133/478]: STATISTICAL_CONSISTENCY_REPORT.md (.md) -> 1632 chars
+Extracted [134/478]: THESIS_LIBRARY_COMPLETION_REPORT.md (.md) -> 135 chars
+Extracted [135/478]: THESIS_LIBRARY_COPY_LOG.csv (.csv) -> 22171 chars
+Extracted [136/478]: THESIS_LIBRARY_SHA256_MANIFEST.csv (.csv) -> 11 chars
+Extracted [137/478]: THESIS_LIBRARY_STRUCTURE_REPORT.md (.md) -> 130 chars
+Extracted [138/478]: THESIS_MARGINALIA_REFERENCES.csv (.csv) -> 35836 chars
+Extracted [139/478]: UNBOUND_CITATIONS.md (.md) -> 47732 chars
+Extracted [140/478]: WITNESS_2_FINAL_REVIEW.md (.md) -> 2301 chars
+Extracted [141/478]: WITNESS_53_FINAL_REVIEW.md (.md) -> 993 chars
+Extracted [142/478]: WORK_SUMMARY.md (.md) -> 5779 chars
+Extracted [143/478]: الباب الثاني - الفصل ٥ - نسخ_DIAGNOSTIC_REPORT.md (.md) -> 269 chars
+Extracted [144/478]: الباب الثاني - الفصل ٥_DIAGNOSTIC_REPORT.md (.md) -> 288 chars
+Extracted [145/478]: الباب الثاني الفصل السابع7  _DIAGNOSTIC_REPORT.md (.md) -> 287 chars
+Extracted [146/478]: الباب الثاني الفصل السابع_DIAGNOSTIC_REPORT.md (.md) -> 288 chars
+Extracted [147/478]: الباب الثاني الفصل السادس_DIAGNOSTIC_REPORT.md (.md) -> 265 chars
+Extracted [148/478]: الفصل الاول_DIAGNOSTIC_REPORT.md (.md) -> 269 chars
+Extracted [149/478]: الفصل الثالث_النسق السياسي__DIAGNOSTIC_REPORT.md (.md) -> 231 chars
+Extracted [150/478]: الفصل الثالث٣_DIAGNOSTIC_REPORT.md (.md) -> 217 chars
+Extracted [151/478]: الفصل الثاني٢٢٢٢_DIAGNOSTIC_REPORT.md (.md) -> 218 chars
+Extracted [152/478]: الفصل الرابع النسق الاقتصادي_DIAGNOSTIC_REPORT.md (.md) -> 237 chars
+Extracted [153/478]: الفصل الرابع ١_DIAGNOSTIC_REPORT.md (.md) -> 206 chars
+Extracted [154/478]: خريطة_أوعية_الشاملة_المعتمدة.json (.json) -> 22384 chars
+Extracted [155/478]: سجل_المصادر_والمراجع_المعتمدة_الشامل.md (.md) -> 13934 chars
+Extracted [156/478]: سجل_النسخة_العاملة_المعتمدة.json (.json) -> 5642 chars
+Extracted [157/478]: سجل_النسخة_العاملة_وحالة_الفصول.md (.md) -> 4730 chars
+Extracted [158/478]: سجل_حصر_الشواهد_الشعرية_للأطروحة.csv (.csv) -> 100000 chars
+Extracted [159/478]: مراجع الفصل 8_DIAGNOSTIC_REPORT.md (.md) -> 223 chars
+Extracted [160/478]: مراجع الفصل السادس _DIAGNOSTIC_REPORT.md (.md) -> 156 chars
+Extracted [161/478]: مسودة الفصل 8_DIAGNOSTIC_REPORT.md (.md) -> 274 chars
+Extracted [162/478]: مسوده الفصل 7_DIAGNOSTIC_REPORT.md (.md) -> 289 chars
+Extracted [163/478]: FILE_INVENTORY_DEDUPED.csv (.csv) -> 85529 chars
+Extracted [164/478]: FOOTNOTES_AUDIT_REPORT.md (.md) -> 62 chars
+Extracted [165/478]: G2_001R_10_EXECUTION_LOG.md (.md) -> 3750 chars
+Extracted [166/478]: G2_001_09_RESEARCH_EVIDENCE_LOG.md (.md) -> 3905 chars
+Extracted [167/478]: G2_001_13_EXECUTION_LOG.md (.md) -> 5311 chars
+Extracted [168/478]: POETRY_EVIDENCE_AUDIT_REPORT.md (.md) -> 62 chars
+Extracted [169/478]: SAMPLE_10_FINAL_VERIFICATION.csv (.csv) -> 0 chars
+Extracted [170/478]: AGENT_GATEWAY.md (.md) -> 1566 chars
+Extracted [171/478]: README.md (.md) -> 678 chars
+Extracted [172/478]: _MANIFEST.csv (.csv) -> 46 chars
+Extracted [173/478]: README.md (.md) -> 685 chars
+Extracted [174/478]: README.md (.md) -> 676 chars
+Extracted [175/478]: 01_النسخة_المرجعية_المطهرة_لغوياً.docx (.docx) -> 549505 chars
+Extracted [176/478]: 02_الفصل_الأول_النسق_الديني.docx (.docx) -> 58697 chars
+Extracted [177/478]: 02_الفصل_السابع_بهوامش_سفلية_رسمية.docx (.docx) -> 186456 chars
+Extracted [178/478]: 03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx (.docx) -> 51456 chars
+Extracted [179/478]: 04_الفصل_الثالث_النسق_السياسي.docx (.docx) -> 34800 chars
+Extracted [180/478]: 05_الفصل_الرابع_النسق_الاقتصادي.docx (.docx) -> 44239 chars
+Extracted [181/478]: 06_الفصل_الخامس_النسق_القبلي_المضمر.docx (.docx) -> 99585 chars
+Extracted [182/478]: 07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx (.docx) -> 70685 chars
+Extracted [183/478]: 08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx (.docx) -> 188191 chars
+Extracted [184/478]: G1_002R_03_CHAPTER_EIGHT_COMPLETENESS_AUDIT.docx (.docx) -> 36 chars
+Extracted [185/478]: G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx (.docx) -> 36 chars
+Extracted [186/478]: G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx (.docx) -> 36 chars
+Extracted [187/478]: G1_002_04_THESIS_LOGICAL_STRUCTURE_MAP.docx (.docx) -> 36 chars
+Extracted [188/478]: G1_002_GENERAL_THESIS_DIAGNOSIS.docx (.docx) -> 36 chars
+Extracted [189/478]: G1_003_CHAPTER_EIGHT_DIAGNOSIS.docx (.docx) -> 36 chars
+Extracted [190/478]: G2_001R_07_CHAPTER_IMPLICATIONS_REVIEW.docx (.docx) -> 36 chars
+Extracted [191/478]: G2_001_01_THESIS_RESEARCH_IDENTITY.docx (.docx) -> 36 chars
+Extracted [192/478]: G2_001_10_THESIS_CHAPTER_IMPLICATIONS.docx (.docx) -> 36 chars
+Extracted [193/478]: G3_001_05_THESIS_CHAPTERS_DEVELOPMENT_IMPACT.docx (.docx) -> 36 chars
+Extracted [194/478]: G5_001_03_CHAPTER_DIAGNOSTIC_REPORT.docx (.docx) -> 135 chars
+Extracted [195/478]: MASTER_THESIS_COMPLETE_DRAFT.docx (.docx) -> 583825 chars
+Extracted [196/478]: README.md (.md) -> 680 chars
+Extracted [197/478]: الباب الثاني - الفصل ٥ - نسخ.docx (.docx) -> 99585 chars
+Extracted [198/478]: الباب الثاني - الفصل ٥.docx (.docx) -> 125744 chars
+Extracted [199/478]: الباب الثاني الفصل السابع.docx (.docx) -> 120356 chars
+Extracted [200/478]: الباب الثاني الفصل السابع7  .docx (.docx) -> 109058 chars
+Extracted [201/478]: الباب الثاني الفصل السادس.docx (.docx) -> 70685 chars
+Extracted [202/478]: الفصل الاول.docx (.docx) -> 58697 chars
+Extracted [203/478]: الفصل الثالث_النسق السياسي_.docx (.docx) -> 34800 chars
+Extracted [204/478]: الفصل الثالث٣.docx (.docx) -> 34810 chars
+Extracted [205/478]: الفصل الثاني٢٢٢٢.docx (.docx) -> 51456 chars
+Extracted [206/478]: الفصل الرابع النسق الاقتصادي.docx (.docx) -> 46142 chars
+Extracted [207/478]: الفصل الرابع ١.docx (.docx) -> 44239 chars
+Extracted [208/478]: مراجع الفصل 8.docx (.docx) -> 33830 chars
+Extracted [209/478]: مراجع الفصل السادس .docx (.docx) -> 26953 chars
+Extracted [210/478]: مسودة الفصل 8.docx (.docx) -> 36562 chars
+Extracted [211/478]: مسوده الفصل 7.docx (.docx) -> 41755 chars
+Extracted [212/478]: مسوده نهائيه للفصل 7.docx (.docx) -> 188191 chars
+Extracted [213/478]: ATTRIBUTION_EVIDENCE_REGISTER.xlsx (.xlsx) -> 1617 chars
+Extracted [214/478]: G1_002R_05_EVIDENCE_AND_CITATION_RECONCILIATION.xlsx (.xlsx) -> 55 chars
+Extracted [215/478]: G1_002R_06_CORRECTED_SCIENTIFIC_GAPS_REGISTER.xlsx (.xlsx) -> 55 chars
+Extracted [216/478]: G1_002_05_POETRY_EVIDENCE_DIAGNOSTIC.xlsx (.xlsx) -> 55 chars
+Extracted [217/478]: G1_002_07_SCIENTIFIC_GAPS_REGISTER.xlsx (.xlsx) -> 55 chars
+Extracted [218/478]: G1_004_FOOTNOTES_AND_EVIDENCE_SAMPLE_AUDIT.xlsx (.xlsx) -> 55 chars
+Extracted [219/478]: G1_005_SCIENTIFIC_GAPS_REGISTER.xlsx (.xlsx) -> 55 chars
+Extracted [220/478]: G1_MISSING_EVIDENCE_REGISTER.xlsx (.xlsx) -> 55 chars
+Extracted [221/478]: G1_POETRY_EVIDENCE_STRUCTURE_REPORT.xlsx (.xlsx) -> 55 chars
+Extracted [222/478]: G2_001_03_PREVIOUS_STUDIES_MASTER_REGISTER.xlsx (.xlsx) -> 55 chars
+Extracted [223/478]: G2_001_04_SOURCE_VERIFICATION_REGISTER.xlsx (.xlsx) -> 55 chars
+Extracted [224/478]: G3_001_02_COMPARATIVE_STUDIES_MASTER_REGISTER.xlsx (.xlsx) -> 55 chars
+Extracted [225/478]: G3_002_03_STANDARD_EVIDENCE_ANALYSIS_TEMPLATE.xlsx (.xlsx) -> 3816 chars
+Extracted [226/478]: G4_001_01_POETRY_EVIDENCE_MASTER.xlsx (.xlsx) -> 6660 chars
+Extracted [227/478]: G4_001_03_EVIDENCE_MATCHING_AND_DUPLICATION_REPORT.xlsx (.xlsx) -> 1697 chars
+Extracted [228/478]: G4_001_04_CHAPTER_EVIDENCE_DISTRIBUTION.xlsx (.xlsx) -> 946 chars
+Extracted [229/478]: G4_002_03_VARIANTS_AND_READINGS_REGISTER.xlsx (.xlsx) -> 1847 chars
+Extracted [230/478]: G4_002_04_ATTRIBUTION_ASSESSMENT_REGISTER.xlsx (.xlsx) -> 2539 chars
+Extracted [231/478]: G4_R02_TEXTUAL_HISTORICAL_MASTER.xlsx (.xlsx) -> 55 chars
+Extracted [232/478]: G4_R03_REFERENCE_MASTER.xlsx (.xlsx) -> 55 chars
+Extracted [233/478]: G5_001_06_REDUNDANCY_AND_CONFLICT_REGISTER.xlsx (.xlsx) -> 230 chars
+Extracted [234/478]: G5_02B_04_EVIDENCE_SCIENTIFIC_AUDIT.xlsx (.xlsx) -> 4147 chars
+Extracted [235/478]: G5_02B_11_ISSUES_AND_BLOCKERS_REGISTER.xlsx (.xlsx) -> 1475 chars
+Extracted [236/478]: NARRATIVE_VARIANTS_REGISTER_V2.xlsx (.xlsx) -> 1823 chars
+Extracted [237/478]: POETRY_EVIDENCE_MASTER.xlsx (.xlsx) -> 3891 chars
+Extracted [238/478]: POETRY_EVIDENCE_MASTER_V2.xlsx (.xlsx) -> 5636 chars
+Extracted [239/478]: PROJECT_FINAL_ACCEPTANCE_REGISTER.xlsx (.xlsx) -> 18275 chars
+Extracted [240/478]: README.md (.md) -> 679 chars
+Extracted [241/478]: README.md (.md) -> 677 chars
+Extracted [242/478]: _MANIFEST.csv (.csv) -> 46 chars
+Extracted [243/478]: README.md (.md) -> 673 chars
+Extracted [244/478]: _MANIFEST.csv (.csv) -> 46 chars
+Extracted [245/478]: BASELINE_VERIFICATION_REPORT.md (.md) -> 1230 chars
+Extracted [246/478]: BIBLIOGRAPHY_AUDIT_REPORT.md (.md) -> 62 chars
+Extracted [247/478]: FOOTNOTES_AUDIT_REPORT.md (.md) -> 62 chars
+Extracted [248/478]: FULL_REFERENCES_AUDIT_REPORT.md (.md) -> 2859 chars
+Extracted [249/478]: G1-001_ASSET_IDENTITY_AUDIT.xlsx (.xlsx) -> 55 chars
+Extracted [250/478]: G1_002R_01_REFERENCE_VERSION_VERIFICATION.xlsx (.xlsx) -> 55 chars
+Extracted [251/478]: G2_001R_01_DELIVERABLES_INTEGRITY_AUDIT.xlsx (.xlsx) -> 55 chars
+Extracted [252/478]: G2_001R_02_STUDIES_VERIFICATION_AUDIT.xlsx (.xlsx) -> 55 chars
+Extracted [253/478]: G2_001R_03_RELEVANCE_AND_CLASSIFICATION_AUDIT.xlsx (.xlsx) -> 55 chars
+Extracted [254/478]: G2_002_02_STUDIES_VERIFICATION_AND_COMPARISON.xlsx (.xlsx) -> 55 chars
+Extracted [255/478]: G4-QA01_SPOT_CHECK_REPORT.md (.md) -> 3180 chars
+Extracted [256/478]: G4-QA02_TECHNICAL_INTEGRITY_AUDIT.md (.md) -> 1829 chars
+Extracted [257/478]: G4-QA03_QUALITY_DATA_VERIFICATION.md (.md) -> 2408 chars
+Extracted [258/478]: G4_000_READINESS_AND_PREREQUISITES_AUDIT.md (.md) -> 6753 chars
+Extracted [259/478]: G4_001_05_G4_001_COMPLETION_REPORT.md (.md) -> 441 chars
+Extracted [260/478]: g4_001_data.json (.json) -> 100000 chars
+Extracted [261/478]: g4_001_final_report.json (.json) -> 40959 chars
+Extracted [262/478]: G4_001_VERIFICATION_REPORT.json (.json) -> 610 chars
+Extracted [263/478]: G4_005_CH00_PRELIMINARY_DOSSIER.docx (.docx) -> 36 chars
+Extracted [264/478]: G4_005_CH01_RELIGIOUS_PATTERN_DOSSIER.docx (.docx) -> 36 chars
+Extracted [265/478]: G4_005_CH02_SOCIAL_ETHICAL_DOSSIER.docx (.docx) -> 36 chars
+Extracted [266/478]: G4_005_CH03_POLITICAL_PATTERN_DOSSIER.docx (.docx) -> 36 chars
+Extracted [267/478]: G4_005_CH04_ECONOMIC_PATTERN_DOSSIER.docx (.docx) -> 36 chars
+Extracted [268/478]: G4_005_CH05_TRIBAL_PATTERN_DOSSIER.docx (.docx) -> 36 chars
+Extracted [269/478]: G4_005_CH06_GENDER_POWER_DOSSIER.docx (.docx) -> 36 chars
+Extracted [270/478]: G4_005_CH07_SYMBOLIC_IMAGINARY_DOSSIER.docx (.docx) -> 36 chars
+Extracted [271/478]: G4_005_CH08_MARTIAL_DISCOURSE_DOSSIER.docx (.docx) -> 36 chars
+Extracted [272/478]: G4_005_COMPLETION_REPORT.md (.md) -> 3244 chars
+Extracted [273/478]: G4_AUDIT_01_FILE_MANIFEST.json (.json) -> 341 chars
+Extracted [274/478]: G4_AUDIT_02_EVIDENCE_STATISTICS.json (.json) -> 2970 chars
+Extracted [275/478]: G4_AUDIT_03_UNRESOLVED_RECONCILIATION.xlsx (.xlsx) -> 55 chars
+Extracted [276/478]: G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.json (.json) -> 3723 chars
+Extracted [277/478]: G4_AUDIT_05_REFERENCES_VERIFICATION.json (.json) -> 3642 chars
+Extracted [278/478]: G4_AUDIT_06_CULTURAL_ANALYSIS.json (.json) -> 3865 chars
+Extracted [279/478]: G4_AUDIT_07_CHAPTER_EVIDENCE_PACKAGES.json (.json) -> 3475 chars
+Extracted [280/478]: G4_AUDIT_08_PRE_ISSUES.json (.json) -> 4321 chars
+Extracted [281/478]: G4_AUDIT_09_QA_RECONCILIATION.json (.json) -> 895 chars
+Extracted [282/478]: G4_AUDIT_10_INVENTORY_SHA256.json (.json) -> 3253 chars
+Extracted [283/478]: G4_CLOSURE_AUDIT_FINAL_REPORT.docx (.docx) -> 36 chars
+Extracted [284/478]: G4_CLOSURE_AUDIT_FINAL_REPORT.json (.json) -> 1804 chars
+Extracted [285/478]: G4_DELIVERABLES_MANIFEST.xlsx (.xlsx) -> 55 chars
+Extracted [286/478]: G4_FINAL_COMPLETION_AND_ACCEPTANCE_REPORT.docx (.docx) -> 36 chars
+Extracted [287/478]: G4_QUALITY_CONTROL_AND_CORRECTION_LOG.xlsx (.xlsx) -> 1294 chars
+Extracted [288/478]: G4_R01_RECONCILIATION.xlsx (.xlsx) -> 55 chars
+Extracted [289/478]: G4_R01_RECONCILIATION_REPORT.json (.json) -> 4890 chars
+Extracted [290/478]: G4_R01_SUMMARY.json (.json) -> 2672 chars
+Extracted [291/478]: G4_R02_SUMMARY.json (.json) -> 4149 chars
+Extracted [292/478]: G4_R02_UNRESOLVED_RECORDS.xlsx (.xlsx) -> 55 chars
+Extracted [293/478]: G4_R02_VERIFICATION_REPORT.json (.json) -> 5254 chars
+Extracted [294/478]: G4_R03_REFERENCE_AUDIT.json (.json) -> 830 chars
+Extracted [295/478]: G4_R03_SUMMARY.json (.json) -> 1415 chars
+Extracted [296/478]: G4_R04_CULTURAL_ANALYSIS_AUDIT.xlsx (.xlsx) -> 55 chars
+Extracted [297/478]: G4_R04_CULTURAL_ANALYSIS_REPORT.json (.json) -> 5666 chars
+Extracted [298/478]: G4_R04_DOCUMENTATION_GAPS.xlsx (.xlsx) -> 55 chars
+Extracted [299/478]: G4_R04_RESEARCHER_DECISIONS.xlsx (.xlsx) -> 55 chars
+Extracted [300/478]: G4_R04_SUMMARY.json (.json) -> 3072 chars
+Extracted [301/478]: G5_02B_01_PROJECT_ARTIFACT_AUDIT.xlsx (.xlsx) -> 2028 chars
+Extracted [302/478]: G5_02B_05_CULTURAL_CLAIMS_AUDIT.xlsx (.xlsx) -> 1134 chars
+Extracted [303/478]: G5_02B_08_G4_DEPENDENCY_AUDIT.xlsx (.xlsx) -> 1974 chars
+Extracted [304/478]: MASTER_AUDIT_V1.docx (.docx) -> 36 chars
+Extracted [305/478]: POETRY_EVIDENCE_AUDIT_REPORT.md (.md) -> 62 chars
+Extracted [306/478]: QA-02_REFERENCES_AUDIT.json (.json) -> 196 chars
+Extracted [307/478]: README.md (.md) -> 685 chars
+Extracted [308/478]: REFERENCE_VERSION_FINAL_VERIFICATION.docx (.docx) -> 3176 chars
+Extracted [309/478]: SAMPLE_10_REAUDIT_REPORT.md (.md) -> 670 chars
+Extracted [310/478]: README.md (.md) -> 238 chars
+Extracted [311/478]: README.md (.md) -> 254 chars
+Extracted [312/478]: README.md (.md) -> 236 chars
+Extracted [313/478]: README.md (.md) -> 226 chars
+Extracted [314/478]: README.md (.md) -> 242 chars
+Extracted [315/478]: README.md (.md) -> 210 chars
+Extracted [316/478]: README.md (.md) -> 206 chars
+Extracted [317/478]: README.md (.md) -> 681 chars
+Extracted [318/478]: _MANIFEST.csv (.csv) -> 46 chars
+Extracted [319/478]: README.md (.md) -> 685 chars
+Extracted [320/478]: _MANIFEST.csv (.csv) -> 46 chars
+Extracted [321/478]: README.md (.md) -> 4719 chars
+Extracted [322/478]: README.md (.md) -> 667 chars
+Extracted [323/478]: _MANIFEST.csv (.csv) -> 46 chars
+Extracted [324/478]: README.md (.md) -> 2435 chars
+Extracted [325/478]: AGENTS.md (.md) -> 568 chars
+Extracted [326/478]: ANOMALIES_REPORT.md (.md) -> 1101 chars
+Extracted [327/478]: APPROVAL_GATE_CHECKLIST.csv (.csv) -> 819 chars
+Extracted [328/478]: APPROVAL_GATE_FILE_MANIFEST.csv (.csv) -> 1718 chars
+Extracted [329/478]: BASELINE_VERIFICATION_REPORT.md (.md) -> 1230 chars
+Extracted [330/478]: BIBLIOGRAPHY_AUDIT_REPORT.md (.md) -> 62 chars
+Extracted [331/478]: BIBLIOGRAPHY_MATCH_REPORT.csv (.csv) -> 1052 chars
+Extracted [332/478]: book_mapping.json (.json) -> 42806 chars
+Extracted [333/478]: CHAPTER_STATUS_REPORT.md (.md) -> 556 chars
+Extracted [334/478]: chapter_structure.json (.json) -> 5946 chars
+Extracted [335/478]: CONTENT_DUPLICATES_DATA.json (.json) -> 1402 chars
+Extracted [336/478]: CONTENT_DUPLICATES_REPORT.md (.md) -> 1131 chars
+Extracted [337/478]: DELETE_DUPLICATES_DATA.json (.json) -> 1508 chars
+Extracted [338/478]: DELETE_DUPLICATES_REPORT.md (.md) -> 2001 chars
+Extracted [339/478]: docx_analysis.json (.json) -> 1070 chars
+Extracted [340/478]: FILE_INVENTORY.csv (.csv) -> 85529 chars
+Extracted [341/478]: FILE_INVENTORY.json (.json) -> 100000 chars
+Extracted [342/478]: file_inventory_raw.csv (.csv) -> 100000 chars
+Extracted [343/478]: FILE_SHA256.csv (.csv) -> 15592 chars
+Extracted [344/478]: FILE_SHA256.json (.json) -> 21380 chars
+Extracted [345/478]: FILE_SHA256_DEDUPED.csv (.csv) -> 19747 chars
+Extracted [346/478]: FINAL_LIBRARY_SELECTION_REVIEW.md (.md) -> 546 chars
+Extracted [347/478]: FULL_REFERENCES_AUDIT_REPORT.md (.md) -> 2859 chars
+Extracted [348/478]: G1-002_EXECUTION_LOG.md (.md) -> 3619 chars
+Extracted [349/478]: G1_002R_08_EXECUTION_LOG.md (.md) -> 5125 chars
+Extracted [350/478]: G1_002_09_EXECUTION_AND_EVIDENCE_LOG.md (.md) -> 4974 chars
+Extracted [351/478]: g1_inventory.csv (.csv) -> 5704 chars
+Extracted [352/478]: G2_001R_10_COPY.md (.md) -> 3750 chars
+Extracted [353/478]: G2_001_09_COPY.md (.md) -> 3905 chars
+Extracted [354/478]: G2_001_13_COPY.md (.md) -> 5311 chars
+Extracted [355/478]: G2_FINAL_EVIDENCE_AND_LIMITATIONS_LOG.md (.md) -> 3905 chars
+Extracted [356/478]: g2_inventory.csv (.csv) -> 220 chars
+Extracted [357/478]: G3_001_06_G3_GATE_COMPLETION_REPORT.md (.md) -> 2033 chars
+Extracted [358/478]: G3_002_06_METHOD_DECISIONS_AND_LIMITATIONS_LOG.md (.md) -> 3749 chars
+Extracted [359/478]: g3_inventory.csv (.csv) -> 2000 chars
+Extracted [360/478]: G4-QA01_SPOT_CHECK_REPORT.md (.md) -> 3180 chars
+Extracted [361/478]: G4-QA02_TECHNICAL_INTEGRITY_AUDIT.md (.md) -> 1829 chars
+Extracted [362/478]: G4-QA03_QUALITY_DATA_VERIFICATION.md (.md) -> 2408 chars
+Extracted [363/478]: G4_000_READINESS_AND_PREREQUISITES_AUDIT.md (.md) -> 6753 chars
+Extracted [364/478]: G4_001_05_G4_001_COMPLETION_REPORT.md (.md) -> 441 chars
+Extracted [365/478]: g4_001_data.json (.json) -> 100000 chars
+Extracted [366/478]: g4_001_final_report.json (.json) -> 40959 chars
+Extracted [367/478]: G4_001_VERIFICATION_REPORT.json (.json) -> 610 chars
+Extracted [368/478]: G4_005_COMPLETION_REPORT.md (.md) -> 3244 chars
+Extracted [369/478]: G4_AUDIT_01_FILE_MANIFEST.csv (.csv) -> 4244 chars
+Extracted [370/478]: G4_AUDIT_01_FILE_MANIFEST.json (.json) -> 341 chars
+Extracted [371/478]: G4_AUDIT_02_EVIDENCE_STATISTICS.json (.json) -> 2970 chars
+Extracted [372/478]: G4_AUDIT_02_RECORD_VALIDATION.csv (.csv) -> 1095 chars
+Extracted [373/478]: G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.csv (.csv) -> 1081 chars
+Extracted [374/478]: G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.json (.json) -> 3723 chars
+Extracted [375/478]: G4_AUDIT_05_REFERENCES_VERIFICATION.json (.json) -> 3642 chars
+Extracted [376/478]: G4_AUDIT_06_CULTURAL_ANALYSIS.json (.json) -> 3865 chars
+Extracted [377/478]: G4_AUDIT_07_CHAPTER_EVIDENCE_PACKAGES.json (.json) -> 3475 chars
+Extracted [378/478]: G4_AUDIT_08_PRE_ISSUES.json (.json) -> 4321 chars
+Extracted [379/478]: G4_AUDIT_09_QA_RECONCILIATION.json (.json) -> 895 chars
+Extracted [380/478]: G4_AUDIT_10_INVENTORY_SHA256.json (.json) -> 3253 chars
+Extracted [381/478]: G4_CLOSURE_AUDIT_FINAL_REPORT.json (.json) -> 1804 chars
+Extracted [382/478]: G4_R01_DECISION_REQUIRED.csv (.csv) -> 3162 chars
+Extracted [383/478]: G4_R01_RECONCILIATION_REPORT.json (.json) -> 4890 chars
+Extracted [384/478]: G4_R01_SUMMARY.json (.json) -> 2672 chars
+Extracted [385/478]: G4_R02_SUMMARY.json (.json) -> 4149 chars
+Extracted [386/478]: G4_R02_VERIFICATION_REPORT.json (.json) -> 5254 chars
+Extracted [387/478]: G4_R03_REFERENCE_AUDIT.json (.json) -> 830 chars
+Extracted [388/478]: G4_R03_SUMMARY.json (.json) -> 1415 chars
+Extracted [389/478]: G4_R04_CULTURAL_ANALYSIS_REPORT.json (.json) -> 5666 chars
+Extracted [390/478]: G4_R04_SOURCE_TRACEABILITY.csv (.csv) -> 4946 chars
+Extracted [391/478]: G4_R04_SUMMARY.json (.json) -> 3072 chars
+Extracted [392/478]: G5_001_01_CLASSIFICATION_REPORT.md (.md) -> 505 chars
+Extracted [393/478]: G5_001_07_FINAL_DIAGNOSTIC_REPORT.md (.md) -> 1013 chars
+Extracted [394/478]: G5_02B_01_EXECUTION_LOG.md (.md) -> 426 chars
+Extracted [395/478]: G5_02B_04_intermediate.json (.json) -> 100000 chars
+Extracted [396/478]: G5_02B_05_intermediate.json (.json) -> 856 chars
+Extracted [397/478]: G5_02B_06_intermediate.json (.json) -> 35166 chars
+Extracted [398/478]: G5_02B_07_intermediate.json (.json) -> 352 chars
+Extracted [399/478]: G5_02B_13_EXECUTION_LOG.md (.md) -> 2596 chars
+Extracted [400/478]: G5_02B_paras_intermediate.json (.json) -> 15671 chars
+Extracted [401/478]: inventory_raw.json (.json) -> 77004 chars
+Extracted [402/478]: MARGINALIA_ANOMALIES.csv (.csv) -> 1705 chars
+Extracted [403/478]: MARGINALIA_COMPLETENESS_SUMMARY.md (.md) -> 799 chars
+Extracted [404/478]: MARGINALIA_EXACT_MATCH_AUDIT.csv (.csv) -> 1883 chars
+Extracted [405/478]: MARGINALIA_FINAL_STATISTICS.csv (.csv) -> 185 chars
+Extracted [406/478]: MARGINALIA_VALIDATION_REPORT.md (.md) -> 1554 chars
+Extracted [407/478]: METHODOLOGY_APPROVAL_RECOMMENDATION.md (.md) -> 267 chars
+Extracted [408/478]: METHODOLOGY_FINAL_APPROVAL_REQUEST.md (.md) -> 136 chars
+Extracted [409/478]: METHODOLOGY_GAPS_REPORT.md (.md) -> 382 chars
+Extracted [410/478]: METHODOLOGY_V2_APPROVAL_DOSSIER.md (.md) -> 4660 chars
+Extracted [411/478]: METHODOLOGY_V2_FINAL_APPROVAL_REQUEST.md (.md) -> 1748 chars
+Extracted [412/478]: MISSING_REFERENCES.csv (.csv) -> 3977 chars
+Extracted [413/478]: new-rule.md (.md) -> 66 chars
+Extracted [414/478]: PARENT_FOLDERS_COMPARE_DATA.json (.json) -> 100000 chars
+Extracted [415/478]: PARENT_FOLDERS_COMPARE_REPORT.md (.md) -> 5886 chars
+Extracted [416/478]: POETRY_EVIDENCE_METHODOLOGY.md (.md) -> 322 chars
+Extracted [417/478]: POETRY_EVIDENCE_PROGRESS_REPORT.md (.md) -> 197 chars
+Extracted [418/478]: PRE_CLOSURE_JSON.json (.json) -> 7117 chars
+Extracted [419/478]: PRE_CLOSURE_TABLE.csv (.csv) -> 3861 chars
+Extracted [420/478]: PROJECT_BASELINE_SUMMARY.md (.md) -> 3500 chars
+Extracted [421/478]: PROJECT_DISCREPANCIES_REPORT.md (.md) -> 301 chars
+Extracted [422/478]: PROJECT_FINAL_VALIDATION_EXECUTION_LOG.md (.md) -> 3905 chars
+Extracted [423/478]: PROJECT_INVENTORY.csv (.csv) -> 3818 chars
+Extracted [424/478]: PROJECT_SHA256_MANIFEST.csv (.csv) -> 3437 chars
+Extracted [425/478]: QA-01_SCIENTIFIC_REVIEW.json (.json) -> 2240 chars
+Extracted [426/478]: QA-02_REFERENCES_AUDIT.json (.json) -> 196 chars
+Extracted [427/478]: QA-03_LANGUAGE_REVIEW.json (.json) -> 217 chars
+Extracted [428/478]: QA-04_TECHNICAL_FORMATTING.json (.json) -> 238 chars
+Extracted [429/478]: QA-05_FINAL_REPORT.json (.json) -> 3716 chars
+Extracted [430/478]: REFERENCES_DETAILED.csv (.csv) -> 134 chars
+Extracted [431/478]: REFERENCES_EXTRACTED.csv (.csv) -> 100000 chars
+Extracted [432/478]: REFERENCE_CANDIDATES.csv (.csv) -> 390 chars
+Extracted [433/478]: ref_thesis.csv (.csv) -> 208 chars
+Extracted [434/478]: REVISED_METHODOLOGY_V2.md (.md) -> 195 chars
+Extracted [435/478]: SAMPLE_10_REAUDIT_REPORT.md (.md) -> 670 chars
+Extracted [436/478]: SAMPLE_10_SCIENTIFIC_AUDIT.csv (.csv) -> 588 chars
+Extracted [437/478]: SCAN_INVENTORY_DATA.json (.json) -> 88724 chars
+Extracted [438/478]: SCAN_INVENTORY_REPORT.md (.md) -> 29950 chars
+Extracted [439/478]: SHA256_AUDIT_BASELINE.csv (.csv) -> 8069 chars
+Extracted [440/478]: SHA256_REFERENCE_CANDIDATES.csv (.csv) -> 273 chars
+Extracted [441/478]: SHAMELA_INVENTORY_SUMMARY.md (.md) -> 409 chars
+Extracted [442/478]: SHAMELA_MASTER_CATALOG.csv (.csv) -> 100000 chars
+Extracted [443/478]: STATISTICAL_CONSISTENCY_REPORT.md (.md) -> 1632 chars
+Extracted [444/478]: THESIS_LIBRARY_COMPLETION_REPORT.md (.md) -> 135 chars
+Extracted [445/478]: THESIS_LIBRARY_COPY_LOG.csv (.csv) -> 22171 chars
+Extracted [446/478]: THESIS_LIBRARY_SHA256_MANIFEST.csv (.csv) -> 11 chars
+Extracted [447/478]: THESIS_LIBRARY_STRUCTURE_REPORT.md (.md) -> 130 chars
+Extracted [448/478]: THESIS_MARGINALIA_REFERENCES.csv (.csv) -> 35836 chars
+Extracted [449/478]: WITNESS_2_FINAL_REVIEW.md (.md) -> 2301 chars
+Extracted [450/478]: WITNESS_53_FINAL_REVIEW.md (.md) -> 993 chars
+Extracted [451/478]: WORK_SUMMARY.md (.md) -> 5779 chars
+Extracted [452/478]: الباب الثاني - الفصل ٥ - نسخ_DIAGNOSTIC_REPORT.md (.md) -> 269 chars
+Extracted [453/478]: الباب الثاني - الفصل ٥_DIAGNOSTIC_REPORT.md (.md) -> 288 chars
+Extracted [454/478]: الباب الثاني الفصل السابع7  _DIAGNOSTIC_REPORT.md (.md) -> 287 chars
+Extracted [455/478]: الباب الثاني الفصل السابع_DIAGNOSTIC_REPORT.md (.md) -> 288 chars
+Extracted [456/478]: الباب الثاني الفصل السادس_DIAGNOSTIC_REPORT.md (.md) -> 265 chars
+Extracted [457/478]: الفصل الاول_DIAGNOSTIC_REPORT.md (.md) -> 269 chars
+Extracted [458/478]: الفصل الثالث_النسق السياسي__DIAGNOSTIC_REPORT.md (.md) -> 231 chars
+Extracted [459/478]: الفصل الثالث٣_DIAGNOSTIC_REPORT.md (.md) -> 217 chars
+Extracted [460/478]: الفصل الثاني٢٢٢٢_DIAGNOSTIC_REPORT.md (.md) -> 218 chars
+Extracted [461/478]: الفصل الرابع النسق الاقتصادي_DIAGNOSTIC_REPORT.md (.md) -> 237 chars
+Extracted [462/478]: الفصل الرابع ١_DIAGNOSTIC_REPORT.md (.md) -> 206 chars
+Extracted [463/478]: خريطة_أوعية_الشاملة_المعتمدة.json (.json) -> 22384 chars
+Extracted [464/478]: سجل_المصادر_والمراجع_المعتمدة_الشامل.md (.md) -> 13934 chars
+Extracted [465/478]: سجل_النسخة_العاملة_المعتمدة.json (.json) -> 5642 chars
+Extracted [466/478]: سجل_النسخة_العاملة_وحالة_الفصول.md (.md) -> 4730 chars
+Extracted [467/478]: سجل_حصر_الشواهد_الشعرية_للأطروحة.csv (.csv) -> 100000 chars
+Extracted [468/478]: مراجع الفصل 8_DIAGNOSTIC_REPORT.md (.md) -> 223 chars
+Extracted [469/478]: مراجع الفصل السادس _DIAGNOSTIC_REPORT.md (.md) -> 156 chars
+Extracted [470/478]: مسودة الفصل 8_DIAGNOSTIC_REPORT.md (.md) -> 274 chars
+Extracted [471/478]: مسوده الفصل 7_DIAGNOSTIC_REPORT.md (.md) -> 289 chars
+Extracted [472/478]: FILE_INVENTORY_DEDUPED.csv (.csv) -> 85529 chars
+Extracted [473/478]: FOOTNOTES_AUDIT_REPORT.md (.md) -> 62 chars
+Extracted [474/478]: G2_001R_10_EXECUTION_LOG.md (.md) -> 3750 chars
+Extracted [475/478]: G2_001_09_RESEARCH_EVIDENCE_LOG.md (.md) -> 3905 chars
+Extracted [476/478]: G2_001_13_EXECUTION_LOG.md (.md) -> 5311 chars
+Extracted [477/478]: POETRY_EVIDENCE_AUDIT_REPORT.md (.md) -> 62 chars
+Extracted [478/478]: SAMPLE_10_FINAL_VERIFICATION.csv (.csv) -> 0 chars
+Total extracted: 478 files

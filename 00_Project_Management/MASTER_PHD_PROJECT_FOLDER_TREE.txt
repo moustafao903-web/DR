@@ -1,0 +1,223 @@
+====================================================================================================
+شجرة المجلدات الكاملة لمشروع رسالة الدكتوراه
+====================================================================================================
+المسار الجذري: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه
+تاريخ المسح: 20 نوفمبر 2026
+إجمالي الملفات (باستثناء بيئات التطوير والمخازن المؤقتة): 6580
+
+## ملفات الجذر (ROOT_FILES):
+  📄 07_CLEAN_ROOT_FOR_AGENT.py (7655 بايت، .py)
+  📄 07_CLEAN_ROOT_REPORT.md (1547 بايت، .md)
+  📄 08_ARCHIVE_EMPTY_FOLDERS.py (1792 بايت، .py)
+  📄 08_ARCHIVE_EMPTY_FOLDERS_REPORT.md (612 بايت، .md)
+  📄 09_REMOVE_EMPTY_FOLDERS.py (2909 بايت، .py)
+  📄 09_REMOVE_EMPTY_FOLDERS_REPORT.md (34452 بايت، .md)
+  📄 AGENT_GATEWAY.md (1593 بايت، .md)
+  📄 README.md (3630 بايت، .md)
+  📄 [Content_Types].xml (694 بايت، .xml)
+  📄 analyze_formatting.py (3213 بايت، .py)
+  📄 analyze_poetic_citations.py (956 بايت، .py)
+  📄 analyze_ref.py (1820 بايت، .py)
+  📄 apply_formatting.py (6171 بايت، .py)
+  📄 apply_v2.py (4173 بايت، .py)
+  📄 check_docx.py (64 بايت، .py)
+  📄 classify_poetic_citations.py (2006 بايت، .py)
+  📄 create_docx.bat (1165 بايت، .bat)
+  📄 create_docx.py (4772 بايت، .py)
+  📄 create_docx_final.py (4949 بايت، .py)
+  📄 create_minimal_docx.py (4326 بايت، .py)
+  📄 create_thesis_docx.ps1 (23746 بايت، .ps1)
+  📄 create_thesis_docx.py (28253 بايت، .py)
+  📄 create_thesis_simple.ps1 (7761 بايت، .ps1)
+  📄 create_zip.bat (3046 بايت، .bat)
+  📄 execute_migration.py (4283 بايت، .py)
+  📄 link_citations.py (2230 بايت، .py)
+  📄 make_docx.py (4370 بايت، .py)
+  📄 organize_internal_files.py (3533 بايت، .py)
+  📄 run_inventory.py (1733 بايت، .py)
+  📄 run_stage_c.py (2653 بايت، .py)
+  📄 thesis_minimal.xml (1696 بايت، .xml)
+  📄 thesis_structure.txt (3266 بايت، .txt)
+  📄 النسخة العاملة المعتمدة - مرحلة الإقفال.code-workspace (144 بايت، .code-workspace)
+
+
+================================================================================
+## المجلد principal: 00_BACKUP_ORIGINAL_FULL/
+================================================================================
+📁 00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY/ (7 ملف، 179.2 KB) | .docx:3, .xlsx:3, .md:1
+📁 00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT/ (1 ملف، 3.3 KB) | .py:1
+📁 00_BACKUP_ORIGINAL_FULL\data/ (1 ملف، 0.0 KB) | .inf:1
+📁 00_BACKUP_ORIGINAL_FULL\النسCraig العاملة المعتمدة - مرحلة الإقفال/ (1 ملف، 697.2 KB) | .docx:1
+  📁 00_BACKUP_ORIGINAL_FULL\النسCraig العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT/ (1 ملف، 0.8 KB) | .py:1
+📁 00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال/ (1 ملف، 697.2 KB) | .docx:1
+  📁 00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE/ (6 ملف، 13.5 KB) | .md:6
+📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفal/ (2 ملف، 701.5 KB) | .txt:1, .docx:1
+📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال/ (217 ملف، 16572.5 KB) | .py:94, .txt:45, .json:28, .docx:18, .csv:11
+  📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE/ (9 ملف، 27.3 KB) | .md:5, .csv:2, .json:1, .xlsx:1
+  📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_مراجع_ووثائق_تأطيرية_مساندة/ (4 ملف، 227.0 KB) | .docx:3, .odt:1
+  📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\01_SHAMELA_INVENTORY/ (4 ملف، 1034.8 KB) | .csv:3, .md:1
+  📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\02_RESEARCH_LIBRARY_SELECTION/ (4 ملف، 646.9 KB) | .xlsx:3, .md:1
+  📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_METHODOLOGY_APPROVAL_GATE/ (3 ملف، 10.0 KB) | .csv:2, .md:1
+  📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_THESIS_RESEARCH_LIBRARY/ (4 ملف، 23.1 KB) | .md:2, .csv:2
+  📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION/ (3 ملف، 62.2 KB) | .md:2, .csv:1
+    📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\01_SAMPLE_AUDIT/ (3 ملف، 1.7 KB) | .md:2, .csv:1
+    📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_MARGINALIA_AUDIT/ (4 ملف، 9.7 KB) | .csv:2, .md:2
+    📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_REVISED_AUDIT/ (7 ملف، 36.4 KB) | .xlsx:4, .md:3
+  📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT/ (12 ملف، 633.2 KB) | .md:6, .csv:4, .txt:2
+  📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE/ (4 ملف، 99.0 KB) | (لا امتداد):1, .csv:1, .txt:1, .py:1
+    📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE\00_PROJECT_BASELINE/ (2 ملف، 0.1 KB) | .md:2
+    📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE\05_THESIS_FULL_REFERENCES_AUDIT/ (1 ملف، 0.0 KB) | .csv:1
+  📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT/ (11 ملف، 28.9 KB) | .py:9, .bat:1, .md:1
+    📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL/ (2 ملف، 2.6 KB) | .txt:1, .docx:1
+      📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\DECISION_LOG/ (1 ملف، 2.6 KB) | .txt:1
+      📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION/ (11 ملف، 237.4 KB) | .xlsx:5, .docx:3, .md:2, .py:1
+    📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_G4_READINESS/ (1 ملف، 8.8 KB) | .md:1
+    📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\07_PRODUCTION_PHASE/ (3 ملف، 1130.2 KB) | .docx:3
+    📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_001_DEVELOPMENTAL_DIAGNOSTIC/ (8 ملف، 212.1 KB) | .xlsx:5, .docx:3
+    📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN/ (27 ملف، 1250.1 KB) | .xlsx:11, .json:5, .py:4, .docx:4, .md:2
+  📁 00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\work/ (1 ملف، 0.5 KB) | .py:1
+📁 00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs/ (31 ملف، 4059.3 KB) | .docx:13, .xlsx:9, .csv:5, .md:3, .py:1
+  📁 00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT/ (3 ملف، 37.0 KB) | .py:2, .txt:1
+
+================================================================================
+## المجلد principal: 01_SOURCE_ORIGINAL/
+================================================================================
+
+================================================================================
+## المجلد principal: 03_SCRIPTS_TOOLS/
+================================================================================
+
+================================================================================
+## المجلد principal: 04_DATA_REGISTERS/
+================================================================================
+
+================================================================================
+## المجلد principal: 05_DOCX_THESIS/
+================================================================================
+
+================================================================================
+## المجلد principal: 06_ARCHIVE_DUPLICATES/
+================================================================================
+
+================================================================================
+## المجلد principal: 08_AGENT_WORKSPACE/
+================================================================================
+📁 08_AGENT_WORKSPACE\thesis_latex_template/ (1 ملف، 3.6 KB) | .tex:1
+
+================================================================================
+## المجلد principal: 09_EXECUTION_ARCHIVE/
+================================================================================
+
+================================================================================
+## المجلد principal: MASTER_RESEARCH_PROJECT/
+================================================================================
+📁 MASTER_RESEARCH_PROJECT\00_PROJECT_GOVERNANCE/ (2 ملف، 1.2 KB) | .md:1, .csv:1
+📁 MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION/ (2722 ملف، 43816.3 KB) | .py:2711, .bat:3, .ps1:3, .js:1, .docx:1
+📁 MASTER_RESEARCH_PROJECT\02_SOURCE_MATERIALS/ (5 ملف، 584.5 KB) | .xlsx:3, .md:1, .csv:1
+📁 MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES/ (39 ملف، 40445.0 KB) | .docx:37, .md:1, .csv:1
+📁 MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES/ (30 ملف، 1408.5 KB) | .xlsx:27, .csv:2, .md:1
+📁 MASTER_RESEARCH_PROJECT\05_PRE_PROJECT_AUDIT/ (2 ملف، 1.2 KB) | .md:1, .csv:1
+📁 MASTER_RESEARCH_PROJECT\06_G1_G2_HISTORY/ (2 ملف، 1.1 KB) | .md:1, .csv:1
+📁 MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION/ (80 ملف، 946.9 KB) | .json:22, .xlsx:17, .md:13, .docx:13, .csv:10
+  📁 MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_001_EVIDENCE_RECONCILIATION/ (1 ملف، 0.3 KB) | .md:1
+  📁 MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_002_TEXTUAL_HISTORICAL_VERIFICATION/ (1 ملف، 0.3 KB) | .md:1
+  📁 MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_003_REFERENCE_VERIFICATION/ (1 ملف، 0.3 KB) | .md:1
+  📁 MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_004_CULTURAL_ANALYSIS/ (1 ملف، 0.3 KB) | .md:1
+  📁 MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_005_CHAPTER_EVIDENCE_PACKAGES/ (1 ملف، 0.3 KB) | .md:1
+  📁 MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_CLOSURE_AUDIT/ (1 ملف، 0.3 KB) | .md:1
+  📁 MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_REMEDIATION/ (1 ملف، 0.3 KB) | .md:1
+📁 MASTER_RESEARCH_PROJECT\08_G5_THESIS_DEVELOPMENT/ (2 ملف، 1.2 KB) | .md:1, .csv:1
+📁 MASTER_RESEARCH_PROJECT\09_G6_SUBMISSION_AND_DEFENSE/ (2 ملف، 1.2 KB) | .md:1, .csv:1
+📁 MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS/ (1094 ملف، 17171.0 KB) | (لا امتداد):607, .md:81, .txt:66, .csv:57, .f90:55
+📁 MASTER_RESEARCH_PROJECT\90_ARCHIVE/ (2 ملف، 1.1 KB) | .md:1, .csv:1
+
+================================================================================
+## المجلد principal: ROOT_FILES/
+================================================================================
+
+================================================================================
+## المجلد principal: WORKSPACE_REORGANIZATION_BACKUP/
+================================================================================
+📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL/ (88 ملف، 28089.1 KB) | .py:53, .docx:25, .docx#:3, .xlsx:3, .txt:1
+  📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY/ (7 ملف، 179.2 KB) | .docx:3, .xlsx:3, .md:1
+  📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT/ (1 ملف، 3.3 KB) | .py:1
+  📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\data/ (1 ملف، 0.0 KB) | .inf:1
+  📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسCraig العاملة المعتمدة - مرحلة الإقفال/ (1 ملف، 697.2 KB) | .docx:1
+    📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسCraig العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT/ (1 ملف، 0.8 KB) | .py:1
+  📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال/ (1 ملف، 697.2 KB) | .docx:1
+    📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE/ (6 ملف، 13.5 KB) | .md:6
+  📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفal/ (2 ملف، 701.5 KB) | .txt:1, .docx:1
+  📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال/ (217 ملف، 16572.5 KB) | .py:94, .txt:45, .json:28, .docx:18, .csv:11
+    📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE/ (9 ملف، 27.3 KB) | .md:5, .csv:2, .json:1, .xlsx:1
+    📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_مراجع_ووثائق_تأطيرية_مساندة/ (4 ملف، 227.0 KB) | .docx:3, .odt:1
+    📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\01_SHAMELA_INVENTORY/ (4 ملف، 1034.8 KB) | .csv:3, .md:1
+    📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\02_RESEARCH_LIBRARY_SELECTION/ (4 ملف، 646.9 KB) | .xlsx:3, .md:1
+    📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_METHODOLOGY_APPROVAL_GATE/ (3 ملف، 10.0 KB) | .csv:2, .md:1
+    📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_THESIS_RESEARCH_LIBRARY/ (4 ملف، 23.1 KB) | .md:2, .csv:2
+    📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION/ (3 ملف، 62.2 KB) | .md:2, .csv:1
+      📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\01_SAMPLE_AUDIT/ (3 ملف، 1.7 KB) | .md:2, .csv:1
+      📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_MARGINALIA_AUDIT/ (4 ملف، 9.7 KB) | .csv:2, .md:2
+      📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_REVISED_AUDIT/ (7 ملف، 36.4 KB) | .xlsx:4, .md:3
+    📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT/ (12 ملف، 633.2 KB) | .md:6, .csv:4, .txt:2
+    📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE/ (4 ملف، 99.0 KB) | (لا امتداد):1, .csv:1, .txt:1, .py:1
+      📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE\00_PROJECT_BASELINE/ (2 ملف، 0.1 KB) | .md:2
+      📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE\05_THESIS_FULL_REFERENCES_AUDIT/ (1 ملف، 0.0 KB) | .csv:1
+    📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT/ (11 ملف، 28.9 KB) | .py:9, .bat:1, .md:1
+      📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL/ (2 ملف، 2.6 KB) | .txt:1, .docx:1
+        📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\DECISION_LOG/ (1 ملف، 2.6 KB) | .txt:1
+        📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION/ (11 ملف، 237.4 KB) | .xlsx:5, .docx:3, .md:2, .py:1
+      📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_G4_READINESS/ (1 ملف، 8.8 KB) | .md:1
+      📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\07_PRODUCTION_PHASE/ (3 ملف، 1130.2 KB) | .docx:3
+      📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_001_DEVELOPMENTAL_DIAGNOSTIC/ (8 ملف، 212.1 KB) | .xlsx:5, .docx:3
+      📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN/ (27 ملف، 1250.1 KB) | .xlsx:11, .json:5, .py:4, .docx:4, .md:2
+    📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\work/ (1 ملف، 0.5 KB) | .py:1
+  📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs/ (31 ملف، 4059.3 KB) | .docx:13, .xlsx:9, .csv:5, .md:3, .py:1
+    📁 WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT/ (3 ملف، 37.0 KB) | .py:2, .txt:1
+📁 WORKSPACE_REORGANIZATION_BACKUP\01_SOURCE_ORIGINAL/ (1 ملف، 0.0 KB) | .inf:1
+📁 WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS/ (174 ملف، 852.7 KB) | .py:171, .ps1:2, .bat:1
+📁 WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS/ (282 ملف، 12979.3 KB) | .xlsx:76, .md:69, .txt:56, .json:44, .csv:34
+📁 WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS/ (85 ملف، 29407.2 KB) | .docx:77, .docx#:3, .bak_phase2:3, .txt:1, .odt:1
+📁 WORKSPACE_REORGANIZATION_BACKUP\08_AGENT_WORKSPACE/ (2 ملف، 5.0 KB) | .json:1, .md:1
+📁 WORKSPACE_REORGANIZATION_BACKUP\09_EXECUTION_ARCHIVE/ (15 ملف، 276.6 KB) | .py:7, .md:7, .json:1
+📁 WORKSPACE_REORGANIZATION_BACKUP\النسخة العاملة المعتمدة - مرحلة الإقفال/ (6 ملف، 11.1 KB) | .txt:3, .py:2, (لا امتداد):1
+
+================================================================================
+## المجلد principal: WORKSPACE_REORGANIZATION_STAGE_A/
+================================================================================
+
+================================================================================
+## المجلد principal: WORKSPACE_REORGANIZATION_STAGE_B/
+================================================================================
+
+================================================================================
+## المجلد principal: WORKSPACE_REORGANIZATION_STAGE_C/
+================================================================================
+
+================================================================================
+## المجلد principal: _rels/
+================================================================================
+
+================================================================================
+## المجلد principal: c:/
+================================================================================
+
+================================================================================
+## المجلد principal: docProps/
+================================================================================
+
+================================================================================
+## المجلد principal: thesis_docx_temp/
+================================================================================
+📁 thesis_docx_temp\_rels/ (1 ملف، 0.4 KB) | (لا امتداد):1
+📁 thesis_docx_temp\docProps/ (1 ملف، 0.4 KB) | .xml:1
+📁 thesis_docx_temp\word/ (2 ملف، 2.7 KB) | .xml:2
+  📁 thesis_docx_temp\word\_rels/ (1 ملف، 0.1 KB) | .rels:1
+
+================================================================================
+## المجلد principal: word/
+================================================================================
+📁 word\_rels/ (1 ملف، 0.2 KB) | .rels:1
+
+================================================================================
+## المجلد principal: النسخة العاملة المعتمدة - مرحلة الإقفال/
+================================================================================

@@ -1,0 +1,367 @@
+﻿======================================================================
+PART A: DETAIL FOR 6 MISSING FOLDERS
+======================================================================
+
+------------------------------------------------------------
+Folder: '02_WORKING_ACTIVE'
+Full path: 'F:\\DR\\02_WORKING_ACTIVE'
+exists: True, is_dir: True
+recursive_children_count: 3
+total_recursive_size_bytes: 0
+total_recursive_size_MB: 0.0000
+top_level_children_count: 3
+first_20_top_level_children:
+  [DIR] 'CHAPTERS' | 0 bytes
+  [DIR] 'REFERENCES' | 0 bytes
+  [DIR] 'REPORTS' | 0 bytes
+subfolders_with_own_subfolders_count: 0
+extension_counts: {'.docx': 0, '.pdf': 0, '.json': 0, '.csv': 0, '.xlsx': 0, '.py': 0, '.md': 0, 'other': 0}
+top_10_largest_files:
+has_thesis_docx: False
+has_json_db: False
+
+------------------------------------------------------------
+Folder: '08_AGENT_WORKSPACE'
+Full path: 'F:\\DR\\08_AGENT_WORKSPACE'
+exists: True, is_dir: True
+recursive_children_count: 497
+total_recursive_size_bytes: 19990595
+total_recursive_size_MB: 19.0645
+top_level_children_count: 18
+first_20_top_level_children:
+  [FILE] 'AGENT_WORKSPACE_INDEX.md' | 4213 bytes
+  [FILE] '_audit_inventory.json' | 2905624 bytes
+  [FILE] '_audit_summary.json' | 5506 bytes
+  [FILE] '_extraction_index.json' | 218851 bytes
+  [FILE] '_extraction_log.txt' | 36393 bytes
+  [FILE] '_folder_analysis_log.txt' | 9125 bytes
+  [FILE] '_folder_file_mapping.json' | 2074722 bytes
+  [FILE] '_folder_grouping.json' | 2392401 bytes
+  [FILE] '_folder_report.md' | 707530 bytes
+  [FILE] '_folder_structure_report.md' | 13238 bytes
+  [FILE] '_script_log.txt' | 1643 bytes
+  [FILE] 'agent_config.json' | 881 bytes
+  [FILE] 'books_ali_data.json' | 240770 bytes
+  [FILE] 'books_ali_report.csv' | 87565 bytes
+  [FILE] 'books_ali_report.txt' | 1805 bytes
+  [FILE] 'citations_references_list.txt' | 14317 bytes
+  [DIR] 'extracted_content' | 0 bytes
+  [DIR] 'thesis_latex_template' | 0 bytes
+subfolders_with_own_subfolders_count: 0
+extension_counts: {'.docx': 0, '.pdf': 0, '.json': 7, '.csv': 1, '.xlsx': 0, '.py': 0, '.md': 3, 'other': 484}
+top_10_largest_files:
+  2905624 bytes (2.7710 MB) | 'F:\\DR\\08_AGENT_WORKSPACE\\_audit_inventory.json'
+  2392401 bytes (2.2816 MB) | 'F:\\DR\\08_AGENT_WORKSPACE\\_folder_grouping.json'
+  2074722 bytes (1.9786 MB) | 'F:\\DR\\08_AGENT_WORKSPACE\\_folder_file_mapping.json'
+  1063271 bytes (1.0140 MB) | 'F:\\DR\\08_AGENT_WORKSPACE\\extracted_content\\0194_MASTER_THESIS_COMPLETE_DRAFT.docx.txt'
+  1005650 bytes (0.9591 MB) | 'F:\\DR\\08_AGENT_WORKSPACE\\extracted_content\\0174_01_النسخة_المرجعية_المطهرة_لغوياً.docx.txt'
+  707530 bytes (0.6748 MB) | 'F:\\DR\\08_AGENT_WORKSPACE\\_folder_report.md'
+  340574 bytes (0.3248 MB) | 'F:\\DR\\08_AGENT_WORKSPACE\\extracted_content\\0182_08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx.txt'
+  340511 bytes (0.3247 MB) | 'F:\\DR\\08_AGENT_WORKSPACE\\extracted_content\\0211_مسوده_نهائيه_للفصل_7.docx.txt'
+  338801 bytes (0.3231 MB) | 'F:\\DR\\08_AGENT_WORKSPACE\\extracted_content\\0176_02_الفصل_السابع_بهوامش_سفلية_رسمية.docx.txt'
+  240770 bytes (0.2296 MB) | 'F:\\DR\\08_AGENT_WORKSPACE\\books_ali_data.json'
+has_thesis_docx: False
+has_json_db: True
+
+------------------------------------------------------------
+Folder: 'WORKSPACE_REORGANIZATION_BACKUP'
+Full path: 'F:\\DR\\WORKSPACE_REORGANIZATION_BACKUP'
+exists: True, is_dir: True
+recursive_children_count: 8153
+total_recursive_size_bytes: 324416984
+total_recursive_size_MB: 309.3881
+top_level_children_count: 2
+first_20_top_level_children:
+  [DIR] '09_EXECUTION_ARCHIVE' | 0 bytes
+  [DIR] 'النسخة العاملة المعتمدة - مرحلة الإقفال' | 0 bytes
+subfolders_with_own_subfolders_count: 2
+  SUBFOLDER_HAS_SUB: '09_EXECUTION_ARCHIVE' | recursive_size_bytes: 323764389
+  SUBFOLDER_HAS_SUB: 'النسخة العاملة المعتمدة - مرحلة الإقفال' | recursive_size_bytes: 652595
+extension_counts: {'.docx': 0, '.pdf': 0, '.json': 2, '.csv': 30, '.xlsx': 0, '.py': 2915, '.md': 19, 'other': 4397}
+top_10_largest_files:
+  26395136 bytes (25.1724 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_BACKUP\\09_EXECUTION_ARCHIVE\\empty_folders_from_root\\النسخة العاملة المعتمدة - مرحلة الإقفال\\.venv\\Lib\\site-packages\\pymupdf\\mupdfcpp64.dll'
+  20589056 bytes (19.6353 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_BACKUP\\09_EXECUTION_ARCHIVE\\empty_folders_from_root\\النسخة العاملة المعتمدة - مرحلة الإقفال\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll'
+  19998048 bytes (19.0716 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_BACKUP\\09_EXECUTION_ARCHIVE\\empty_folders_from_root\\النسخة العاملة المعتمدة - مرحلة الإقفال\\.venv\\Lib\\site-packages\\onnxruntime\\capi\\onnxruntime_pybind11_state.pyd'
+  19288928 bytes (18.3954 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_BACKUP\\09_EXECUTION_ARCHIVE\\empty_folders_from_root\\النسخة العاملة المعتمدة - مرحلة الإقفال\\.venv\\Lib\\site-packages\\onnxruntime\\capi\\onnxruntime.dll'
+  13037056 bytes (12.4331 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_BACKUP\\09_EXECUTION_ARCHIVE\\empty_folders_from_root\\النسخة العاملة المعتمدة - مرحلة الإقفال\\.venv\\Lib\\site-packages\\pymupdf\\_mupdf.pyd'
+  8195105 bytes (7.8155 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_BACKUP\\09_EXECUTION_ARCHIVE\\empty_folders_from_root\\النسخة العاملة المعتمدة - مرحلة الإقفال\\.venv\\Lib\\site-packages\\pymupdf\\layout\\resources\\onnx\\layout_rf2.4.1+imf1.onnx'
+  7890432 bytes (7.5249 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_BACKUP\\09_EXECUTION_ARCHIVE\\empty_folders_from_root\\النسخة العاملة المعتمدة - مرحلة الإقفال\\.venv\\Lib\\site-packages\\PIL\\_avif.cp314-win_amd64.pyd'
+  7019379 bytes (6.6942 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_BACKUP\\09_EXECUTION_ARCHIVE\\empty_folders_from_root\\النسخة العاملة المعتمدة - مرحلة الإقفال\\.venv\\Lib\\site-packages\\pymupdf\\layout\\resources\\onnx\\table_grid_model_v2c.onnx'
+  6137495 bytes (5.8532 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_BACKUP\\09_EXECUTION_ARCHIVE\\empty_folders_from_root\\النسخة العاملة المعتمدة - مرحلة الإقفال\\.venv\\Lib\\site-packages\\pymupdf\\layout\\resources\\onnx\\layout_imf1.onnx'
+  5997803 bytes (5.7200 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_BACKUP\\09_EXECUTION_ARCHIVE\\empty_folders_from_root\\النسخة العاملة المعتمدة - مرحلة الإقفال\\.venv\\Lib\\site-packages\\pymupdf\\layout\\resources\\onnx\\layout_rf2.4.1.onnx'
+has_thesis_docx: False
+has_json_db: True
+
+------------------------------------------------------------
+Folder: 'WORKSPACE_REORGANIZATION_STAGE_A'
+Full path: 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_A'
+exists: True, is_dir: True
+recursive_children_count: 10
+total_recursive_size_bytes: 17862448
+total_recursive_size_MB: 17.0350
+top_level_children_count: 10
+first_20_top_level_children:
+  [FILE] 'STAGE_A_BACKUP_VERIFICATION.json' | 263 bytes
+  [FILE] 'STAGE_A_DIRECTORY_STRUCTURE.json' | 521064 bytes
+  [FILE] 'STAGE_A_DUPLICATE_ANALYSIS.csv' | 403959 bytes
+  [FILE] 'STAGE_A_FILE_INVENTORY.csv' | 5382620 bytes
+  [FILE] 'STAGE_A_FILE_INVENTORY.json' | 7636111 bytes
+  [FILE] 'STAGE_A_FINAL_DIAGNOSTIC_REPORT.md' | 2606 bytes
+  [FILE] 'STAGE_A_REFERENCE_CANDIDATES.csv' | 47933 bytes
+  [FILE] 'STAGE_A_SCRIPT_REGISTER.csv' | 935918 bytes
+  [FILE] 'STAGE_A_SHA256_MANIFEST.csv' | 2931601 bytes
+  [FILE] 'STAGE_A_UNRESOLVED_ISSUES.csv' | 373 bytes
+subfolders_with_own_subfolders_count: 0
+extension_counts: {'.docx': 0, '.pdf': 0, '.json': 3, '.csv': 6, '.xlsx': 0, '.py': 0, '.md': 1, 'other': 0}
+top_10_largest_files:
+  7636111 bytes (7.2824 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_A\\STAGE_A_FILE_INVENTORY.json'
+  5382620 bytes (5.1333 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_A\\STAGE_A_FILE_INVENTORY.csv'
+  2931601 bytes (2.7958 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_A\\STAGE_A_SHA256_MANIFEST.csv'
+  935918 bytes (0.8926 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_A\\STAGE_A_SCRIPT_REGISTER.csv'
+  521064 bytes (0.4969 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_A\\STAGE_A_DIRECTORY_STRUCTURE.json'
+  403959 bytes (0.3852 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_A\\STAGE_A_DUPLICATE_ANALYSIS.csv'
+  47933 bytes (0.0457 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_A\\STAGE_A_REFERENCE_CANDIDATES.csv'
+  2606 bytes (0.0025 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_A\\STAGE_A_FINAL_DIAGNOSTIC_REPORT.md'
+  373 bytes (0.0004 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_A\\STAGE_A_UNRESOLVED_ISSUES.csv'
+  263 bytes (0.0003 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_A\\STAGE_A_BACKUP_VERIFICATION.json'
+has_thesis_docx: False
+has_json_db: True
+
+------------------------------------------------------------
+Folder: 'WORKSPACE_REORGANIZATION_STAGE_B'
+Full path: 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_B'
+exists: True, is_dir: True
+recursive_children_count: 8
+total_recursive_size_bytes: 7648
+total_recursive_size_MB: 0.0073
+top_level_children_count: 8
+first_20_top_level_children:
+  [FILE] 'STAGE_B_DIRECTORY_STRUCTURE_DIAGRAM.md' | 1523 bytes
+  [FILE] 'STAGE_B_FILE_MIGRATION_MAP.csv' | 416 bytes
+  [FILE] 'STAGE_B_FINAL_DESIGN_REPORT.md' | 1688 bytes
+  [FILE] 'STAGE_B_NAMING_CONVENTION.md' | 618 bytes
+  [FILE] 'STAGE_B_PROPOSED_DIRECTORY_STRUCTURE.json' | 1945 bytes
+  [FILE] 'STAGE_B_RESEARCHER_DECISIONS.csv' | 389 bytes
+  [FILE] 'STAGE_B_RISK_ASSESSMENT.csv' | 463 bytes
+  [FILE] 'STAGE_B_VERSION_CONTROL_POLICY.md' | 606 bytes
+subfolders_with_own_subfolders_count: 0
+extension_counts: {'.docx': 0, '.pdf': 0, '.json': 1, '.csv': 3, '.xlsx': 0, '.py': 0, '.md': 4, 'other': 0}
+top_10_largest_files:
+  1945 bytes (0.0019 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_B\\STAGE_B_PROPOSED_DIRECTORY_STRUCTURE.json'
+  1688 bytes (0.0016 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_B\\STAGE_B_FINAL_DESIGN_REPORT.md'
+  1523 bytes (0.0015 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_B\\STAGE_B_DIRECTORY_STRUCTURE_DIAGRAM.md'
+  618 bytes (0.0006 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_B\\STAGE_B_NAMING_CONVENTION.md'
+  606 bytes (0.0006 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_B\\STAGE_B_VERSION_CONTROL_POLICY.md'
+  463 bytes (0.0004 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_B\\STAGE_B_RISK_ASSESSMENT.csv'
+  416 bytes (0.0004 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_B\\STAGE_B_FILE_MIGRATION_MAP.csv'
+  389 bytes (0.0004 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_B\\STAGE_B_RESEARCHER_DECISIONS.csv'
+has_thesis_docx: False
+has_json_db: True
+
+------------------------------------------------------------
+Folder: 'WORKSPACE_REORGANIZATION_STAGE_C'
+Full path: 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_C'
+exists: True, is_dir: True
+recursive_children_count: 3
+total_recursive_size_bytes: 2802211
+total_recursive_size_MB: 2.6724
+top_level_children_count: 3
+first_20_top_level_children:
+  [FILE] 'MASTER_CHANGE_LOG.csv' | 117 bytes
+  [FILE] 'STAGE_C_ACTUAL_MIGRATION_LOG.csv' | 2800457 bytes
+  [FILE] 'STAGE_C_EXECUTION_REPORT.md' | 1637 bytes
+subfolders_with_own_subfolders_count: 0
+extension_counts: {'.docx': 0, '.pdf': 0, '.json': 0, '.csv': 2, '.xlsx': 0, '.py': 0, '.md': 1, 'other': 0}
+top_10_largest_files:
+  2800457 bytes (2.6707 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_C\\STAGE_C_ACTUAL_MIGRATION_LOG.csv'
+  1637 bytes (0.0016 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_C\\STAGE_C_EXECUTION_REPORT.md'
+  117 bytes (0.0001 MB) | 'F:\\DR\\WORKSPACE_REORGANIZATION_STAGE_C\\MASTER_CHANGE_LOG.csv'
+has_thesis_docx: False
+has_json_db: False
+======================================================================
+PART B: DEEP INSPECTION OF 99_Old_Archive_TEMP
+======================================================================
+exists: True, is_dir: True
+immediate_children_count: 319
+immediate_children_names_first_40:
+  [FILE] '-خطة البحث عبدالرحمن سليمان - قابلة للتعديل-١.docx'
+  [DIR] '.agents'
+  [FILE] '.~lock.الفصل الثامن نسخه نها~ئيه.docx#'
+  [FILE] '.~lock.مراجع الفصل 8.docx#'
+  [FILE] '.~lock.مسودة الفصل 8.docx#'
+  [DIR] '00_BACKUP_ORIGINAL_FULL'
+  [FILE] '00_FULL_SCAN_DATA.json'
+  [FILE] '00_FULL_SCAN_PARENT.py'
+  [FILE] '00_FULL_SCAN_REPORT.md'
+  [FILE] '01_REORGANIZE_REPORT.md'
+  [FILE] '01_REORGANIZE_STRUCTURE.py'
+  [FILE] '01_SCAN_AND_INVENTORY.py'
+  [DIR] '01_SOURCE_ORIGINAL'
+  [FILE] '02_COMPARE_PARENT_FOLDERS.py'
+  [FILE] '02_MOVE_FILES_BY_TYPE.py'
+  [FILE] '02_MOVE_FILES_REPORT.md'
+  [FILE] '03_DUPLICATE_FOLDERS_REPORT.md'
+  [FILE] '03_FIND_CONTENT_DUPLICATES.py'
+  [FILE] '03_HANDLE_DUPLICATE_FOLDERS.py'
+  [DIR] '03_SCRIPTS_TOOLS'
+  [DIR] '04_DATA_REGISTERS'
+  [FILE] '04_DELETE_CONTENT_DUPLICATES.py'
+  [FILE] '04_DELETE_DUPLICATES_REPORT.md'
+  [FILE] '04_DELETE_EXACT_DUPLICATES.py'
+  [FILE] '05_AGENT_WORKSPACE_INDEX.py'
+  [DIR] '05_DOCX_THESIS'
+  [FILE] '05_FINAL_ORGANIZATION_REPORT.md'
+  [DIR] '06_ARCHIVE_DUPLICATES'
+  [FILE] '06_DELETE_ALL_CONTENT_DUPLICATES.py'
+  [FILE] '06_DELETE_ALL_DUPLICATES_REPORT.md'
+  [FILE] '07_CLEAN_ROOT_FOR_AGENT.py'
+  [FILE] '07_CLEAN_ROOT_REPORT.md'
+  [DIR] '08_AGENT_WORKSPACE'
+  [FILE] '08_ARCHIVE_EMPTY_FOLDERS.py'
+  [FILE] '08_ARCHIVE_EMPTY_FOLDERS_REPORT.md'
+  [DIR] '09_EXECUTION_ARCHIVE'
+  [FILE] '09_REMOVE_EMPTY_FOLDERS.py'
+  [FILE] '09_REMOVE_EMPTY_FOLDERS_REPORT.md'
+  [FILE] '7za.exe'
+  [FILE] '7za64.exe'
+file_counts_by_extension_recursive: {'.docx': 355, '.pdf': 0, '.json': 140, '.csv': 143, '.xlsx': 306, '.py': 4225, '.md': 285, 'other': 4927}
+total_doc_ext_files: 5454
+top_15_largest_files:
+  155659548 bytes (148.4485 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\shamela.bin'
+  155659548 bytes (148.4485 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\01_SOURCE_ORIGINAL\\shamela.bin'
+  155659548 bytes (148.4485 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\data\\shamela.bin'
+  155659548 bytes (148.4485 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\data\\shamela.bin'
+  20589056 bytes (19.6353 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\empty_folders_from_root\\النسخة العاملة المعتمدة - مرحلة الإقفال\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll'
+  19998048 bytes (19.0716 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\empty_folders_from_root\\النسخة العاملة المعتمدة - مرحلة الإقفال\\.venv\\Lib\\site-packages\\onnxruntime\\capi\\onnxruntime_pybind11_state.pyd'
+  19288928 bytes (18.3954 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\empty_folders_from_root\\النسخة العاملة المعتمدة - مرحلة الإقفال\\.venv\\Lib\\site-packages\\onnxruntime\\capi\\onnxruntime.dll'
+  13036548 bytes (12.4326 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\الباب الثاني - الفصل ٥ - نسخ.docx'
+  13036548 bytes (12.4326 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\الباب الثاني - الفصل ٥ - نسخ.docx'
+  13036548 bytes (12.4326 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\06_الفصل_الخامس_النسق_القبلي_المضمر.docx'
+  13036548 bytes (12.4326 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\06_الفصل_الخامس_النسق_القبلي_المضمر.docx'
+  13036548 bytes (12.4326 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\content_duplicates_all\\05_DOCX_THESIS\\الباب الثاني - الفصل ٥ - نسخ.docx'
+  13036548 bytes (12.4326 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\06_ARCHIVE_DUPLICATES\\content_duplicates_all\\05_DOCX_THESIS\\الباب الثاني - الفصل ٥ - نسخ.docx'
+  13036548 bytes (12.4326 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\06_الفصل_الخامس_النسق_القبلي_المضمر.docx'
+  12234837 bytes (11.6680 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\الباب الثاني - الفصل ٥.docx'
+contains_folder_named_05_DOCX_THESIS: True
+  FOUND: 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS'
+  FOUND: 'F:\\DR\\99_Old_Archive_TEMP\\content_duplicates_all\\05_DOCX_THESIS'
+  FOUND: 'F:\\DR\\99_Old_Archive_TEMP\\06_ARCHIVE_DUPLICATES\\content_duplicates_all\\05_DOCX_THESIS'
+files_matching_01_التمهيد_through_08_الفصل_count: 30
+  '01_التمهيد_التوثيقي_والمنهجي.docx' | 57026 bytes (0.0544 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\01_التمهيد_التوثيقي_والمنهجي.docx'
+  '02_الفصل_الأول_النسق_الديني.docx' | 67437 bytes (0.0643 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\02_الفصل_الأول_النسق_الديني.docx'
+  '02_الفصل_السابع_بهوامش_سفلية_رسمية.docx' | 126377 bytes (0.1205 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\02_الفصل_السابع_بهوامش_سفلية_رسمية.docx'
+  '03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx' | 68943 bytes (0.0657 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx'
+  '03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx.bak_phase2' | 68943 bytes (0.0657 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx.bak_phase2'
+  '04_الفصل_الثالث_النسق_السياسي.docx' | 124901 bytes (0.1191 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\04_الفصل_الثالث_النسق_السياسي.docx'
+  '04_الفصل_الثالث_النسق_السياسي.docx.bak_phase2' | 124901 bytes (0.1191 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\04_الفصل_الثالث_النسق_السياسي.docx.bak_phase2'
+  '05_الفصل_الرابع_النسق_الاقتصادي.docx' | 100152 bytes (0.0955 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\05_الفصل_الرابع_النسق_الاقتصادي.docx'
+  '05_الفصل_الرابع_النسق_الاقتصادي.docx.bak_phase2' | 100152 bytes (0.0955 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\05_الفصل_الرابع_النسق_الاقتصادي.docx.bak_phase2'
+  '06_الفصل_الخامس_النسق_القبلي_المضمر.docx' | 13036548 bytes (12.4326 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\06_الفصل_الخامس_النسق_القبلي_المضمر.docx'
+  '07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx' | 91083 bytes (0.0869 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx'
+  '08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx' | 165094 bytes (0.1574 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx'
+  '01_التمهيد_التوثيقي_والمنهجي.docx' | 57026 bytes (0.0544 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\01_التمهيد_التوثيقي_والمنهجي.docx'
+  '02_الفصل_الأول_النسق_الديني.docx' | 67437 bytes (0.0643 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\02_الفصل_الأول_النسق_الديني.docx'
+  '03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx' | 68943 bytes (0.0657 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx'
+  '04_الفصل_الثالث_النسق_السياسي.docx' | 124901 bytes (0.1191 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\04_الفصل_الثالث_النسق_السياسي.docx'
+  '05_الفصل_الرابع_النسق_الاقتصادي.docx' | 100152 bytes (0.0955 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_الفصل_الرابع_النسق_الاقتصادي.docx'
+  '06_الفصل_الخامس_النسق_القبلي_المضمر.docx' | 13036548 bytes (12.4326 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\06_الفصل_الخامس_النسق_القبلي_المضمر.docx'
+  '07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx' | 91083 bytes (0.0869 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx'
+  '08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx' | 165094 bytes (0.1574 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx'
+  '02_الفصل_السابع_بهوامش_سفلية_رسمية.docx' | 126377 bytes (0.1205 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\07_PRODUCTION_PHASE\\02_الفصل_السابع_بهوامش_سفلية_رسمية.docx'
+  '01_التمهيد_التوثيقي_والمنهجي.docx' | 57026 bytes (0.0544 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\01_التمهيد_التوثيقي_والمنهجي.docx'
+  '02_الفصل_الأول_النسق_الديني.docx' | 67437 bytes (0.0643 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\02_الفصل_الأول_النسق_الديني.docx'
+  '03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx' | 68943 bytes (0.0657 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx'
+  '04_الفصل_الثالث_النسق_السياسي.docx' | 124901 bytes (0.1191 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\04_الفصل_الثالث_النسق_السياسي.docx'
+  '05_الفصل_الرابع_النسق_الاقتصادي.docx' | 100152 bytes (0.0955 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_الفصل_الرابع_النسق_الاقتصادي.docx'
+  '06_الفصل_الخامس_النسق_القبلي_المضمر.docx' | 13036548 bytes (12.4326 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\06_الفصل_الخامس_النسق_القبلي_المضمر.docx'
+  '07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx' | 91083 bytes (0.0869 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx'
+  '08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx' | 165094 bytes (0.1574 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx'
+  '02_الفصل_السابع_بهوامش_سفلية_رسمية.docx' | 126377 bytes (0.1205 MB) | 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\07_PRODUCTION_PHASE\\02_الفصل_السابع_بهوامش_سفلية_رسمية.docx'
+specific_json_files_check:
+  master_data.json: NOT FOUND
+  witness_search_results.json: NOT FOUND
+  all_thesis_text.json: NOT FOUND
+  chapter_texts.json: NOT FOUND
+
+PART_B_SUMMARY: 99_Old_Archive_TEMP | children=11737 | size_MB=1010.6665 | has_thesis_docx=True | has_json_db=True
+======================================================================
+PART C: DEEP INSPECTION OF 04_DATA_REGISTERS
+======================================================================
+exists: True, is_dir: True
+immediate_children_count: 298
+immediate_children_names_first_40:
+  [FILE] 'AGENTS.md'
+  [FILE] 'AGENT_EXECUTION_PLAN.md'
+  [FILE] 'ANOMALIES_REPORT.md'
+  [FILE] 'APPROVAL_GATE_CHECKLIST.csv'
+  [FILE] 'APPROVAL_GATE_FILE_MANIFEST.csv'
+  [FILE] 'APPROVED_LIBRARY_CANDIDATES.xlsx'
+  [FILE] 'ATTRIBUTION_EVIDENCE_REGISTER.xlsx'
+  [FILE] 'BASELINE_VERIFICATION_REPORT.md'
+  [FILE] 'BIBLIOGRAPHY_AUDIT_REPORT.md'
+  [FILE] 'BIBLIOGRAPHY_MATCH_REPORT.csv'
+  [FILE] 'CHANGE_HISTORY_LOG.txt'
+  [FILE] 'CHAPTER_STATUS_REPORT.md'
+  [FILE] 'CONTENT_DUPLICATES_DATA.json'
+  [FILE] 'CONTENT_DUPLICATES_REPORT.md'
+  [FILE] 'CORE_RESEARCH_SOURCES.xlsx'
+  [FILE] 'DELETE_DUPLICATES_DATA.json'
+  [FILE] 'DELETE_DUPLICATES_REPORT.md'
+  [FILE] 'ENVIRONMENT_CHECK.txt'
+  [FILE] 'EXECUTION_REPORT_G0-001.txt'
+  [FILE] 'EXEC_SUMMARY_G0-001.txt'
+  [FILE] 'FILE_INTEGRITY_REPORT.txt'
+  [FILE] 'FILE_INVENTORY.csv'
+  [FILE] 'FILE_INVENTORY.json'
+  [FILE] 'FILE_SHA256.csv'
+  [FILE] 'FILE_SHA256.json'
+  [FILE] 'FILE_SHA256_DEDUPED.csv'
+  [FILE] 'FILE_STATUS_REPORT.txt'
+  [FILE] 'FINAL_LIBRARY_SELECTION_REVIEW.md'
+  [FILE] 'FINAL_THESIS_STRUCTURE_AND_CHAPTER_MAP.xlsx'
+  [FILE] 'FULL_REFERENCES_AUDIT_REPORT.md'
+  [FILE] 'G0-002_ASSET01.txt'
+  [FILE] 'G0-002_ASSET02.txt'
+  [FILE] 'G0-002_ASSET03.txt'
+  [FILE] 'G0-002_ASSET04.txt'
+  [FILE] 'G0-002_ASSET05.txt'
+  [FILE] 'G0-002_ASSET06.txt'
+  [FILE] 'G0-002_ASSET07.txt'
+  [FILE] 'G0-002_ASSET08.txt'
+  [FILE] 'G0-002_ASSET09.txt'
+  [FILE] 'G0-002_EXEC_SUMMARY.txt'
+file_counts_by_extension_recursive: {'.docx': 0, '.pdf': 0, '.json': 44, '.csv': 34, '.xlsx': 76, '.py': 4, '.md': 81, 'other': 59}
+specific_json_files_check:
+  master_data.json: NOT FOUND
+  master_summary.json: NOT FOUND
+  witness_search_results.json: NOT FOUND
+  chapter_texts.json: NOT FOUND
+  all_thesis_text.json: NOT FOUND
+.xlsx/.csv/.json files NOT at root level: count=154
+  'APPROVAL_GATE_CHECKLIST.csv' | 826 bytes (0.0008 MB) | 'F:\\DR\\04_DATA_REGISTERS\\APPROVAL_GATE_CHECKLIST.csv'
+  'APPROVAL_GATE_FILE_MANIFEST.csv' | 1729 bytes (0.0016 MB) | 'F:\\DR\\04_DATA_REGISTERS\\APPROVAL_GATE_FILE_MANIFEST.csv'
+  'APPROVED_LIBRARY_CANDIDATES.xlsx' | 71533 bytes (0.0682 MB) | 'F:\\DR\\04_DATA_REGISTERS\\APPROVED_LIBRARY_CANDIDATES.xlsx'
+  'ATTRIBUTION_EVIDENCE_REGISTER.xlsx' | 6980 bytes (0.0067 MB) | 'F:\\DR\\04_DATA_REGISTERS\\ATTRIBUTION_EVIDENCE_REGISTER.xlsx'
+  'BIBLIOGRAPHY_MATCH_REPORT.csv' | 1820 bytes (0.0017 MB) | 'F:\\DR\\04_DATA_REGISTERS\\BIBLIOGRAPHY_MATCH_REPORT.csv'
+  'book_mapping.json' | 42806 bytes (0.0408 MB) | 'F:\\DR\\04_DATA_REGISTERS\\book_mapping.json'
+  'chapter_structure.json' | 7567 bytes (0.0072 MB) | 'F:\\DR\\04_DATA_REGISTERS\\chapter_structure.json'
+  'CONTENT_DUPLICATES_DATA.json' | 1502 bytes (0.0014 MB) | 'F:\\DR\\04_DATA_REGISTERS\\CONTENT_DUPLICATES_DATA.json'
+  'CORE_RESEARCH_SOURCES.xlsx' | 63600 bytes (0.0607 MB) | 'F:\\DR\\04_DATA_REGISTERS\\CORE_RESEARCH_SOURCES.xlsx'
+  'DELETE_DUPLICATES_DATA.json' | 1721 bytes (0.0016 MB) | 'F:\\DR\\04_DATA_REGISTERS\\DELETE_DUPLICATES_DATA.json'
+  'docx_analysis.json' | 1346 bytes (0.0013 MB) | 'F:\\DR\\04_DATA_REGISTERS\\docx_analysis.json'
+  'FILE_INVENTORY.csv' | 101394 bytes (0.0967 MB) | 'F:\\DR\\04_DATA_REGISTERS\\FILE_INVENTORY.csv'
+  'FILE_INVENTORY.json' | 156149 bytes (0.1489 MB) | 'F:\\DR\\04_DATA_REGISTERS\\FILE_INVENTORY.json'
+  'file_inventory_raw.csv' | 4057637 bytes (3.8697 MB) | 'F:\\DR\\04_DATA_REGISTERS\\file_inventory_raw.csv'
+  'FILE_SHA256.csv' | 18809 bytes (0.0179 MB) | 'F:\\DR\\04_DATA_REGISTERS\\FILE_SHA256.csv'
+  'FILE_SHA256.json' | 24905 bytes (0.0238 MB) | 'F:\\DR\\04_DATA_REGISTERS\\FILE_SHA256.json'
+  'FILE_SHA256_DEDUPED.csv' | 23434 bytes (0.0223 MB) | 'F:\\DR\\04_DATA_REGISTERS\\FILE_SHA256_DEDUPED.csv'
+  'FINAL_THESIS_STRUCTURE_AND_CHAPTER_MAP.xlsx' | 8078 bytes (0.0077 MB) | 'F:\\DR\\04_DATA_REGISTERS\\FINAL_THESIS_STRUCTURE_AND_CHAPTER_MAP.xlsx'
+  'G1-001_ASSET_IDENTITY_AUDIT.xlsx' | 1802 bytes (0.0017 MB) | 'F:\\DR\\04_DATA_REGISTERS\\G1-001_ASSET_IDENTITY_AUDIT.xlsx'
+  'G1-001_BASELINE_AND_STRUCTURE.xlsx' | 2888 bytes (0.0028 MB) | 'F:\\DR\\04_DATA_REGISTERS\\G1-001_BASELINE_AND_STRUCTURE.xlsx'
+  ... and 134 more
+
+PART_C_SUMMARY: 04_DATA_REGISTERS | children=298 | size_MB=13.2635 | has_thesis_docx=False | has_json_db=True
+======================================================================
+PART D: SAVE OUTPUT TO FILE
+======================================================================
+00_Project_Management exists: True, is_dir: True

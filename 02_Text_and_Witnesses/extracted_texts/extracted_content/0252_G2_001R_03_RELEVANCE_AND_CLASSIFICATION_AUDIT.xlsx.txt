@@ -1,0 +1,8 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G2_001R_03_RELEVANCE_AND_CLASSIFICATION_AUDIT.xlsx
+SIZE: 2829 bytes
+MTIME: 2026-11-10T18:00:20.028560
+================================================================================
+{
+  "sheets": [],
+  "error": "File is not a zip file"
+}

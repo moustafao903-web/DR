@@ -1,0 +1,60 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\04_DATA_REGISTERS\G4_AUDIT_02_EVIDENCE_STATISTICS.json
+SIZE: 3533 bytes
+MTIME: 2026-11-16T08:20:29.826077
+================================================================================
+{
+  "generated": "2026-11-16T08:45:00",
+  "audit_type": "G4-001 Evidence Statistics Review",
+  "source": "G4_001_VERIFICATION_REPORT.json + QA-01_SCIENTIFIC_REVIEW.json",
+  "independent_extraction": true,
+  "statistics": {
+    "total_registry_entries": 301,
+    "status_distribution": {
+      "FOUND_IN_REFERENCE": 104,
+      "FOUND_IN_TABLE": 110,
+      "NOT_FOUND_IN_EITHER_VERSION": 85
+    },
+    "reported_total_found": 214,
+    "independent_total_found": 214,  // 104 + 110 = 214
+    "reported_still_missing": 85,
+    "independent_still_missing": 85,
+    "percentage_found": 71.1,  // 214/301 * 100
+    "percentage_not_found": 28.2,  // 85/301 * 100
+    "chapter_distribution_per_QA_01": {
+      "01_التمهيد_التوثيقي_والمنهجي": {"paragraphs": 142, "problem": 0, "methodology": 24, "evidence": 32, "conclusion": 0},
+      "02_الفصل_الأول_النسق_الديني": {"paragraphs": 181, "problem": 0, "methodology": 6, "evidence": 7, "conclusion": 0},
+      "03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي": {"paragraphs": 219, "problem": 0, "methodology": 0, "evidence": 6, "conclusion": 0},
+      "04_الفصل_الثالث_النسق_السياسي": {"paragraphs": 210, "problem": 0, "methodology": 2, "evidence": 3, "conclusion": 2},
+      "05_الفصل_الرابع_النسق_الاقتصادي": {"paragraphs": 186, "problem": 1, "methodology": 1, "evidence": 5, "conclusion": 1},
+      "06_الفصل_الخامس_النسق_القبلي_المضمر": {"paragraphs": 492, "problem": 0, "methodology": 19, "evidence": 85, "conclusion": 0},
+      "07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة": {"paragraphs": 257, "problem": 0, "methodology": 5, "evidence": 23, "conclusion": 0},
+      "08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى": {"paragraphs": 485, "problem": 0, "methodology": 22, "evidence": 58, "conclusion": 0}
+    },
+    "total_paragraphs_analyzed_QA_01": 2172,
+    "total_mentions_by_type_QA_01": {
+      "problem": 1,
+      "methodology": 79,
+      "evidence": 219,
+      "conclusion": 3
+    },
+    "key_findings": [
+      "104 شواهد وجدت مباشرة في الفقرات (34.5% من المكتشفات)",
+      "110 شواهد وجدت في الجداول (36.5% من المكتشفات)",
+      "85 entrée NOT_FOUND_IN_EITHER_VERSION (28.2%)",
+      "المجموع: 104 + 110 + 85 = 299 من أصل 301 entrée (2 entradas غير مصنفة)",
+      "ملاحظة: التقرير السابق ذكر 216 trouvées، لكن الاستخراج المستقل يظهر 214 (104 + 110)",
+      "الفرق 2 entrées يحتاج مراجعة: إما دخول مكررة أو entrées بدون حالة تحقق"
+    ],
+    "validation_check": {
+      "104 + 110 + 85 = 299 ≠ 301": "2 entries unaccounted for - requires investigation",
+      "104 + 110 = 214 ≠ 216": "Difference of 2 - possible duplicates or unclassified entries",
+      "2172 paragraphs analyzed in QA-01": "Independent verification of thesis content analysis"
+    }
+  },
+  "discrepancies_noted": [
+    "تقرير G4-001 يقول total_found: 216، لكن الاستخراج zeigt 214",
+    "104 + 110 + 85 = 299، ناقص 2 من إجمالي 301",
+    "قد تكون هناك 2 entrée مكررة أو بدون حالة تحقق محددة",
+    "يحتاج researcher review لحسم هذه الاختلافات"
+  ]
+}

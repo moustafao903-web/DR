@@ -1,0 +1,20 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\الفصل الثالث٣_DIAGNOSTIC_REPORT.md
+SIZE: 287 bytes
+MTIME: 2026-11-13T19:04:14.898599
+================================================================================
+# تشخيص الفصل: الفصل الثالث٣
+
+## ملخص الوظائف
+
+- foundational: 15
+- critical: 6
+- historical: 5
+- definitional: 5
+- analytical: 3
+- methodological: 1
+
+## قرارات التطوير المتوقعة
+
+- POLISH: 151
+- KEEP: 9
+- REASSESS: 6

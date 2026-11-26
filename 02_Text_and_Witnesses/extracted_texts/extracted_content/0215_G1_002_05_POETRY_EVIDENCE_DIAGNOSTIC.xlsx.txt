@@ -1,0 +1,8 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G1_002_05_POETRY_EVIDENCE_DIAGNOSTIC.xlsx
+SIZE: 3316 bytes
+MTIME: 2026-11-09T16:26:10.926774
+================================================================================
+{
+  "sheets": [],
+  "error": "File is not a zip file"
+}

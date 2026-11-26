@@ -1,0 +1,659 @@
+﻿======================================================================
+PART A: ARCHIVE SAFE FOLDERS
+======================================================================
+EXISTS: 'F:\\DR\\90_Archive\\old_structure'
+CREATED: 'F:\\DR\\90_Archive\\docx_artifacts'
+
+--- Moving to 90_Archive/old_structure/ ---
+
+Moving 'WORKSPACE_REORGANIZATION_BACKUP':
+  OK: moved to 'F:\\DR\\90_Archive\\old_structure\\WORKSPACE_REORGANIZATION_BACKUP'
+
+Moving 'WORKSPACE_REORGANIZATION_STAGE_A':
+  OK: moved to 'F:\\DR\\90_Archive\\old_structure\\WORKSPACE_REORGANIZATION_STAGE_A'
+
+Moving 'WORKSPACE_REORGANIZATION_STAGE_B':
+  OK: moved to 'F:\\DR\\90_Archive\\old_structure\\WORKSPACE_REORGANIZATION_STAGE_B'
+
+Moving 'WORKSPACE_REORGANIZATION_STAGE_C':
+  OK: moved to 'F:\\DR\\90_Archive\\old_structure\\WORKSPACE_REORGANIZATION_STAGE_C'
+
+Moving '02_WORKING_ACTIVE':
+  OK: moved to 'F:\\DR\\90_Archive\\old_structure\\02_WORKING_ACTIVE'
+
+--- Moving to 90_Archive/docx_artifacts/ ---
+
+Moving '_rels':
+  OK: moved to 'F:\\DR\\90_Archive\\docx_artifacts\\_rels'
+
+Moving 'docProps':
+  OK: moved to 'F:\\DR\\90_Archive\\docx_artifacts\\docProps'
+======================================================================
+PART B: SHA-256 ON DOCX FILES IN 05_DOCX_THESIS (TOP LEVEL)
+======================================================================
+exists: True, is_dir: True
+DOCX files at top level: 74
+
+FILE: '-خطة البحث عبدالرحمن سليمان - قابلة للتعديل-١.docx'
+  size_bytes: 135328
+  mtime_iso: 2026-10-15T13:08:09.403358
+  sha256_hex: 9ed199758804af198d9bb8c6c94ec920be35d935d4b5dbf80c958f128eb1bcbc
+
+FILE: '01_التمهيد_التوثيقي_والمنهجي.docx'
+  size_bytes: 57026
+  mtime_iso: 2026-10-15T13:07:57.064553
+  sha256_hex: e34b2aac177c12bb30538181e76074d057d50fd68253bbd16fd2f39ebe13ef27
+
+FILE: '01_النسخة_المرجعية_المطهرة_لغوياً.docx'
+  size_bytes: 610460
+  mtime_iso: 2026-11-13T22:07:32.274606
+  sha256_hex: 3953c632f154c828b47801c6eca9ec8542be14f868812d75fc0b15cf21f7e183
+
+FILE: '02_الفصل_الأول_النسق_الديني.docx'
+  size_bytes: 67437
+  mtime_iso: 2026-10-15T13:07:42.829735
+  sha256_hex: 66c46c0bc07c5f0c9ed1c2c6d393a6ac08149d638ee2c1f517408468cfe6698e
+
+FILE: '02_الفصل_السابع_بهوامش_سفلية_رسمية.docx'
+  size_bytes: 126377
+  mtime_iso: 2026-11-13T22:10:18.316792
+  sha256_hex: 048b7bc9050b25f39c9843307c3b2c11f7b4b9e48f317d8d018be7fb2f685fe4
+
+FILE: '03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx'
+  size_bytes: 68943
+  mtime_iso: 2026-10-15T13:08:21.175591
+  sha256_hex: 4af3f71a7e0b322a8e7418985e922a6be562e505e4f6e2dbc1c7afd77d7f5cfe
+
+FILE: '04_الفصل_الثالث_النسق_السياسي.docx'
+  size_bytes: 124901
+  mtime_iso: 2026-10-15T13:08:38.405239
+  sha256_hex: d2485dbda052a1aa30d0d10f42b2f8ab8737bb46b3fe79b27394746a837faf77
+
+FILE: '05_الفصل_الرابع_النسق_الاقتصادي.docx'
+  size_bytes: 100152
+  mtime_iso: 2026-10-15T13:08:30.292081
+  sha256_hex: e4a8d8dac26f0ffe484c6f0cbbe64998d109fd1466ec0f46d3259fec42e93095
+
+FILE: '06_الفصل_الخامس_النسق_القبلي_المضمر.docx'
+  size_bytes: 13036548
+  mtime_iso: 2026-08-30T14:55:15.962815
+  sha256_hex: 3e3cc7dc7ea46521a222a87f0f70605813bb6e69b5f384773fbf675527f570ba
+
+FILE: '07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx'
+  size_bytes: 91083
+  mtime_iso: 2026-10-15T12:29:55.170303
+  sha256_hex: e1c3d0ec94215d9a13797b597654703c299e7aecab06dd704da7aaab201f34b3
+
+FILE: '08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx'
+  size_bytes: 165094
+  mtime_iso: 2026-11-03T19:21:39.822919
+  sha256_hex: 849fcff83c00dbcb8c322e4166ea3400ee9119d2f7412560f41060349048ab24
+
+FILE: 'G1_002R_02_PREVIOUS_DIAGNOSIS_REVALIDATION.docx'
+  size_bytes: 4990
+  mtime_iso: 2026-11-10T14:21:10.839097
+  sha256_hex: ca9bfdca6b07d10247ca1b1e8334abed6c0961dd5e1f71d0b57fd52211c72c80
+
+FILE: 'G1_002R_03_CHAPTER_EIGHT_COMPLETENESS_AUDIT.docx'
+  size_bytes: 5562
+  mtime_iso: 2026-11-10T14:22:35.943407
+  sha256_hex: 89e629681eb8dfbf5750f3cd6f8a4018231d8386b71a2d1380bc7e7d8bfc131d
+
+FILE: 'G1_002R_07_RESEARHDR_DECISION_REPORT.docx'
+  size_bytes: 4603
+  mtime_iso: 2026-11-10T14:29:45.649563
+  sha256_hex: 1bc553248b69a85d1a73d5b08e4f23506def630936272e2b207ab1c12af3db58
+
+FILE: 'G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx'
+  size_bytes: 2816
+  mtime_iso: 2026-11-09T16:24:13.379783
+  sha256_hex: 80495e1bc17e3a9977b44a2f295df6120b6b9f4aec3c9c1caae720aad196c15f
+
+FILE: 'G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx'
+  size_bytes: 4807
+  mtime_iso: 2026-11-09T16:25:10.764584
+  sha256_hex: 813e62b47371a6f641e4e058b2df3e040037bd498f12b47e557a182eef69668b
+
+FILE: 'G1_002_04_THESIS_LOGICAL_STRUCTURE_MAP.docx'
+  size_bytes: 2048
+  mtime_iso: 2026-11-09T16:25:46.851461
+  sha256_hex: 43bef47de988edc405ee4ea513fe0d0030d4aa237c26f3d73352234efe5109a2
+
+FILE: 'G1_002_GENERAL_THESIS_DIAGNOSIS.docx'
+  size_bytes: 1710
+  mtime_iso: 2026-11-08T14:59:15.832134
+  sha256_hex: 22f1dcb85af69140fc1d47dae5b1c1cd37d2d0ca496a56f55bd5aed0c6eece79
+
+FILE: 'G1_003_CHAPTER_EIGHT_DIAGNOSIS.docx'
+  size_bytes: 2708
+  mtime_iso: 2026-11-08T17:09:47.219199
+  sha256_hex: 75f887652b928b6eb3c4f0810d67ff9ac262abf10b8dba0b6f849097daaf881b
+
+FILE: 'G1_MANUSCRIPT_STRUCTURE_REPORT.docx'
+  size_bytes: 1601
+  mtime_iso: 2026-11-08T11:08:48.119982
+  sha256_hex: 0a51be9453d97b8ccc0708fbb0b47b38712ac6a0f68d09ce837070c3103d6f07
+
+FILE: 'G1_RESEARCH_PLAN_DIAGNOSTIC_REPORT.docx'
+  size_bytes: 2578
+  mtime_iso: 2026-11-08T11:09:21.149203
+  sha256_hex: 471420b4e671f14495808768e88daf3505deac68032e39cd4350a8d8ae4bc5df
+
+FILE: 'G2_001R_07_CHAPTER_IMPLICATIONS_REVIEW.docx'
+  size_bytes: 3054
+  mtime_iso: 2026-11-10T18:03:10.123512
+  sha256_hex: 50a0c6b673a5fdbe2df89420343b623cd9d111f1e2157850aad8ec19fd609c4d
+
+FILE: 'G2_001_01_THESIS_RESEARCH_IDENTITY.docx'
+  size_bytes: 1900
+  mtime_iso: 2026-11-10T17:37:45.857340
+  sha256_hex: a8e438809364f9a8d1ce073bc191b9e6abfa368c89796c3f4f04565282a70aa4
+
+FILE: 'G2_001_02_SEARCH_STRATEGY_AND_KEYWORDS.docx'
+  size_bytes: 3174
+  mtime_iso: 2026-11-10T17:37:56.558337
+  sha256_hex: d7b8678ec7f65c101890be12d710431e93897e0c4ff0ee95004e1d0985fc0db1
+
+FILE: 'G2_001_05_COPY.docx'
+  size_bytes: 2142
+  mtime_iso: 2026-11-10T17:38:32.005546
+  sha256_hex: d6b26993efeadf101da1fade69c8b1bb99b751519c606f1b4616c821bf7dcaff
+
+FILE: 'G2_001_07_COPY.docx'
+  size_bytes: 4275
+  mtime_iso: 2026-11-10T17:39:10.622425
+  sha256_hex: 0e04bc2eba95e7dc96a5c708820699c8a431cf8dada6b7bcfcd3c435955960a8
+
+FILE: 'G2_001_08_COPY.docx'
+  size_bytes: 4648
+  mtime_iso: 2026-11-10T17:39:25.843531
+  sha256_hex: 11dd8e3e8d7ef231c56126b9847b5e3099ef7bdc575eedcd1c12ff06b20c54da
+
+FILE: 'G2_001_10_COPY.docx'
+  size_bytes: 2861
+  mtime_iso: 2026-11-10T17:39:57.700858
+  sha256_hex: a49540940c45656d73a544f41be49cb9fc35a242cda1701d4e700c87d838666b
+
+FILE: 'G2_001_11_COPY.docx'
+  size_bytes: 3282
+  mtime_iso: 2026-11-10T17:41:14.896386
+  sha256_hex: 68176a9412507e192f891690db90f1d1766e9e488836d7df19531888dabf054d
+
+FILE: 'G2_001_12_COPY.docx'
+  size_bytes: 3964
+  mtime_iso: 2026-11-10T17:41:49.948608
+  sha256_hex: 8eb1ba3c19c475418a05ac501c55c332a18486f7364eae23f01b3e01a0992f0c
+
+FILE: 'G2_002_01_COPY.docx'
+  size_bytes: 3649
+  mtime_iso: 2026-11-10T19:21:11.292599
+  sha256_hex: b71d94cfbbb86d7ae453b86650d49bc9dec14e03112b0516f250838e54fc767a
+
+FILE: 'G2_FINAL_CORRECTED_DIRECT_STUDIES_ANALYSIS.docx'
+  size_bytes: 44354
+  mtime_iso: 2026-11-11T15:04:24.301679
+  sha256_hex: 2cf94300e1e60c5d1472fe21c7febda312cfc9a1c1c146613bc0f74e581246f5
+
+FILE: 'G3_001_03_CRITICAL_COMPARATIVE_ANALYSIS_REPORT.docx'
+  size_bytes: 4775
+  mtime_iso: 2026-11-10T22:12:28.256327
+  sha256_hex: 260259fafb6a655a0c295c0d39e6b1d2f80c8f3e5b741c959218bcadeeccdc9c
+
+FILE: 'G3_001_04_RESEARCH_GAP_AND_CONTRIBUTION_STATEMENT.docx'
+  size_bytes: 3367
+  mtime_iso: 2026-11-10T22:12:35.314680
+  sha256_hex: 2bfc89adab49f371f2cf03140a7182db78422e487015a9b9916e3f6d5aab1a38
+
+FILE: 'G3_001_05_THESIS_CHAPTERS_DEVELOPMENT_IMPACT.docx'
+  size_bytes: 3046
+  mtime_iso: 2026-11-10T22:12:42.725939
+  sha256_hex: 7be38eceb55c8d2d8ccd1a5328613bb39bdc730c7c7ff4d57649c5978cd10d6a
+
+FILE: 'G3_002_01_FINAL_METHODOLOGICAL_PROTOCOL.docx'
+  size_bytes: 42124
+  mtime_iso: 2026-11-11T15:29:36.469974
+  sha256_hex: fa1d6d3debf32737818c64dc2f8178c2342247848b88dd5c979ebc7d56032179
+
+FILE: 'G3_002_04_METHODOLOGY_PILOT_VALIDATION_REPORT.docx'
+  size_bytes: 47356
+  mtime_iso: 2026-11-11T15:40:55.661752
+  sha256_hex: 4d48c9365e2aa8a754d9bffc2416f54e4322327994019e04f1ce7a323b502a20
+
+FILE: 'G3_002_07_G3_GATE_FINAL_COMPLETION_REPORT.docx'
+  size_bytes: 38895
+  mtime_iso: 2026-11-11T15:42:53.490048
+  sha256_hex: a6e2b300385a3abe6f22c00ff93f0c77493f6052b7e4efe5199e19ee7e47d2de
+
+FILE: 'G4_005_CH00_PRELIMINARY_DOSSIER.docx'
+  size_bytes: 2012
+  mtime_iso: 2026-11-12T18:46:28.659786
+  sha256_hex: 924385f184302d5c41b32d5bf16b676b87bd976956beb4eb035bd380f7a7a296
+
+FILE: 'G4_005_CH01_RELIGIOUS_PATTERN_DOSSIER.docx'
+  size_bytes: 1488
+  mtime_iso: 2026-11-12T18:46:42.702506
+  sha256_hex: 34a1b909343416aee6382868fc3a07e05c532c49fe80447b653dc1ca9e9e0f8d
+
+FILE: 'G4_005_CH02_SOCIAL_ETHICAL_DOSSIER.docx'
+  size_bytes: 1162
+  mtime_iso: 2026-11-12T18:46:50.833385
+  sha256_hex: 5c1762d4c3141386652fc1f9fd1e4bdf2568ec21d90e1e36eed18526671571fe
+
+FILE: 'G4_005_CH03_POLITICAL_PATTERN_DOSSIER.docx'
+  size_bytes: 1306
+  mtime_iso: 2026-11-12T18:46:58.869964
+  sha256_hex: e083c6a44b6cc9d2283005db64df18fb6791ca6ce9b313c7ea5542038bf85c05
+
+FILE: 'G4_005_CH04_ECONOMIC_PATTERN_DOSSIER.docx'
+  size_bytes: 1046
+  mtime_iso: 2026-11-12T18:47:08.118349
+  sha256_hex: fe68b96b9b5de475d95573bbdbffda7071215eecef9117424e5b075ff251bcc8
+
+FILE: 'G4_005_CH05_TRIBAL_PATTERN_DOSSIER.docx'
+  size_bytes: 1039
+  mtime_iso: 2026-11-12T18:47:17.119673
+  sha256_hex: 8792f51db992d22834a2b68f6b8e19b7a95f593f7c8e81c8f1622a1e466847df
+
+FILE: 'G4_005_CH06_GENDER_POWER_DOSSIER.docx'
+  size_bytes: 1049
+  mtime_iso: 2026-11-12T18:47:26.631915
+  sha256_hex: 9b4adfc8f38d169e8de60d44f3ba39776288019b2a9ef0929556d4bd588d71a3
+
+FILE: 'G4_005_CH07_SYMBOLIC_IMAGINARY_DOSSIER.docx'
+  size_bytes: 1689
+  mtime_iso: 2026-11-12T18:47:41.367245
+  sha256_hex: 361e9552581cef28f426d8f838a96ea23af4377503b9359677b405ef256de3eb
+
+FILE: 'G4_005_CH08_MARTIAL_DISCOURSE_DOSSIER.docx'
+  size_bytes: 1032
+  mtime_iso: 2026-11-12T18:47:49.429279
+  sha256_hex: 412ba2007627c1e1c597344b8ebad268267b2f51b7866897430faa4207080ed8
+
+FILE: 'G4_CLOSURE_AUDIT_FINAL_REPORT.docx'
+  size_bytes: 3279
+  mtime_iso: 2026-11-16T08:22:28.425659
+  sha256_hex: 43e35f2d6b2b95d299c8cbdf2aaf019f06f16a52cd052d66781251609310fc6f
+
+FILE: 'G4_FINAL_COMPLETION_AND_ACCEPTANCE_REPORT.docx'
+  size_bytes: 5682
+  mtime_iso: 2026-11-12T18:55:48.313514
+  sha256_hex: 0c903936fb9b53ce017e1c8a07f4f632f7232ee12f4f75768920fa236a10d5a7
+
+FILE: 'G5_001_00_READINESS_GATE_REPORT.docx'
+  size_bytes: 35386
+  mtime_iso: 2026-11-13T19:18:31.325994
+  sha256_hex: 21762554a291e72a878d5a9c12a50a7f6f35f6a36fea31fede212efc8c208064
+
+FILE: 'G5_001_03_CHAPTER_DIAGNOSTIC_REPORT.docx'
+  size_bytes: 35389
+  mtime_iso: 2026-11-13T19:18:31.561332
+  sha256_hex: 496a452283da17381119cf67ecfcfaf568208932b1ad9967d060058f38a5537d
+
+FILE: 'G5_001_07_FINAL_DIAGNOSTIC_REPORT.docx'
+  size_bytes: 35361
+  mtime_iso: 2026-11-13T19:18:31.695248
+  sha256_hex: 1aa72a2404b06ba0861ceb062f9393cf9307f87b5469a0987a4828f404585dc0
+
+FILE: 'G5_02B_02_REFERENCE_AUTHORITY_REPORT.docx'
+  size_bytes: 35968
+  mtime_iso: 2026-11-13T20:50:44.753064
+  sha256_hex: 55a2a16c10b271ae1627cba75872ab248344b7fb0d4e931800020e00405b799e
+
+FILE: 'G5_02B_09_METHODOLOGY_STRESS_TEST.docx'
+  size_bytes: 37065
+  mtime_iso: 2026-11-13T21:58:45.839907
+  sha256_hex: 83e4236e33b5b53655ac02ba2894960b02cdfd63e0894dfeef10490b1109e426
+
+FILE: 'G5_02B_10_UNIFIED_DIAGNOSTIC_PROTOCOL.docx'
+  size_bytes: 37844
+  mtime_iso: 2026-11-13T22:00:28.741369
+  sha256_hex: 43b2ec59672ddfbea49714a220b14561863ac4b2fc13c494cbab4e79788dbf1e
+
+FILE: 'G5_02B_12_FINAL_VALIDATION_REPORT.docx'
+  size_bytes: 38007
+  mtime_iso: 2026-11-13T22:01:25.756758
+  sha256_hex: 200dcd09be46580079551da44d28edbe1840c8afc974421d73d251f1f5c0bea7
+
+FILE: 'MASTER_AUDIT_V1.docx'
+  size_bytes: 1945
+  mtime_iso: 2026-11-08T10:43:28.013637
+  sha256_hex: 5f4e69d340d06b2e22f9f5e5ea5c193936b9e166ae718ff71893dba0eb1ac7a1
+
+FILE: 'MASTER_THESIS_COMPLETE_DRAFT.docx'
+  size_bytes: 574006
+  mtime_iso: 2026-11-08T11:41:03.159149
+  sha256_hex: 4509f76bf960b56a364c8523c660b0d221ad4dcd3b4d6c70b49d69a17c2a0b7f
+
+FILE: 'Microsoft Word Document جديد.docx'
+  size_bytes: 420454
+  mtime_iso: 2026-11-13T22:58:57.895674
+  sha256_hex: 7de984bd7a72ef7b91636b28e5550e372b455ad823d78225ab027fd84d26dc18
+
+FILE: 'PROJECT_FINAL_VALIDATION_REPORT.docx'
+  size_bytes: 41531
+  mtime_iso: 2026-11-11T15:09:27.787755
+  sha256_hex: 8b370f782aec9fd7c133a163f5387be0e1bab1bc8fce04033af5749607a2e454
+
+FILE: 'REFERENCE_VERSION_FINAL_VERIFICATION.docx'
+  size_bytes: 37993
+  mtime_iso: 2026-11-11T15:06:41.780308
+  sha256_hex: cde4596293f640557c8a0b71ad96d739238dcc1a465a1c1447786d1cecbbf7b8
+
+FILE: 'الباب الثاني - الفصل ٥.docx'
+  size_bytes: 12234837
+  mtime_iso: 2026-08-29T18:30:05.334471
+  sha256_hex: 28284ef1ac18f45de7ce5aeeb3f287bf44d9700e111c6fbabdd5859db698f7da
+
+FILE: 'الباب الثاني الفصل السابع.docx'
+  size_bytes: 97755
+  mtime_iso: 2026-10-31T19:23:01.412061
+  sha256_hex: 35a8bba1d7426a44f686cdd69d75b128cfdf5d96db635e39434c5bdc64b765a2
+
+FILE: 'الباب الثاني الفصل السابع7  .docx'
+  size_bytes: 124985
+  mtime_iso: 2026-11-03T19:21:52.301147
+  sha256_hex: 846fc13f8b71225b59aac6c01ac81a3b4163dc37a23e04264bb3f0e1486dbbb6
+
+FILE: 'الخطة والاطروحه كامله.docx'
+  size_bytes: 713941
+  mtime_iso: 2026-11-11T17:35:41.871675
+  sha256_hex: feeae95d8ea977bfbb55c7c6290429af272b77474a64627d19cc8405d16a94cb
+
+FILE: 'الفصل الثالث٣.docx'
+  size_bytes: 52345
+  mtime_iso: 2026-10-15T13:08:15.284800
+  sha256_hex: 93b03ec384cf5578328deb4a0b9050e35c83ed74c69c9eb5a3d185e9753c9203
+
+FILE: 'الفصل الرابع النسق الاقتصادي.docx'
+  size_bytes: 59448
+  mtime_iso: 2026-10-15T13:08:25.523218
+  sha256_hex: bb5c1067592f21f7dec4986f25fb7c017c9074ea20c17fcb7ba2cd39867bf0a8
+
+FILE: 'النسق الديني.docx'
+  size_bytes: 69828
+  mtime_iso: 2026-10-15T13:08:33.310553
+  sha256_hex: 49fe37abf201d883f2f3f9c368ab7f324ea5e1589bc433098329ea084e51b8f3
+
+FILE: 'تقسيم الرسالة.docx'
+  size_bytes: 10491
+  mtime_iso: 2026-11-09T22:54:04.492842
+  sha256_hex: 8e724cbf55341ae161812cbe391005e0c13bdb6b7768c43eb3f758ef5611e000
+
+FILE: 'رسالة الدكتوراه  المادة الأولية.docx'
+  size_bytes: 30456
+  mtime_iso: 2026-10-15T13:07:04.140090
+  sha256_hex: aa7674fc5ca605f9f280f8bd02b98798ba0e2a958d5d1e3543d7319995db5461
+
+FILE: 'مراجع الفصل 8.docx'
+  size_bytes: 33471
+  mtime_iso: 2026-10-15T21:58:50.881748
+  sha256_hex: b7d906bb8c26098aecfedc499603e224245774f8fcf6a6832aab82d78ec0c292
+
+FILE: 'مراجع الفصل السادس .docx'
+  size_bytes: 23899
+  mtime_iso: 2026-10-14T13:29:39.050321
+  sha256_hex: f61cc0cc710e2c0043b629cc779274d6315f28cd3cb22dcf4bc4c8da2cd453b0
+
+FILE: 'مسودة الفصل 8.docx'
+  size_bytes: 47937
+  mtime_iso: 2026-10-15T15:07:19.790748
+  sha256_hex: 130b3021eb2223c801d4ab37ceae4ecde14974edc55d7d731d10613c2f7ed493
+
+FILE: 'مسوده الفصل 7.docx'
+  size_bytes: 50592
+  mtime_iso: 2026-10-18T16:08:11.896087
+  sha256_hex: abac771106d553f41370b379b695cfc83b1cc8212fa91dcfd6bcdc5015598c01
+
+SPECIFIC FILES CHECK:
+  'الخطة والاطروحه كامله.docx': FOUND | size=713941 | mtime=2026-11-11T17:35:41.871675 | sha256=feeae95d8ea977bfbb55c7c6290429af272b77474a64627d19cc8405d16a94cb
+  'MASTER_THESIS_COMPLETE_DRAFT.docx': FOUND | size=574006 | mtime=2026-11-08T11:41:03.159149 | sha256=4509f76bf960b56a364c8523c660b0d221ad4dcd3b4d6c70b49d69a17c2a0b7f
+======================================================================
+PART C: COMPARE DOCX IN 99_Old_Archive_TEMP WITH PART B
+======================================================================
+exists: True, is_dir: True
+DOCX files matching chapter prefixes in archive: 27
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\01_التمهيد_التوثيقي_والمنهجي.docx'
+  name: '01_التمهيد_التوثيقي_والمنهجي.docx'
+  size: 57026
+  mtime: 2026-10-15T13:07:57.064553
+  sha256: e34b2aac177c12bb30538181e76074d057d50fd68253bbd16fd2f39ebe13ef27
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\02_الفصل_الأول_النسق_الديني.docx'
+  name: '02_الفصل_الأول_النسق_الديني.docx'
+  size: 67437
+  mtime: 2026-10-15T13:07:42.829735
+  sha256: 66c46c0bc07c5f0c9ed1c2c6d393a6ac08149d638ee2c1f517408468cfe6698e
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx'
+  name: '03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx'
+  size: 68943
+  mtime: 2026-10-15T13:08:21.175591
+  sha256: 4af3f71a7e0b322a8e7418985e922a6be562e505e4f6e2dbc1c7afd77d7f5cfe
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\04_الفصل_الثالث_النسق_السياسي.docx'
+  name: '04_الفصل_الثالث_النسق_السياسي.docx'
+  size: 124901
+  mtime: 2026-10-15T13:08:38.405239
+  sha256: d2485dbda052a1aa30d0d10f42b2f8ab8737bb46b3fe79b27394746a837faf77
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_الفصل_الرابع_النسق_الاقتصادي.docx'
+  name: '05_الفصل_الرابع_النسق_الاقتصادي.docx'
+  size: 100152
+  mtime: 2026-10-15T13:08:30.292081
+  sha256: e4a8d8dac26f0ffe484c6f0cbbe64998d109fd1466ec0f46d3259fec42e93095
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\06_الفصل_الخامس_النسق_القبلي_المضمر.docx'
+  name: '06_الفصل_الخامس_النسق_القبلي_المضمر.docx'
+  size: 13036548
+  mtime: 2026-08-30T14:55:15.962815
+  sha256: 3e3cc7dc7ea46521a222a87f0f70605813bb6e69b5f384773fbf675527f570ba
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx'
+  name: '07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx'
+  size: 91083
+  mtime: 2026-10-15T12:29:55.170303
+  sha256: e1c3d0ec94215d9a13797b597654703c299e7aecab06dd704da7aaab201f34b3
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx'
+  name: '08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx'
+  size: 165094
+  mtime: 2026-11-03T19:21:39.822919
+  sha256: 849fcff83c00dbcb8c322e4166ea3400ee9119d2f7412560f41060349048ab24
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\07_PRODUCTION_PHASE\\02_الفصل_السابع_بهوامش_سفلية_رسمية.docx'
+  name: '02_الفصل_السابع_بهوامش_سفلية_رسمية.docx'
+  size: 126377
+  mtime: 2026-11-13T22:10:18.316792
+  sha256: 048b7bc9050b25f39c9843307c3b2c11f7b4b9e48f317d8d018be7fb2f685fe4
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\01_التمهيد_التوثيقي_والمنهجي.docx'
+  name: '01_التمهيد_التوثيقي_والمنهجي.docx'
+  size: 57026
+  mtime: 2026-10-15T13:07:57.064553
+  sha256: e34b2aac177c12bb30538181e76074d057d50fd68253bbd16fd2f39ebe13ef27
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\02_الفصل_الأول_النسق_الديني.docx'
+  name: '02_الفصل_الأول_النسق_الديني.docx'
+  size: 67437
+  mtime: 2026-10-15T13:07:42.829735
+  sha256: 66c46c0bc07c5f0c9ed1c2c6d393a6ac08149d638ee2c1f517408468cfe6698e
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\02_الفصل_السابع_بهوامش_سفلية_رسمية.docx'
+  name: '02_الفصل_السابع_بهوامش_سفلية_رسمية.docx'
+  size: 126377
+  mtime: 2026-11-13T22:10:18.316792
+  sha256: 048b7bc9050b25f39c9843307c3b2c11f7b4b9e48f317d8d018be7fb2f685fe4
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx'
+  name: '03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx'
+  size: 68943
+  mtime: 2026-10-15T13:08:21.175591
+  sha256: 4af3f71a7e0b322a8e7418985e922a6be562e505e4f6e2dbc1c7afd77d7f5cfe
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\04_الفصل_الثالث_النسق_السياسي.docx'
+  name: '04_الفصل_الثالث_النسق_السياسي.docx'
+  size: 124901
+  mtime: 2026-10-15T13:08:38.405239
+  sha256: d2485dbda052a1aa30d0d10f42b2f8ab8737bb46b3fe79b27394746a837faf77
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\05_الفصل_الرابع_النسق_الاقتصادي.docx'
+  name: '05_الفصل_الرابع_النسق_الاقتصادي.docx'
+  size: 100152
+  mtime: 2026-10-15T13:08:30.292081
+  sha256: e4a8d8dac26f0ffe484c6f0cbbe64998d109fd1466ec0f46d3259fec42e93095
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\06_الفصل_الخامس_النسق_القبلي_المضمر.docx'
+  name: '06_الفصل_الخامس_النسق_القبلي_المضمر.docx'
+  size: 13036548
+  mtime: 2026-08-30T14:55:15.962815
+  sha256: 3e3cc7dc7ea46521a222a87f0f70605813bb6e69b5f384773fbf675527f570ba
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx'
+  name: '07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx'
+  size: 91083
+  mtime: 2026-10-15T12:29:55.170303
+  sha256: e1c3d0ec94215d9a13797b597654703c299e7aecab06dd704da7aaab201f34b3
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx'
+  name: '08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx'
+  size: 165094
+  mtime: 2026-11-03T19:21:39.822919
+  sha256: 849fcff83c00dbcb8c322e4166ea3400ee9119d2f7412560f41060349048ab24
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\01_التمهيد_التوثيقي_والمنهجي.docx'
+  name: '01_التمهيد_التوثيقي_والمنهجي.docx'
+  size: 57026
+  mtime: 2026-10-15T13:07:57.064553
+  sha256: e34b2aac177c12bb30538181e76074d057d50fd68253bbd16fd2f39ebe13ef27
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\02_الفصل_الأول_النسق_الديني.docx'
+  name: '02_الفصل_الأول_النسق_الديني.docx'
+  size: 67437
+  mtime: 2026-10-15T13:07:42.829735
+  sha256: 66c46c0bc07c5f0c9ed1c2c6d393a6ac08149d638ee2c1f517408468cfe6698e
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx'
+  name: '03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx'
+  size: 68943
+  mtime: 2026-10-15T13:08:21.175591
+  sha256: 4af3f71a7e0b322a8e7418985e922a6be562e505e4f6e2dbc1c7afd77d7f5cfe
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\04_الفصل_الثالث_النسق_السياسي.docx'
+  name: '04_الفصل_الثالث_النسق_السياسي.docx'
+  size: 124901
+  mtime: 2026-10-15T13:08:38.405239
+  sha256: d2485dbda052a1aa30d0d10f42b2f8ab8737bb46b3fe79b27394746a837faf77
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_الفصل_الرابع_النسق_الاقتصادي.docx'
+  name: '05_الفصل_الرابع_النسق_الاقتصادي.docx'
+  size: 100152
+  mtime: 2026-10-15T13:08:30.292081
+  sha256: e4a8d8dac26f0ffe484c6f0cbbe64998d109fd1466ec0f46d3259fec42e93095
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\06_الفصل_الخامس_النسق_القبلي_المضمر.docx'
+  name: '06_الفصل_الخامس_النسق_القبلي_المضمر.docx'
+  size: 13036548
+  mtime: 2026-08-30T14:55:15.962815
+  sha256: 3e3cc7dc7ea46521a222a87f0f70605813bb6e69b5f384773fbf675527f570ba
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx'
+  name: '07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx'
+  size: 91083
+  mtime: 2026-10-15T12:29:55.170303
+  sha256: e1c3d0ec94215d9a13797b597654703c299e7aecab06dd704da7aaab201f34b3
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx'
+  name: '08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx'
+  size: 165094
+  mtime: 2026-11-03T19:21:39.822919
+  sha256: 849fcff83c00dbcb8c322e4166ea3400ee9119d2f7412560f41060349048ab24
+
+FILE: 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\07_PRODUCTION_PHASE\\02_الفصل_السابع_بهوامش_سفلية_رسمية.docx'
+  name: '02_الفصل_السابع_بهوامش_سفلية_رسمية.docx'
+  size: 126377
+  mtime: 2026-11-13T22:10:18.316792
+  sha256: 048b7bc9050b25f39c9843307c3b2c11f7b4b9e48f317d8d018be7fb2f685fe4
+
+SHA-256 GROUPS IN ARCHIVE:
+  SHA256: e34b2aac177c12bb30538181e76074d057d50fd68253bbd16fd2f39ebe13ef27
+    count: 3
+    - 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\01_التمهيد_التوثيقي_والمنهجي.docx'
+    - 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\01_التمهيد_التوثيقي_والمنهجي.docx'
+    - 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\01_التمهيد_التوثيقي_والمنهجي.docx'
+    matches_part_b_hash: True
+    identical_to_current: ['01_التمهيد_التوثيقي_والمنهجي.docx']
+
+  SHA256: 66c46c0bc07c5f0c9ed1c2c6d393a6ac08149d638ee2c1f517408468cfe6698e
+    count: 3
+    - 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\02_الفصل_الأول_النسق_الديني.docx'
+    - 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\02_الفصل_الأول_النسق_الديني.docx'
+    - 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\02_الفصل_الأول_النسق_الديني.docx'
+    matches_part_b_hash: True
+    identical_to_current: ['02_الفصل_الأول_النسق_الديني.docx']
+
+  SHA256: 4af3f71a7e0b322a8e7418985e922a6be562e505e4f6e2dbc1c7afd77d7f5cfe
+    count: 3
+    - 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx'
+    - 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx'
+    - 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx'
+    matches_part_b_hash: True
+    identical_to_current: ['03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx']
+
+  SHA256: d2485dbda052a1aa30d0d10f42b2f8ab8737bb46b3fe79b27394746a837faf77
+    count: 3
+    - 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\04_الفصل_الثالث_النسق_السياسي.docx'
+    - 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\04_الفصل_الثالث_النسق_السياسي.docx'
+    - 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\04_الفصل_الثالث_النسق_السياسي.docx'
+    matches_part_b_hash: True
+    identical_to_current: ['04_الفصل_الثالث_النسق_السياسي.docx']
+
+  SHA256: e4a8d8dac26f0ffe484c6f0cbbe64998d109fd1466ec0f46d3259fec42e93095
+    count: 3
+    - 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_الفصل_الرابع_النسق_الاقتصادي.docx'
+    - 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\05_الفصل_الرابع_النسق_الاقتصادي.docx'
+    - 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_الفصل_الرابع_النسق_الاقتصادي.docx'
+    matches_part_b_hash: True
+    identical_to_current: ['05_الفصل_الرابع_النسق_الاقتصادي.docx']
+
+  SHA256: 3e3cc7dc7ea46521a222a87f0f70605813bb6e69b5f384773fbf675527f570ba
+    count: 3
+    - 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\06_الفصل_الخامس_النسق_القبلي_المضمر.docx'
+    - 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\06_الفصل_الخامس_النسق_القبلي_المضمر.docx'
+    - 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\06_الفصل_الخامس_النسق_القبلي_المضمر.docx'
+    matches_part_b_hash: True
+    identical_to_current: ['06_الفصل_الخامس_النسق_القبلي_المضمر.docx']
+
+  SHA256: e1c3d0ec94215d9a13797b597654703c299e7aecab06dd704da7aaab201f34b3
+    count: 3
+    - 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx'
+    - 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx'
+    - 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx'
+    matches_part_b_hash: True
+    identical_to_current: ['07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx']
+
+  SHA256: 849fcff83c00dbcb8c322e4166ea3400ee9119d2f7412560f41060349048ab24
+    count: 3
+    - 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx'
+    - 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx'
+    - 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx'
+    matches_part_b_hash: True
+    identical_to_current: ['08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx']
+
+  SHA256: 048b7bc9050b25f39c9843307c3b2c11f7b4b9e48f317d8d018be7fb2f685fe4
+    count: 3
+    - 'F:\\DR\\99_Old_Archive_TEMP\\00_BACKUP_ORIGINAL_FULL\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\07_PRODUCTION_PHASE\\02_الفصل_السابع_بهوامش_سفلية_رسمية.docx'
+    - 'F:\\DR\\99_Old_Archive_TEMP\\05_DOCX_THESIS\\02_الفصل_السابع_بهوامش_سفلية_رسمية.docx'
+    - 'F:\\DR\\99_Old_Archive_TEMP\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\07_PRODUCTION_PHASE\\02_الفصل_السابع_بهوامش_سفلية_رسمية.docx'
+    matches_part_b_hash: True
+    identical_to_current: ['02_الفصل_السابع_بهوامش_سفلية_رسمية.docx']
+
+DUPLICATE GROUPS WITHIN 05_DOCX_THESIS (same SHA-256):
+  None found
+
+SPECIFIC FILE COMPARISON:
+  'الخطة والاطروحه كامله.docx': hash=feeae95d8ea977bfbb55c7c6290429af272b77474a64627d19cc8405d16a94cb, found_in_archive_identical=False
+  'MASTER_THESIS_COMPLETE_DRAFT.docx': hash=4509f76bf960b56a364c8523c660b0d221ad4dcd3b4d6c70b49d69a17c2a0b7f, found_in_archive_identical=False
+======================================================================
+PART D: SAVE OUTPUT TO FILE
+======================================================================

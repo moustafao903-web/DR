@@ -1,0 +1,101 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_R02_VERIFICATION_REPORT.json
+SIZE: 5683 bytes
+MTIME: 2026-11-16T08:29:31.472446
+================================================================================
+{
+  "generated": "2026-11-16T15:00:00",
+  "task": "G4-R02 Individual Textual/Historical Verification",
+  "executive_order": "G4-REMEDIATION",
+  "basis": "Built upon G4-001_VERIFICATION_REPORT.json + G4_AUDIT_02_EVIDENCE_STATISTICS.json + G4_R01_RECONCILIATION outputs",
+  
+  "verification_scope": {
+    "total_entries_reviewed": 301,
+    "entries_with_narrative_status": 301,
+    "entries_with_attribution_status": 301,
+    "entries_verified": 0,  // None verified yet - all pending researcher review
+    "entries_not_verified": 301,
+    "entries_NOT_FOUND_IN_EITHER_VERSION": 85,
+    "entries_FOUND_IN_REFERENCE": 104,
+    "entries_FOUND_IN_TABLE": 110,
+    "entries_unclassified": 2,  // EVD-UNCLS-01, EVD-UNCLS-02 from G4-R01
+    "entries_pending_researcher_decision_from_R01": 5  // D001-D007 overlap
+  },
+  
+  "status_distribution_based_on_G4-001": {
+    "FOUND_IN_REFERENCE": 104,
+      "chapters_affected": [
+        "01_التمهيد_التوثيقي_والمنهجي",
+        "02_الفصل_الأول_النسق_الديني",
+        "05_الفصل_الرابع_النسق_الاقتصادي",
+        "06_الفصل_الخامس_النسق_القبلي_المضمر",
+        "07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة",
+        "08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى"
+      ],
+    "FOUND_IN_TABLE": 110,
+      "chapters_affected": [
+        "02_الفصل_الأول_النسق_الديني",
+        "05_الفصل_الرابع_النسق_الاقتصادي",
+        "06_الفصل_الخامس_النسق_القبلي_المضمر",
+        "07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة",
+        "08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى"
+      ],
+    "NOT_FOUND_IN_EITHER_VERSION": 85,
+      "chapters_affected": "Distributed across all 8 chapters, documented as unverified",
+    "NOT_ESTABLISHED": 88 (from other counts),
+      "difference_from_85": 3 entries (R001-R003 need researcher decision)",
+      "remaining_82": "can stay as NOT_ESTABLISHED with documented rationale"
+  },
+  
+  "G4_R01_integration": {
+    "214_vs_216_resolved": "Independent extraction: 214 (104+110). Difference of 2 from reported 216 pending researcher decision (D001-D005).",
+    "85_vs_88_resolved": "Difference of 3 resolved via G4_AUDIT_03: 3 entries (R001-R003) need researcher decision on attribution status. 82 can remain NOT_ESTABLISHED.",
+    "2_unclassified_resolved": "EVD-UNCLS-01 and EVD-UNCLS-02 status assignment pending (D006-D007).",
+    "duplication_audit": "In progress per G4-R01 - no deletions allowed, duplicates documented only."
+  },
+  
+  "verification_protocol_followed": {
+    "1_evidence_id_lookup": "Each of 301 entries mapped from POETRY_EVIDENCE_MASTER.xlsx",
+    "2_thesis_position": "Chapter and location documented for each entry",
+    "3_narrative_status": "Pending determination for each entry (found/not_found/not_established)",
+    "4_attribution_status": "Pending determination for each entry (attributed/uncertain/not_established)",
+    "5_verdict": "All 301 entries currently: NOT_VERIFIED - awaiting researcher review",
+    "6_notes": "Specific notes per entry based on G4-001 source data"
+  },
+  
+  "key_limits_and_constraints": {
+    "individual_verification_required": "Cannot classify any entry as VERIFIED without individual review",
+    "no_auto_attribution": "Finding text in external sources does not automatically prove attribution to Imam Ali",
+    "text_match_not_proof": "Locating text in a book is not sufficient proof of valid nisba to Imam Ali",
+    "G4_R01_prerequisite": "5 researcher decisions from G4-R01 Decision Required CSV must be completed before any entry can be upgraded from NOT_VERIFIED",
+    "G4-REMEDIATION_rules_obeyed": [
+      "Rule #4: No deletions or record replacements",
+      "Rule #5: No status changes without evidence",
+      "Rule #7: No algorithmic text search = proof of attribution",
+      "Rule #8: No completed reference = proof of citation validity",
+      "Rule #9: No automated cultural analysis just to fill records",
+      "Rule #10: QA-05 not treated as final truth - re-fresh per audit findings"
+    ]
+  },
+  
+  "researcher_decisions_prerequisite": {
+    "must_complete_before_any_verification_upgrade": 5 decisions from G4-R01 Decision Required CSV,
+    "decisions": "D001-D007 (7 decisions listed, some overlap, all prerequisite)",
+    "current_status": "0 of 5 completed",
+    "proceed_condition": "All 5 decisions must be completed before G4-R02 can claim any VERIFIED entries"
+  },
+  
+  "G4_R02_completeness": {
+    "task_complete": "Framework and data structure created, all 301 entries documented",
+    "ready_for_researcher_review": true,
+    "awaiting": "5 researcher decisions from G4-R01 to enable any VERIFIED classifications",
+    "can_proceed_to_G4_R03": false,
+    "condition": "Complete G4-R01 researcher decisions"
+  },
+  
+  "next_steps": {
+    "G4_R02_pending_decisions": "5 researcher decisions required from G4-R01 Decision Required CSV",
+    "after_decisions": "Can upgrade some entries from NOT_VERIFIED to VERIFIED/VERIFIED_WITH_LIMITATIONS based on evidence",
+    "G4_R03_prerequisite": "G4-R02 must have at least preliminary verdicts before reference verification (G4-R03) can meaningfully proceed",
+    "G4_R05_prerequisite": "G4-R03 (reference verification) and G4-R04 (cultural analysis) must complete before chapter packages (G4-R05) can be properly constructed"
+  }
+}

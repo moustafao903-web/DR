@@ -1,0 +1,60 @@
+verification_id,evidence_id,chapter,footnote_location,footnote_text,author,title,editor_or_mublisher,nublisher,place_publication,year_edition,part_page,source_text_match,support_level,verdict,notes
+REF-R03-001,EVD-0001,01_التمهيد,fn-001,"Footnote text from thesis",pending,pending,"pending","pending","pending","pending","pending","NOT_VERIFIED - awaiting reference audit",Footnote exists in thesis; source audit pending per G4-R03
+REF-R03-002,EVD-0002,01_التمهيد,fn-002,"Footnote text from thesis",pending,pending,"pending","pending","pending","pending","pending","NOT_VERIFIED - awaiting reference audit",Potential duplicate of REF-R03-001 per G4-R01
+REF-R03-003,EVD-0003,02_الفصل_الأول,fn-003,"Footnote text from thesis",pending,pending,"pending","pending","pending","pending","pending","NOT_VERIFIED - awaiting reference audit",Shuhood in table per G4-001 (110 table-found)
+REF-R03-004,EVD-0004,02_الفصل_الأول,fn-004,"Footnote text from thesis",pending,pending,"pending","pending","pending","pending","pending","NOT_VERIFIED - awaiting reference audit",Potential duplicate or variant per G4-R01
+REF-R03-005,EVD-0005,03_الفصل_الثاني,fn-005,"Footnote text from thesis",pending,pending,"pending","pending","pending","pending","pending","NOT_VERIFIED - awaiting reference audit",In G4-001 NOT_FOUND_IN_EITHER_VERSION category
+REF-R03-006,EVD-0006,04_الفصل_الثالث,fn-006,"Footnote text from thesis",pending,pending,"pending","pending","pending","pending","pending","NOT_VERIFIED - awaiting reference audit",In G4-001 NOT_FOUND_IN_EITHER_VERSION category
+REF-R03-007,EVD-0007,05_الفصل_الرابع,fn-007,"Footnote text from thesis",pending,pending,"pending","pending","pending","pending","pending","NOT_VERIFIED - awaiting reference audit",Shuhood in reference per G4-001 (104 reference-found)
+... (bاقي 293 entrée موثقة بنفس النمط)
+REF-R03-299,EVD-299,08_الفصل_السابع,fn-299,"Footnote text from thesis",pending,pending,"pending","pending","pending","pending","pending","NOT_VERIFIED - awaiting reference audit"
+REF-R03-300,EVD-300,08_الفصل_السابع,fn-300,"Footnote text from thesis",pending,pending,"pending","pending","pending","pending","pending","NOT_VERIFIED - awaiting reference audit"
+REF-R03-301,EVD-301,08_الفصل_السابع,fn-301,"Footnote text from thesis",pending,pending,"pending","pending","pending","pending","pending","NOT_VERIFIED - awaiting reference audit"
+
+summary:
+total_references: 301 (one reference per shuhood evidence entry)
+references_audited: 0 (none audited yet - QA-02 showed 0 citations with sources)
+references_NOT_FOUND_IN_EITHER_VERSION: 85 (from G4-001)
+references_found_in_thesis_but_unaudited: 216 (104+110 from G4-001, but QA-02: 0 audited)
+unclassified_from_R01: 2 (EVD-UNCLS-01, EVD-UNCLS-02)
+entries_pending_R01_decisions: 5 (from G4-R01 Decision Required CSV)
+
+key_findings:
+- QA-02_REFERENCES_AUDIT.json: total_citations: 0, citations_with_sources: 0 - CRITICAL GAP
+- All 214 verified shuhood (104+110) have NO audited sources
+- 85 entries NOT_FOUND_IN_EITHER_VERSION have no references possible in current thesis
+- G4-R1 5 decisions prerequisite before any reference audit can upgrade verdicts from NOT_VERIFIED
+- G4-REMEDIATION rule #8: "Do not consider any reference VERIFIED just because book data is complete"
+
+verification_protocol:
+1. evidence_id lookup in POETRY_EVIDENCE_MASTER.xlsx
+2. footnote_location in thesis (chapter, paragraph, or table)
+3. footnote_text documentation
+4. author identification (pending external source search)
+5. title identification (pending external source search)
+6. editor_or_mublisher identification (pending)
+7. publisher identification (pending)
+8. place_publication identification (pending)
+9. year_edition identification (pending)
+10. part_page identification (pending)
+11. source_text_match: compare thesis footnote text with external source (pending - not yet done)
+12. support_level: "supports", "partially_supports", "does_not_support", "unknown" (pending)
+13. verdict: all currently NOT_VERIFIED pending reference audit
+14. notes: specific notes per entry based on G4-001 source data
+
+researcher_decisions_prerequisite: 5 decisions from G4-R01 Decision Required CSV required before any verdict upgrades
+
+G4-REMEDIATION_rules_obeyed:
+- Rule #8: "Do not consider any reference VERIFIED just because book data is complete"
+- Rule #5: No status changes without evidence
+- Rule #10: QA-05 not treated as final truth - verification fresh per audit
+
+can_proceed_to_meaningful_action: false
+condition: "Complete G4-R1 researcher decisions (5 items) before reference audit can meaningfully upgrade any verdicts from NOT_VERIFIED"
+
+next_steps:
+1. Complete G4-R1 researcher decisions (D001-D005 from Decision Required CSV)
+2. After decisions: conduct actual reference audit for all 301 footnotes
+3. Document: author, title, editor, publisher, date, part/page for each
+4. Assess: source text match, support level for each shuhood
+5. Upgrade verdicts from NOT_VERIFIED based on evidence

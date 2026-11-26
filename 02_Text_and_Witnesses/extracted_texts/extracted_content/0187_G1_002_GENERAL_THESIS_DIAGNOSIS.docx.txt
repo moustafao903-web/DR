@@ -1,0 +1,5 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\G1_002_GENERAL_THESIS_DIAGNOSIS.docx
+SIZE: 1710 bytes
+MTIME: 2026-11-08T14:59:15.832134
+================================================================================
+[ERROR docx: File is not a zip file]

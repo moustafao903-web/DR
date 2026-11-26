@@ -1,0 +1,1649 @@
+[
+  {
+    "name": "G0_ASSET_MANIFEST_V1.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\00_CONTROL\\G0_ASSET_MANIFEST_V1.txt",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".txt",
+    "size": 691,
+    "mtime": "2026-11-08 10:43:53",
+    "sha256": "B884003B2F67C5E351DFBEC70F64B29BDD86502A7CE4F29A4A21A6D3E8A42D83"
+  },
+  {
+    "name": "MASTER_AUDIT_V1.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\00_CONTROL\\MASTER_AUDIT_V1.docx",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".docx",
+    "size": 1945,
+    "mtime": "2026-11-08 10:43:28",
+    "sha256": "5F4E69D340D06B2E22F9F5E5EA5C193936B9E166AE718FF71893DBA0EB1AC7A1"
+  },
+  {
+    "name": "README.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\00_CONTROL\\DECISION_LOG\\README.txt",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".txt",
+    "size": 2625,
+    "mtime": "2026-11-08 10:43:33",
+    "sha256": "A79D154CBCDD974A1DD906DD786DFD4283778BA8B0BA893340755677955DFE82"
+  },
+  {
+    "name": "FINAL_THESIS_STRUCTURE_AND_CHAPTER_MAP.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\00_CONTROL\\PROJECT_FINAL_VALIDATION\\FINAL_THESIS_STRUCTURE_AND_CHAPTER_MAP.xlsx",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".xlsx",
+    "size": 6271,
+    "mtime": "2026-11-11 12:59:05",
+    "sha256": "295BA16D4793628F519ACDDBC71AF379FA6A0A98F6E29C26569574BF8783CB73"
+  },
+  {
+    "name": "G1_G2_G3_CROSS_GATE_TRACEABILITY.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\00_CONTROL\\PROJECT_FINAL_VALIDATION\\G1_G2_G3_CROSS_GATE_TRACEABILITY.xlsx",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".xlsx",
+    "size": 6732,
+    "mtime": "2026-11-11 12:59:06",
+    "sha256": "0FE7A9571219CC87254E9B33AFD599C0F2799ADC688F027AA40D7E73303FE6E2"
+  },
+  {
+    "name": "PROJECT_ACTUAL_FILE_INVENTORY.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\00_CONTROL\\PROJECT_FINAL_VALIDATION\\PROJECT_ACTUAL_FILE_INVENTORY.xlsx",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".xlsx",
+    "size": 8105,
+    "mtime": "2026-11-11 12:59:05",
+    "sha256": "131529CEEBDAEF5622FD74936CB2D74C6AFA9CFA9610AF63ABECEFE5D792F4E4"
+  },
+  {
+    "name": "REFERENCE_VERSION_FINAL_VERIFICATION.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\00_CONTROL\\PROJECT_FINAL_VALIDATION\\REFERENCE_VERSION_FINAL_VERIFICATION.docx",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".docx",
+    "size": 36867,
+    "mtime": "2026-11-11 12:59:06",
+    "sha256": "21C5436E0AFBCC04A80609781AF06E54DF8D0FB432FDCC2BB60F9C66DDEB8992"
+  },
+  {
+    "name": "G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\02_G1_002_THESIS_DIAGNOSIS\\G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".docx",
+    "size": 2816,
+    "mtime": "2026-11-09 16:24:13",
+    "sha256": "80495E1BC17E3A9977B44A2F295DF6120B6B9F4AEC3C9C1CAAE720AAD196C15F"
+  },
+  {
+    "name": "G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\02_G1_002_THESIS_DIAGNOSIS\\G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".docx",
+    "size": 4807,
+    "mtime": "2026-11-09 16:25:10",
+    "sha256": "813E62B47371A6F641E4E058B2DF3E040037BD498F12B47E557A182EEF69668B"
+  },
+  {
+    "name": "G1_002_03_RESEARCH_PLAN_EXECUTION_MATRIX.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\02_G1_002_THESIS_DIAGNOSIS\\G1_002_03_RESEARCH_PLAN_EXECUTION_MATRIX.xlsx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".xlsx",
+    "size": 2543,
+    "mtime": "2026-11-09 16:25:33",
+    "sha256": "1424D8022E6267B5EDF77A6A353F6157BD07A25549249C4B3619F9B9DEAC3EC4"
+  },
+  {
+    "name": "G1_002_04_THESIS_LOGICAL_STRUCTURE_MAP.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\02_G1_002_THESIS_DIAGNOSIS\\G1_002_04_THESIS_LOGICAL_STRUCTURE_MAP.docx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".docx",
+    "size": 2048,
+    "mtime": "2026-11-09 16:25:46",
+    "sha256": "43BEF47DE988EDC405EE4EA513FE0D0030D4AA237C26F3D73352234EFE5109A2"
+  },
+  {
+    "name": "G1_002_05_POETRY_EVIDENCE_DIAGNOSTIC.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\02_G1_002_THESIS_DIAGNOSIS\\G1_002_05_POETRY_EVIDENCE_DIAGNOSTIC.xlsx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".xlsx",
+    "size": 3316,
+    "mtime": "2026-11-09 16:26:10",
+    "sha256": "6CFA9FC4808AB5DD9618B8588F18DCF3F23EA7B85B2630A711460AD1A1DAC34D"
+  },
+  {
+    "name": "G1_002_06_FOOTNOTES_BIBLIOGRAPHY_DIAGNOSTIC.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\02_G1_002_THESIS_DIAGNOSIS\\G1_002_06_FOOTNOTES_BIBLIOGRAPHY_DIAGNOSTIC.xlsx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".xlsx",
+    "size": 2717,
+    "mtime": "2026-11-09 16:26:39",
+    "sha256": "086AC732BF674300468003B9EE7379118F7D786F0FFE497586C4CBD9B2F8CBA5"
+  },
+  {
+    "name": "G1_002_07_SCIENTIFIC_GAPS_REGISTER.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\02_G1_002_THESIS_DIAGNOSIS\\G1_002_07_SCIENTIFIC_GAPS_REGISTER.xlsx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".xlsx",
+    "size": 5198,
+    "mtime": "2026-11-09 16:28:39",
+    "sha256": "FE0609827F892D3E22D573FADA5F57E4BBCE0C43099B16A6AD6138B1DD9954FA"
+  },
+  {
+    "name": "G1_002_08_CHAPTER_COMPLETENESS_MATRIX.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\02_G1_002_THESIS_DIAGNOSIS\\G1_002_08_CHAPTER_COMPLETENESS_MATRIX.xlsx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".xlsx",
+    "size": 2621,
+    "mtime": "2026-11-09 16:29:06",
+    "sha256": "E839E1010348494823D0949E2D6114066AF126C023586DCD334D6D91C0F28498"
+  },
+  {
+    "name": "G1_002_09_EXECUTION_AND_EVIDENCE_LOG.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\02_G1_002_THESIS_DIAGNOSIS\\G1_002_09_EXECUTION_AND_EVIDENCE_LOG.md",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".md",
+    "size": 5251,
+    "mtime": "2026-11-10 14:01:50",
+    "sha256": "B84D62954A248EA7E185AF1B25F3AA6B273A87AC0E5031E3D1262BF06690428E"
+  },
+  {
+    "name": "G1_002R_01_REFERENCE_VERSION_VERIFICATION.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\03_G1_002_RECONCILIATION\\G1_002R_01_REFERENCE_VERSION_VERIFICATION.xlsx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".xlsx",
+    "size": 4056,
+    "mtime": "2026-11-10 14:20:46",
+    "sha256": "E7017D50003DEFAD54459A1CF509260D99B9CC7A7F1FD9BF0954C0650B1011F9"
+  },
+  {
+    "name": "G1_002R_02_PREVIOUS_DIAGNOSIS_REVALIDATION.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\03_G1_002_RECONCILIATION\\G1_002R_02_PREVIOUS_DIAGNOSIS_REVALIDATION.docx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".docx",
+    "size": 4990,
+    "mtime": "2026-11-10 14:21:10",
+    "sha256": "CA9BFDCA6B07D10247CA1B1E8334ABED6C0961DD5E1F71D0B57FD52211C72C80"
+  },
+  {
+    "name": "G1_002R_03_CHAPTER_EIGHT_COMPLETENESS_AUDIT.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\03_G1_002_RECONCILIATION\\G1_002R_03_CHAPTER_EIGHT_COMPLETENESS_AUDIT.docx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".docx",
+    "size": 5562,
+    "mtime": "2026-11-10 14:22:35",
+    "sha256": "89E629681EB8DFBF5750F3CD6F8A4018231D8386B71A2D1380BC7E7D8BFC131D"
+  },
+  {
+    "name": "G1_002R_04_CHAPTER_CONSISTENCY_MATRIX.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\03_G1_002_RECONCILIATION\\G1_002R_04_CHAPTER_CONSISTENCY_MATRIX.xlsx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".xlsx",
+    "size": 4267,
+    "mtime": "2026-11-10 14:22:58",
+    "sha256": "32F81DB8D3043550A789F969A5F0128B7DAFDAEDF423130F2ABED3250D7E7691"
+  },
+  {
+    "name": "G1_002R_05_EVIDENCE_AND_CITATION_RECONCILIATION.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\03_G1_002_RECONCILIATION\\G1_002R_05_EVIDENCE_AND_CITATION_RECONCILIATION.xlsx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".xlsx",
+    "size": 4628,
+    "mtime": "2026-11-10 14:24:17",
+    "sha256": "80C6EF00884AB9A0A4F10BC1A37B1DC78D22C01602AC9A402EC0271823C59B13"
+  },
+  {
+    "name": "CHANGE_HISTORY_LOG.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\04_LOGS\\CHANGE_HISTORY\\CHANGE_HISTORY_LOG.txt",
+    "phase": "سجلات النظام (Logs)",
+    "ext": ".txt",
+    "size": 975,
+    "mtime": "2026-11-08 10:44:27",
+    "sha256": "6403CA9E38F1505D2E83776D024B6F89B53CA892BF1E827A492F92DD0828B777"
+  },
+  {
+    "name": "FILE_INTEGRITY_REPORT.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\04_LOGS\\FILE_INVENTORY\\FILE_INTEGRITY_REPORT.txt",
+    "phase": "سجلات النظام (Logs)",
+    "ext": ".txt",
+    "size": 5089,
+    "mtime": "2026-11-08 10:44:02",
+    "sha256": "ED279BDA5913A390A8B79F45244E8F20AAC59D8050A721D987E746CCC66AEAB2"
+  },
+  {
+    "name": "MISSING_ASSETS_REGISTER.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\04_LOGS\\VALIDATION\\MISSING_ASSETS_REGISTER.txt",
+    "phase": "سجلات النظام (Logs)",
+    "ext": ".txt",
+    "size": 4354,
+    "mtime": "2026-11-08 10:44:09",
+    "sha256": "440D967E66490F0EC2AF5055F343263B0AEC6E7213DB63408B6C06CEC8718C37"
+  },
+  {
+    "name": "01_التمهيد_التوثيقي_والمنهجي.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\01_التمهيد_التوثيقي_والمنهجي.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 57026,
+    "mtime": "2026-10-15 13:07:57",
+    "sha256": "E34B2AAC177C12BB30538181E76074D057D50FD68253BBD16FD2F39EBE13EF27"
+  },
+  {
+    "name": "02_الفصل_الأول_النسق_الديني.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\02_الفصل_الأول_النسق_الديني.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 67437,
+    "mtime": "2026-10-15 13:07:42",
+    "sha256": "66C46C0BC07C5F0C9ED1C2C6D393A6AC08149D638EE2C1F517408468CFE6698E"
+  },
+  {
+    "name": "03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 68943,
+    "mtime": "2026-10-15 13:08:21",
+    "sha256": "4AF3F71A7E0B322A8E7418985E922A6BE562E505E4F6E2DBC1C7AFD77D7F5CFE"
+  },
+  {
+    "name": "04_الفصل_الثالث_النسق_السياسي.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\04_الفصل_الثالث_النسق_السياسي.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 124901,
+    "mtime": "2026-10-15 13:08:38",
+    "sha256": "D2485DBDA052A1AA30D0D10F42B2F8AB8737BB46B3FE79B27394746A837FAF77"
+  },
+  {
+    "name": "05_الفصل_الرابع_النسق_الاقتصادي.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_الفصل_الرابع_النسق_الاقتصادي.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 100152,
+    "mtime": "2026-10-15 13:08:30",
+    "sha256": "E4A8D8DAC26F0FFE484C6F0CBBE64998D109FD1466EC0F46D3259FEC42E93095"
+  },
+  {
+    "name": "06_الفصل_الخامس_النسق_القبلي_المضمر.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\06_الفصل_الخامس_النسق_القبلي_المضمر.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 13036548,
+    "mtime": "2026-08-30 14:55:15",
+    "sha256": "3E3CC7DC7EA46521A222A87F0F70605813BB6E69B5F384773FBF675527F570BA"
+  },
+  {
+    "name": "07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 91083,
+    "mtime": "2026-10-15 12:29:55",
+    "sha256": "E1C3D0EC94215D9A13797B597654703C299E7AECAB06DD704DA7AAAB201F34B3"
+  },
+  {
+    "name": "08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 165094,
+    "mtime": "2026-11-03 19:21:39",
+    "sha256": "849FCFF83C00DBCB8C322E4166EA3400EE9119D2F7412560F41060349048AB24"
+  },
+  {
+    "name": "EXECUTION_REPORT_G0-001.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\EXECUTION_REPORT_G0-001.txt",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".txt",
+    "size": 1126,
+    "mtime": "2026-11-08 10:44:53",
+    "sha256": "34E5DC62374F8613D57EF0AE1A59FEC1ABA3F0C62B0C1AD39F193EEFA7DC1139"
+  },
+  {
+    "name": "G0-002_ASSET01.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G0-002_ASSET01.txt",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".txt",
+    "size": 1150,
+    "mtime": "2026-11-08 10:53:38",
+    "sha256": "89A74C84E56F14624A22785685A4F181921EC3278629F25B01B3ACF5ABBD5AFA"
+  },
+  {
+    "name": "G0-002_ASSET02.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G0-002_ASSET02.txt",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".txt",
+    "size": 931,
+    "mtime": "2026-11-08 10:53:42",
+    "sha256": "59394D73C1EDBF530CBFC1D5ACC51F38AE98348140C841564CDDD857AE2F0D68"
+  },
+  {
+    "name": "G0-002_ASSET03.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G0-002_ASSET03.txt",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".txt",
+    "size": 1077,
+    "mtime": "2026-11-08 10:53:50",
+    "sha256": "66A0831B8CE69D19E57C3C06B055770A54832AFD5F2987423BD5564377781AEC"
+  },
+  {
+    "name": "G0-002_ASSET04.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G0-002_ASSET04.txt",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".txt",
+    "size": 1583,
+    "mtime": "2026-11-08 10:53:55",
+    "sha256": "F20E23D233868F9EE5D57D59758D79281E68E00B2B0BBF6F7DFDFE336C0218C6"
+  },
+  {
+    "name": "G0-002_ASSET05.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G0-002_ASSET05.txt",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".txt",
+    "size": 1349,
+    "mtime": "2026-11-08 10:54:01",
+    "sha256": "F2F6B1A26D98BEDDEE3F0BEDFFFE5181C2E12A5551CE136B31D104243BA0665B"
+  },
+  {
+    "name": "G0-002_ASSET06.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G0-002_ASSET06.txt",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".txt",
+    "size": 1194,
+    "mtime": "2026-11-08 10:54:05",
+    "sha256": "D7259053D62C35A70F736FE50D431C2FFBD700FB4BE27696F4BA3456295C2B02"
+  },
+  {
+    "name": "G0-002_ASSET07.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G0-002_ASSET07.txt",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".txt",
+    "size": 1177,
+    "mtime": "2026-11-08 10:54:11",
+    "sha256": "670CD964C4FD5C74DECDD1293DF192595FE71AEDC055CB32DBDC4CF8E0B7A621"
+  },
+  {
+    "name": "G0-002_ASSET08.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G0-002_ASSET08.txt",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".txt",
+    "size": 1645,
+    "mtime": "2026-11-08 10:54:17",
+    "sha256": "AEB56976D3F68BC80F155893CCD0FAEC1DF07D7D4818F0C627B3EAF9CAF8DDFC"
+  },
+  {
+    "name": "G0-002_ASSET09.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G0-002_ASSET09.txt",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".txt",
+    "size": 2288,
+    "mtime": "2026-11-08 10:54:25",
+    "sha256": "FF2506435467DB1E10D9B54454C87274EE433A3D8AA09FF196A1C044726011B0"
+  },
+  {
+    "name": "G0-002_EXEC_SUMMARY.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G0-002_EXEC_SUMMARY.txt",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".txt",
+    "size": 635,
+    "mtime": "2026-11-08 10:54:54",
+    "sha256": "964F1FD0C6D56BCDA62E0098397E2164557107EFE0AC16C8F1419C157765782A"
+  },
+  {
+    "name": "G0-002_HEADERS.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G0-002_HEADERS.txt",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".txt",
+    "size": 447,
+    "mtime": "2026-11-08 10:53:30",
+    "sha256": "3D65EEE2DE8AE9AC4287DB7AC42E4713E5B866E32D59B812777B9D4AAED744EA"
+  },
+  {
+    "name": "G0_FINAL_CLOSURE_SUMMARY.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G0_FINAL_CLOSURE_SUMMARY.txt",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".txt",
+    "size": 6002,
+    "mtime": "2026-11-08 11:00:47",
+    "sha256": "0E557874DA9B94A762E0ADBFE7B350230A574777BF1EBD86375EED9A39526B01"
+  },
+  {
+    "name": "G0_GATE_CLOSURE_REPORT.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G0_GATE_CLOSURE_REPORT.txt",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".txt",
+    "size": 5009,
+    "mtime": "2026-11-08 11:00:21",
+    "sha256": "D4A8E0DFD3A9F837106493E110C255E39DED7C49BF92965135AA0FC3C1DEE996"
+  },
+  {
+    "name": "G0_GATE_STATUS.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G0_GATE_STATUS.txt",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".txt",
+    "size": 930,
+    "mtime": "2026-11-08 10:45:26",
+    "sha256": "4257B7FACB9119ACFFD6EB10F22819459582276B95007A30CE9DD11D836E6B45"
+  },
+  {
+    "name": "G1-001_ASSET_IDENTITY_AUDIT.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G1-001_ASSET_IDENTITY_AUDIT.xlsx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".xlsx",
+    "size": 1802,
+    "mtime": "2026-11-08 11:08:29",
+    "sha256": "D30115BF564EBA3CA9B10406E198CD3373185E3CEBE977EE3F867E2E4C5B5FB0"
+  },
+  {
+    "name": "G1-001_BASELINE_AND_STRUCTURE.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G1-001_BASELINE_AND_STRUCTURE.xlsx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".xlsx",
+    "size": 2888,
+    "mtime": "2026-11-08 14:58:29",
+    "sha256": "4A1DF179FFA202D4E40AB3475A333F675A619BCF38611106C0BA71121BFDEB06"
+  },
+  {
+    "name": "G1-001_EXECUTION_LOG.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G1-001_EXECUTION_LOG.txt",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".txt",
+    "size": 5385,
+    "mtime": "2026-11-08 11:09:52",
+    "sha256": "EF4D9A7411F6D89D881468CD573ED17EA00662D48F59660BEB6E8561284A42DB"
+  },
+  {
+    "name": "G1-001_EXECUTION_REPORT.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G1-001_EXECUTION_REPORT.txt",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".txt",
+    "size": 1442,
+    "mtime": "2026-11-08 15:01:32",
+    "sha256": "74547BAE2B85C0BED6AC9277133920752A5929F38FDCDD3CF163B6DB53ED93A5"
+  },
+  {
+    "name": "G1-001_EXEC_SUMMARY.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G1-001_EXEC_SUMMARY.txt",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".txt",
+    "size": 1097,
+    "mtime": "2026-11-08 11:11:10",
+    "sha256": "2792D69FB058F97F37313445BB80595AE31995E3FA0BE15843A5B807899E6EEE"
+  },
+  {
+    "name": "G1-002_EXECUTION_LOG.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G1-002_EXECUTION_LOG.md",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".md",
+    "size": 3734,
+    "mtime": "2026-11-09 16:14:17",
+    "sha256": "1C7048D5001F1A35F3601E6FF64FF358860D4EEF9251CA34CAC309C4E683B4A4"
+  },
+  {
+    "name": "G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".docx",
+    "size": 4720,
+    "mtime": "2026-11-08 17:02:46",
+    "sha256": "AA13701549CB34A1DB576B3150CD79DD597B09070A123348DF15DB2ECDD60C8E"
+  },
+  {
+    "name": "G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".docx",
+    "size": 1397,
+    "mtime": "2026-11-09 11:32:12",
+    "sha256": "42108DB569AEC502707A7D97DC91F4BEBA9DAF42B774BA49B70D409CFEC46711"
+  },
+  {
+    "name": "G1_002_GENERAL_THESIS_DIAGNOSIS.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G1_002_GENERAL_THESIS_DIAGNOSIS.docx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".docx",
+    "size": 1710,
+    "mtime": "2026-11-08 14:59:15",
+    "sha256": "22F1DCB85AF69140FC1D47DAE5B1C1CD37D2D0CA496A56F55BD5AED0C6EECE79"
+  },
+  {
+    "name": "G1_003_CHAPTER_EIGHT_DIAGNOSIS.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G1_003_CHAPTER_EIGHT_DIAGNOSIS.docx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".docx",
+    "size": 2708,
+    "mtime": "2026-11-08 17:09:47",
+    "sha256": "75F887652B928B6EB3C4F0810D67FF9AC262ABF10B8DBA0B6F849097DAAF881B"
+  },
+  {
+    "name": "G1_004_FOOTNOTES_AND_EVIDENCE_SAMPLE_AUDIT.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G1_004_FOOTNOTES_AND_EVIDENCE_SAMPLE_AUDIT.xlsx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".xlsx",
+    "size": 5197,
+    "mtime": "2026-11-08 14:59:52",
+    "sha256": "1FEE19763BA6DD3513CB587C0C92664EFF2CCF17568304366E9CA88850D9A0B3"
+  },
+  {
+    "name": "G1_005_SCIENTIFIC_GAPS_REGISTER.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G1_005_SCIENTIFIC_GAPS_REGISTER.xlsx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".xlsx",
+    "size": 820,
+    "mtime": "2026-11-08 15:00:40",
+    "sha256": "395EFE24FFFAADFB8266B262093E3EBD2993B2B9DCF22E7FFCD4F96FB639FA7D"
+  },
+  {
+    "name": "G1_MANUSCRIPT_STRUCTURE_REPORT.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G1_MANUSCRIPT_STRUCTURE_REPORT.docx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".docx",
+    "size": 1601,
+    "mtime": "2026-11-08 11:08:48",
+    "sha256": "0A51BE9453D97B8CCC0708FBB0B47B38712AC6A0F68D09CE837070C3103D6F07"
+  },
+  {
+    "name": "G1_MISSING_EVIDENCE_REGISTER.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G1_MISSING_EVIDENCE_REGISTER.xlsx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".xlsx",
+    "size": 808,
+    "mtime": "2026-11-08 11:09:40",
+    "sha256": "5DC0994862D1B72A218A4FC3C2957FE4DB5B6B3731752623D08A916F725C6122"
+  },
+  {
+    "name": "G1_POETRY_EVIDENCE_STRUCTURE_REPORT.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G1_POETRY_EVIDENCE_STRUCTURE_REPORT.xlsx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".xlsx",
+    "size": 5320,
+    "mtime": "2026-11-08 17:09:38",
+    "sha256": "EC2729F57C24082271725B5B6A47742126A31AB64B370096CB8508425BE3B71A"
+  },
+  {
+    "name": "G1_RESEARCH_PLAN_DIAGNOSTIC_REPORT.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\G1_RESEARCH_PLAN_DIAGNOSTIC_REPORT.docx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".docx",
+    "size": 2578,
+    "mtime": "2026-11-08 11:09:21",
+    "sha256": "471420B4E671F14495808768E88DAF3505DEAC68032E39CD4350A8D8AE4BC5DF"
+  },
+  {
+    "name": "MANIFEST_SUMMARY.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MANIFEST_SUMMARY.txt",
+    "phase": "أصول الأطروحة",
+    "ext": ".txt",
+    "size": 1543,
+    "mtime": "2026-11-08 10:45:36",
+    "sha256": "DBAECB16565B6349E0D0C3CEF58C3950208684A119C9CA692A034471E0E1F938"
+  },
+  {
+    "name": "MASTER_THESIS_COMPLETE_DRAFT.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_THESIS_COMPLETE_DRAFT.docx",
+    "phase": "أصول الأطروحة",
+    "ext": ".docx",
+    "size": 574006,
+    "mtime": "2026-11-08 11:41:03",
+    "sha256": "4509F76BF960B56A364C8523C660B0D221AD4DCD3B4D6C70B49D69A17C2A0B7F"
+  },
+  {
+    "name": "METHODOLOGY_CLARIFICATION.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\METHODOLOGY_CLARIFICATION.txt",
+    "phase": "G3 - التصميم المنهجي",
+    "ext": ".txt",
+    "size": 1520,
+    "mtime": "2026-11-08 11:30:23",
+    "sha256": "14453CF8AA6EC38F8450A990D056D5D0081D8B6EEAF0C8CE3A6B6BEEC85550BD"
+  },
+  {
+    "name": "UPDATED_MISSING_REGISTER_G0-002.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\UPDATED_MISSING_REGISTER_G0-002.txt",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".txt",
+    "size": 3705,
+    "mtime": "2026-11-08 10:54:34",
+    "sha256": "A7EC2CD2B9DEBDFB02ADACAF14E2E82C643E238DA8ABC2B6A5FC6B559FACD20A"
+  },
+  {
+    "name": "الباب الثاني الفصل السابع.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\الباب الثاني الفصل السابع.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 97755,
+    "mtime": "2026-10-31 19:23:01",
+    "sha256": "35A8BBA1D7426A44F686CDD69D75B128CFDF5D96DB635E39434C5BDC64B765A2"
+  },
+  {
+    "name": "سجل_المصادر_والمراجع_المعتمدة_الشامل.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\سجل_المصادر_والمراجع_المعتمدة_الشامل.md",
+    "phase": "أصول الأطروحة",
+    "ext": ".md",
+    "size": 23282,
+    "mtime": "2026-11-06 19:55:50",
+    "sha256": "6A532A785F99B2E287B0919926BE7CF95B24AA79FFDF3CA0F37F006C004909F8"
+  },
+  {
+    "name": "سجل_النسخة_العاملة_المعتمدة.json",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\سجل_النسخة_العاملة_المعتمدة.json",
+    "phase": "أصول الأطروحة",
+    "ext": ".json",
+    "size": 8056,
+    "mtime": "2026-11-05 17:29:38",
+    "sha256": "93E274B07943CAB43D8ACF1DD895F2CA5CC84BE084DFF02ECCB6E2CA5E3C52B1"
+  },
+  {
+    "name": "سجل_النسخة_العاملة_وحالة_الفصول.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\سجل_النسخة_العاملة_وحالة_الفصول.md",
+    "phase": "أصول الأطروحة",
+    "ext": ".md",
+    "size": 7977,
+    "mtime": "2026-11-05 17:30:22",
+    "sha256": "B3605D5EDE9069CCECBF3F364F3D400D800D16CF89D1D526DFF87859F2D6B212"
+  },
+  {
+    "name": "سجل_حصر_الشواهد_الشعرية_للأطروحة.csv",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\سجل_حصر_الشواهد_الشعرية_للأطروحة.csv",
+    "phase": "أصول الأطروحة",
+    "ext": ".csv",
+    "size": 246393,
+    "mtime": "2026-11-09 23:07:44",
+    "sha256": "058D57B55B55D350A165DFFE70C7E3844D905A8D5040D844745F059642260FAB"
+  },
+  {
+    "name": "سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx",
+    "phase": "أصول الأطروحة",
+    "ext": ".xlsx",
+    "size": 57816,
+    "mtime": "2026-11-05 17:54:55",
+    "sha256": "806B6B3FA057125A706380B468AA4D16F38BE61B1DA45A12E2648B47DC310539"
+  },
+  {
+    "name": "BASELINE_VERIFICATION_REPORT.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\00_PROJECT_BASELINE\\BASELINE_VERIFICATION_REPORT.md",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".md",
+    "size": 1863,
+    "mtime": "2026-11-08 12:28:21",
+    "sha256": "AAEDBA1382FB7CB8C9BFA0B84D6D273FD573D5B8F169926A7A78A2586BC99D91"
+  },
+  {
+    "name": "BIBLIOGRAPHY_AUDIT_REPORT.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\00_PROJECT_BASELINE\\BIBLIOGRAPHY_AUDIT_REPORT.md",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".md",
+    "size": 62,
+    "mtime": "2026-11-07 15:17:48",
+    "sha256": "7DDDA368495127B09A36C6F545310D551B9DB25FB940B5C5DD8D0E20AEE39E9E"
+  },
+  {
+    "name": "CHAPTER_STATUS_REPORT.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\00_PROJECT_BASELINE\\CHAPTER_STATUS_REPORT.md",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".md",
+    "size": 822,
+    "mtime": "2026-11-07 15:17:57",
+    "sha256": "2A6E92F7AA3376E08F08063CD5662B5D0AAB6473CD8724A9E45C195A1E27E56C"
+  },
+  {
+    "name": "FOOTNOTES_AUDIT_REPORT.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\00_PROJECT_BASELINE\\FOOTNOTES_AUDIT_REPORT.md",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".md",
+    "size": 62,
+    "mtime": "2026-11-07 15:17:48",
+    "sha256": "7DDDA368495127B09A36C6F545310D551B9DB25FB940B5C5DD8D0E20AEE39E9E"
+  },
+  {
+    "name": "POETRY_EVIDENCE_AUDIT_REPORT.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\00_PROJECT_BASELINE\\POETRY_EVIDENCE_AUDIT_REPORT.md",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".md",
+    "size": 62,
+    "mtime": "2026-11-07 15:17:48",
+    "sha256": "7DDDA368495127B09A36C6F545310D551B9DB25FB940B5C5DD8D0E20AEE39E9E"
+  },
+  {
+    "name": "PROJECT_BASELINE_SUMMARY.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\00_PROJECT_BASELINE\\PROJECT_BASELINE_SUMMARY.md",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".md",
+    "size": 5448,
+    "mtime": "2026-11-08 12:22:28",
+    "sha256": "75B769E53C7F2D0F1B70C708547476D61EFBA84BB2B7518CA24A03CC6B53762A"
+  },
+  {
+    "name": "PROJECT_INVENTORY.csv",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\00_PROJECT_BASELINE\\PROJECT_INVENTORY.csv",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".csv",
+    "size": 5013,
+    "mtime": "2026-11-07 15:10:55",
+    "sha256": "C4E4FD77F7EF415816A44A0251ED4AFFB8762EF41DA925576564701D26C70534"
+  },
+  {
+    "name": "PROJECT_INVENTORY.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\00_PROJECT_BASELINE\\PROJECT_INVENTORY.xlsx",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".xlsx",
+    "size": 8899,
+    "mtime": "2026-11-07 15:10:55",
+    "sha256": "E1E34AD28A2FB418F86D65965B71183CD9350201C3CDBB5BE83A87EFBDF4E7AA"
+  },
+  {
+    "name": "PROJECT_SHA256_MANIFEST.csv",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\00_PROJECT_BASELINE\\PROJECT_SHA256_MANIFEST.csv",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".csv",
+    "size": 4005,
+    "mtime": "2026-11-07 15:10:55",
+    "sha256": "D2394C0BEC04EB22EFC56954E5977EA170126DFEAE1CB6B6F0FD927EE7E10E75"
+  },
+  {
+    "name": "-خطة البحث عبدالرحمن سليمان - قابلة للتعديل-١.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\00_مراجع_ووثائق_تأطيرية_مساندة\\-خطة البحث عبدالرحمن سليمان - قابلة للتعديل-١.docx",
+    "phase": "أصول الأطروحة",
+    "ext": ".docx",
+    "size": 135328,
+    "mtime": "2026-10-15 13:08:09",
+    "sha256": "9ED199758804AF198D9BB8C6C94EC920BE35D935D4B5DBF80C958F128EB1BCBC"
+  },
+  {
+    "name": "تقرير توثيق المراجع الشامل والموحد لأطروحة الدكتوراه.odt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\00_مراجع_ووثائق_تأطيرية_مساندة\\تقرير توثيق المراجع الشامل والموحد لأطروحة الدكتوراه.odt",
+    "phase": "أصول الأطروحة",
+    "ext": ".odt",
+    "size": 62741,
+    "mtime": "2026-10-25 13:21:17",
+    "sha256": "355988DC42EEFE9F348FBD4171744E8BA8A119A89169E1C694115B2E6599ED45"
+  },
+  {
+    "name": "تقسيم الرسالة.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\00_مراجع_ووثائق_تأطيرية_مساندة\\تقسيم الرسالة.docx",
+    "phase": "أصول الأطروحة",
+    "ext": ".docx",
+    "size": 10491,
+    "mtime": "2026-11-09 22:54:04",
+    "sha256": "8E724CBF55341AE161812CBE391005E0C13BDB6B7768C43EB3F758EF5611E000"
+  },
+  {
+    "name": "مراجع الفصل السادس .docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\00_مراجع_ووثائق_تأطيرية_مساندة\\مراجع الفصل السادس .docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 23899,
+    "mtime": "2026-10-14 13:29:39",
+    "sha256": "F61CC0CC710E2C0043B629CC779274D6315F28CD3CB22DCF4BC4C8DA2CD453B0"
+  },
+  {
+    "name": "MISSING_REFERENCES.csv",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\01_SHAMELA_INVENTORY\\MISSING_REFERENCES.csv",
+    "phase": "أصول الأطروحة",
+    "ext": ".csv",
+    "size": 7313,
+    "mtime": "2026-11-07 15:53:33",
+    "sha256": "6AAE720BB83F21B82FFB1176CA628B4FB5834CCB2BEBBA7C55E35790DD360F61"
+  },
+  {
+    "name": "SHAMELA_INVENTORY_SUMMARY.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\01_SHAMELA_INVENTORY\\SHAMELA_INVENTORY_SUMMARY.md",
+    "phase": "أصول الأطروحة",
+    "ext": ".md",
+    "size": 647,
+    "mtime": "2026-11-07 15:53:45",
+    "sha256": "7DB66B2809636C9FF2C2B038C2AD70DF66B41172C12BF596FD968E81015BCA99"
+  },
+  {
+    "name": "SHAMELA_MASTER_CATALOG.csv",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\01_SHAMELA_INVENTORY\\SHAMELA_MASTER_CATALOG.csv",
+    "phase": "أصول الأطروحة",
+    "ext": ".csv",
+    "size": 1049821,
+    "mtime": "2026-11-07 15:53:24",
+    "sha256": "9C40A03F0626208E28C57ED250E4D7D0DACB9ACFF91BF80E43F99A22A0221166"
+  },
+  {
+    "name": "APPROVAL_GATE_CHECKLIST.csv",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\03_METHODOLOGY_APPROVAL_GATE\\APPROVAL_GATE_CHECKLIST.csv",
+    "phase": "أصول الأطروحة",
+    "ext": ".csv",
+    "size": 1138,
+    "mtime": "2026-11-07 20:27:10",
+    "sha256": "D7C5328F5F4E798927548E0B485AB4A994176530AC0D707B790165A7F4BE20EF"
+  },
+  {
+    "name": "APPROVAL_GATE_FILE_MANIFEST.csv",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\03_METHODOLOGY_APPROVAL_GATE\\APPROVAL_GATE_FILE_MANIFEST.csv",
+    "phase": "أصول الأطروحة",
+    "ext": ".csv",
+    "size": 1729,
+    "mtime": "2026-11-07 20:27:17",
+    "sha256": "ADADA881657DDA0F000A14F68356F4C5ABBE858B43A8D36914FC4BC1B5099E2D"
+  },
+  {
+    "name": "METHODOLOGY_V2_APPROVAL_DOSSIER.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\03_METHODOLOGY_APPROVAL_GATE\\METHODOLOGY_V2_APPROVAL_DOSSIER.md",
+    "phase": "G3 - التصميم المنهجي",
+    "ext": ".md",
+    "size": 7355,
+    "mtime": "2026-11-07 20:27:02",
+    "sha256": "17B3DE6EF6FE8DE81DF51388AB4B337E56FE3B314AF7B1C5ADFCF280E5D39EB8"
+  },
+  {
+    "name": "THESIS_LIBRARY_COMPLETION_REPORT.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\03_THESIS_RESEARCH_LIBRARY\\THESIS_LIBRARY_COMPLETION_REPORT.md",
+    "phase": "أصول الأطروحة",
+    "ext": ".md",
+    "size": 209,
+    "mtime": "2026-11-07 16:03:44",
+    "sha256": "EE49DD4FB89F26A9ED2FBC359C4C5587598373E9240EBBBF482DDB0B84D43D57"
+  },
+  {
+    "name": "THESIS_LIBRARY_COPY_LOG.csv",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\03_THESIS_RESEARCH_LIBRARY\\THESIS_LIBRARY_COPY_LOG.csv",
+    "phase": "أصول الأطروحة",
+    "ext": ".csv",
+    "size": 23199,
+    "mtime": "2026-11-07 16:03:32",
+    "sha256": "0A432E745A73AD3D7AE32B0583300EF1082C64FBEC5F334B6A2238A4DCDF3001"
+  },
+  {
+    "name": "THESIS_LIBRARY_SHA256_MANIFEST.csv",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\03_THESIS_RESEARCH_LIBRARY\\THESIS_LIBRARY_SHA256_MANIFEST.csv",
+    "phase": "أصول الأطروحة",
+    "ext": ".csv",
+    "size": 14,
+    "mtime": "2026-11-07 16:03:32",
+    "sha256": "B954672959D3CE042EB20BE11517C8B6371D11AE2435257B9223D2FB35DB34A1"
+  },
+  {
+    "name": "THESIS_LIBRARY_STRUCTURE_REPORT.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\03_THESIS_RESEARCH_LIBRARY\\THESIS_LIBRARY_STRUCTURE_REPORT.md",
+    "phase": "أصول الأطروحة",
+    "ext": ".md",
+    "size": 206,
+    "mtime": "2026-11-07 16:03:44",
+    "sha256": "C36F118CFFAB7F680826B2EE4B696262CFED48395C5231575EC50BD4CE77F7FB"
+  },
+  {
+    "name": "POETRY_EVIDENCE_METHODOLOGY.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\04_POETRY_EVIDENCE_VERIFICATION\\POETRY_EVIDENCE_METHODOLOGY.md",
+    "phase": "G3 - التصميم المنهجي",
+    "ext": ".md",
+    "size": 535,
+    "mtime": "2026-11-07 16:07:37",
+    "sha256": "B301848B65EDFA1D823181198D903645A15EB92C6557BB56CE63A184DBD13A34"
+  },
+  {
+    "name": "THESIS_MARGINALIA_REFERENCES.csv",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\04_POETRY_EVIDENCE_VERIFICATION\\THESIS_MARGINALIA_REFERENCES.csv",
+    "phase": "أصول الأطروحة",
+    "ext": ".csv",
+    "size": 62838,
+    "mtime": "2026-11-07 20:04:57",
+    "sha256": "4A9CBC88734103369BF18B1645909C2C61F35DE2A96FB1071D582FE3F49F25CC"
+  },
+  {
+    "name": "METHODOLOGY_APPROVAL_RECOMMENDATION.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\04_POETRY_EVIDENCE_VERIFICATION\\01_SAMPLE_AUDIT\\METHODOLOGY_APPROVAL_RECOMMENDATION.md",
+    "phase": "G3 - التصميم المنهجي",
+    "ext": ".md",
+    "size": 465,
+    "mtime": "2026-11-07 16:08:59",
+    "sha256": "697D12759ED2F3B8AFA88167626B33C54A64FF4F78636848B522D45DC5F18D98"
+  },
+  {
+    "name": "METHODOLOGY_GAPS_REPORT.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\04_POETRY_EVIDENCE_VERIFICATION\\01_SAMPLE_AUDIT\\METHODOLOGY_GAPS_REPORT.md",
+    "phase": "G3 - التصميم المنهجي",
+    "ext": ".md",
+    "size": 664,
+    "mtime": "2026-11-07 16:08:59",
+    "sha256": "8FF1850ACFDFFE6CA00C1F66BE7509D4EEC282BF4AC31556CE83DD79862E096E"
+  },
+  {
+    "name": "SAMPLE_10_SCIENTIFIC_AUDIT.csv",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\04_POETRY_EVIDENCE_VERIFICATION\\01_SAMPLE_AUDIT\\SAMPLE_10_SCIENTIFIC_AUDIT.csv",
+    "phase": "أصول الأطروحة",
+    "ext": ".csv",
+    "size": 601,
+    "mtime": "2026-11-07 16:08:59",
+    "sha256": "F369661ACF79EC39CDF1502D975E92CBA6F048B62BC977185A4373C9374A0168"
+  },
+  {
+    "name": "MARGINALIA_EXACT_MATCH_AUDIT.csv",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\04_POETRY_EVIDENCE_VERIFICATION\\02_MARGINALIA_AUDIT\\MARGINALIA_EXACT_MATCH_AUDIT.csv",
+    "phase": "أصول الأطروحة",
+    "ext": ".csv",
+    "size": 3280,
+    "mtime": "2026-11-07 20:17:55",
+    "sha256": "BD9F44FE089EC6FCD9D2E9D7FB731F7DAB01D02D215C07FCE9BD8C25184FCFF8"
+  },
+  {
+    "name": "METHODOLOGY_FINAL_APPROVAL_REQUEST.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\04_POETRY_EVIDENCE_VERIFICATION\\02_REVISED_AUDIT\\METHODOLOGY_FINAL_APPROVAL_REQUEST.md",
+    "phase": "G3 - التصميم المنهجي",
+    "ext": ".md",
+    "size": 249,
+    "mtime": "2026-11-07 16:11:30",
+    "sha256": "05F9A13871D05FFC8F154B2F65C8F0448D80209E5B5ECC323A576DC765AE4E0F"
+  },
+  {
+    "name": "POETRY_EVIDENCE_MASTER_V2.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\04_POETRY_EVIDENCE_VERIFICATION\\02_REVISED_AUDIT\\POETRY_EVIDENCE_MASTER_V2.xlsx",
+    "phase": "أصول الأطروحة",
+    "ext": ".xlsx",
+    "size": 14577,
+    "mtime": "2026-11-07 17:14:41",
+    "sha256": "DB9A1D1EE44517C92B62B37815994D81EB4B253DEB8B44457BA39EF649B45BBE"
+  },
+  {
+    "name": "REVISED_METHODOLOGY_V2.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\04_POETRY_EVIDENCE_VERIFICATION\\02_REVISED_AUDIT\\REVISED_METHODOLOGY_V2.md",
+    "phase": "G3 - التصميم المنهجي",
+    "ext": ".md",
+    "size": 333,
+    "mtime": "2026-11-07 16:11:30",
+    "sha256": "021B94E15893122EF710151A5F5EE8A7E8CD018E946911DD7285B7E1A762345E"
+  },
+  {
+    "name": "SAMPLE_10_REAUDIT_REPORT.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\04_POETRY_EVIDENCE_VERIFICATION\\02_REVISED_AUDIT\\SAMPLE_10_REAUDIT_REPORT.md",
+    "phase": "أصول الأطروحة",
+    "ext": ".md",
+    "size": 1116,
+    "mtime": "2026-11-07 16:12:59",
+    "sha256": "D2AED208E2386216D7C518CEC6CDB9D5F85F96B7669F29224A0396A488EE142F"
+  },
+  {
+    "name": "ANOMALIES_REPORT.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_THESIS_FULL_REFERENCES_AUDIT\\ANOMALIES_REPORT.md",
+    "phase": "أصول الأطروحة",
+    "ext": ".md",
+    "size": 1870,
+    "mtime": "2026-11-07 20:55:18",
+    "sha256": "046E85863E17E889609CB3815E4C0D48994B90711E309986D14DD4744CCC9FAC"
+  },
+  {
+    "name": "APPROVAL_GATE_CHECKLIST.csv",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_THESIS_FULL_REFERENCES_AUDIT\\APPROVAL_GATE_CHECKLIST.csv",
+    "phase": "أصول الأطروحة",
+    "ext": ".csv",
+    "size": 826,
+    "mtime": "2026-11-07 20:56:02",
+    "sha256": "532B66C93EA7A6351D787169BA5D00BA47D18306CA5FA6B3C8713F0A11A7DFC5"
+  },
+  {
+    "name": "FULL_REFERENCES_AUDIT_REPORT.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_THESIS_FULL_REFERENCES_AUDIT\\FULL_REFERENCES_AUDIT_REPORT.md",
+    "phase": "أصول الأطروحة",
+    "ext": ".md",
+    "size": 4708,
+    "mtime": "2026-11-07 20:54:55",
+    "sha256": "8CF5DE1B89D9DF4C67E593F4A1B361FE829879C5EB4AA4E2F40E15FE5AD39F28"
+  },
+  {
+    "name": "MARGINALIA_FINAL_STATISTICS.csv",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_THESIS_FULL_REFERENCES_AUDIT\\MARGINALIA_FINAL_STATISTICS.csv",
+    "phase": "أصول الأطروحة",
+    "ext": ".csv",
+    "size": 192,
+    "mtime": "2026-11-07 20:55:03",
+    "sha256": "9430359370ED501D8E0ABEBB0ACC27E322C62DE961B653B6FF847ACFE3982FCC"
+  },
+  {
+    "name": "METHODOLOGY_V2_FINAL_APPROVAL_REQUEST.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_THESIS_FULL_REFERENCES_AUDIT\\METHODOLOGY_V2_FINAL_APPROVAL_REQUEST.md",
+    "phase": "G3 - التصميم المنهجي",
+    "ext": ".md",
+    "size": 2835,
+    "mtime": "2026-11-07 20:55:55",
+    "sha256": "C8B70D8DAB04121C81F5BA7B8F5BE64547B66097252A8EF692D0BDC80DEDD129"
+  },
+  {
+    "name": "REFERENCES_DETAILED.csv",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_THESIS_FULL_REFERENCES_AUDIT\\REFERENCES_DETAILED.csv",
+    "phase": "أصول الأطروحة",
+    "ext": ".csv",
+    "size": 134,
+    "mtime": "2026-11-07 21:02:26",
+    "sha256": "B767E8BCB7D14C9FF98981521E425955005F75C889FA08FF327194F421A7C595"
+  },
+  {
+    "name": "REFERENCES_EXTRACTED.csv",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_THESIS_FULL_REFERENCES_AUDIT\\REFERENCES_EXTRACTED.csv",
+    "phase": "أصول الأطروحة",
+    "ext": ".csv",
+    "size": 626184,
+    "mtime": "2026-11-07 21:20:54",
+    "sha256": "966A507C81DE8AD99AA6C9BF6FBC3D532296B298EF87EFD78EB829074FD5BAA9"
+  },
+  {
+    "name": "REFERENCES_SUMMARY.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_THESIS_FULL_REFERENCES_AUDIT\\REFERENCES_SUMMARY.txt",
+    "phase": "أصول الأطروحة",
+    "ext": ".txt",
+    "size": 786,
+    "mtime": "2026-11-07 21:02:26",
+    "sha256": "B59D0719B27CC75E263470096FE945C29FD9FA61C2C1F594A9CFA67670FDE08D"
+  },
+  {
+    "name": "SAMPLE_10_FINAL_VERIFICATION.csv",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_THESIS_FULL_REFERENCES_AUDIT\\SAMPLE_10_FINAL_VERIFICATION.csv",
+    "phase": "أصول الأطروحة",
+    "ext": ".csv",
+    "size": 0,
+    "mtime": "2026-11-07 20:56:59",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "name": "STATISTICAL_CONSISTENCY_REPORT.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_THESIS_FULL_REFERENCES_AUDIT\\STATISTICAL_CONSISTENCY_REPORT.md",
+    "phase": "أصول الأطروحة",
+    "ext": ".md",
+    "size": 2422,
+    "mtime": "2026-11-07 20:55:42",
+    "sha256": "D835829F4C8E98E755EA486252B07ABE7909AB7CA986AAFB14E5E302B1CA1DE7"
+  },
+  {
+    "name": "summary_final.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_THESIS_FULL_REFERENCES_AUDIT\\summary_final.txt",
+    "phase": "أصول الأطروحة",
+    "ext": ".txt",
+    "size": 2926,
+    "mtime": "2026-11-07 21:03:42",
+    "sha256": "E4CA54E13A9E16D475D1622E92013416EFBA23C9EE6CB5D1FA0423CDE305C964"
+  },
+  {
+    "name": "WITNESS_2_FINAL_REVIEW.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_THESIS_FULL_REFERENCES_AUDIT\\WITNESS_2_FINAL_REVIEW.md",
+    "phase": "أصول الأطروحة",
+    "ext": ".md",
+    "size": 3865,
+    "mtime": "2026-11-07 20:55:27",
+    "sha256": "A985D272913D7DD81325EE6C739CA04A65BA77E7E1DA6F0240FCE9A43797A031"
+  },
+  {
+    "name": "WITNESS_53_FINAL_REVIEW.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\05_THESIS_FULL_REFERENCES_AUDIT\\WITNESS_53_FINAL_REVIEW.md",
+    "phase": "أصول الأطروحة",
+    "ext": ".md",
+    "size": 1698,
+    "mtime": "2026-11-07 20:55:34",
+    "sha256": "07ACD515D440170DEA6A69C74C7A682F3A6AB16C1114BAFA184CE96EF6C9BD5D"
+  },
+  {
+    "name": "FILE_STATUS_REPORT.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\FILE_STATUS_REPORT.txt",
+    "phase": "أصول الأطروحة",
+    "ext": ".txt",
+    "size": 2073,
+    "mtime": "2026-11-10 22:31:08",
+    "sha256": "F39AF2473C81BFD6337471F547D39AB99BA69E035158E7CB46863E8642944202"
+  },
+  {
+    "name": "G2_001_01_THESIS_RESEARCH_IDENTITY.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\01_G2_001_RESEARCH_DISCOVERY\\G2_001_01_THESIS_RESEARCH_IDENTITY.docx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".docx",
+    "size": 1900,
+    "mtime": "2026-11-10 17:37:45",
+    "sha256": "A8E438809364F9A8D1CE073BC191B9E6ABFA368C89796C3F4F04565282A70AA4"
+  },
+  {
+    "name": "G2_001_02_SEARCH_STRATEGY_AND_KEYWORDS.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\01_G2_001_RESEARCH_DISCOVERY\\G2_001_02_SEARCH_STRATEGY_AND_KEYWORDS.docx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".docx",
+    "size": 3174,
+    "mtime": "2026-11-10 17:37:56",
+    "sha256": "D7B8678EC7F65C101890BE12D710431E93897E0C4FF0EE95004E1D0985FC0DB1"
+  },
+  {
+    "name": "G2_001_03_PREVIOUS_STUDIES_MASTER_REGISTER.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\01_G2_001_RESEARCH_DISCOVERY\\G2_001_03_PREVIOUS_STUDIES_MASTER_REGISTER.xlsx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".xlsx",
+    "size": 1149,
+    "mtime": "2026-11-10 17:38:04",
+    "sha256": "BF58543365E7C70E8975290D34084C923BBA70C217B6AA48E7FA14C761E769EC"
+  },
+  {
+    "name": "G2_001_04_SOURCE_VERIFICATION_REGISTER.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\01_G2_001_RESEARCH_DISCOVERY\\G2_001_04_SOURCE_VERIFICATION_REGISTER.xlsx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".xlsx",
+    "size": 1406,
+    "mtime": "2026-11-10 17:38:18",
+    "sha256": "57EB7262F3376185C179AD76A3DCBD39E8FA4888EC1B7122BB434E00231FE2F4"
+  },
+  {
+    "name": "G2_001_05_DIRECT_STUDIES_ANALYSIS.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\01_G2_001_RESEARCH_DISCOVERY\\G2_001_05_DIRECT_STUDIES_ANALYSIS.docx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".docx",
+    "size": 2142,
+    "mtime": "2026-11-10 17:38:32",
+    "sha256": "D6B26993EFEADF101DA1FADE69C8B1BB99B751519C606F1B4616C821BF7DCAFF"
+  },
+  {
+    "name": "G2_001_06_COMPARATIVE_STUDIES_MATRIX.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\01_G2_001_RESEARCH_DISCOVERY\\G2_001_06_COMPARATIVE_STUDIES_MATRIX.xlsx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".xlsx",
+    "size": 2954,
+    "mtime": "2026-11-10 17:38:51",
+    "sha256": "86EFB733CD82DAEC8B7486CE568A68226E3ADFBF1AE73A2579158BE6EF3312AF"
+  },
+  {
+    "name": "G2_001_07_RESEARCH_GAP_ANALYSIS.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\01_G2_001_RESEARCH_DISCOVERY\\G2_001_07_RESEARCH_GAP_ANALYSIS.docx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".docx",
+    "size": 4275,
+    "mtime": "2026-11-10 17:39:10",
+    "sha256": "0E04BC2EBA95E7DC96A5C708820699C8A431CF8DADA6B7BCFCD3C435955960A8"
+  },
+  {
+    "name": "G2_001_08_SCIENTIFIC_CONTRIBUTION_ASSESSMENT.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\01_G2_001_RESEARCH_DISCOVERY\\G2_001_08_SCIENTIFIC_CONTRIBUTION_ASSESSMENT.docx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".docx",
+    "size": 4648,
+    "mtime": "2026-11-10 17:39:25",
+    "sha256": "11DD8E3E8D7EF231C56126B9847B5E3099EF7BDC575EEDCD1C12FF06B20C54DA"
+  },
+  {
+    "name": "G2_001_09_RESEARCH_EVIDENCE_LOG.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\01_G2_001_RESEARCH_DISCOVERY\\G2_001_09_RESEARCH_EVIDENCE_LOG.md",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".md",
+    "size": 4019,
+    "mtime": "2026-11-10 17:39:41",
+    "sha256": "8B16EF8B0EEA21023F71768DD76B34C289591567B169D4DE0D9E779FCC2CE495"
+  },
+  {
+    "name": "G2_001_10_THESIS_CHAPTER_IMPLICATIONS.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\01_G2_001_RESEARCH_DISCOVERY\\G2_001_10_THESIS_CHAPTER_IMPLICATIONS.docx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".docx",
+    "size": 2861,
+    "mtime": "2026-11-10 17:39:57",
+    "sha256": "A49540940C45656D73A544F41BE49CB9FC35A242CDA1701D4E700C87D838666B"
+  },
+  {
+    "name": "G2_001_11_LIMITATIONS_AND_UNRESOLVED_QUESTIONS.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\01_G2_001_RESEARCH_DISCOVERY\\G2_001_11_LIMITATIONS_AND_UNRESOLVED_QUESTIONS.docx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".docx",
+    "size": 3282,
+    "mtime": "2026-11-10 17:41:14",
+    "sha256": "68176A9412507E192F891690DB90F1D1766E9E488836D7DF19531888DABF054D"
+  },
+  {
+    "name": "G2_001_12_G2_INITIAL_GATE_DECISION.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\01_G2_001_RESEARCH_DISCOVERY\\G2_001_12_G2_INITIAL_GATE_DECISION.docx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".docx",
+    "size": 3964,
+    "mtime": "2026-11-10 17:41:49",
+    "sha256": "8EB1BA3C19C475418A05AC501C55C332A18486F7364EAE23F01B3E01A0992F0C"
+  },
+  {
+    "name": "G2_001_13_EXECUTION_LOG.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\01_G2_001_RESEARCH_DISCOVERY\\G2_001_13_EXECUTION_LOG.md",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".md",
+    "size": 5631,
+    "mtime": "2026-11-10 17:42:18",
+    "sha256": "2FB9C6BB12A7C3B3595D130B541C000ACC497E16EE1726468F163984EE65B42C"
+  },
+  {
+    "name": "G2_001R_01_DELIVERABLES_INTEGRITY_AUDIT.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\02_G2_001_REVIEW\\G2_001R_01_DELIVERABLES_INTEGRITY_AUDIT.xlsx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".xlsx",
+    "size": 2326,
+    "mtime": "2026-11-10 17:58:20",
+    "sha256": "1EDCF63A87C1839C7C99F38D6507423460BE234AEECA6582F56306FD0FA11AD9"
+  },
+  {
+    "name": "G2_001R_02_STUDIES_VERIFICATION_AUDIT.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\02_G2_001_REVIEW\\G2_001R_02_STUDIES_VERIFICATION_AUDIT.xlsx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".xlsx",
+    "size": 2240,
+    "mtime": "2026-11-10 17:59:50",
+    "sha256": "0EC456ECA3C79563F11CE73892617F8DEA34AB59DCF700B22785D6E6BBED3E75"
+  },
+  {
+    "name": "G2_001R_03_RELEVANCE_AND_CLASSIFICATION_AUDIT.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\02_G2_001_REVIEW\\G2_001R_03_RELEVANCE_AND_CLASSIFICATION_AUDIT.xlsx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".xlsx",
+    "size": 2829,
+    "mtime": "2026-11-10 18:00:20",
+    "sha256": "B895E9850D7DD131FD75162872027E2C8D71DCD3EEFAFB35ACA9B2141018AB96"
+  },
+  {
+    "name": "G2_001R_04_COMPARATIVE_MATRIX_VALIDATION.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\02_G2_001_REVIEW\\G2_001R_04_COMPARATIVE_MATRIX_VALIDATION.xlsx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".xlsx",
+    "size": 1779,
+    "mtime": "2026-11-10 18:00:41",
+    "sha256": "F6C1A60D0B92249EE8BD3EE21DBAEBB90802E2CB48B372BE5FFF559E946A6B63"
+  },
+  {
+    "name": "G2_001R_05_RESEARCH_GAP_CRITICAL_REVIEW.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\02_G2_001_REVIEW\\G2_001R_05_RESEARCH_GAP_CRITICAL_REVIEW.docx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".docx",
+    "size": 3141,
+    "mtime": "2026-11-10 18:01:13",
+    "sha256": "39A52DB006AF81190E04270F8380ABC16942995F80B4DE59631447576F0DA331"
+  },
+  {
+    "name": "G2_001R_06_SCIENTIFIC_CONTRIBUTION_REVIEW.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\02_G2_001_REVIEW\\G2_001R_06_SCIENTIFIC_CONTRIBUTION_REVIEW.docx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".docx",
+    "size": 3735,
+    "mtime": "2026-11-10 18:01:28",
+    "sha256": "6BA96197262FCA67FD679EE877E9AC78AFDCE99B79CA37B53E136079C6612244"
+  },
+  {
+    "name": "G2_001R_07_CHAPTER_IMPLICATIONS_REVIEW.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\02_G2_001_REVIEW\\G2_001R_07_CHAPTER_IMPLICATIONS_REVIEW.docx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".docx",
+    "size": 3054,
+    "mtime": "2026-11-10 18:03:10",
+    "sha256": "50A0C6B673A5FDBE2DF89420343B623CD9D111F1E2157850AAD8EC19FD609C4D"
+  },
+  {
+    "name": "G2_001R_08_Corrections_and_Unresolved_Issues.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\02_G2_001_REVIEW\\G2_001R_08_Corrections_and_Unresolved_Issues.xlsx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".xlsx",
+    "size": 3363,
+    "mtime": "2026-11-10 18:54:07",
+    "sha256": "2045DE561FFC53460A887D5C68E2EF464CC8DE184BB1543661347FAD769C8C66"
+  },
+  {
+    "name": "G2_001R_09_Final_G2_Review_Decision.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\02_G2_001_REVIEW\\G2_001R_09_Final_G2_Review_Decision.docx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".docx",
+    "size": 4689,
+    "mtime": "2026-11-10 18:57:12",
+    "sha256": "CD553B2D49A4DBEF5A9ACC635CC9C1A7E7F8DC4620C6A1DF3751A8D46097D8F9"
+  },
+  {
+    "name": "G2_001R_10_EXECUTION_LOG.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\02_G2_001_REVIEW\\G2_001R_10_EXECUTION_LOG.md",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".md",
+    "size": 3961,
+    "mtime": "2026-11-10 19:09:39",
+    "sha256": "CD03A1A4103664F73475BA5A2C164D70F908199C1400102B4568BA861AC23295"
+  },
+  {
+    "name": "G2_002_01_DIRECT_STUDIES_CRITICAL_ANALYSIS.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\03_G2_002_DIRECT_STUDIES_ANALYSIS\\G2_002_01_DIRECT_STUDIES_CRITICAL_ANALYSIS.docx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".docx",
+    "size": 3649,
+    "mtime": "2026-11-10 19:21:11",
+    "sha256": "B71D94CFBBB86D7AE453B86650D49BC9DEC14E03112B0516F250838E54FC767A"
+  },
+  {
+    "name": "G2_002_02_STUDIES_VERIFICATION_AND_COMPARISON.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\04_G2_COMPARATIVE_STUDIES\\03_G2_002_DIRECT_STUDIES_ANALYSIS\\G2_002_02_STUDIES_VERIFICATION_AND_COMPARISON.xlsx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".xlsx",
+    "size": 5858,
+    "mtime": "2026-11-10 19:21:25",
+    "sha256": "D3FD0571E08861E6BD6A19C1309F60B4FA52DB259CC42D4C80EB25EABDDD4E30"
+  },
+  {
+    "name": "G3_001_01_REFERENCE_FILE_SHA256_VERIFICATION.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\05_G3_METHODOLOGY_DESIGN\\01_G3_001_EXECUTION\\G3_001_01_REFERENCE_FILE_SHA256_VERIFICATION.txt",
+    "phase": "G3 - التصميم المنهجي",
+    "ext": ".txt",
+    "size": 1448,
+    "mtime": "2026-11-10 22:12:12",
+    "sha256": "0119DD108D2B9513915D60275C3E64C9A25A0F4C5DA898F75B306A2606AA8BAD"
+  },
+  {
+    "name": "G3_001_02_COMPARATIVE_STUDIES_MASTER_REGISTER.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\05_G3_METHODOLOGY_DESIGN\\01_G3_001_EXECUTION\\G3_001_02_COMPARATIVE_STUDIES_MASTER_REGISTER.xlsx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".xlsx",
+    "size": 3768,
+    "mtime": "2026-11-10 22:12:20",
+    "sha256": "64D221ED85339E864F192125705E82D768509D82323870F4168546769B37B42B"
+  },
+  {
+    "name": "G3_001_03_CRITICAL_COMPARATIVE_ANALYSIS_REPORT.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\05_G3_METHODOLOGY_DESIGN\\01_G3_001_EXECUTION\\G3_001_03_CRITICAL_COMPARATIVE_ANALYSIS_REPORT.docx",
+    "phase": "G2 - دراسات مقارنة",
+    "ext": ".docx",
+    "size": 4775,
+    "mtime": "2026-11-10 22:12:28",
+    "sha256": "260259FAFB6A655A0C295C0D39E6B1D2F80C8F3E5B741C959218BCADEECCDC9C"
+  },
+  {
+    "name": "G3_001_04_RESEARCH_GAP_AND_CONTRIBUTION_STATEMENT.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\05_G3_METHODOLOGY_DESIGN\\01_G3_001_EXECUTION\\G3_001_04_RESEARCH_GAP_AND_CONTRIBUTION_STATEMENT.docx",
+    "phase": "G3 - التصميم المنهجي",
+    "ext": ".docx",
+    "size": 3367,
+    "mtime": "2026-11-10 22:12:35",
+    "sha256": "2BFC89ADAB49F371F2CF03140A7182DB78422E487015A9B9916E3F6D5AAB1A38"
+  },
+  {
+    "name": "G3_001_05_THESIS_CHAPTERS_DEVELOPMENT_IMPACT.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\05_G3_METHODOLOGY_DESIGN\\01_G3_001_EXECUTION\\G3_001_05_THESIS_CHAPTERS_DEVELOPMENT_IMPACT.docx",
+    "phase": "G3 - التصميم المنهجي",
+    "ext": ".docx",
+    "size": 3046,
+    "mtime": "2026-11-10 22:12:42",
+    "sha256": "7BE38ECEB55C8D2D8CCD1A5328613BB39BDC730C7C7FF4D57649C5978CD10D6A"
+  },
+  {
+    "name": "G3_001_06_G3_GATE_COMPLETION_REPORT.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتورahs\\MASTER_RESEARCH_PROJECT\\05_G3_METHODOLOGY_DESIGN\\01_G3_001_EXECUTION\\G3_001_06_G3_GATE_COMPLETION_REPORT.md",
+    "phase": "G3 - التصميم المنهجي",
+    "ext": ".md",
+    "size": 3379,
+    "mtime": "2026-11-10 22:12:55",
+    "sha256": "36040BE351702EAD4E825AAF9B8E9CFC66E1A7448F9D074BEA9EC8CC8428B767"
+  },
+  {
+    "name": "الباب الثاني - الفصل ٥ - نسخ.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\الباب الثاني - الفصل ٥ - نسخ.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 13036548,
+    "mtime": "2026-08-30 14:55:15",
+    "sha256": "3E3CC7DC7EA46521A222A87F0F70605813BB6E69B5F384773FBF675527F570BA"
+  },
+  {
+    "name": "الباب الثاني - الفصل ٥.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\الباب الثاني - الفصل ٥.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 12234837,
+    "mtime": "2026-08-29 18:30:05",
+    "sha256": "28284EF1AC18F45DE7CE5AEEB3F287BF44D9700E111C6FBABDD5859DB698F7DA"
+  },
+  {
+    "name": "الباب الثاني الفصل السابع.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\الباب الثاني الفصل السابع.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 97755,
+    "mtime": "2026-10-31 19:23:01",
+    "sha256": "35A8BBA1D7426A44F686CDD69D75B128CFDF5D96DB635E39434C5BDC64B765A2"
+  },
+  {
+    "name": "الباب الثاني الفصل السابع7  .docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\الباب الثاني الفصل السابع7  .docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 124985,
+    "mtime": "2026-11-03 19:21:52",
+    "sha256": "846FC13F8B71225B59AAC6C01AC81A3B4163DC37A23E04264BB3F0E1486DBBB6"
+  },
+  {
+    "name": "الباب الثاني الفصل السادس.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\الباب الثاني الفصل السادس.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 91083,
+    "mtime": "2026-10-15 12:29:55",
+    "sha256": "E1C3D0EC94215D9A13797B597654703C299E7AECAB06DD704DA7AAAB201F34B3"
+  },
+  {
+    "name": "التمهيد(١)-1.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\التمهيد(١)-1.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 57026,
+    "mtime": "2026-10-15 13:07:57",
+    "sha256": "E34B2AAC177C12BB30538181E76074D057D50FD68253BBD16FD2F39EBE13EF27"
+  },
+  {
+    "name": "الخطة والاطروحه كامله.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\الخطة والاطروحه كامله.docx",
+    "phase": "أصول الأطروحة",
+    "ext": ".docx",
+    "size": 686923,
+    "mtime": "2026-11-08 12:11:31",
+    "sha256": "99E2121C9EB1E4EBD921D2391985A206957D7896C98979FB4482F918BE547237"
+  },
+  {
+    "name": "الفصل الاول.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\الفصل الاول.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 67437,
+    "mtime": "2026-10-15 13:07:42",
+    "sha256": "66C46C0BC07C5F0C9ED1C2C6D393A6AC08149D638EE2C1F517408468CFE6698E"
+  },
+  {
+    "name": "الفصل الثالث_النسق السياسي_.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\الفصل الثالث_النسق السياسي_.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 124901,
+    "mtime": "2026-10-15 13:08:38",
+    "sha256": "D2485DBDA052A1AA30D0D10F42B2F8AB8737BB46B3FE79B27394746A837FAF77"
+  },
+  {
+    "name": "الفصل الثالث٣.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\الفصل الثالث٣.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 52345,
+    "mtime": "2026-10-15 13:08:15",
+    "sha256": "93B03EC384CF5578328DEB4A0B9050E35C83ED74C69C9EB5A3D185E9753C9203"
+  },
+  {
+    "name": "الفصل الثاني٢٢٢٢.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\الفصل الثاني٢٢٢٢.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 68943,
+    "mtime": "2026-10-15 13:08:21",
+    "sha256": "4AF3F71A7E0B322A8E7418985E922A6BE562E505E4F6E2DBC1C7AFD77D7F5CFE"
+  },
+  {
+    "name": "الفصل الرابع النسق الاقتصادي.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\الفصل الرابع النسق الاقتصادي.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 59448,
+    "mtime": "2026-10-15 13:08:25",
+    "sha256": "BB5C1067592F21F7DEC4986F25FB7C017C9074EA20C17FCB7BA2CD39867BF0A8"
+  },
+  {
+    "name": "الفصل الرابع ١.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\الفصل الرابع ١.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 100152,
+    "mtime": "2026-10-15 13:08:30",
+    "sha256": "E4A8D8DAC26F0FFE484C6F0CBBE64998D109FD1466EC0F46D3259FEC42E93095"
+  },
+  {
+    "name": "تقرير توثيق المراجع الشامل والموحد لأطروحة الدكتوراه.odt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\تقرير توثيق المراجع الشامل والموحد لأطروحة الدكتوراه.odt",
+    "phase": "أصول الأطروحة",
+    "ext": ".odt",
+    "size": 62741,
+    "mtime": "2026-10-25 13:21:17",
+    "sha256": "355988DC42EEFE9F348FBD4171744E8BA8A119A89169E1C694115B2E6599ED45"
+  },
+  {
+    "name": "مراجع الفصل 8.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\مراجع الفصل 8.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 33471,
+    "mtime": "2026-10-15 21:58:50",
+    "sha256": "B7D906BB8C26098AECFEDC499603E224245774F8FCF6A6832AAB82D78EC0C292"
+  },
+  {
+    "name": "مراجع الفصل السادس .docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\مراجع الفصل السادس .docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 23899,
+    "mtime": "2026-10-14 13:29:39",
+    "sha256": "F61CC0CC710E2C0043B629CC779274D6315F28CD3CB22DCF4BC4C8DA2CD453B0"
+  },
+  {
+    "name": "مسودة الفصل 8.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\مسودة الفصل 8.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 47937,
+    "mtime": "2026-10-15 15:07:19",
+    "sha256": "130B3021EB2223C801D4AB37CEAE4ECDE14974EDC55D7D731D10613C2F7ED493"
+  },
+  {
+    "name": "مسوده الفصل 7.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\مسوده الفصل 7.docx",
+    "phase": "فصول الأطروحة (مسودات)",
+    "ext": ".docx",
+    "size": 50592,
+    "mtime": "2026-10-18 16:08:11",
+    "sha256": "ABAC771106D553F41370B379B695CFC83B1CC8212FA91DCFD6BCDC5015598C01"
+  },
+  {
+    "name": "BASELINE_VERIFICATION_REPORT.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النساخة العاملة المعتمدة - مرحلة الإقفال\\00_PROJECT_BASELINE\\BASELINE_VERIFICATION_REPORT.md",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".md",
+    "size": 233,
+    "mtime": "2026-11-08 12:27:26",
+    "sha256": "EC5AC8FFAB2D2DBF3CF76C66AB04C4A9E33FBEAFE05A80089FD1616998954F8D"
+  },
+  {
+    "name": "BIBLIOGRAPHY_AUDIT_REPORT.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النساخة العاملة المعتمدة - مرحلة الإقفال\\00_PROJECT_BASELINE\\BIBLIOGRAPHY_AUDIT_REPORT.md",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".md",
+    "size": 1593,
+    "mtime": "2026-11-08 12:40:40",
+    "sha256": "EABCBBA1F0FDA78CFEE38945E2EAFEC44C924B60EB18775F2B0875B22FAEFA8D"
+  },
+  {
+    "name": "FOOTNOTES_AUDIT_REPORT.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النساخة العاملة المعتمدة - مرحلة الإقفال\\00_PROJECT_BASELINE\\FOOTNOTES_AUDIT_REPORT.md",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".md",
+    "size": 1761,
+    "mtime": "2026-11-08 12:34:10",
+    "sha256": "E9E84192AB9B080ECC382ADB44C0818E85CAB0D6AF8AB20AFA4328070A3D35DC"
+  },
+  {
+    "name": "POETRY_EVIDENCE_AUDIT_REPORT.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النساخة العاملة المعتمدة - مرحلة الإقفال\\00_PROJECT_BASELINE\\POETRY_EVIDENCE_AUDIT_REPORT.md",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".md",
+    "size": 2060,
+    "mtime": "2026-11-08 12:36:40",
+    "sha256": "998FB0189CB78A0F405087EB3777F85DA74EE6099588EB77D1917EE1F3C807A4"
+  },
+  {
+    "name": "PROJECT_BASELINE_SUMMARY.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النساخة العاملة المعتمدة - مرحلة الإقفال\\00_PROJECT_BASELINE\\PROJECT_BASELINE_SUMMARY.md",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".md",
+    "size": 5540,
+    "mtime": "2026-11-08 12:31:30",
+    "sha256": "5B4EB0DF2BC40E5FA8928C1F33BCB2B3F8EEFDB39FEA8D9C061F2FD8C8B6D2E2"
+  },
+  {
+    "name": "G1_002R_01_REFERENCE_VERSION_VERIFICATION.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النساخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\03_G1_002_RECONCILIATION\\G1_002R_01_REFERENCE_VERSION_VERIFICATION.xlsx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".xlsx",
+    "size": 3901,
+    "mtime": "2026-11-10 14:34:29",
+    "sha256": "23800D6895E98E5D2CC526DDC0E3F8772F5C388C6F2BB098D7F2DC7BF4CBDCF8"
+  },
+  {
+    "name": "G1_002R_02_PREVIOUS_DIAGNOSIS_REVALIDATION.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النساخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\03_G1_002_RECONCILIATION\\G1_002R_02_PREVIOUS_DIAGNOSIS_REVALIDATION.docx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".docx",
+    "size": 4990,
+    "mtime": "2026-11-10 14:35:24",
+    "sha256": "4632804EF91E3F987BD7A9CBFA6D71F3F3365CC5AA237EFA82AF7595D7F1CEE4"
+  },
+  {
+    "name": "G1_002R_03_CHAPTER_EIGHT_COMPLETENESS_AUDIT.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النساخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\03_G1_002_RECONCILIATION\\G1_002R_03_CHAPTER_EIGHT_COMPLETENESS_AUDIT.docx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".docx",
+    "size": 5571,
+    "mtime": "2026-11-10 14:35:41",
+    "sha256": "24DC09E853E63368E36345A52E684A545B44EE9C74FDFB0C11DE91F66A54D706"
+  },
+  {
+    "name": "G1_002R_04_CHAPTER_CONSISTENCY_MATRIX.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النساخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\03_G1_002_RECONCILIATION\\G1_002R_04_CHAPTER_CONSISTENCY_MATRIX.xlsx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".xlsx",
+    "size": 4268,
+    "mtime": "2026-11-10 14:35:55",
+    "sha256": "62C4A39C997A41979A1AC0DCAD44020F0C2963D23820CE4F1A80F4A547307AB4"
+  },
+  {
+    "name": "G1_002R_05_EVIDENCE_AND_CITATION_RECONCILIATION.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النساخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\03_G1_002_RECONCILIATION\\G1_002R_05_EVIDENCE_AND_CITATION_RECONCILIATION.xlsx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".xlsx",
+    "size": 4628,
+    "mtime": "2026-11-10 14:36:41",
+    "sha256": "1D343A7D57981700811CC38C7276BA19C34B07FA55C941096996ADCDA37C2684"
+  },
+  {
+    "name": "G1_002R_06_CORRECTED_SCIENTIFIC_GAPS_REGISTER.xlsx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النساخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\03_G1_002_RECONCILIATION\\G1_002R_06_CORRECTED_SCIENTIFIC_GAPS_REGISTER.xlsx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".xlsx",
+    "size": 7729,
+    "mtime": "2026-11-10 14:29:19",
+    "sha256": "1AA3698A5B8BB54536C3467FB3E3887D42BCC21E1EC9DFE00188749AE6061EE2"
+  },
+  {
+    "name": "G1_002R_07_RESEARHDR_DECISION_REPORT.docx",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النساخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\03_G1_002_RECONCILIATION\\G1_002R_07_RESEARHDR_DECISION_REPORT.docx",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".docx",
+    "size": 4603,
+    "mtime": "2026-11-10 14:29:45",
+    "sha256": "1BC553248B69A85D1A73D5B08E4F23506DEF630936272E2B207AB1C12AF3DB58"
+  },
+  {
+    "name": "G1_002R_08_EXECUTION_LOG.md",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النساخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\03_G1_002_RECONCILIATION\\G1_002R_08_EXECUTION_LOG.md",
+    "phase": "G1 - تشخيص المخطوطة",
+    "ext": ".md",
+    "size": 5788,
+    "mtime": "2026-11-10 14:30:47",
+    "sha256": "E816D6FF0E8FE9A66B8283090C9610DA2D71232574B94A145E9EAC7C338DE87E"
+  },
+  {
+    "name": "EXEC_SUMMARY_G0-001.txt",
+    "path": "C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفal\\EXEC_SUMMARY_G0-001.txt",
+    "phase": "G0 - الضبط والتحكم / الأصول",
+    "ext": ".txt",
+    "size": 4361,
+    "mtime": "2026-11-08 10:45:17",
+    "sha256": "DF3DE5F5F2DBFEB1F4D6961CD0D8A4F5253463130412A338DA4A92CAB87E9F0B"
+  }
+]

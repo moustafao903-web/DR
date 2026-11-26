@@ -1,0 +1,6 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\METHODOLOGY_FINAL_APPROVAL_REQUEST.md
+SIZE: 249 bytes
+MTIME: 2026-11-07T16:11:30.283136
+================================================================================
+# طلب اعتماد المنهجية النهائية
+نظرا لاستكمال إعادة تصميم قاعدة البيانات V2 ونجاح اختبار العينة الأولى يرجى اعتماد هذه المنهجية للتعميم.

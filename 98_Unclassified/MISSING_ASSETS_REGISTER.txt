@@ -1,0 +1,66 @@
+MISSING ASSETS REGISTER
+======================
+
+Registered: 2026-11-08
+Gate: G0 — Scientific Asset Intake
+Purpose: Track all assets not received during current G0 intake package
+
+================================================================================
+ASSETS NOT RECEIVED DURING G0 INTAKE
+================================================================================
+
+| # | Priority | Asset Description | Expected Source/Location | Intake Target Date | Current Status | Action Required |
+|---|----------|-------------------|-------------------------|-------------------|----------------|-----------------|
+| 1 | CRITICAL | Complete heritage manuscript | Not yet received | TBD | PENDING | Contact primary researcher; request delivery to 01_ORIGINAL_READ_ONLY/MANUSCRIPT/ |
+| 2 | CRITICAL | Full research plan / thesis proposal | Not yet received | TBD | PENDING | Request from candidate; verify completeness before intake |
+| 3 | CRITICAL | POETRY_EVIDENCE_MASTER.xlsx | Not yet received | TBD | PENDING | Check with data manager; verify this is the master evidence file |
+| 4 | CRITICAL | Methodology V2 package (verify REVISION_02 integrity) | Local workspace 01_ORIGINAL_READ_ONLY/METHODOLOGY_V2/ | TBD | BLOCK CHECK | Verify REVISION_02 not modified (per G0 prohibitions); calculate SHA-256 hash |
+| 5 | HIGH | Ten experimental witness files and proofs | Expected: 03_EVIDENCE/WITNESS_SAMPLES/ | TBD | PENDING | Collect from lab/field sources; verify each file is readable |
+| 6 | HIGH | Previous statistics reports and definitions | Expected: 03_EVIDENCE/SOURCE_PAGES/ | TBD | PENDING | Request from statistics team; verify spreadsheet sheets and data |
+| 7 | AVAILABLE | University and department guide | University archives/campus | TBD | AVAILABLE | Obtain when needed for context; not critical for G1 start |
+| 8 | HIGH | Actually used source files | Expected: 01_ORIGINAL_READ_ONLY/ various folders | TBD | PENDING | Catalog all source files used in research; link to evidence |
+| 9 | CRITICAL | Workspace backup — databases, tools, scripts | Expected: 04_LOGS/FILE_INVENTORY/WORKSPACE_BACKUP.zip | TBD | PENDING | Verify integrity; calculate SHA-256; confirm no corruption |
+
+================================================================================
+INTAKE PROCESS NOTES
+================================================================================
+
+PROCESS FOR FUTURE INTAKE ROUNDS:
+1. Asset arrives from source (download, email, physical delivery)
+2. Place in temporary holding area (not in 01_ORIGINAL_READ_ONLY/ yet)
+3. Verify readability: attempt to open/read the file
+4. Calculate SHA-256 hash if possible; record in manifest
+5. Copy to 01_ORIGINAL_READ_ONLY/ preserving original filename
+6. Record in G0_ASSET_MANIFEST_V1.xlsx (Section 1)
+7. Create working copy in 02_WORKING_COPIES/ for any processing
+8. Log operation in 04_LOGS/CHANGE_HISTORY/
+9. Add to Missing Assets Register if not received in current round
+
+CRITICAL GAP SUMMARY:
+----------------------
+Total assets not received in current G0 intake: 9
+- CRITICAL priority: 5 (manuscript, research plan, poetry evidence, methodology V2 check, workspace backup)
+- HIGH priority: 3 (statistics reports, source files, witness files)
+- AVAILABLE priority: 1 (university guide)
+
+G0 GATE DECISION IMPACT:
+-------------------------
+These 9 assets must be tracked in the Missing Assets Register.
+G1 (Manuscript Diagnosis) cannot fully commence until:
+- CRITICAL assets #1-3 are received (manuscript, research plan, poetry evidence)
+- OR explicit written record of non-receipt is documented
+
+Current Position: Missing Assets Register complete.
+Next: Await asset delivery or document explicit non-receipt.
+
+================================================================================
+REGISTER MAINTENANCE
+================================================================================
+
+Last Updated: 2026-11-08
+Maintained By: G0 Execution Agent (Cline)
+Next Review: Upon receipt of any missing assets, or before G1 transition
+Review Trigger: Any new asset delivery, or when G1 transition decision is due
+
+STATUS: REGISTER COMPLETE — All assets not received during G0 explicitly recorded.
+NEXT ACTION: Monitor for asset delivery; update register upon receipt; reassess G1 transition readiness.

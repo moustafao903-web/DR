@@ -1,0 +1,131 @@
+# POETRY_SOURCE_SEARCH_LOG.xlsx
+
+## Poetry Source Search Log
+
+### Search Metadata
+- **Overall Search Date:** To be recorded
+- **Search Scope:** Downloaded library only (370 books on device)
+- **Search Method:** AND-search with phrase variation
+- **Corpus:** Shamela downloaded library + local library
+
+### Search Records
+
+| Record ID | Search ID | Search Date | Library Name | Book Title | Author | Author Death Date | Edition | Search Expression | Search Method | Result Status | Exact Text Found | Attribution Found | Volume | Page | Source Excerpt | Independence Assessment | Notes |
+|-----------|-----------|-------------|--------------|------------|--------|-------------------|---------|-------------------|---------------|---------------|-----------------|-------------------|--------|------|----------------|--------------------------|-------|
+
+### Search Expression Categories
+
+#### 1. Full Text Search
+| Expression ID | Search Phrase | Library | Result | Status |
+|--------------|--------------|---------|--------|--------|
+| To be recorded | Full chapter text | Shamela | - | - |
+| To be recorded | Full chapter text | Local library | - | - |
+
+#### 2. Abbreviated/Bait Search
+| Expression ID | Search Phrase | Library | Result | Status |
+|--------------|--------------|---------|--------|--------|
+| To be recorded | Selected bayt/verses | Shamela | - | - |
+| To be recorded | Selected bayt/verses | Local library | - | - |
+
+#### 3. Distinctive Words Search
+| Expression ID | Search Phrase | Library | Result | Status |
+|--------------|--------------|---------|--------|--------|
+| To be recorded | Unique vocabulary | Shamela | - | - |
+| To be recorded | Unique vocabulary | Local library | - | - |
+
+#### 4. Alternative Readings Search
+| Expression ID | Search Phrase | Library | Result | Status |
+|--------------|--------------|---------|--------|--------|
+| To be recorded | Alternative readings | Shamela | - | - |
+| To be recorded | Alternative readings | Local library | - | - |
+
+#### 5. Imam Ali Search
+| Expression ID | Search Phrase | Library | Result | Status |
+|--------------|--------------|---------|--------|--------|
+| To be recorded | "علي" (Ali) | Shamela | - | - |
+| To be recorded | "علي" (Ali) | Local library | - | - |
+
+#### 6. Other Poets Search
+| Expression ID | Search Phrase | Library | Result | Status |
+|--------------|--------------|---------|--------|--------|
+| To be recorded | Other poet names | Shamela | - | - |
+| To be recorded | Other poet names | Local library | - | - |
+
+#### 7. Prose Origins Search
+| Expression ID | Search Phrase | Library | Result | Status |
+|--------------|--------------|---------|--------|--------|
+| To be recorded | Prose origins | Shamela | - | - |
+| To be recorded | Prose origins | Local library | - | - |
+
+### Result Status Codes
+- **已搜索 (Searched):** Search performed, results retrieved
+- **已 العثور (Found):** Text found in source
+- **نص قريب (Close Text):** Similar but not exact text found
+- **نسبة مختلفة (Different Attribution):** Attribution to different author found
+- **أصل نصي (Noriginal Text):** Prose origin found
+- **لم يُفحص (Not Examined):** Source not searched yet
+- **غير موجود في المصدر (Not in Source):** Text not found in specified source
+
+### Independence Assessment
+For each search result, assess independence:
+- **مستقل (Independent):** Source has independent transmission chain
+- **تبع (Dependent):** Source relies on earlier source
+- **متناقل (Circulated):** Widely circulated but chain unknown
+- **مجهول (Unknown):** Independence cannot be determined
+
+### Documentation Requirements
+Each search record must include:
+- ✅ evidence_id: Unique identifier for the evidence item
+- ✅ search_id: Unique identifier for the search operation
+- ✅ search_date: Date when search was performed
+- ✅ library_name: Name of library where searched (Shamela/local)
+- ✅ book_title: Title of book searched
+- ✅ author: Author name
+- ✅ author_death_date: Author death date (Hijri)
+- ✅ edition: Edition/print information
+- ✅ search_expression: The exact search term/phrase used
+- ✅ search_method: Method of search (full text, phrase, keywords, etc.)
+- ✅ result_status: Status of search result (see codes above)
+- ✅ exact_text_found: Whether exact text was found
+- ✅ attribution_found: Whether attribution to Imam Ali was found
+- ✅ volume: Volume number (if multi-volume work)
+- ✅ page: Page number where found
+- ✅ source_excerpt: Brief excerpt of the found text
+- ✅ independence_assessment: Assessment of source independence
+- ✅ notes: Additional notes and observations
+
+### Search Protocols (Per Directive)
+
+#### Mandatory Search Expressions (Per Witness)
+For each piece of poetry being investigated:
+1. ✅ Full text search
+2. ✅ Abbreviated/bait search
+3. ✅ Distinctive words search
+4. ✅ Alternative readings search
+5. ✅ Imam Ali name search
+6. ✅ Other poets' names search
+7. ✅ Prose origins search
+8. ✅ Older sources search (before accepting late sources)
+9. ✅ Results: positive and negative searches must be recorded
+
+#### Prohibited Statements
+- ❌ "غير موجود في التراث" (Not found in heritage) without specifying corpus examined
+- ❌ "لم يرد في المصادر القديمة" (Not found in old sources) without specifying sources examined
+
+#### Approved Formulation When Not Found
+"لم يُعثر على النص في المصادر المحددة التي شملها الفحص، وفق صيغ البحث المسجلة، حتى تاريخ الفحص"
+
+### Search Execution Status
+- **Total Searches Planned:** To be determined
+- **Total Searches Performed:** To be recorded
+- **Positive Results:** To be recorded
+- **Negative Results:** To be recorded
+- **Searches Pending:** To be recorded
+
+### Next Steps
+1. Begin searching with full text of chapter 1 material
+2. Record all search expressions in the log
+3. Distinguish between exact finds, close texts, and not-found results
+4. Assess source independence for each finding
+5. Document all results including negative searches
+6. Use approved formulation for not-found results

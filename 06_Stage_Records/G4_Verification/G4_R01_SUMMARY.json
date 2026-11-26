@@ -1,0 +1,73 @@
+{
+  "generated": "2026-11-16T14:30:00",
+  "task": "G4-R01 Evidence Reconciliation - Summary",
+  "reconciliation_status": {
+    "A_214_vs_216_discrepancy": {
+      "reported": 216,
+      "independent": 214,
+      "difference": 2,
+      "basis": "104 FOUND_IN_REFERENCE + 110 FOUND_IN_TABLE = 214",
+      "status": "PENDING_RESEARCHER_REVIEW - 2 entries need classification"
+    },
+    "B_85_vs_88_discrepancy": {
+      "from_G4-001": 85,
+      "from_other": 88,
+      "difference": 3,
+      "resolved_by_G4_AUDIT_03": "3 entries (R001-R003) need researcher decision on attribution",
+      "remaining_82": "can stay as NOT_ESTABLISHED with documented rationale",
+      "status": "PENDING_RESEARCHER_DECISION on 3 entries"
+    },
+    "C_2_unaccounted_entries": {
+      "total": 301,
+      "accounted": 104 + 110 + 85 = 299,
+      "unclassified": 2,
+      "entries": "EVD-UNCLS-01 and EVD-UNCLS-02",
+      "status": "PENDING_RESEARCHER_DECISION - assign proper status"
+    }
+  },
+  
+  "researcher_decisions_pending": 5,
+  "decisions": {
+    "D001": "EVD-UNCLS-01 status assignment - PENDING",
+    "D002": "EVD-UNCLS-02 status assignment - PENDING",
+    "D003": "R001 attribution decision - PENDING (NOT_FOUND_IN_EITHER_VERSION vs NOT_ESTABLISHED)",
+    "D004": "R002 external source decision - PENDING",
+    "D005": "R003 duplication decision - PENDING",
+    "D006": "UNCLS-01 final status assignment - PENDING",
+    "D007": "UNCLS-02 final status assignment - PENDING"
+  },
+  
+  " counts_before_decisions": {
+    "total_entries": 301,
+    "found_in_reference": 104,
+    "found_in_table": 110,
+    "not_found_in_either_version": 85,
+    "not_established": 88 (from other counts),
+    "unclassified": 2,
+    "verified_found": 214 (104 + 110)
+  },
+  
+  " counts_after_decisions_pending": {
+    "depends_on": "5 researcher decisions",
+    "potential_scenarios": [
+      "all_3_R_entries_become_NOT_ESTABLISHED": "85 -> 88, 88 remains 88",
+      "all_3_R_entries_stay_NOT_FOUND_IN_EITHER_VERSION": "85 remains 85, 88 -> 85",
+      "mixed_decisions": "intermediate counts based on individual decisions",
+      "2_unclassified_resolved": "2 entries classified, reducing unclassified to 0"
+    ]
+  },
+  
+  "next_steps": {
+    "G4_R01_complete": false,
+    "prerequisite_for": ["G4-R02", "G4-R03", "G4-R04", "G4-R05"],
+    "condition": "All 5 researcher decisions (D001-D007, though some overlap) must be completed",
+    "can_proceed": false
+  },
+  
+  "mandatory_constraints_obeyed": [
+    "No records deleted (#4 in G4-REMEDIATION)",
+    "No status changes without evidence (#5)",
+    "No BLOCKED used to hide non-execution (#12)",
+    "All claims linked to actual files (#14)"
+  ]
+}

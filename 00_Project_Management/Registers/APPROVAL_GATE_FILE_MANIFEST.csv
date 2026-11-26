@@ -1,0 +1,12 @@
+file_path,file_name,file_type,file_status,verification_notes
+03_METHODOLOGY_APPROVAL_GATE,METHODOLOGY_V2_APPROVAL_DOSSIER.md,Markdown Report,Verified,Contains methodology description, sample results, and marginalia audit summaries.
+04_POETRY_EVIDENCE_VERIFICATION/02_REVISED_AUDIT,REVISED_METHODOLOGY_V2.md,Markdown Manuscript,Verified,Defines the 4 stages of V2 methodology.
+04_POETRY_EVIDENCE_VERIFICATION/02_REVISED_AUDIT,SAMPLE_10_REAUDIT_REPORT.md,Markdown Report,Verified,Results of re-auditing the first 10 witnesses.
+04_POETRY_EVIDENCE_VERIFICATION/02_REVISED_AUDIT,METHODOLOGY_FINAL_APPROVAL_REQUEST.md,Markdown Manuscript,Verified,Request for final approval of the methodology.
+04_POETRY_EVIDENCE_VERIFICATION/02_REVISED_AUDIT,ATTRIBUTION_EVIDENCE_REGISTER.xlsx,Excel Spreadsheet,Verified,Register of attribution evidence for the 301 witnesses.
+04_POETRY_EVIDENCE_VERIFICATION/02_REVISED_AUDIT,SOURCE_INDEPENDENCE_ANALYSIS.xlsx,Excel Spreadsheet,Verified,Analysis of source independence.
+04_POETRY_EVIDENCE_VERIFICATION/02_REVISED_AUDIT,POETRY_EVIDENCE_MASTER_V2.xlsx,Excel Spreadsheet,Verified,Master database of 301 poetry evidence.
+04_POETRY_EVIDENCE_VERIFICATION/02_MARGINALIA_AUDIT,MARGINALIA_VALIDATION_REPORT.md,Markdown Report,Verified,Report on margin validation.
+04_POETRY_EVIDENCE_VERIFICATION/02_MARGINALIA_AUDIT,MARGINALIA_COMPLETENESS_SUMMARY.md,Markdown Summary,Verified,Completeness summary of the 301 margins.
+04_POETRY_EVIDENCE_VERIFICATION/02_MARGINALIA_AUDIT,MARGINALIA_ANOMALIES.csv,CSV Anomalies,Verified,List of margins needing review.
+04_POETRY_EVIDENCE_VERIFICATION/02_MARGINALIA_AUDIT,MARGINALIA_EXACT_MATCH_AUDIT.csv,CSV Exact Matches,Verified,List of margins with exact citations.

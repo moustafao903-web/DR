@@ -1,0 +1,2871 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\04_DATA_REGISTERS\SCAN_INVENTORY_DATA.json
+SIZE: 92947 bytes
+MTIME: 2026-11-17T16:15:37.673979
+================================================================================
+{
+  "scan_date": "2026-11-17T16:15:37.676859",
+  "base_dir": "c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه/النسخة العاملة المعتمدة - مرحلة الإقفال",
+  "total_files": 403,
+  "files": [
+    {
+      "path": "'import os",
+      "name": "'import os",
+      "size": 0,
+      "modified": "2026-11-11 11:55:34",
+      "is_zero_byte": true
+    },
+    {
+      "path": "01_SCAN_AND_INVENTORY.py",
+      "name": "01_SCAN_AND_INVENTORY.py",
+      "size": 7514,
+      "modified": "2026-11-17 16:15:23",
+      "is_zero_byte": false
+    },
+    {
+      "path": "01_التمهيد_التوثيقي_والمنهجي.docx",
+      "name": "01_التمهيد_التوثيقي_والمنهجي.docx",
+      "size": 57026,
+      "modified": "2026-10-15 13:07:57",
+      "is_zero_byte": false
+    },
+    {
+      "path": "02_الفصل_الأول_النسق_الديني.docx",
+      "name": "02_الفصل_الأول_النسق_الديني.docx",
+      "size": 67437,
+      "modified": "2026-10-15 13:07:42",
+      "is_zero_byte": false
+    },
+    {
+      "path": "03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx",
+      "name": "03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx",
+      "size": 68943,
+      "modified": "2026-10-15 13:08:21",
+      "is_zero_byte": false
+    },
+    {
+      "path": "04_الفصل_الثالث_النسق_السياسي.docx",
+      "name": "04_الفصل_الثالث_النسق_السياسي.docx",
+      "size": 124901,
+      "modified": "2026-10-15 13:08:38",
+      "is_zero_byte": false
+    },
+    {
+      "path": "05_الفصل_الرابع_النسق_الاقتصادي.docx",
+      "name": "05_الفصل_الرابع_النسق_الاقتصادي.docx",
+      "size": 100152,
+      "modified": "2026-10-15 13:08:30",
+      "is_zero_byte": false
+    },
+    {
+      "path": "06_الفصل_الخامس_النسق_القبلي_المضمر.docx",
+      "name": "06_الفصل_الخامس_النسق_القبلي_المضمر.docx",
+      "size": 13036548,
+      "modified": "2026-08-30 14:55:15",
+      "is_zero_byte": false
+    },
+    {
+      "path": "07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx",
+      "name": "07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx",
+      "size": 91083,
+      "modified": "2026-10-15 12:29:55",
+      "is_zero_byte": false
+    },
+    {
+      "path": "08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx",
+      "name": "08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx",
+      "size": 165094,
+      "modified": "2026-11-03 19:21:39",
+      "is_zero_byte": false
+    },
+    {
+      "path": "=",
+      "name": "=",
+      "size": 0,
+      "modified": "2026-11-13 21:01:05",
+      "is_zero_byte": true
+    },
+    {
+      "path": "AGENTS.md",
+      "name": "AGENTS.md",
+      "size": 1014,
+      "modified": "2026-11-06 15:21:37",
+      "is_zero_byte": false
+    },
+    {
+      "path": "antigravity.yaml",
+      "name": "antigravity.yaml",
+      "size": 49,
+      "modified": "2026-11-06 17:32:20",
+      "is_zero_byte": false
+    },
+    {
+      "path": "book_mapping.json",
+      "name": "book_mapping.json",
+      "size": 42806,
+      "modified": "2026-11-07 16:24:03",
+      "is_zero_byte": false
+    },
+    {
+      "path": "build_g4_001.py",
+      "name": "build_g4_001.py",
+      "size": 39239,
+      "modified": "2026-11-11 16:39:04",
+      "is_zero_byte": false
+    },
+    {
+      "path": "build_master_references.py",
+      "name": "build_master_references.py",
+      "size": 30753,
+      "modified": "2026-11-06 19:55:36",
+      "is_zero_byte": false
+    },
+    {
+      "path": "build_research_library.py",
+      "name": "build_research_library.py",
+      "size": 2220,
+      "modified": "2026-11-07 16:02:31",
+      "is_zero_byte": false
+    },
+    {
+      "path": "chapter_structure.json",
+      "name": "chapter_structure.json",
+      "size": 7567,
+      "modified": "2026-11-14 16:07:11",
+      "is_zero_byte": false
+    },
+    {
+      "path": "check_g4_cols.py",
+      "name": "check_g4_cols.py",
+      "size": 951,
+      "modified": "2026-11-13 21:34:52",
+      "is_zero_byte": false
+    },
+    {
+      "path": "check_refs.py",
+      "name": "check_refs.py",
+      "size": 54,
+      "modified": "2026-11-07 21:20:30",
+      "is_zero_byte": false
+    },
+    {
+      "path": "classify_sources.py",
+      "name": "classify_sources.py",
+      "size": 2771,
+      "modified": "2026-11-07 15:57:08",
+      "is_zero_byte": false
+    },
+    {
+      "path": "convert_footnotes.py",
+      "name": "convert_footnotes.py",
+      "size": 3990,
+      "modified": "2026-11-13 22:09:42",
+      "is_zero_byte": false
+    },
+    {
+      "path": "convert_footnotes_part2.py",
+      "name": "convert_footnotes_part2.py",
+      "size": 3939,
+      "modified": "2026-11-13 22:10:09",
+      "is_zero_byte": false
+    },
+    {
+      "path": "convert_footnotes_v2.py",
+      "name": "convert_footnotes_v2.py",
+      "size": 3703,
+      "modified": "2026-11-13 22:13:12",
+      "is_zero_byte": false
+    },
+    {
+      "path": "create_master_v2.py",
+      "name": "create_master_v2.py",
+      "size": 692,
+      "modified": "2026-11-07 16:11:14",
+      "is_zero_byte": false
+    },
+    {
+      "path": "debug_schema.py",
+      "name": "debug_schema.py",
+      "size": 536,
+      "modified": "2026-11-07 15:25:46",
+      "is_zero_byte": false
+    },
+    {
+      "path": "debug_verses.py",
+      "name": "debug_verses.py",
+      "size": 459,
+      "modified": "2026-11-13 21:49:21",
+      "is_zero_byte": false
+    },
+    {
+      "path": "ENVIRONMENT_CHECK.txt",
+      "name": "ENVIRONMENT_CHECK.txt",
+      "size": 1693,
+      "modified": "2026-11-14 16:41:15",
+      "is_zero_byte": false
+    },
+    {
+      "path": "EXECUTION_REPORT_G0-001.txt",
+      "name": "EXECUTION_REPORT_G0-001.txt",
+      "size": 1126,
+      "modified": "2026-11-08 10:44:53",
+      "is_zero_byte": false
+    },
+    {
+      "path": "expand_shamela_verification.py",
+      "name": "expand_shamela_verification.py",
+      "size": 8047,
+      "modified": "2026-11-05 23:46:56",
+      "is_zero_byte": false
+    },
+    {
+      "path": "export_thesis_refs.py",
+      "name": "export_thesis_refs.py",
+      "size": 1297,
+      "modified": "2026-11-07 20:04:46",
+      "is_zero_byte": false
+    },
+    {
+      "path": "extraction_output.txt",
+      "name": "extraction_output.txt",
+      "size": 13518,
+      "modified": "2026-11-07 20:54:05",
+      "is_zero_byte": false
+    },
+    {
+      "path": "extract_real_refs.py",
+      "name": "extract_real_refs.py",
+      "size": 2169,
+      "modified": "2026-11-06 19:48:08",
+      "is_zero_byte": false
+    },
+    {
+      "path": "extract_refs.py",
+      "name": "extract_refs.py",
+      "size": 30,
+      "modified": "2026-11-07 21:01:18",
+      "is_zero_byte": false
+    },
+    {
+      "path": "FILE_INVENTORY.csv",
+      "name": "FILE_INVENTORY.csv",
+      "size": 101394,
+      "modified": "2026-11-14 16:41:15",
+      "is_zero_byte": false
+    },
+    {
+      "path": "FILE_INVENTORY.json",
+      "name": "FILE_INVENTORY.json",
+      "size": 156149,
+      "modified": "2026-11-14 16:41:15",
+      "is_zero_byte": false
+    },
+    {
+      "path": "FILE_INVENTORY_DEDUPED.csv",
+      "name": "FILE_INVENTORY_DEDUPED.csv",
+      "size": 101394,
+      "modified": "2026-11-16 06:16:58",
+      "is_zero_byte": false
+    },
+    {
+      "path": "FILE_SHA256.csv",
+      "name": "FILE_SHA256.csv",
+      "size": 18809,
+      "modified": "2026-11-14 16:41:15",
+      "is_zero_byte": false
+    },
+    {
+      "path": "FILE_SHA256.json",
+      "name": "FILE_SHA256.json",
+      "size": 24905,
+      "modified": "2026-11-14 16:41:15",
+      "is_zero_byte": false
+    },
+    {
+      "path": "FILE_SHA256_DEDUPED.csv",
+      "name": "FILE_SHA256_DEDUPED.csv",
+      "size": 23434,
+      "modified": "2026-11-16 06:17:01",
+      "is_zero_byte": false
+    },
+    {
+      "path": "final_review.py",
+      "name": "final_review.py",
+      "size": 1316,
+      "modified": "2026-11-07 15:59:12",
+      "is_zero_byte": false
+    },
+    {
+      "path": "final_review_v2.py",
+      "name": "final_review_v2.py",
+      "size": 1263,
+      "modified": "2026-11-07 15:59:21",
+      "is_zero_byte": false
+    },
+    {
+      "path": "find_abnormal.py",
+      "name": "find_abnormal.py",
+      "size": 948,
+      "modified": "2026-11-13 22:12:16",
+      "is_zero_byte": false
+    },
+    {
+      "path": "find_files.py",
+      "name": "find_files.py",
+      "size": 177,
+      "modified": "2026-11-13 22:06:45",
+      "is_zero_byte": false
+    },
+    {
+      "path": "fix_pre001_duplicates.py",
+      "name": "fix_pre001_duplicates.py",
+      "size": 3543,
+      "modified": "2026-11-16 06:16:50",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G0-002_ASSET01.txt",
+      "name": "G0-002_ASSET01.txt",
+      "size": 1150,
+      "modified": "2026-11-08 10:53:38",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G0-002_ASSET02.txt",
+      "name": "G0-002_ASSET02.txt",
+      "size": 931,
+      "modified": "2026-11-08 10:53:42",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G0-002_ASSET03.txt",
+      "name": "G0-002_ASSET03.txt",
+      "size": 1077,
+      "modified": "2026-11-08 10:53:50",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G0-002_ASSET04.txt",
+      "name": "G0-002_ASSET04.txt",
+      "size": 1583,
+      "modified": "2026-11-08 10:53:55",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G0-002_ASSET05.txt",
+      "name": "G0-002_ASSET05.txt",
+      "size": 1349,
+      "modified": "2026-11-08 10:54:01",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G0-002_ASSET06.txt",
+      "name": "G0-002_ASSET06.txt",
+      "size": 1194,
+      "modified": "2026-11-08 10:54:05",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G0-002_ASSET07.txt",
+      "name": "G0-002_ASSET07.txt",
+      "size": 1177,
+      "modified": "2026-11-08 10:54:11",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G0-002_ASSET08.txt",
+      "name": "G0-002_ASSET08.txt",
+      "size": 1645,
+      "modified": "2026-11-08 10:54:17",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G0-002_ASSET09.txt",
+      "name": "G0-002_ASSET09.txt",
+      "size": 2288,
+      "modified": "2026-11-08 10:54:25",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G0-002_EXEC_SUMMARY.txt",
+      "name": "G0-002_EXEC_SUMMARY.txt",
+      "size": 635,
+      "modified": "2026-11-08 10:54:54",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G0-002_HEADERS.txt",
+      "name": "G0-002_HEADERS.txt",
+      "size": 447,
+      "modified": "2026-11-08 10:53:30",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G0_FINAL_CLOSURE_SUMMARY.txt",
+      "name": "G0_FINAL_CLOSURE_SUMMARY.txt",
+      "size": 6002,
+      "modified": "2026-11-08 11:00:47",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G0_GATE_CLOSURE_REPORT.txt",
+      "name": "G0_GATE_CLOSURE_REPORT.txt",
+      "size": 5009,
+      "modified": "2026-11-08 11:00:21",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G0_GATE_STATUS.txt",
+      "name": "G0_GATE_STATUS.txt",
+      "size": 930,
+      "modified": "2026-11-08 10:45:26",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G1-001_ASSET_IDENTITY_AUDIT.xlsx",
+      "name": "G1-001_ASSET_IDENTITY_AUDIT.xlsx",
+      "size": 1802,
+      "modified": "2026-11-08 11:08:29",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G1-001_BASELINE_AND_STRUCTURE.xlsx",
+      "name": "G1-001_BASELINE_AND_STRUCTURE.xlsx",
+      "size": 2888,
+      "modified": "2026-11-08 14:58:29",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G1-001_EXECUTION_LOG.txt",
+      "name": "G1-001_EXECUTION_LOG.txt",
+      "size": 5385,
+      "modified": "2026-11-08 11:09:52",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G1-001_EXECUTION_REPORT.txt",
+      "name": "G1-001_EXECUTION_REPORT.txt",
+      "size": 1442,
+      "modified": "2026-11-08 15:01:32",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G1-001_EXEC_SUMMARY.txt",
+      "name": "G1-001_EXEC_SUMMARY.txt",
+      "size": 1097,
+      "modified": "2026-11-08 11:11:10",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G1-002_EXECUTION_LOG.md",
+      "name": "G1-002_EXECUTION_LOG.md",
+      "size": 3734,
+      "modified": "2026-11-09 16:14:17",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx",
+      "name": "G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx",
+      "size": 4720,
+      "modified": "2026-11-08 17:02:46",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx",
+      "name": "G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx",
+      "size": 1397,
+      "modified": "2026-11-09 11:32:12",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G1_002_GENERAL_THESIS_DIAGNOSIS.docx",
+      "name": "G1_002_GENERAL_THESIS_DIAGNOSIS.docx",
+      "size": 1710,
+      "modified": "2026-11-08 14:59:15",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G1_003_CHAPTER_EIGHT_DIAGNOSIS.docx",
+      "name": "G1_003_CHAPTER_EIGHT_DIAGNOSIS.docx",
+      "size": 2708,
+      "modified": "2026-11-08 17:09:47",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G1_004_FOOTNOTES_AND_EVIDENCE_SAMPLE_AUDIT.xlsx",
+      "name": "G1_004_FOOTNOTES_AND_EVIDENCE_SAMPLE_AUDIT.xlsx",
+      "size": 5197,
+      "modified": "2026-11-08 14:59:52",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G1_005_SCIENTIFIC_GAPS_REGISTER.xlsx",
+      "name": "G1_005_SCIENTIFIC_GAPS_REGISTER.xlsx",
+      "size": 820,
+      "modified": "2026-11-08 15:00:40",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G1_MANUSCRIPT_STRUCTURE_REPORT.docx",
+      "name": "G1_MANUSCRIPT_STRUCTURE_REPORT.docx",
+      "size": 1601,
+      "modified": "2026-11-08 11:08:48",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G1_MISSING_EVIDENCE_REGISTER.xlsx",
+      "name": "G1_MISSING_EVIDENCE_REGISTER.xlsx",
+      "size": 808,
+      "modified": "2026-11-08 11:09:40",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G1_POETRY_EVIDENCE_STRUCTURE_REPORT.xlsx",
+      "name": "G1_POETRY_EVIDENCE_STRUCTURE_REPORT.xlsx",
+      "size": 5320,
+      "modified": "2026-11-08 17:09:38",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G1_RESEARCH_PLAN_DIAGNOSTIC_REPORT.docx",
+      "name": "G1_RESEARCH_PLAN_DIAGNOSTIC_REPORT.docx",
+      "size": 2578,
+      "modified": "2026-11-08 11:09:21",
+      "is_zero_byte": false
+    },
+    {
+      "path": "g4_001_both_versions.pkl",
+      "name": "g4_001_both_versions.pkl",
+      "size": 56883,
+      "modified": "2026-11-16 06:30:37",
+      "is_zero_byte": false
+    },
+    {
+      "path": "g4_001_data.pkl",
+      "name": "g4_001_data.pkl",
+      "size": 1286472,
+      "modified": "2026-11-16 06:28:24",
+      "is_zero_byte": false
+    },
+    {
+      "path": "g4_001_final_data.pkl",
+      "name": "g4_001_final_data.pkl",
+      "size": 209014,
+      "modified": "2026-11-16 06:29:52",
+      "is_zero_byte": false
+    },
+    {
+      "path": "g4_001_final_report.json",
+      "name": "g4_001_final_report.json",
+      "size": 61195,
+      "modified": "2026-11-16 06:29:52",
+      "is_zero_byte": false
+    },
+    {
+      "path": "g4_001_part1.py",
+      "name": "g4_001_part1.py",
+      "size": 1603,
+      "modified": "2026-11-16 06:28:12",
+      "is_zero_byte": false
+    },
+    {
+      "path": "g4_001_part2.py",
+      "name": "g4_001_part2.py",
+      "size": 4602,
+      "modified": "2026-11-16 06:28:42",
+      "is_zero_byte": false
+    },
+    {
+      "path": "g4_001_part3.py",
+      "name": "g4_001_part3.py",
+      "size": 4024,
+      "modified": "2026-11-16 06:29:08",
+      "is_zero_byte": false
+    },
+    {
+      "path": "g4_001_part4.py",
+      "name": "g4_001_part4.py",
+      "size": 5955,
+      "modified": "2026-11-16 06:29:41",
+      "is_zero_byte": false
+    },
+    {
+      "path": "g4_001_part5.py",
+      "name": "g4_001_part5.py",
+      "size": 3322,
+      "modified": "2026-11-16 06:30:26",
+      "is_zero_byte": false
+    },
+    {
+      "path": "g4_001_part6a.py",
+      "name": "g4_001_part6a.py",
+      "size": 3624,
+      "modified": "2026-11-16 06:31:23",
+      "is_zero_byte": false
+    },
+    {
+      "path": "g4_001_part6b.py",
+      "name": "g4_001_part6b.py",
+      "size": 4319,
+      "modified": "2026-11-16 06:33:11",
+      "is_zero_byte": false
+    },
+    {
+      "path": "g4_001_results.pkl",
+      "name": "g4_001_results.pkl",
+      "size": 311478,
+      "modified": "2026-11-16 06:28:48",
+      "is_zero_byte": false
+    },
+    {
+      "path": "g4_001_results_v2.pkl",
+      "name": "g4_001_results_v2.pkl",
+      "size": 315882,
+      "modified": "2026-11-16 06:29:18",
+      "is_zero_byte": false
+    },
+    {
+      "path": "g4_001_verification_lookup.pkl",
+      "name": "g4_001_verification_lookup.pkl",
+      "size": 62669,
+      "modified": "2026-11-16 06:31:30",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_001_VERIFICATION_REPORT.json",
+      "name": "G4_001_VERIFICATION_REPORT.json",
+      "size": 740,
+      "modified": "2026-11-16 06:33:21",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_AUDIT_01_FILE_MANIFEST.csv",
+      "name": "G4_AUDIT_01_FILE_MANIFEST.csv",
+      "size": 5764,
+      "modified": "2026-11-16 08:20:04",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_AUDIT_01_FILE_MANIFEST.json",
+      "name": "G4_AUDIT_01_FILE_MANIFEST.json",
+      "size": 349,
+      "modified": "2026-11-16 08:20:22",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_AUDIT_02_EVIDENCE_STATISTICS.json",
+      "name": "G4_AUDIT_02_EVIDENCE_STATISTICS.json",
+      "size": 3533,
+      "modified": "2026-11-16 08:20:29",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_AUDIT_02_RECORD_VALIDATION.csv",
+      "name": "G4_AUDIT_02_RECORD_VALIDATION.csv",
+      "size": 1357,
+      "modified": "2026-11-16 08:20:35",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_AUDIT_03_UNRESOLVED_RECONCILIATION.xlsx",
+      "name": "G4_AUDIT_03_UNRESOLVED_RECONCILIATION.xlsx",
+      "size": 2585,
+      "modified": "2026-11-16 08:20:42",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.csv",
+      "name": "G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.csv",
+      "size": 1224,
+      "modified": "2026-11-16 08:20:57",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.json",
+      "name": "G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.json",
+      "size": 4173,
+      "modified": "2026-11-16 08:20:51",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_AUDIT_05_REFERENCES_VERIFICATION.json",
+      "name": "G4_AUDIT_05_REFERENCES_VERIFICATION.json",
+      "size": 3929,
+      "modified": "2026-11-16 08:21:08",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_AUDIT_06_CULTURAL_ANALYSIS.json",
+      "name": "G4_AUDIT_06_CULTURAL_ANALYSIS.json",
+      "size": 4437,
+      "modified": "2026-11-16 08:21:16",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_AUDIT_07_CHAPTER_EVIDENCE_PACKAGES.json",
+      "name": "G4_AUDIT_07_CHAPTER_EVIDENCE_PACKAGES.json",
+      "size": 3752,
+      "modified": "2026-11-16 08:21:23",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_AUDIT_08_PRE_ISSUES.json",
+      "name": "G4_AUDIT_08_PRE_ISSUES.json",
+      "size": 4407,
+      "modified": "2026-11-16 08:21:30",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_AUDIT_09_QA_RECONCILIATION.json",
+      "name": "G4_AUDIT_09_QA_RECONCILIATION.json",
+      "size": 908,
+      "modified": "2026-11-16 08:21:46",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_AUDIT_10_INVENTORY_SHA256.json",
+      "name": "G4_AUDIT_10_INVENTORY_SHA256.json",
+      "size": 3301,
+      "modified": "2026-11-16 08:21:55",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_CLOSURE_AUDIT_FINAL_REPORT.docx",
+      "name": "G4_CLOSURE_AUDIT_FINAL_REPORT.docx",
+      "size": 3279,
+      "modified": "2026-11-16 08:22:28",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_CLOSURE_AUDIT_FINAL_REPORT.json",
+      "name": "G4_CLOSURE_AUDIT_FINAL_REPORT.json",
+      "size": 1840,
+      "modified": "2026-11-16 08:22:20",
+      "is_zero_byte": false
+    },
+    {
+      "path": "g4_cols_output.txt",
+      "name": "g4_cols_output.txt",
+      "size": 3335,
+      "modified": "2026-11-13 21:35:17",
+      "is_zero_byte": false
+    },
+    {
+      "path": "generate_catalog.py",
+      "name": "generate_catalog.py",
+      "size": 983,
+      "modified": "2026-11-07 15:53:16",
+      "is_zero_byte": false
+    },
+    {
+      "path": "inspect2.py",
+      "name": "inspect2.py",
+      "size": 2687,
+      "modified": "2026-11-13 21:21:41",
+      "is_zero_byte": false
+    },
+    {
+      "path": "inspect2_report.txt",
+      "name": "inspect2_report.txt",
+      "size": 32107,
+      "modified": "2026-11-13 21:21:49",
+      "is_zero_byte": false
+    },
+    {
+      "path": "inspect3.py",
+      "name": "inspect3.py",
+      "size": 2227,
+      "modified": "2026-11-13 21:22:36",
+      "is_zero_byte": false
+    },
+    {
+      "path": "inspect3_report.txt",
+      "name": "inspect3_report.txt",
+      "size": 23900,
+      "modified": "2026-11-13 21:22:47",
+      "is_zero_byte": false
+    },
+    {
+      "path": "inspect4.py",
+      "name": "inspect4.py",
+      "size": 1616,
+      "modified": "2026-11-13 21:23:35",
+      "is_zero_byte": false
+    },
+    {
+      "path": "inspect4_report.txt",
+      "name": "inspect4_report.txt",
+      "size": 28975,
+      "modified": "2026-11-13 21:23:44",
+      "is_zero_byte": false
+    },
+    {
+      "path": "inspect5.py",
+      "name": "inspect5.py",
+      "size": 1450,
+      "modified": "2026-11-13 21:24:25",
+      "is_zero_byte": false
+    },
+    {
+      "path": "inspect5_report.txt",
+      "name": "inspect5_report.txt",
+      "size": 14542,
+      "modified": "2026-11-13 21:24:32",
+      "is_zero_byte": false
+    },
+    {
+      "path": "inspect_ch7.py",
+      "name": "inspect_ch7.py",
+      "size": 1431,
+      "modified": "2026-11-13 22:07:45",
+      "is_zero_byte": false
+    },
+    {
+      "path": "inspect_env.py",
+      "name": "inspect_env.py",
+      "size": 3904,
+      "modified": "2026-11-13 21:18:54",
+      "is_zero_byte": false
+    },
+    {
+      "path": "inspect_master.py",
+      "name": "inspect_master.py",
+      "size": 411,
+      "modified": "2026-11-07 15:53:07",
+      "is_zero_byte": false
+    },
+    {
+      "path": "inspect_records.py",
+      "name": "inspect_records.py",
+      "size": 1742,
+      "modified": "2026-11-11 16:35:13",
+      "is_zero_byte": false
+    },
+    {
+      "path": "inventory_scanner.py",
+      "name": "inventory_scanner.py",
+      "size": 2227,
+      "modified": "2026-11-07 15:21:20",
+      "is_zero_byte": false
+    },
+    {
+      "path": "investigate_duplicates.py",
+      "name": "investigate_duplicates.py",
+      "size": 1299,
+      "modified": "2026-11-16 06:15:51",
+      "is_zero_byte": false
+    },
+    {
+      "path": "investigate_dup_paths.py",
+      "name": "investigate_dup_paths.py",
+      "size": 855,
+      "modified": "2026-11-16 06:16:19",
+      "is_zero_byte": false
+    },
+    {
+      "path": "list.txt",
+      "name": "list.txt",
+      "size": 0,
+      "modified": "2026-11-12 14:08:52",
+      "is_zero_byte": true
+    },
+    {
+      "path": "MANIFEST_SUMMARY.txt",
+      "name": "MANIFEST_SUMMARY.txt",
+      "size": 1543,
+      "modified": "2026-11-08 10:45:36",
+      "is_zero_byte": false
+    },
+    {
+      "path": "map_shamela_books.py",
+      "name": "map_shamela_books.py",
+      "size": 0,
+      "modified": "2026-11-06 21:28:57",
+      "is_zero_byte": true
+    },
+    {
+      "path": "map_shamela_core.py",
+      "name": "map_shamela_core.py",
+      "size": 4912,
+      "modified": "2026-11-06 21:33:58",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_THESIS_COMPLETE_DRAFT.docx",
+      "name": "MASTER_THESIS_COMPLETE_DRAFT.docx",
+      "size": 574006,
+      "modified": "2026-11-08 11:41:03",
+      "is_zero_byte": false
+    },
+    {
+      "path": "merge_auto.py",
+      "name": "merge_auto.py",
+      "size": 3191,
+      "modified": "2026-11-05 20:19:37",
+      "is_zero_byte": false
+    },
+    {
+      "path": "merge_chapters.py",
+      "name": "merge_chapters.py",
+      "size": 1694,
+      "modified": "2026-11-05 19:49:01",
+      "is_zero_byte": false
+    },
+    {
+      "path": "merge_chapters_debug.py",
+      "name": "merge_chapters_debug.py",
+      "size": 3484,
+      "modified": "2026-11-05 20:16:24",
+      "is_zero_byte": false
+    },
+    {
+      "path": "merge_chapters_no_pkg.py",
+      "name": "merge_chapters_no_pkg.py",
+      "size": 3250,
+      "modified": "2026-11-05 20:06:20",
+      "is_zero_byte": false
+    },
+    {
+      "path": "merge_word_com.ps1",
+      "name": "merge_word_com.ps1",
+      "size": 2028,
+      "modified": "2026-11-05 20:26:45",
+      "is_zero_byte": false
+    },
+    {
+      "path": "merge_word_com_utf8.ps1",
+      "name": "merge_word_com_utf8.ps1",
+      "size": 1859,
+      "modified": "2026-11-05 20:32:36",
+      "is_zero_byte": false
+    },
+    {
+      "path": "METHODOLOGY_CLARIFICATION.txt",
+      "name": "METHODOLOGY_CLARIFICATION.txt",
+      "size": 1520,
+      "modified": "2026-11-08 11:30:23",
+      "is_zero_byte": false
+    },
+    {
+      "path": "perform_verification_stub.py",
+      "name": "perform_verification_stub.py",
+      "size": 1039,
+      "modified": "2026-11-07 16:06:43",
+      "is_zero_byte": false
+    },
+    {
+      "path": "phase0_inventory.py",
+      "name": "phase0_inventory.py",
+      "size": 6019,
+      "modified": "2026-11-14 16:40:45",
+      "is_zero_byte": false
+    },
+    {
+      "path": "plan_text.txt",
+      "name": "plan_text.txt",
+      "size": 11712,
+      "modified": "2026-11-09 23:07:49",
+      "is_zero_byte": false
+    },
+    {
+      "path": "POETRY_EVIDENCE_MASTER.xlsx",
+      "name": "POETRY_EVIDENCE_MASTER.xlsx",
+      "size": 89314,
+      "modified": "2026-11-16 06:33:21",
+      "is_zero_byte": false
+    },
+    {
+      "path": "PRE-001_ASSET_INTEGRITY.txt",
+      "name": "PRE-001_ASSET_INTEGRITY.txt",
+      "size": 142,
+      "modified": "2026-11-16 20:26:38",
+      "is_zero_byte": false
+    },
+    {
+      "path": "PRE-001_ASSET_INTEGRITY_FIXED.txt",
+      "name": "PRE-001_ASSET_INTEGRITY_FIXED.txt",
+      "size": 717,
+      "modified": "2026-11-16 06:23:47",
+      "is_zero_byte": false
+    },
+    {
+      "path": "PRE-002_REF_CONSISTENCY.txt",
+      "name": "PRE-002_REF_CONSISTENCY.txt",
+      "size": 400,
+      "modified": "2026-11-14 16:59:35",
+      "is_zero_byte": false
+    },
+    {
+      "path": "PRE-003_CHAPTER_COMPLETE.txt",
+      "name": "PRE-003_CHAPTER_COMPLETE.txt",
+      "size": 1863,
+      "modified": "2026-11-16 06:03:07",
+      "is_zero_byte": false
+    },
+    {
+      "path": "PRE-004_SHA_AUDIT.txt",
+      "name": "PRE-004_SHA_AUDIT.txt",
+      "size": 330,
+      "modified": "2026-11-14 17:00:13",
+      "is_zero_byte": false
+    },
+    {
+      "path": "PRE-005_NO_MODIFICATION.txt",
+      "name": "PRE-005_NO_MODIFICATION.txt",
+      "size": 2543,
+      "modified": "2026-11-16 05:59:06",
+      "is_zero_byte": false
+    },
+    {
+      "path": "PRE-006_METADATA.txt",
+      "name": "PRE-006_METADATA.txt",
+      "size": 134,
+      "modified": "2026-11-16 06:00:38",
+      "is_zero_byte": false
+    },
+    {
+      "path": "PRE-007_TRACEABILITY.txt",
+      "name": "PRE-007_TRACEABILITY.txt",
+      "size": 311,
+      "modified": "2026-11-16 06:01:04",
+      "is_zero_byte": false
+    },
+    {
+      "path": "PRE-008_EVIDENCE.txt",
+      "name": "PRE-008_EVIDENCE.txt",
+      "size": 366,
+      "modified": "2026-11-16 06:01:14",
+      "is_zero_byte": false
+    },
+    {
+      "path": "PRE-009_MERGE.txt",
+      "name": "PRE-009_MERGE.txt",
+      "size": 286,
+      "modified": "2026-11-16 06:01:32",
+      "is_zero_byte": false
+    },
+    {
+      "path": "PRE-010_ENV.txt",
+      "name": "PRE-010_ENV.txt",
+      "size": 410,
+      "modified": "2026-11-16 06:02:26",
+      "is_zero_byte": false
+    },
+    {
+      "path": "pre000_compare_refs.py",
+      "name": "pre000_compare_refs.py",
+      "size": 2844,
+      "modified": "2026-11-14 16:54:20",
+      "is_zero_byte": false
+    },
+    {
+      "path": "pre001_asset_integrity.py",
+      "name": "pre001_asset_integrity.py",
+      "size": 2885,
+      "modified": "2026-11-16 06:21:44",
+      "is_zero_byte": false
+    },
+    {
+      "path": "pre001_fixed_final.py",
+      "name": "pre001_fixed_final.py",
+      "size": 2742,
+      "modified": "2026-11-16 06:23:40",
+      "is_zero_byte": false
+    },
+    {
+      "path": "pre002_ref_consistency.py",
+      "name": "pre002_ref_consistency.py",
+      "size": 2710,
+      "modified": "2026-11-14 16:59:32",
+      "is_zero_byte": false
+    },
+    {
+      "path": "pre003_chapter_complete.py",
+      "name": "pre003_chapter_complete.py",
+      "size": 3755,
+      "modified": "2026-11-16 06:02:57",
+      "is_zero_byte": false
+    },
+    {
+      "path": "pre004_sha_audit.py",
+      "name": "pre004_sha_audit.py",
+      "size": 2132,
+      "modified": "2026-11-14 17:00:09",
+      "is_zero_byte": false
+    },
+    {
+      "path": "pre005_no_mod.py",
+      "name": "pre005_no_mod.py",
+      "size": 1472,
+      "modified": "2026-11-16 05:57:33",
+      "is_zero_byte": false
+    },
+    {
+      "path": "pre006_metadata.py",
+      "name": "pre006_metadata.py",
+      "size": 1940,
+      "modified": "2026-11-16 05:57:54",
+      "is_zero_byte": false
+    },
+    {
+      "path": "pre007_traceability.py",
+      "name": "pre007_traceability.py",
+      "size": 1994,
+      "modified": "2026-11-16 05:58:12",
+      "is_zero_byte": false
+    },
+    {
+      "path": "pre008_evidence.py",
+      "name": "pre008_evidence.py",
+      "size": 2259,
+      "modified": "2026-11-16 05:58:22",
+      "is_zero_byte": false
+    },
+    {
+      "path": "pre009_merge.py",
+      "name": "pre009_merge.py",
+      "size": 1696,
+      "modified": "2026-11-16 05:58:29",
+      "is_zero_byte": false
+    },
+    {
+      "path": "pre010_env.py",
+      "name": "pre010_env.py",
+      "size": 1530,
+      "modified": "2026-11-16 05:58:37",
+      "is_zero_byte": false
+    },
+    {
+      "path": "PRE_CLOSURE_JSON.json",
+      "name": "PRE_CLOSURE_JSON.json",
+      "size": 8126,
+      "modified": "2026-11-16 06:03:44",
+      "is_zero_byte": false
+    },
+    {
+      "path": "pre_closure_report.py",
+      "name": "pre_closure_report.py",
+      "size": 5772,
+      "modified": "2026-11-16 06:03:39",
+      "is_zero_byte": false
+    },
+    {
+      "path": "PRE_CLOSURE_SUMMARY.txt",
+      "name": "PRE_CLOSURE_SUMMARY.txt",
+      "size": 4734,
+      "modified": "2026-11-16 06:03:44",
+      "is_zero_byte": false
+    },
+    {
+      "path": "PRE_CLOSURE_TABLE.csv",
+      "name": "PRE_CLOSURE_TABLE.csv",
+      "size": 5024,
+      "modified": "2026-11-16 06:03:44",
+      "is_zero_byte": false
+    },
+    {
+      "path": "process_batch_1.py",
+      "name": "process_batch_1.py",
+      "size": 2188,
+      "modified": "2026-11-07 17:13:12",
+      "is_zero_byte": false
+    },
+    {
+      "path": "QA-01_SCIENTIFIC_REVIEW.json",
+      "name": "QA-01_SCIENTIFIC_REVIEW.json",
+      "size": 2554,
+      "modified": "2026-11-16 07:57:41",
+      "is_zero_byte": false
+    },
+    {
+      "path": "QA-02_REFERENCES_AUDIT.json",
+      "name": "QA-02_REFERENCES_AUDIT.json",
+      "size": 203,
+      "modified": "2026-11-16 07:57:41",
+      "is_zero_byte": false
+    },
+    {
+      "path": "QA-03_LANGUAGE_REVIEW.json",
+      "name": "QA-03_LANGUAGE_REVIEW.json",
+      "size": 224,
+      "modified": "2026-11-16 07:57:41",
+      "is_zero_byte": false
+    },
+    {
+      "path": "QA-04_TECHNICAL_FORMATTING.json",
+      "name": "QA-04_TECHNICAL_FORMATTING.json",
+      "size": 246,
+      "modified": "2026-11-16 07:57:41",
+      "is_zero_byte": false
+    },
+    {
+      "path": "QA-05_FINAL_REPORT.json",
+      "name": "QA-05_FINAL_REPORT.json",
+      "size": 4064,
+      "modified": "2026-11-16 07:57:41",
+      "is_zero_byte": false
+    },
+    {
+      "path": "REFERENCE_CANDIDATES.csv",
+      "name": "REFERENCE_CANDIDATES.csv",
+      "size": 414,
+      "modified": "2026-11-14 16:55:12",
+      "is_zero_byte": false
+    },
+    {
+      "path": "repair_glyphs.py",
+      "name": "repair_glyphs.py",
+      "size": 3552,
+      "modified": "2026-11-13 22:07:17",
+      "is_zero_byte": false
+    },
+    {
+      "path": "results.txt",
+      "name": "results.txt",
+      "size": 12702,
+      "modified": "2026-11-07 21:19:22",
+      "is_zero_byte": false
+    },
+    {
+      "path": "run_qas.py",
+      "name": "run_qas.py",
+      "size": 12730,
+      "modified": "2026-11-16 07:36:43",
+      "is_zero_byte": false
+    },
+    {
+      "path": "run_qqa.py",
+      "name": "run_qqa.py",
+      "size": 7955,
+      "modified": "2026-11-16 07:57:01",
+      "is_zero_byte": false
+    },
+    {
+      "path": "run_qqa_enhanced.py",
+      "name": "run_qqa_enhanced.py",
+      "size": 10755,
+      "modified": "2026-11-16 07:49:27",
+      "is_zero_byte": false
+    },
+    {
+      "path": "SHA256_AUDIT.py",
+      "name": "SHA256_AUDIT.py",
+      "size": 1268,
+      "modified": "2026-11-14 16:01:55",
+      "is_zero_byte": false
+    },
+    {
+      "path": "SHA256_AUDIT_BASELINE.csv",
+      "name": "SHA256_AUDIT_BASELINE.csv",
+      "size": 8591,
+      "modified": "2026-11-14 16:03:10",
+      "is_zero_byte": false
+    },
+    {
+      "path": "SHA256_REFERENCE_CANDIDATES.csv",
+      "name": "SHA256_REFERENCE_CANDIDATES.csv",
+      "size": 297,
+      "modified": "2026-11-14 16:55:12",
+      "is_zero_byte": false
+    },
+    {
+      "path": "shamela_local_engine.py",
+      "name": "shamela_local_engine.py",
+      "size": 4192,
+      "modified": "2026-11-07 13:06:30",
+      "is_zero_byte": false
+    },
+    {
+      "path": "summary.txt",
+      "name": "summary.txt",
+      "size": 60,
+      "modified": "2026-11-08 14:49:07",
+      "is_zero_byte": false
+    },
+    {
+      "path": "summary_final.txt",
+      "name": "summary_final.txt",
+      "size": 2942,
+      "modified": "2026-11-07 21:26:21",
+      "is_zero_byte": false
+    },
+    {
+      "path": "task1_glyph_audit.py",
+      "name": "task1_glyph_audit.py",
+      "size": 5965,
+      "modified": "2026-11-13 21:28:10",
+      "is_zero_byte": false
+    },
+    {
+      "path": "task2_part1.py",
+      "name": "task2_part1.py",
+      "size": 3267,
+      "modified": "2026-11-13 21:35:51",
+      "is_zero_byte": false
+    },
+    {
+      "path": "task2_part2.py",
+      "name": "task2_part2.py",
+      "size": 5085,
+      "modified": "2026-11-13 21:36:38",
+      "is_zero_byte": false
+    },
+    {
+      "path": "task2_part2b.py",
+      "name": "task2_part2b.py",
+      "size": 5797,
+      "modified": "2026-11-13 21:37:09",
+      "is_zero_byte": false
+    },
+    {
+      "path": "task_g5_08.py",
+      "name": "task_g5_08.py",
+      "size": 4600,
+      "modified": "2026-11-13 21:56:25",
+      "is_zero_byte": false
+    },
+    {
+      "path": "task_g5_09.py",
+      "name": "task_g5_09.py",
+      "size": 5068,
+      "modified": "2026-11-13 21:58:22",
+      "is_zero_byte": false
+    },
+    {
+      "path": "task_g5_10_protocol.py",
+      "name": "task_g5_10_protocol.py",
+      "size": 7898,
+      "modified": "2026-11-13 22:00:13",
+      "is_zero_byte": false
+    },
+    {
+      "path": "task_g5_10_schema.py",
+      "name": "task_g5_10_schema.py",
+      "size": 3783,
+      "modified": "2026-11-13 21:59:14",
+      "is_zero_byte": false
+    },
+    {
+      "path": "task_g5_11.py",
+      "name": "task_g5_11.py",
+      "size": 3940,
+      "modified": "2026-11-13 21:57:13",
+      "is_zero_byte": false
+    },
+    {
+      "path": "task_g5_12.py",
+      "name": "task_g5_12.py",
+      "size": 7220,
+      "modified": "2026-11-13 22:01:18",
+      "is_zero_byte": false
+    },
+    {
+      "path": "task_g5_13.py",
+      "name": "task_g5_13.py",
+      "size": 4032,
+      "modified": "2026-11-13 22:02:20",
+      "is_zero_byte": false
+    },
+    {
+      "path": "task_g5_part1.py",
+      "name": "task_g5_part1.py",
+      "size": 3595,
+      "modified": "2026-11-13 21:47:21",
+      "is_zero_byte": false
+    },
+    {
+      "path": "task_g5_part2.py",
+      "name": "task_g5_part2.py",
+      "size": 1760,
+      "modified": "2026-11-13 21:48:55",
+      "is_zero_byte": false
+    },
+    {
+      "path": "task_g5_part2b.py",
+      "name": "task_g5_part2b.py",
+      "size": 6991,
+      "modified": "2026-11-13 21:50:13",
+      "is_zero_byte": false
+    },
+    {
+      "path": "task_g5_part3.py",
+      "name": "task_g5_part3.py",
+      "size": 4637,
+      "modified": "2026-11-13 21:51:10",
+      "is_zero_byte": false
+    },
+    {
+      "path": "test_edit.py",
+      "name": "test_edit.py",
+      "size": 13,
+      "modified": "2026-11-16 07:47:33",
+      "is_zero_byte": false
+    },
+    {
+      "path": "test_footnotes.py",
+      "name": "test_footnotes.py",
+      "size": 1187,
+      "modified": "2026-11-13 21:29:26",
+      "is_zero_byte": false
+    },
+    {
+      "path": "UPDATED_MISSING_REGISTER_G0-002.txt",
+      "name": "UPDATED_MISSING_REGISTER_G0-002.txt",
+      "size": 3705,
+      "modified": "2026-11-08 10:54:34",
+      "is_zero_byte": false
+    },
+    {
+      "path": "verify_ch7.py",
+      "name": "verify_ch7.py",
+      "size": 1790,
+      "modified": "2026-11-13 22:11:53",
+      "is_zero_byte": false
+    },
+    {
+      "path": "verify_evidences.py",
+      "name": "verify_evidences.py",
+      "size": 1584,
+      "modified": "2026-11-07 16:21:06",
+      "is_zero_byte": false
+    },
+    {
+      "path": "verify_g5_outputs.py",
+      "name": "verify_g5_outputs.py",
+      "size": 964,
+      "modified": "2026-11-13 21:51:51",
+      "is_zero_byte": false
+    },
+    {
+      "path": "verify_output.py",
+      "name": "verify_output.py",
+      "size": 1142,
+      "modified": "2026-11-13 21:37:36",
+      "is_zero_byte": false
+    },
+    {
+      "path": "verify_outputs.py",
+      "name": "verify_outputs.py",
+      "size": 4277,
+      "modified": "2026-11-13 22:10:53",
+      "is_zero_byte": false
+    },
+    {
+      "path": "verify_phase0.py",
+      "name": "verify_phase0.py",
+      "size": 3723,
+      "modified": "2026-11-14 16:48:06",
+      "is_zero_byte": false
+    },
+    {
+      "path": "VERIFY_PHASE0.txt",
+      "name": "VERIFY_PHASE0.txt",
+      "size": 940,
+      "modified": "2026-11-14 16:53:04",
+      "is_zero_byte": false
+    },
+    {
+      "path": "الباب الثاني الفصل السابع.docx",
+      "name": "الباب الثاني الفصل السابع.docx",
+      "size": 97755,
+      "modified": "2026-10-31 19:23:01",
+      "is_zero_byte": false
+    },
+    {
+      "path": "الخطة والاطروحه كامله.docx",
+      "name": "الخطة والاطروحه كامله.docx",
+      "size": 713941,
+      "modified": "2026-11-11 17:35:41",
+      "is_zero_byte": false
+    },
+    {
+      "path": "خريطة_أوعية_الشاملة_المعتمدة.json",
+      "name": "خريطة_أوعية_الشاملة_المعتمدة.json",
+      "size": 33033,
+      "modified": "2026-11-07 12:32:26",
+      "is_zero_byte": false
+    },
+    {
+      "path": "سجل_المصادر_والمراجع_المعتمدة_الشامل.md",
+      "name": "سجل_المصادر_والمراجع_المعتمدة_الشامل.md",
+      "size": 23282,
+      "modified": "2026-11-06 19:55:50",
+      "is_zero_byte": false
+    },
+    {
+      "path": "سجل_النسخة_العاملة_المعتمدة.json",
+      "name": "سجل_النسخة_العاملة_المعتمدة.json",
+      "size": 8056,
+      "modified": "2026-11-05 17:29:38",
+      "is_zero_byte": false
+    },
+    {
+      "path": "سجل_النسخة_العاملة_وحالة_الفصول.md",
+      "name": "سجل_النسخة_العاملة_وحالة_الفصول.md",
+      "size": 7977,
+      "modified": "2026-11-05 17:30:22",
+      "is_zero_byte": false
+    },
+    {
+      "path": "سجل_حصر_الشواهد_الشعرية_للأطروحة.csv",
+      "name": "سجل_حصر_الشواهد_الشعرية_للأطروحة.csv",
+      "size": 246393,
+      "modified": "2026-11-09 23:07:44",
+      "is_zero_byte": false
+    },
+    {
+      "path": "سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx",
+      "name": "سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx",
+      "size": 57816,
+      "modified": "2026-11-05 17:54:55",
+      "is_zero_byte": false
+    },
+    {
+      "path": "00_PROJECT_BASELINE\\BASELINE_VERIFICATION_REPORT.md",
+      "name": "BASELINE_VERIFICATION_REPORT.md",
+      "size": 1863,
+      "modified": "2026-11-08 12:28:21",
+      "is_zero_byte": false
+    },
+    {
+      "path": "00_PROJECT_BASELINE\\BIBLIOGRAPHY_AUDIT_REPORT.md",
+      "name": "BIBLIOGRAPHY_AUDIT_REPORT.md",
+      "size": 62,
+      "modified": "2026-11-07 15:17:48",
+      "is_zero_byte": false
+    },
+    {
+      "path": "00_PROJECT_BASELINE\\CHAPTER_STATUS_REPORT.md",
+      "name": "CHAPTER_STATUS_REPORT.md",
+      "size": 822,
+      "modified": "2026-11-07 15:17:57",
+      "is_zero_byte": false
+    },
+    {
+      "path": "00_PROJECT_BASELINE\\docx_analysis.json",
+      "name": "docx_analysis.json",
+      "size": 1346,
+      "modified": "2026-11-07 15:11:07",
+      "is_zero_byte": false
+    },
+    {
+      "path": "00_PROJECT_BASELINE\\FOOTNOTES_AUDIT_REPORT.md",
+      "name": "FOOTNOTES_AUDIT_REPORT.md",
+      "size": 62,
+      "modified": "2026-11-07 15:17:48",
+      "is_zero_byte": false
+    },
+    {
+      "path": "00_PROJECT_BASELINE\\POETRY_EVIDENCE_AUDIT_REPORT.md",
+      "name": "POETRY_EVIDENCE_AUDIT_REPORT.md",
+      "size": 62,
+      "modified": "2026-11-07 15:17:48",
+      "is_zero_byte": false
+    },
+    {
+      "path": "00_PROJECT_BASELINE\\PROJECT_BASELINE_SUMMARY.md",
+      "name": "PROJECT_BASELINE_SUMMARY.md",
+      "size": 5448,
+      "modified": "2026-11-08 12:22:28",
+      "is_zero_byte": false
+    },
+    {
+      "path": "00_PROJECT_BASELINE\\PROJECT_DISCREPANCIES_REPORT.md",
+      "name": "PROJECT_DISCREPANCIES_REPORT.md",
+      "size": 513,
+      "modified": "2026-11-07 15:11:29",
+      "is_zero_byte": false
+    },
+    {
+      "path": "00_PROJECT_BASELINE\\PROJECT_INVENTORY.csv",
+      "name": "PROJECT_INVENTORY.csv",
+      "size": 5013,
+      "modified": "2026-11-07 15:10:55",
+      "is_zero_byte": false
+    },
+    {
+      "path": "00_PROJECT_BASELINE\\PROJECT_INVENTORY.xlsx",
+      "name": "PROJECT_INVENTORY.xlsx",
+      "size": 8899,
+      "modified": "2026-11-07 15:10:55",
+      "is_zero_byte": false
+    },
+    {
+      "path": "00_PROJECT_BASELINE\\PROJECT_SHA256_MANIFEST.csv",
+      "name": "PROJECT_SHA256_MANIFEST.csv",
+      "size": 4005,
+      "modified": "2026-11-07 15:10:55",
+      "is_zero_byte": false
+    },
+    {
+      "path": "00_مراجع_ووثائق_تأطيرية_مساندة\\-خطة البحث عبدالرحمن سليمان - قابلة للتعديل-١.docx",
+      "name": "-خطة البحث عبدالرحمن سليمان - قابلة للتعديل-١.docx",
+      "size": 135328,
+      "modified": "2026-10-15 13:08:09",
+      "is_zero_byte": false
+    },
+    {
+      "path": "00_مراجع_ووثائق_تأطيرية_مساندة\\تقرير توثيق المراجع الشامل والموحد لأطروحة الدكتوراه.odt",
+      "name": "تقرير توثيق المراجع الشامل والموحد لأطروحة الدكتوراه.odt",
+      "size": 62741,
+      "modified": "2026-10-25 13:21:17",
+      "is_zero_byte": false
+    },
+    {
+      "path": "00_مراجع_ووثائق_تأطيرية_مساندة\\تقسيم الرسالة.docx",
+      "name": "تقسيم الرسالة.docx",
+      "size": 10491,
+      "modified": "2026-11-09 22:54:04",
+      "is_zero_byte": false
+    },
+    {
+      "path": "00_مراجع_ووثائق_تأطيرية_مساندة\\مراجع الفصل السادس .docx",
+      "name": "مراجع الفصل السادس .docx",
+      "size": 23899,
+      "modified": "2026-10-14 13:29:39",
+      "is_zero_byte": false
+    },
+    {
+      "path": "01_SHAMELA_INVENTORY\\BIBLIOGRAPHY_MATCH_REPORT.csv",
+      "name": "BIBLIOGRAPHY_MATCH_REPORT.csv",
+      "size": 1820,
+      "modified": "2026-11-07 15:53:33",
+      "is_zero_byte": false
+    },
+    {
+      "path": "01_SHAMELA_INVENTORY\\MISSING_REFERENCES.csv",
+      "name": "MISSING_REFERENCES.csv",
+      "size": 7313,
+      "modified": "2026-11-07 15:53:33",
+      "is_zero_byte": false
+    },
+    {
+      "path": "01_SHAMELA_INVENTORY\\SHAMELA_INVENTORY_SUMMARY.md",
+      "name": "SHAMELA_INVENTORY_SUMMARY.md",
+      "size": 647,
+      "modified": "2026-11-07 15:53:45",
+      "is_zero_byte": false
+    },
+    {
+      "path": "01_SHAMELA_INVENTORY\\SHAMELA_MASTER_CATALOG.csv",
+      "name": "SHAMELA_MASTER_CATALOG.csv",
+      "size": 1049821,
+      "modified": "2026-11-07 15:53:24",
+      "is_zero_byte": false
+    },
+    {
+      "path": "02_RESEARCH_LIBRARY_SELECTION\\APPROVED_LIBRARY_CANDIDATES.xlsx",
+      "name": "APPROVED_LIBRARY_CANDIDATES.xlsx",
+      "size": 71533,
+      "modified": "2026-11-07 15:59:30",
+      "is_zero_byte": false
+    },
+    {
+      "path": "02_RESEARCH_LIBRARY_SELECTION\\CORE_RESEARCH_SOURCES.xlsx",
+      "name": "CORE_RESEARCH_SOURCES.xlsx",
+      "size": 63600,
+      "modified": "2026-11-07 15:57:31",
+      "is_zero_byte": false
+    },
+    {
+      "path": "02_RESEARCH_LIBRARY_SELECTION\\FINAL_LIBRARY_SELECTION_REVIEW.md",
+      "name": "FINAL_LIBRARY_SELECTION_REVIEW.md",
+      "size": 903,
+      "modified": "2026-11-07 15:59:34",
+      "is_zero_byte": false
+    },
+    {
+      "path": "02_RESEARCH_LIBRARY_SELECTION\\SOURCE_PRIORITY_CLASSIFICATION.xlsx",
+      "name": "SOURCE_PRIORITY_CLASSIFICATION.xlsx",
+      "size": 526418,
+      "modified": "2026-11-07 15:57:30",
+      "is_zero_byte": false
+    },
+    {
+      "path": "03_METHODOLOGY_APPROVAL_GATE\\APPROVAL_GATE_CHECKLIST.csv",
+      "name": "APPROVAL_GATE_CHECKLIST.csv",
+      "size": 1138,
+      "modified": "2026-11-07 20:27:10",
+      "is_zero_byte": false
+    },
+    {
+      "path": "03_METHODOLOGY_APPROVAL_GATE\\APPROVAL_GATE_FILE_MANIFEST.csv",
+      "name": "APPROVAL_GATE_FILE_MANIFEST.csv",
+      "size": 1729,
+      "modified": "2026-11-07 20:27:17",
+      "is_zero_byte": false
+    },
+    {
+      "path": "03_METHODOLOGY_APPROVAL_GATE\\METHODOLOGY_V2_APPROVAL_DOSSIER.md",
+      "name": "METHODOLOGY_V2_APPROVAL_DOSSIER.md",
+      "size": 7355,
+      "modified": "2026-11-07 20:27:02",
+      "is_zero_byte": false
+    },
+    {
+      "path": "03_THESIS_RESEARCH_LIBRARY\\THESIS_LIBRARY_COMPLETION_REPORT.md",
+      "name": "THESIS_LIBRARY_COMPLETION_REPORT.md",
+      "size": 209,
+      "modified": "2026-11-07 16:03:44",
+      "is_zero_byte": false
+    },
+    {
+      "path": "03_THESIS_RESEARCH_LIBRARY\\THESIS_LIBRARY_COPY_LOG.csv",
+      "name": "THESIS_LIBRARY_COPY_LOG.csv",
+      "size": 23199,
+      "modified": "2026-11-07 16:03:32",
+      "is_zero_byte": false
+    },
+    {
+      "path": "03_THESIS_RESEARCH_LIBRARY\\THESIS_LIBRARY_SHA256_MANIFEST.csv",
+      "name": "THESIS_LIBRARY_SHA256_MANIFEST.csv",
+      "size": 14,
+      "modified": "2026-11-07 16:03:32",
+      "is_zero_byte": false
+    },
+    {
+      "path": "03_THESIS_RESEARCH_LIBRARY\\THESIS_LIBRARY_STRUCTURE_REPORT.md",
+      "name": "THESIS_LIBRARY_STRUCTURE_REPORT.md",
+      "size": 206,
+      "modified": "2026-11-07 16:03:44",
+      "is_zero_byte": false
+    },
+    {
+      "path": "04_POETRY_EVIDENCE_VERIFICATION\\POETRY_EVIDENCE_METHODOLOGY.md",
+      "name": "POETRY_EVIDENCE_METHODOLOGY.md",
+      "size": 535,
+      "modified": "2026-11-07 16:07:37",
+      "is_zero_byte": false
+    },
+    {
+      "path": "04_POETRY_EVIDENCE_VERIFICATION\\POETRY_EVIDENCE_PROGRESS_REPORT.md",
+      "name": "POETRY_EVIDENCE_PROGRESS_REPORT.md",
+      "size": 347,
+      "modified": "2026-11-07 16:07:37",
+      "is_zero_byte": false
+    },
+    {
+      "path": "04_POETRY_EVIDENCE_VERIFICATION\\THESIS_MARGINALIA_REFERENCES.csv",
+      "name": "THESIS_MARGINALIA_REFERENCES.csv",
+      "size": 62838,
+      "modified": "2026-11-07 20:04:57",
+      "is_zero_byte": false
+    },
+    {
+      "path": "04_POETRY_EVIDENCE_VERIFICATION\\01_SAMPLE_AUDIT\\METHODOLOGY_APPROVAL_RECOMMENDATION.md",
+      "name": "METHODOLOGY_APPROVAL_RECOMMENDATION.md",
+      "size": 465,
+      "modified": "2026-11-07 16:08:59",
+      "is_zero_byte": false
+    },
+    {
+      "path": "04_POETRY_EVIDENCE_VERIFICATION\\01_SAMPLE_AUDIT\\METHODOLOGY_GAPS_REPORT.md",
+      "name": "METHODOLOGY_GAPS_REPORT.md",
+      "size": 664,
+      "modified": "2026-11-07 16:08:59",
+      "is_zero_byte": false
+    },
+    {
+      "path": "04_POETRY_EVIDENCE_VERIFICATION\\01_SAMPLE_AUDIT\\SAMPLE_10_SCIENTIFIC_AUDIT.csv",
+      "name": "SAMPLE_10_SCIENTIFIC_AUDIT.csv",
+      "size": 601,
+      "modified": "2026-11-07 16:08:59",
+      "is_zero_byte": false
+    },
+    {
+      "path": "04_POETRY_EVIDENCE_VERIFICATION\\02_MARGINALIA_AUDIT\\MARGINALIA_ANOMALIES.csv",
+      "name": "MARGINALIA_ANOMALIES.csv",
+      "size": 3049,
+      "modified": "2026-11-07 20:17:40",
+      "is_zero_byte": false
+    },
+    {
+      "path": "04_POETRY_EVIDENCE_VERIFICATION\\02_MARGINALIA_AUDIT\\MARGINALIA_COMPLETENESS_SUMMARY.md",
+      "name": "MARGINALIA_COMPLETENESS_SUMMARY.md",
+      "size": 1230,
+      "modified": "2026-11-07 20:17:59",
+      "is_zero_byte": false
+    },
+    {
+      "path": "04_POETRY_EVIDENCE_VERIFICATION\\02_MARGINALIA_AUDIT\\MARGINALIA_EXACT_MATCH_AUDIT.csv",
+      "name": "MARGINALIA_EXACT_MATCH_AUDIT.csv",
+      "size": 3280,
+      "modified": "2026-11-07 20:17:55",
+      "is_zero_byte": false
+    },
+    {
+      "path": "04_POETRY_EVIDENCE_VERIFICATION\\02_MARGINALIA_AUDIT\\MARGINALIA_VALIDATION_REPORT.md",
+      "name": "MARGINALIA_VALIDATION_REPORT.md",
+      "size": 2405,
+      "modified": "2026-11-07 20:17:16",
+      "is_zero_byte": false
+    },
+    {
+      "path": "04_POETRY_EVIDENCE_VERIFICATION\\02_REVISED_AUDIT\\ATTRIBUTION_EVIDENCE_REGISTER.xlsx",
+      "name": "ATTRIBUTION_EVIDENCE_REGISTER.xlsx",
+      "size": 6980,
+      "modified": "2026-11-07 16:36:51",
+      "is_zero_byte": false
+    },
+    {
+      "path": "04_POETRY_EVIDENCE_VERIFICATION\\02_REVISED_AUDIT\\METHODOLOGY_FINAL_APPROVAL_REQUEST.md",
+      "name": "METHODOLOGY_FINAL_APPROVAL_REQUEST.md",
+      "size": 249,
+      "modified": "2026-11-07 16:11:30",
+      "is_zero_byte": false
+    },
+    {
+      "path": "04_POETRY_EVIDENCE_VERIFICATION\\02_REVISED_AUDIT\\NARRATIVE_VARIANTS_REGISTER_V2.xlsx",
+      "name": "NARRATIVE_VARIANTS_REGISTER_V2.xlsx",
+      "size": 7302,
+      "modified": "2026-11-07 16:36:51",
+      "is_zero_byte": false
+    },
+    {
+      "path": "04_POETRY_EVIDENCE_VERIFICATION\\02_REVISED_AUDIT\\POETRY_EVIDENCE_MASTER_V2.xlsx",
+      "name": "POETRY_EVIDENCE_MASTER_V2.xlsx",
+      "size": 14577,
+      "modified": "2026-11-07 17:14:41",
+      "is_zero_byte": false
+    },
+    {
+      "path": "04_POETRY_EVIDENCE_VERIFICATION\\02_REVISED_AUDIT\\REVISED_METHODOLOGY_V2.md",
+      "name": "REVISED_METHODOLOGY_V2.md",
+      "size": 333,
+      "modified": "2026-11-07 16:11:30",
+      "is_zero_byte": false
+    },
+    {
+      "path": "04_POETRY_EVIDENCE_VERIFICATION\\02_REVISED_AUDIT\\SAMPLE_10_REAUDIT_REPORT.md",
+      "name": "SAMPLE_10_REAUDIT_REPORT.md",
+      "size": 1116,
+      "modified": "2026-11-07 16:12:59",
+      "is_zero_byte": false
+    },
+    {
+      "path": "04_POETRY_EVIDENCE_VERIFICATION\\02_REVISED_AUDIT\\SOURCE_INDEPENDENCE_ANALYSIS.xlsx",
+      "name": "SOURCE_INDEPENDENCE_ANALYSIS.xlsx",
+      "size": 6669,
+      "modified": "2026-11-07 16:36:51",
+      "is_zero_byte": false
+    },
+    {
+      "path": "05_THESIS_FULL_REFERENCES_AUDIT\\ANOMALIES_REPORT.md",
+      "name": "ANOMALIES_REPORT.md",
+      "size": 1870,
+      "modified": "2026-11-07 20:55:18",
+      "is_zero_byte": false
+    },
+    {
+      "path": "05_THESIS_FULL_REFERENCES_AUDIT\\APPROVAL_GATE_CHECKLIST.csv",
+      "name": "APPROVAL_GATE_CHECKLIST.csv",
+      "size": 826,
+      "modified": "2026-11-07 20:56:02",
+      "is_zero_byte": false
+    },
+    {
+      "path": "05_THESIS_FULL_REFERENCES_AUDIT\\FULL_REFERENCES_AUDIT_REPORT.md",
+      "name": "FULL_REFERENCES_AUDIT_REPORT.md",
+      "size": 4708,
+      "modified": "2026-11-07 20:54:55",
+      "is_zero_byte": false
+    },
+    {
+      "path": "05_THESIS_FULL_REFERENCES_AUDIT\\MARGINALIA_FINAL_STATISTICS.csv",
+      "name": "MARGINALIA_FINAL_STATISTICS.csv",
+      "size": 192,
+      "modified": "2026-11-07 20:55:03",
+      "is_zero_byte": false
+    },
+    {
+      "path": "05_THESIS_FULL_REFERENCES_AUDIT\\METHODOLOGY_V2_FINAL_APPROVAL_REQUEST.md",
+      "name": "METHODOLOGY_V2_FINAL_APPROVAL_REQUEST.md",
+      "size": 2835,
+      "modified": "2026-11-07 20:55:55",
+      "is_zero_byte": false
+    },
+    {
+      "path": "05_THESIS_FULL_REFERENCES_AUDIT\\REFERENCES_DETAILED.csv",
+      "name": "REFERENCES_DETAILED.csv",
+      "size": 134,
+      "modified": "2026-11-07 21:02:26",
+      "is_zero_byte": false
+    },
+    {
+      "path": "05_THESIS_FULL_REFERENCES_AUDIT\\REFERENCES_EXTRACTED.csv",
+      "name": "REFERENCES_EXTRACTED.csv",
+      "size": 626184,
+      "modified": "2026-11-07 21:20:54",
+      "is_zero_byte": false
+    },
+    {
+      "path": "05_THESIS_FULL_REFERENCES_AUDIT\\REFERENCES_SUMMARY.txt",
+      "name": "REFERENCES_SUMMARY.txt",
+      "size": 786,
+      "modified": "2026-11-07 21:02:26",
+      "is_zero_byte": false
+    },
+    {
+      "path": "05_THESIS_FULL_REFERENCES_AUDIT\\SAMPLE_10_FINAL_VERIFICATION.csv",
+      "name": "SAMPLE_10_FINAL_VERIFICATION.csv",
+      "size": 0,
+      "modified": "2026-11-07 20:56:59",
+      "is_zero_byte": true
+    },
+    {
+      "path": "05_THESIS_FULL_REFERENCES_AUDIT\\STATISTICAL_CONSISTENCY_REPORT.md",
+      "name": "STATISTICAL_CONSISTENCY_REPORT.md",
+      "size": 2422,
+      "modified": "2026-11-07 20:55:42",
+      "is_zero_byte": false
+    },
+    {
+      "path": "05_THESIS_FULL_REFERENCES_AUDIT\\summary_final.txt",
+      "name": "summary_final.txt",
+      "size": 2926,
+      "modified": "2026-11-07 21:03:42",
+      "is_zero_byte": false
+    },
+    {
+      "path": "05_THESIS_FULL_REFERENCES_AUDIT\\WITNESS_2_FINAL_REVIEW.md",
+      "name": "WITNESS_2_FINAL_REVIEW.md",
+      "size": 3865,
+      "modified": "2026-11-07 20:55:27",
+      "is_zero_byte": false
+    },
+    {
+      "path": "05_THESIS_FULL_REFERENCES_AUDIT\\WITNESS_53_FINAL_REVIEW.md",
+      "name": "WITNESS_53_FINAL_REVIEW.md",
+      "size": 1698,
+      "modified": "2026-11-07 20:55:34",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_REMEDIATION\\01_EVIDENCE_RECONCILIATION\\G4_R01_DECISION_REQUIRED.csv",
+      "name": "G4_R01_DECISION_REQUIRED.csv",
+      "size": 3283,
+      "modified": "2026-11-16 08:28:09",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_REMEDIATION\\01_EVIDENCE_RECONCILIATION\\G4_R01_RECONCILIATION.xlsx",
+      "name": "G4_R01_RECONCILIATION.xlsx",
+      "size": 3067,
+      "modified": "2026-11-16 08:27:46",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_REMEDIATION\\01_EVIDENCE_RECONCILIATION\\G4_R01_RECONCILIATION_REPORT.json",
+      "name": "G4_R01_RECONCILIATION_REPORT.json",
+      "size": 4974,
+      "modified": "2026-11-16 08:27:58",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_REMEDIATION\\01_EVIDENCE_RECONCILIATION\\G4_R01_SUMMARY.json",
+      "name": "G4_R01_SUMMARY.json",
+      "size": 2744,
+      "modified": "2026-11-16 08:28:21",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_REMEDIATION\\02_TEXTUAL_HISTORICAL_VERIFICATION\\G4_R02_SUMMARY.json",
+      "name": "G4_R02_SUMMARY.json",
+      "size": 4465,
+      "modified": "2026-11-16 08:30:02",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_REMEDIATION\\02_TEXTUAL_HISTORICAL_VERIFICATION\\G4_R02_TEXTUAL_HISTORICAL_MASTER.xlsx",
+      "name": "G4_R02_TEXTUAL_HISTORICAL_MASTER.xlsx",
+      "size": 3480,
+      "modified": "2026-11-16 08:29:20",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_REMEDIATION\\02_TEXTUAL_HISTORICAL_VERIFICATION\\G4_R02_UNRESOLVED_RECORDS.xlsx",
+      "name": "G4_R02_UNRESOLVED_RECORDS.xlsx",
+      "size": 3596,
+      "modified": "2026-11-16 08:29:43",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_REMEDIATION\\02_TEXTUAL_HISTORICAL_VERIFICATION\\G4_R02_VERIFICATION_REPORT.json",
+      "name": "G4_R02_VERIFICATION_REPORT.json",
+      "size": 5683,
+      "modified": "2026-11-16 08:29:31",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_REMEDIATION\\03_REFERENCE_VERIFICATION\\G4_R03_REFERENCE_AUDIT.json",
+      "name": "G4_R03_REFERENCE_AUDIT.json",
+      "size": 853,
+      "modified": "2026-11-16 08:37:32",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_REMEDIATION\\03_REFERENCE_VERIFICATION\\G4_R03_REFERENCE_MASTER.xlsx",
+      "name": "G4_R03_REFERENCE_MASTER.xlsx",
+      "size": 5127,
+      "modified": "2026-11-16 08:30:27",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_REMEDIATION\\03_REFERENCE_VERIFICATION\\G4_R03_SUMMARY.json",
+      "name": "G4_R03_SUMMARY.json",
+      "size": 1448,
+      "modified": "2026-11-16 08:37:37",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_REMEDIATION\\04_CULTURAL_ANALYSIS\\G4_R04_CULTURAL_ANALYSIS_AUDIT.xlsx",
+      "name": "G4_R04_CULTURAL_ANALYSIS_AUDIT.xlsx",
+      "size": 5777,
+      "modified": "2026-11-16 08:41:11",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_REMEDIATION\\04_CULTURAL_ANALYSIS\\G4_R04_CULTURAL_ANALYSIS_REPORT.json",
+      "name": "G4_R04_CULTURAL_ANALYSIS_REPORT.json",
+      "size": 5791,
+      "modified": "2026-11-16 08:41:33",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_REMEDIATION\\04_CULTURAL_ANALYSIS\\G4_R04_DOCUMENTATION_GAPS.xlsx",
+      "name": "G4_R04_DOCUMENTATION_GAPS.xlsx",
+      "size": 3686,
+      "modified": "2026-11-16 08:41:20",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_REMEDIATION\\04_CULTURAL_ANALYSIS\\G4_R04_RESEARCHER_DECISIONS.xlsx",
+      "name": "G4_R04_RESEARCHER_DECISIONS.xlsx",
+      "size": 5708,
+      "modified": "2026-11-16 08:41:49",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_REMEDIATION\\04_CULTURAL_ANALYSIS\\G4_R04_SOURCE_TRACEABILITY.csv",
+      "name": "G4_R04_SOURCE_TRACEABILITY.csv",
+      "size": 5139,
+      "modified": "2026-11-16 08:42:26",
+      "is_zero_byte": false
+    },
+    {
+      "path": "G4_REMEDIATION\\04_CULTURAL_ANALYSIS\\G4_R04_SUMMARY.json",
+      "name": "G4_R04_SUMMARY.json",
+      "size": 3156,
+      "modified": "2026-11-16 08:42:37",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\build_g4_001_master.py",
+      "name": "build_g4_001_master.py",
+      "size": 6696,
+      "modified": "2026-11-13 15:47:32",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\check_g4_dirs.py",
+      "name": "check_g4_dirs.py",
+      "size": 426,
+      "modified": "2026-11-12 14:26:34",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\create_g4_dirs.py",
+      "name": "create_g4_dirs.py",
+      "size": 1046,
+      "modified": "2026-11-12 14:26:11",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\find_inventory.py",
+      "name": "find_inventory.py",
+      "size": 542,
+      "modified": "2026-11-12 14:28:01",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\g4_001_part1.py",
+      "name": "g4_001_part1.py",
+      "size": 3178,
+      "modified": "2026-11-12 14:43:42",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\g4_001_part2a.py",
+      "name": "g4_001_part2a.py",
+      "size": 5683,
+      "modified": "2026-11-12 14:48:27",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\g4_001_part2b.py",
+      "name": "g4_001_part2b.py",
+      "size": 3182,
+      "modified": "2026-11-12 14:48:51",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\g4_002_analyze.py",
+      "name": "g4_002_analyze.py",
+      "size": 801,
+      "modified": "2026-11-12 15:20:07",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\read_inventory.py",
+      "name": "read_inventory.py",
+      "size": 1199,
+      "modified": "2026-11-12 14:27:19",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\run_check.bat",
+      "name": "run_check.bat",
+      "size": 205,
+      "modified": "2026-11-12 14:27:00",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\WORK_SUMMARY.md",
+      "name": "WORK_SUMMARY.md",
+      "size": 6604,
+      "modified": "2026-11-13 22:35:12",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\00_CONTROL\\G0_ASSET_MANIFEST_V1.txt",
+      "name": "G0_ASSET_MANIFEST_V1.txt",
+      "size": 691,
+      "modified": "2026-11-08 10:43:53",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\00_CONTROL\\MASTER_AUDIT_V1.docx",
+      "name": "MASTER_AUDIT_V1.docx",
+      "size": 1945,
+      "modified": "2026-11-08 10:43:28",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\00_CONTROL\\DECISION_LOG\\README.txt",
+      "name": "README.txt",
+      "size": 2625,
+      "modified": "2026-11-08 10:43:33",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\00_CONTROL\\PROJECT_FINAL_VALIDATION\\build_phase1.py",
+      "name": "build_phase1.py",
+      "size": 18060,
+      "modified": "2026-11-11 12:58:52",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\00_CONTROL\\PROJECT_FINAL_VALIDATION\\FINAL_THESIS_STRUCTURE_AND_CHAPTER_MAP.xlsx",
+      "name": "FINAL_THESIS_STRUCTURE_AND_CHAPTER_MAP.xlsx",
+      "size": 8078,
+      "modified": "2026-11-11 15:06:41",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\00_CONTROL\\PROJECT_FINAL_VALIDATION\\G1_G2_G3_CROSS_GATE_TRACEABILITY.xlsx",
+      "name": "G1_G2_G3_CROSS_GATE_TRACEABILITY.xlsx",
+      "size": 8419,
+      "modified": "2026-11-11 15:06:41",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\00_CONTROL\\PROJECT_FINAL_VALIDATION\\G2_FINAL_CORRECTED_COMPARATIVE_MATRIX.xlsx",
+      "name": "G2_FINAL_CORRECTED_COMPARATIVE_MATRIX.xlsx",
+      "size": 9111,
+      "modified": "2026-11-11 15:05:16",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\00_CONTROL\\PROJECT_FINAL_VALIDATION\\G2_FINAL_CORRECTED_DIRECT_STUDIES_ANALYSIS.docx",
+      "name": "G2_FINAL_CORRECTED_DIRECT_STUDIES_ANALYSIS.docx",
+      "size": 44354,
+      "modified": "2026-11-11 15:04:24",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\00_CONTROL\\PROJECT_FINAL_VALIDATION\\G2_FINAL_EVIDENCE_AND_LIMITATIONS_LOG.md",
+      "name": "G2_FINAL_EVIDENCE_AND_LIMITATIONS_LOG.md",
+      "size": 6534,
+      "modified": "2026-11-11 15:05:16",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\00_CONTROL\\PROJECT_FINAL_VALIDATION\\PROJECT_ACTUAL_FILE_INVENTORY.xlsx",
+      "name": "PROJECT_ACTUAL_FILE_INVENTORY.xlsx",
+      "size": 29312,
+      "modified": "2026-11-11 15:06:41",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\00_CONTROL\\PROJECT_FINAL_VALIDATION\\PROJECT_FINAL_ACCEPTANCE_REGISTER.xlsx",
+      "name": "PROJECT_FINAL_ACCEPTANCE_REGISTER.xlsx",
+      "size": 33762,
+      "modified": "2026-11-11 15:08:21",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\00_CONTROL\\PROJECT_FINAL_VALIDATION\\PROJECT_FINAL_VALIDATION_EXECUTION_LOG.md",
+      "name": "PROJECT_FINAL_VALIDATION_EXECUTION_LOG.md",
+      "size": 5895,
+      "modified": "2026-11-11 15:09:27",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\00_CONTROL\\PROJECT_FINAL_VALIDATION\\PROJECT_FINAL_VALIDATION_REPORT.docx",
+      "name": "PROJECT_FINAL_VALIDATION_REPORT.docx",
+      "size": 41531,
+      "modified": "2026-11-11 15:09:27",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\00_CONTROL\\PROJECT_FINAL_VALIDATION\\REFERENCE_VERSION_FINAL_VERIFICATION.docx",
+      "name": "REFERENCE_VERSION_FINAL_VERIFICATION.docx",
+      "size": 37993,
+      "modified": "2026-11-11 15:06:41",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\00_G4_READINESS\\G4_000_READINESS_AND_PREREQUISITES_AUDIT.md",
+      "name": "G4_000_READINESS_AND_PREREQUISITES_AUDIT.md",
+      "size": 8988,
+      "modified": "2026-11-12 14:25:18",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\02_G1_002_THESIS_DIAGNOSIS\\G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx",
+      "name": "G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx",
+      "size": 2816,
+      "modified": "2026-11-09 16:24:13",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\02_G1_002_THESIS_DIAGNOSIS\\G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx",
+      "name": "G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx",
+      "size": 4807,
+      "modified": "2026-11-09 16:25:10",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\02_G1_002_THESIS_DIAGNOSIS\\G1_002_03_RESEARCH_PLAN_EXECUTION_MATRIX.xlsx",
+      "name": "G1_002_03_RESEARCH_PLAN_EXECUTION_MATRIX.xlsx",
+      "size": 2543,
+      "modified": "2026-11-09 16:25:33",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\02_G1_002_THESIS_DIAGNOSIS\\G1_002_04_THESIS_LOGICAL_STRUCTURE_MAP.docx",
+      "name": "G1_002_04_THESIS_LOGICAL_STRUCTURE_MAP.docx",
+      "size": 2048,
+      "modified": "2026-11-09 16:25:46",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\02_G1_002_THESIS_DIAGNOSIS\\G1_002_05_POETRY_EVIDENCE_DIAGNOSTIC.xlsx",
+      "name": "G1_002_05_POETRY_EVIDENCE_DIAGNOSTIC.xlsx",
+      "size": 3316,
+      "modified": "2026-11-09 16:26:10",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\02_G1_002_THESIS_DIAGNOSIS\\G1_002_06_FOOTNOTES_BIBLIOGRAPHY_DIAGNOSTIC.xlsx",
+      "name": "G1_002_06_FOOTNOTES_BIBLIOGRAPHY_DIAGNOSTIC.xlsx",
+      "size": 2717,
+      "modified": "2026-11-09 16:26:39",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\02_G1_002_THESIS_DIAGNOSIS\\G1_002_07_SCIENTIFIC_GAPS_REGISTER.xlsx",
+      "name": "G1_002_07_SCIENTIFIC_GAPS_REGISTER.xlsx",
+      "size": 5198,
+      "modified": "2026-11-09 16:28:39",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\02_G1_002_THESIS_DIAGNOSIS\\G1_002_08_CHAPTER_COMPLETENESS_MATRIX.xlsx",
+      "name": "G1_002_08_CHAPTER_COMPLETENESS_MATRIX.xlsx",
+      "size": 2621,
+      "modified": "2026-11-09 16:29:06",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\02_G1_002_THESIS_DIAGNOSIS\\G1_002_09_EXECUTION_AND_EVIDENCE_LOG.md",
+      "name": "G1_002_09_EXECUTION_AND_EVIDENCE_LOG.md",
+      "size": 5251,
+      "modified": "2026-11-10 14:01:50",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\03_G1_002_RECONCILIATION\\G1_002R_01_REFERENCE_VERSION_VERIFICATION.xlsx",
+      "name": "G1_002R_01_REFERENCE_VERSION_VERIFICATION.xlsx",
+      "size": 4056,
+      "modified": "2026-11-10 14:20:46",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\03_G1_002_RECONCILIATION\\G1_002R_02_PREVIOUS_DIAGNOSIS_REVALIDATION.docx",
+      "name": "G1_002R_02_PREVIOUS_DIAGNOSIS_REVALIDATION.docx",
+      "size": 4990,
+      "modified": "2026-11-10 14:21:10",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\03_G1_002_RECONCILIATION\\G1_002R_03_CHAPTER_EIGHT_COMPLETENESS_AUDIT.docx",
+      "name": "G1_002R_03_CHAPTER_EIGHT_COMPLETENESS_AUDIT.docx",
+      "size": 5562,
+      "modified": "2026-11-10 14:22:35",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\03_G1_002_RECONCILIATION\\G1_002R_04_CHAPTER_CONSISTENCY_MATRIX.xlsx",
+      "name": "G1_002R_04_CHAPTER_CONSISTENCY_MATRIX.xlsx",
+      "size": 4267,
+      "modified": "2026-11-10 14:22:58",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\03_G1_DIAGNOSIS\\03_G1_002_RECONCILIATION\\G1_002R_05_EVIDENCE_AND_CITATION_RECONCILIATION.xlsx",
+      "name": "G1_002R_05_EVIDENCE_AND_CITATION_RECONCILIATION.xlsx",
+      "size": 4628,
+      "modified": "2026-11-10 14:24:17",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\04_LOGS\\CHANGE_HISTORY\\CHANGE_HISTORY_LOG.txt",
+      "name": "CHANGE_HISTORY_LOG.txt",
+      "size": 975,
+      "modified": "2026-11-08 10:44:27",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\04_LOGS\\FILE_INVENTORY\\FILE_INTEGRITY_REPORT.txt",
+      "name": "FILE_INTEGRITY_REPORT.txt",
+      "size": 5089,
+      "modified": "2026-11-08 10:44:02",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\04_LOGS\\VALIDATION\\MISSING_ASSETS_REGISTER.txt",
+      "name": "MISSING_ASSETS_REGISTER.txt",
+      "size": 4354,
+      "modified": "2026-11-08 10:44:09",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\05_G3_METHODOLOGY_DESIGN\\02_G3_002_FINAL_METHODOLOGY\\G3_002_01_FINAL_METHODOLOGICAL_PROTOCOL.docx",
+      "name": "G3_002_01_FINAL_METHODOLOGICAL_PROTOCOL.docx",
+      "size": 42124,
+      "modified": "2026-11-11 15:29:36",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\05_G3_METHODOLOGY_DESIGN\\02_G3_002_FINAL_METHODOLOGY\\G3_002_02_OPERATIONAL_METHODOLOGY_MATRIX.xlsx",
+      "name": "G3_002_02_OPERATIONAL_METHODOLOGY_MATRIX.xlsx",
+      "size": 24792,
+      "modified": "2026-11-11 15:30:55",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\05_G3_METHODOLOGY_DESIGN\\02_G3_002_FINAL_METHODOLOGY\\G3_002_03_STANDARD_EVIDENCE_ANALYSIS_TEMPLATE.xlsx",
+      "name": "G3_002_03_STANDARD_EVIDENCE_ANALYSIS_TEMPLATE.xlsx",
+      "size": 14546,
+      "modified": "2026-11-11 15:32:53",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\05_G3_METHODOLOGY_DESIGN\\02_G3_002_FINAL_METHODOLOGY\\G3_002_04_METHODOLOGY_PILOT_VALIDATION_REPORT.docx",
+      "name": "G3_002_04_METHODOLOGY_PILOT_VALIDATION_REPORT.docx",
+      "size": 47356,
+      "modified": "2026-11-11 15:40:55",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\05_G3_METHODOLOGY_DESIGN\\02_G3_002_FINAL_METHODOLOGY\\G3_002_05_METHOD_TO_CHAPTER_TRACEABILITY.xlsx",
+      "name": "G3_002_05_METHOD_TO_CHAPTER_TRACEABILITY.xlsx",
+      "size": 9204,
+      "modified": "2026-11-11 15:41:33",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\05_G3_METHODOLOGY_DESIGN\\02_G3_002_FINAL_METHODOLOGY\\G3_002_06_METHOD_DECISIONS_AND_LIMITATIONS_LOG.md",
+      "name": "G3_002_06_METHOD_DECISIONS_AND_LIMITATIONS_LOG.md",
+      "size": 6444,
+      "modified": "2026-11-11 15:42:11",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\05_G3_METHODOLOGY_DESIGN\\02_G3_002_FINAL_METHODOLOGY\\G3_002_07_G3_GATE_FINAL_COMPLETION_REPORT.docx",
+      "name": "G3_002_07_G3_GATE_FINAL_COMPLETION_REPORT.docx",
+      "size": 38895,
+      "modified": "2026-11-11 15:42:53",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\\00_G4_READINESS\\G4_000_READINESS_AND_PREREQUISITES_AUDIT.md",
+      "name": "G4_000_READINESS_AND_PREREQUISITES_AUDIT.md",
+      "size": 10344,
+      "modified": "2026-11-11 16:25:18",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\\01_G4_001_EVIDENCE_BASELINE\\G4_001_01_POETRY_EVIDENCE_MASTER.xlsx",
+      "name": "G4_001_01_POETRY_EVIDENCE_MASTER.xlsx",
+      "size": 116908,
+      "modified": "2026-11-12 14:48:37",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\\01_G4_001_EVIDENCE_BASELINE\\G4_001_02_MANUSCRIPT_EVIDENCE_INVENTORY.xlsx",
+      "name": "G4_001_02_MANUSCRIPT_EVIDENCE_INVENTORY.xlsx",
+      "size": 91653,
+      "modified": "2026-11-12 14:48:37",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\\01_G4_001_EVIDENCE_BASELINE\\G4_001_03_EVIDENCE_MATCHING_AND_DUPLICATION_REPORT.xlsx",
+      "name": "G4_001_03_EVIDENCE_MATCHING_AND_DUPLICATION_REPORT.xlsx",
+      "size": 8364,
+      "modified": "2026-11-12 14:48:37",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\\01_G4_001_EVIDENCE_BASELINE\\G4_001_04_CHAPTER_EVIDENCE_DISTRIBUTION.xlsx",
+      "name": "G4_001_04_CHAPTER_EVIDENCE_DISTRIBUTION.xlsx",
+      "size": 5617,
+      "modified": "2026-11-12 14:49:14",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\\01_G4_001_EVIDENCE_BASELINE\\G4_001_05_G4_001_COMPLETION_REPORT.md",
+      "name": "G4_001_05_G4_001_COMPLETION_REPORT.md",
+      "size": 592,
+      "modified": "2026-11-12 14:49:14",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\\01_G4_001_EVIDENCE_BASELINE\\g4_001_data.json",
+      "name": "g4_001_data.json",
+      "size": 578554,
+      "modified": "2026-11-12 14:44:07",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\\02_G4_002_TEXTUAL_HISTORICAL_VERIFICATION\\BATCH_01_EVD0001_TO_0025\\G4_002_03_VARIANTS_AND_READINGS_REGISTER.xlsx",
+      "name": "G4_002_03_VARIANTS_AND_READINGS_REGISTER.xlsx",
+      "size": 6686,
+      "modified": "2026-11-12 15:21:02",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\\02_G4_002_TEXTUAL_HISTORICAL_VERIFICATION\\BATCH_01_EVD0001_TO_0025\\G4_002_04_ATTRIBUTION_ASSESSMENT_REGISTER.xlsx",
+      "name": "G4_002_04_ATTRIBUTION_ASSESSMENT_REGISTER.xlsx",
+      "size": 7088,
+      "modified": "2026-11-12 15:21:16",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_FIELD_VERIFICATION\\05_G4_005_CHAPTER_DOSSIERS\\G4_005_CH00_PRELIMINARY_DOSSIER.docx",
+      "name": "G4_005_CH00_PRELIMINARY_DOSSIER.docx",
+      "size": 2012,
+      "modified": "2026-11-12 18:46:28",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_FIELD_VERIFICATION\\05_G4_005_CHAPTER_DOSSIERS\\G4_005_CH01_RELIGIOUS_PATTERN_DOSSIER.docx",
+      "name": "G4_005_CH01_RELIGIOUS_PATTERN_DOSSIER.docx",
+      "size": 1488,
+      "modified": "2026-11-12 18:46:42",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_FIELD_VERIFICATION\\05_G4_005_CHAPTER_DOSSIERS\\G4_005_CH02_SOCIAL_ETHICAL_DOSSIER.docx",
+      "name": "G4_005_CH02_SOCIAL_ETHICAL_DOSSIER.docx",
+      "size": 1162,
+      "modified": "2026-11-12 18:46:50",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_FIELD_VERIFICATION\\05_G4_005_CHAPTER_DOSSIERS\\G4_005_CH03_POLITICAL_PATTERN_DOSSIER.docx",
+      "name": "G4_005_CH03_POLITICAL_PATTERN_DOSSIER.docx",
+      "size": 1306,
+      "modified": "2026-11-12 18:46:58",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_FIELD_VERIFICATION\\05_G4_005_CHAPTER_DOSSIERS\\G4_005_CH04_ECONOMIC_PATTERN_DOSSIER.docx",
+      "name": "G4_005_CH04_ECONOMIC_PATTERN_DOSSIER.docx",
+      "size": 1046,
+      "modified": "2026-11-12 18:47:08",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_FIELD_VERIFICATION\\05_G4_005_CHAPTER_DOSSIERS\\G4_005_CH05_TRIBAL_PATTERN_DOSSIER.docx",
+      "name": "G4_005_CH05_TRIBAL_PATTERN_DOSSIER.docx",
+      "size": 1039,
+      "modified": "2026-11-12 18:47:17",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_FIELD_VERIFICATION\\05_G4_005_CHAPTER_DOSSIERS\\G4_005_CH06_GENDER_POWER_DOSSIER.docx",
+      "name": "G4_005_CH06_GENDER_POWER_DOSSIER.docx",
+      "size": 1049,
+      "modified": "2026-11-12 18:47:26",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_FIELD_VERIFICATION\\05_G4_005_CHAPTER_DOSSIERS\\G4_005_CH07_SYMBOLIC_IMAGINARY_DOSSIER.docx",
+      "name": "G4_005_CH07_SYMBOLIC_IMAGINARY_DOSSIER.docx",
+      "size": 1689,
+      "modified": "2026-11-12 18:47:41",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_FIELD_VERIFICATION\\05_G4_005_CHAPTER_DOSSIERS\\G4_005_CH08_MARTIAL_DISCOURSE_DOSSIER.docx",
+      "name": "G4_005_CH08_MARTIAL_DISCOURSE_DOSSIER.docx",
+      "size": 1032,
+      "modified": "2026-11-12 18:47:49",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_FIELD_VERIFICATION\\05_G4_005_CHAPTER_DOSSIERS\\G4_005_COMPLETION_REPORT.md",
+      "name": "G4_005_COMPLETION_REPORT.md",
+      "size": 5025,
+      "modified": "2026-11-12 18:48:25",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_FIELD_VERIFICATION\\06_G4_FINAL_QUALITY_CONTROL\\G4-QA01_SPOT_CHECK_REPORT.md",
+      "name": "G4-QA01_SPOT_CHECK_REPORT.md",
+      "size": 3661,
+      "modified": "2026-11-12 18:52:51",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\06_G4_FIELD_VERIFICATION\\06_G4_FINAL_QUALITY_CONTROL\\G4_QUALITY_CONTROL_AND_CORRECTION_LOG.xlsx",
+      "name": "G4_QUALITY_CONTROL_AND_CORRECTION_LOG.xlsx",
+      "size": 5438,
+      "modified": "2026-11-12 19:17:51",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\07_PRODUCTION_PHASE\\01_النسخة_المرجعية_المطهرة_لغوياً.docx",
+      "name": "01_النسخة_المرجعية_المطهرة_لغوياً.docx",
+      "size": 610460,
+      "modified": "2026-11-13 22:07:32",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\07_PRODUCTION_PHASE\\02_الفصل_السابع_بهوامش_سفلية_رسمية.docx",
+      "name": "02_الفصل_السابع_بهوامش_سفلية_رسمية.docx",
+      "size": 126377,
+      "modified": "2026-11-13 22:10:18",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\07_PRODUCTION_PHASE\\Microsoft Word Document جديد.docx",
+      "name": "Microsoft Word Document جديد.docx",
+      "size": 420454,
+      "modified": "2026-11-13 22:58:57",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_001_DEVELOPMENTAL_DIAGNOSTIC\\G5_001_00_READINESS_GATE_REPORT.docx",
+      "name": "G5_001_00_READINESS_GATE_REPORT.docx",
+      "size": 35386,
+      "modified": "2026-11-13 19:18:31",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_001_DEVELOPMENTAL_DIAGNOSTIC\\G5_001_01_PARAGRAPH_INVENTORY.xlsx",
+      "name": "G5_001_01_PARAGRAPH_INVENTORY.xlsx",
+      "size": 91643,
+      "modified": "2026-11-13 19:18:31",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_001_DEVELOPMENTAL_DIAGNOSTIC\\G5_001_02_PARAGRAPH_DECISION_MATRIX.xlsx",
+      "name": "G5_001_02_PARAGRAPH_DECISION_MATRIX.xlsx",
+      "size": 4853,
+      "modified": "2026-11-13 19:18:31",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_001_DEVELOPMENTAL_DIAGNOSTIC\\G5_001_03_CHAPTER_DIAGNOSTIC_REPORT.docx",
+      "name": "G5_001_03_CHAPTER_DIAGNOSTIC_REPORT.docx",
+      "size": 35389,
+      "modified": "2026-11-13 19:18:31",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_001_DEVELOPMENTAL_DIAGNOSTIC\\G5_001_04_REBUILD_QUEUE.xlsx",
+      "name": "G5_001_04_REBUILD_QUEUE.xlsx",
+      "size": 4856,
+      "modified": "2026-11-13 19:18:31",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_001_DEVELOPMENTAL_DIAGNOSTIC\\G5_001_05_APPROVED_CONTENT_TO_RETAIN.xlsx",
+      "name": "G5_001_05_APPROVED_CONTENT_TO_RETAIN.xlsx",
+      "size": 4848,
+      "modified": "2026-11-13 19:18:31",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_001_DEVELOPMENTAL_DIAGNOSTIC\\G5_001_06_REDUNDANCY_AND_CONFLICT_REGISTER.xlsx",
+      "name": "G5_001_06_REDUNDANCY_AND_CONFLICT_REGISTER.xlsx",
+      "size": 4859,
+      "modified": "2026-11-13 19:18:31",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_001_DEVELOPMENTAL_DIAGNOSTIC\\G5_001_07_FINAL_DIAGNOSTIC_REPORT.docx",
+      "name": "G5_001_07_FINAL_DIAGNOSTIC_REPORT.docx",
+      "size": 35361,
+      "modified": "2026-11-13 19:18:31",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5-02B_01_PROJECT_ARTIFACT_AUDIT.py",
+      "name": "G5-02B_01_PROJECT_ARTIFACT_AUDIT.py",
+      "size": 3772,
+      "modified": "2026-11-13 20:19:21",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5-02B_02_REFERENCE_AUTHORITY.py",
+      "name": "G5-02B_02_REFERENCE_AUTHORITY.py",
+      "size": 8718,
+      "modified": "2026-11-13 20:50:28",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5-02B_03_PILOT_REEXTRACT.py",
+      "name": "G5-02B_03_PILOT_REEXTRACT.py",
+      "size": 8536,
+      "modified": "2026-11-13 20:51:40",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5-02B_GLYPH_SHIFT_AUDIT.py",
+      "name": "G5-02B_GLYPH_SHIFT_AUDIT.py",
+      "size": 6674,
+      "modified": "2026-11-13 20:53:52",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_01_EXECUTION_LOG.md",
+      "name": "G5_02B_01_EXECUTION_LOG.md",
+      "size": 530,
+      "modified": "2026-11-13 20:35:55",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_01_GLYPH_SHIFT_AUDIT_REPORT.txt",
+      "name": "G5_02B_01_GLYPH_SHIFT_AUDIT_REPORT.txt",
+      "size": 6387,
+      "modified": "2026-11-13 21:28:20",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_01_PROJECT_ARTIFACT_AUDIT.xlsx",
+      "name": "G5_02B_01_PROJECT_ARTIFACT_AUDIT.xlsx",
+      "size": 10403,
+      "modified": "2026-11-13 20:35:55",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_02_REFERENCE_AUTHORITY_REPORT.docx",
+      "name": "G5_02B_02_REFERENCE_AUTHORITY_REPORT.docx",
+      "size": 35968,
+      "modified": "2026-11-13 20:50:44",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_02_REFERENCE_COMPARISON.xlsx",
+      "name": "G5_02B_02_REFERENCE_COMPARISON.xlsx",
+      "size": 5134,
+      "modified": "2026-11-13 20:50:44",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_03_PARAGRAPH_CROSSWALK.xlsx",
+      "name": "G5_02B_03_PARAGRAPH_CROSSWALK.xlsx",
+      "size": 162992,
+      "modified": "2026-11-13 20:51:54",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_03_PILOT_SECTION_REEXTRACTION.xlsx",
+      "name": "G5_02B_03_PILOT_SECTION_REEXTRACTION.xlsx",
+      "size": 422524,
+      "modified": "2026-11-13 20:51:54",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_04_EVIDENCE_SCIENTIFIC_AUDIT.xlsx",
+      "name": "G5_02B_04_EVIDENCE_SCIENTIFIC_AUDIT.xlsx",
+      "size": 18787,
+      "modified": "2026-11-13 21:37:22",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_04_intermediate.json",
+      "name": "G5_02B_04_intermediate.json",
+      "size": 344264,
+      "modified": "2026-11-13 21:35:59",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_05_CULTURAL_CLAIMS_AUDIT.xlsx",
+      "name": "G5_02B_05_CULTURAL_CLAIMS_AUDIT.xlsx",
+      "size": 5599,
+      "modified": "2026-11-13 21:51:26",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_05_intermediate.json",
+      "name": "G5_02B_05_intermediate.json",
+      "size": 1144,
+      "modified": "2026-11-13 21:47:30",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_06_intermediate.json",
+      "name": "G5_02B_06_intermediate.json",
+      "size": 53134,
+      "modified": "2026-11-13 21:50:19",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_06_VALIDATED_DECISION_MATRIX.xlsx",
+      "name": "G5_02B_06_VALIDATED_DECISION_MATRIX.xlsx",
+      "size": 18050,
+      "modified": "2026-11-13 21:51:26",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_07_intermediate.json",
+      "name": "G5_02B_07_intermediate.json",
+      "size": 419,
+      "modified": "2026-11-13 21:50:19",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_07_STATISTICS_RECONCILIATION.xlsx",
+      "name": "G5_02B_07_STATISTICS_RECONCILIATION.xlsx",
+      "size": 7276,
+      "modified": "2026-11-13 21:51:27",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_08_G4_DEPENDENCY_AUDIT.xlsx",
+      "name": "G5_02B_08_G4_DEPENDENCY_AUDIT.xlsx",
+      "size": 6081,
+      "modified": "2026-11-13 21:56:39",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_09_METHODOLOGY_STRESS_TEST.docx",
+      "name": "G5_02B_09_METHODOLOGY_STRESS_TEST.docx",
+      "size": 37065,
+      "modified": "2026-11-13 21:58:45",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_10_DIAGNOSTIC_SCHEMA.xlsx",
+      "name": "G5_02B_10_DIAGNOSTIC_SCHEMA.xlsx",
+      "size": 6110,
+      "modified": "2026-11-13 21:59:36",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_10_UNIFIED_DIAGNOSTIC_PROTOCOL.docx",
+      "name": "G5_02B_10_UNIFIED_DIAGNOSTIC_PROTOCOL.docx",
+      "size": 37844,
+      "modified": "2026-11-13 22:00:28",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_11_ISSUES_AND_BLOCKERS_REGISTER.xlsx",
+      "name": "G5_02B_11_ISSUES_AND_BLOCKERS_REGISTER.xlsx",
+      "size": 5927,
+      "modified": "2026-11-13 21:57:19",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_12_FINAL_VALIDATION_REPORT.docx",
+      "name": "G5_02B_12_FINAL_VALIDATION_REPORT.docx",
+      "size": 38007,
+      "modified": "2026-11-13 22:01:25",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_13_EXECUTION_LOG.md",
+      "name": "G5_02B_13_EXECUTION_LOG.md",
+      "size": 3510,
+      "modified": "2026-11-13 22:02:30",
+      "is_zero_byte": false
+    },
+    {
+      "path": "MASTER_RESEARCH_PROJECT\\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\\G5_02B_paras_intermediate.json",
+      "name": "G5_02B_paras_intermediate.json",
+      "size": 25209,
+      "modified": "2026-11-13 21:49:05",
+      "is_zero_byte": false
+    },
+    {
+      "path": "work\\chapter_structure.py",
+      "name": "chapter_structure.py",
+      "size": 548,
+      "modified": "2026-11-14 16:06:21",
+      "is_zero_byte": false
+    }
+  ],
+  "duplicates": {},
+  "zero_byte_files": [
+    {
+      "path": "'import os",
+      "name": "'import os",
+      "size": 0,
+      "modified": "2026-11-11 11:55:34",
+      "is_zero_byte": true
+    },
+    {
+      "path": "=",
+      "name": "=",
+      "size": 0,
+      "modified": "2026-11-13 21:01:05",
+      "is_zero_byte": true
+    },
+    {
+      "path": "list.txt",
+      "name": "list.txt",
+      "size": 0,
+      "modified": "2026-11-12 14:08:52",
+      "is_zero_byte": true
+    },
+    {
+      "path": "map_shamela_books.py",
+      "name": "map_shamela_books.py",
+      "size": 0,
+      "modified": "2026-11-06 21:28:57",
+      "is_zero_byte": true
+    },
+    {
+      "path": "05_THESIS_FULL_REFERENCES_AUDIT\\SAMPLE_10_FINAL_VERIFICATION.csv",
+      "name": "SAMPLE_10_FINAL_VERIFICATION.csv",
+      "size": 0,
+      "modified": "2026-11-07 20:56:59",
+      "is_zero_byte": true
+    }
+  ],
+  "similar_folders": []
+}

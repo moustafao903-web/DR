@@ -1,0 +1,12 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\QA-03_LANGUAGE_REVIEW.json
+SIZE: 224 bytes
+MTIME: 2026-11-16T07:57:41.398540
+================================================================================
+{
+  "grammar_check": "performed",
+  "punctuation_review": "performed",
+  "term_consistency": "checked",
+  "foreign_words": "reviewed",
+  "overall_quality": "NEEDS_REVIEW",
+  "timestamp": "2026-11-16T07:57:05.365179"
+}

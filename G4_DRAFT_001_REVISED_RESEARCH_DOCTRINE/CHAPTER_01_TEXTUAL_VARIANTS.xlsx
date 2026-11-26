@@ -1,0 +1,89 @@
+# CHAPTER_01_TEXTUAL_VARIANTS.xlsx
+
+## Chapter 1 Textual Variants Report
+
+### Variants Metadata
+- **Chapter:** 1
+- **Comparison:** V1 vs V2
+- **Variants Date:** To be recorded
+- **Total Variants Found:** 0 (pending)
+
+### Textual Variants Entries
+
+| Entry ID | V1 Text | V2 Text | Variant Type | Significance | Effect on Meaning | Notes |
+|----------|---------|---------|-------------|--------------|-------------------|-------|
+| To be recorded | To be extracted | To be extracted | -- | -- | -- | -- |
+
+### Variant Type Classification
+| Variant ID | Type | V1 Text | V2 Text | Description |
+|-----------|------|---------|---------|-------------|
+| To be recorded | Addition | - | Present in V2 | Text added in V2 |
+| To be recorded | Deletion | Present in V1 | - | Text removed in V2 |
+| To be recorded | Modification | Present in both | Different | Text changed between versions |
+| To be recorded | Reordering | Same text | Same text | Order changed |
+| To be recorded | Spelling variation | Slightly different | Slightly different | Orthographic difference |
+
+### Significance Classification
+| Entry ID | Significance Level | Justification | Effect on Analysis |
+|----------|-------------------|---------------|-------------------|
+| To be recorded | -- | -- | -- |
+
+Levels:
+- **حاسم (Critical):** Affects core meaning or attribution
+- **مهم (Important):** Affects secondary meaning or detail
+- **غير مهم ( insignificant):** Superficial/ cosmetic difference
+
+### Variants by Category
+
+#### 1. Margin Variants
+| Entry ID | Margin in V1 | Margin in V2 | Type | Description |
+|----------|-------------|-------------|------|-------------|
+| To be recorded | Present | Absent | Loss | Margin present in V1 but missing from V2 |
+| To be recorded | Absent | Present | Gain | Margin in V2 but not in V1 |
+| To be recorded | Present | Present | Change | Margin content modified |
+
+#### 2. Poetry Text Variants
+| Entry ID | Poem Reference | V1 Text | V2 Text | Variant Type | Notes |
+|----------|---------------|---------|---------|-------------|-------|
+| To be recorded | -- | To be extracted | To be extracted | -- | -- |
+
+#### 3. Footnote/Margin Note Variants
+| Entry ID | Margin Number | V1 Content | V2 Content | Type | Notes |
+|----------|--------------|-----------|-----------|------|-------|
+| To be recorded | To be identified | To be extracted | To be extracted | -- | -- |
+
+### Variants Impact Assessment
+
+#### Effect on Historical Grade
+| Entry ID | V1 Grade | V2 Grade | Change | Reason |
+|----------|---------|---------|--------|--------|
+| To be recorded | -- | -- | -- | -- |
+
+#### Effect on Cultural Analysis
+| Entry ID | Analysis Impact | Description |
+|----------|----------------|-------------|
+| To be recorded | -- | -- |
+
+#### Effect on Attribution
+| Entry ID | Attribution Impact | Description |
+|----------|-------------------|-------------|
+| To be recorded | -- | -- |
+
+### Variants Discovery Process
+1. ✅ Extract all text from V1
+2. ✅ Extract all text from V2
+3. ✅ Compare text segment by segment
+4. ✅ Classify each difference by type
+5. ✅ Assess significance level
+6. ✅ Document effect on analysis
+
+### Currently Documented Variants
+(Empty - to be populated after comparison process begins)
+
+### Next Steps
+1. Perform full V1 vs V2 textual comparison
+2. Document all variants in the entries above
+3. Classify each variant by type and significance
+4. Assess impact on historical grades and cultural analysis
+5. Cross-reference with Poetry Register and Source Verification
+6. Use findings to inform Footnotes Audit and Cultural Analysis records

@@ -1,0 +1,5 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\G3_001_05_THESIS_CHAPTERS_DEVELOPMENT_IMPACT.docx
+SIZE: 3046 bytes
+MTIME: 2026-11-10T22:12:42.725939
+================================================================================
+[ERROR docx: File is not a zip file]

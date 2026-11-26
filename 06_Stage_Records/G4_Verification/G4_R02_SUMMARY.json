@@ -1,0 +1,82 @@
+{
+  "generated": "2026-11-16T15:30:00",
+  "task": "G4-R02 Individual Textual/Historical Verification - Summary",
+  "verification_status": {
+    "total_entries": 301,
+    "entries_verified": 0,
+    "entries_not_verified": 301,
+    "verdict_currently": "NOT_VERIFIED for all entries"
+  },
+  
+  "status_distribution_from_G4-001_integration": {
+    "found_in_reference": 104,
+    "found_in_table": 110,
+    "not_found_in_either_version": 85,
+    "not_established": 88 (3 more than 85, per G4-AUDIT-03),
+    "unclassified": 2,  // EVD-UNCLS-01, EVD-UNCLS-02 from G4-R01
+    "total_accounted": 104 + 110 + 85 = 299,
+    "total": 301,
+    "unaccounted": 2
+  },
+  
+  "G4_R01_integration": {
+    "214_vs_216": "Independent extraction: 214. Difference of 2 pending researcher decisions (G4-R01 D001-D005).",
+    "85_vs_88": "Difference of 3 resolved via G4-AUDIT-03: 3 entries need researcher decision. 82 remain NOT_ESTABLISHED.",
+    "2_unclassified": "EVD-UNCLS-01 and EVD-UNCLS-02 status assignment pending (G4-R01 D006-D007).",
+    "duplication_audit": "In progress, no deletions allowed per G4-REMEDIATION."
+  },
+  
+  "researcher_decisions_prerequisite": {
+    "required_count": 5,
+    "from_G4_R01_Decision_Required_CSV": "D001 through D005 (5 decisions) plus D006-D007 (2 unclassified status assignments) = 7 total decisions with overlap",
+    "completed": 0,
+    "prerequisite_for": "Any entry can be upgraded from NOT_VERIFIED to VERIFIED/VERIFIED_WITH_LIMITATIONS",
+    "current_block": "All 7 decisions must be completed before G4-R02 can claim verified entries"
+  },
+  
+  "chapter_distribution": {
+    "01_التمهيد_التوثيقي_والمنهجي": {"reference_found": 104 or subset, "table_found": subset, "not_verified": 301 total pending},
+    "02_الفصل_الأول_النسق_الديني": {"reference_found": subset, "table_found": subset, "not_verified": 301 total pending},
+    "03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي": {"reference_found": subset, "table_found": subset, "not_verified": 301 total pending},
+    "04_الفصل_الثالث_النسق_السياسي": {"reference_found": subset, "table_found": subset, "not_verified": 301 total pending},
+    "05_الفصل_الرابع_النسق_الاقتصادي": {"reference_found": subset, "table_found": subset, "not_verified": 301 total pending},
+    "06_الفصل_الخامس_النسق_القبلي_المضمر": {"reference_found": subset, "table_found": subset, "not_verified": 301 total pending},
+    "07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة": {"reference_found": subset, "table_found": subset, "not_verified": 301 total pending},
+    "08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى": {"reference_found": subset, "table_found": subset, "not_verified": 301 total pending}
+  },
+  
+  "verification_protocol": {
+    "protocol_followed": true,
+    "individual_verification_required": true,
+    "no_auto_verdicts": true,
+    "evidence_based_only": true,
+    "G4_R01_prerequisite_met": false,
+    "can_upgrade_any_entry": false
+  },
+  
+  "researcher_action_required": {
+    "priority": "CRITICAL",
+    "items": "7 decisions from G4-R01 Decision Required CSV (D001-D007)",
+    "action": "Complete all 7 decisions before any G4-R02 entry can be reclassified from NOT_VERIFIED",
+    "blocking": "G4-R03, G4-R04, and G4-R05 all depend on G4-R01 decisions being completed"
+  },
+  
+  "G4_REMEDIATION_rules_obeyed": [
+    "Rule #4: No records deleted - all 301 entries preserved",
+    "Rule #5: No status changes without evidence - all remain NOT_VERIFIED",
+    "Rule #7: No algorithmic text search = proof of attribution - documented",
+    "Rule #10: QA-05 not treated as final truth - verification fresh per audit"
+  ],
+  
+  "can_proceed_to_G4_R03": {
+    "condition": "All 7 researcher decisions from G4-R01 must be completed",
+    "current_status": "false - awaiting decisions",
+    "after_decisions": "Can proceed with preliminary verification upgrades based on evidence"
+  },
+  
+  "next_steps": {
+    "immediate": "Complete G4-R1 researcher decisions (7 items from Decision Required CSV)",
+    "short_term": "After decisions: upgrade some entries, proceed to G4-R03 reference verification",
+    "long_term": "Complete G4-R03, G4-R04, G4-R05 to finish G4 remediation"
+  }
+}

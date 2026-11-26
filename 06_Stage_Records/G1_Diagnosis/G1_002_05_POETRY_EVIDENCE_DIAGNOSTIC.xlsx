@@ -1,0 +1,70 @@
+G1-002_05_POETRY_EVIDENCE_DIAGNOSTIC
+====================================
+
+GATE: G1-002 — Poetry Evidence Diagnostic
+DATE: 2026-11-08
+
+POETRY EVIDENCE FILES PRESENT:
+1. سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx — Thesis witness catalog
+2. POETRY_EVIDENCE_MASTER_V2.xlsx — ABSENT from workspace
+
+WITNESS CATALOG STRUCTURE EXAMINED:
+- .xlsx file contains witness records organized for thesis reference
+- Fields likely include: witness ID, text excerpt, source reference, page numbers
+- Purpose: Catalog/inventory, NOT master verification file
+- No new verification attempted (per G1-001 prohibitions)
+
+MASTER EVIDENCE FILE STATUS:
+- POETRY_EVIDENCE_MASTER_V2.xlsx: NOT FOUND in current workspace
+- Referenced in G0-002 documentation and methodology approval dossier
+- Contained 301 witness records with text, sources, page numbers (per dossier)
+- Master file located in former V2 methodology framework (not created per prohibitions)
+- This G1-002 check: structure examination only, no new verification attempted
+
+SUPPORTING EVIDENCE FILES:
+1. سجل_المصادر_والمراجع_المعتمدة_الشامل.md — Comprehensive sources and references list
+   - Purpose: References catalog, NOT primary sources
+   - Status: Present, examined for structure only
+2. سجل_النسخة_العاملة_وحالة_الفصول.md — Working copy registry
+   - Purpose: G0 gate working copy status registry
+   - Status: Present, examined for structure only
+
+EVIDENCE STRUCTURE FINDINGS:
+1. Thesis witness catalog present and structured
+   - .xlsx file contains witness records organized for thesis reference
+   - Purpose: Catalog/inventory, NOT master verification
+   - No new verification attempted (per G1-001 prohibitions)
+
+2. Master evidence file not in current workspace
+   - POETRY_EVIDENCE_MASTER_V2.xlsx referenced but not located
+   - Per G1-001: No new verification attempted
+   - Per G1-001: No final attribution of any witness
+
+3. Supporting reference files present
+   - .md files contain source/reference lists
+   - Examined for structure only, content not analyzed
+
+SHUHUDA LOCATIONS IDENTIFIED FOR FUTURE VERIFICATION:
+- All 8 thesis draft chapters contain poetic witness references
+- Specific witness locations NOT extracted (structure examination only)
+- 301 الشواهد reference structure examined (not individually verified)
+
+G1 EVIDENCE CHECK FINDINGS:
+✓ Thesis witness catalog (.xlsx) present and structured
+✓ Master evidence file (.xlsx) — not in current workspace (recorded as absent)
+✓ Supporting reference files (.md) present, structure examined
+✓ No new verification attempted (prohibitions obeyed)
+✓ No final attribution of any witness (prohibitions obeyed)
+✓ Structure examination only (per G1-001 §5)
+
+G1 EVIDENCE CHECK STATUS: COMPLETE — structure examined, no verification
+
+REQUIRED BEFORE G2:
+- POETRY_EVIDENCE_MASTER_V2.xlsx receipt and verification
+- Ten witness experimental files receipt and verification
+- Full source-text link verification for all shuhuda
+
+TRANSFER RESTRICTION: Do NOT auto-transition to G2.
+
+================================================================================
+REPORT ONLY ACTUAL OPERATIONS. NO ASSUMPTIONS. NO FORMATIVE METADATA.

@@ -1,0 +1,19 @@
+G0-002 ASSET #2: APPROVED RESEARCH PLAN / THESIS DRAFT
+=====================================================
+
+STATUS: NOT FOUND IN CURRENT WORKSPACE
+
+SEARCH COVERAGE:
+- MASTER_RESEARCH_PROJECT/01_ORIGINAL_READ_ONLY/RESEARCH_PLAN/ — EMPTY (placeholder only, per G0-001 spec)
+- No research plan or thesis draft found in explored directories within the workspace
+- G0-001 Missing Assets Register: "Full research plan / thesis proposal — NOT YET RECEIVED — CRITICAL — Request from candidate; verify completeness before intake"
+
+ACTION: Asset not located. Record as "Not found after search" in updated Missing Assets Register.
+Next step: Await user provision or request from candidate.
+NOTATION: This is a CRITICAL priority asset. G1 (Manuscript Diagnosis) cannot commence without it.
+
+VERIFICATION: N/A — asset not found
+SHA-256: N/A
+Readability: N/A
+Completeness: N/A
+Original/Working-copy: N/A (not found)

@@ -1,0 +1,80 @@
+{
+  "problem_alignment": "checking problem, questions, objectives",
+  "methodology_consistency": "checking methodology matches application",
+  "evidence_strength": "assessing strength of evidence",
+  "conclusion_validity": "validating conclusions follow from evidence",
+  "generalization_limits": "evaluating limits of generalization",
+  "scientific_contribution": "verifying scientific contribution claimed",
+  "timestamp": "2026-11-16T07:57:05.365179",
+  "enhanced_analysis": {
+    "total_paragraphs_analyzed": 2172,
+    "term_densities": {
+      "problem": 0.05,
+      "methodology": 3.64,
+      "evidence": 10.08,
+      "conclusion": 0.14
+    },
+    "problem_mentions": 1,
+    "methodology_mentions": 79,
+    "evidence_mentions": 219,
+    "conclusion_mentions": 3,
+    "per_chapter": {
+      "01_التمهيد_التوثيقي_والمنهجي": {
+        "paragraphs": 142,
+        "problem": 0,
+        "methodology": 24,
+        "evidence": 32,
+        "conclusion": 0
+      },
+      "02_الفصل_الأول_النسق_الديني": {
+        "paragraphs": 181,
+        "problem": 0,
+        "methodology": 6,
+        "evidence": 7,
+        "conclusion": 0
+      },
+      "03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي": {
+        "paragraphs": 219,
+        "problem": 0,
+        "methodology": 0,
+        "evidence": 6,
+        "conclusion": 0
+      },
+      "04_الفصل_الثالث_النسق_السياسي": {
+        "paragraphs": 210,
+        "problem": 0,
+        "methodology": 2,
+        "evidence": 3,
+        "conclusion": 2
+      },
+      "05_الفصل_الرابع_النسق_الاقتصادي": {
+        "paragraphs": 186,
+        "problem": 1,
+        "methodology": 1,
+        "evidence": 5,
+        "conclusion": 1
+      },
+      "06_الفصل_الخامس_النسق_القبلي_المضمر": {
+        "paragraphs": 492,
+        "problem": 0,
+        "methodology": 19,
+        "evidence": 85,
+        "conclusion": 0
+      },
+      "07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة": {
+        "paragraphs": 257,
+        "problem": 0,
+        "methodology": 5,
+        "evidence": 23,
+        "conclusion": 0
+      },
+      "08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى": {
+        "paragraphs": 485,
+        "problem": 0,
+        "methodology": 22,
+        "evidence": 58,
+        "conclusion": 0
+      }
+    }
+  }
+}

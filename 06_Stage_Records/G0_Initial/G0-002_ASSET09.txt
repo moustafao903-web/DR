@@ -1,0 +1,39 @@
+G0-002 ASSET #9: EXISTING STATISTICAL REPORTS AND SOURCE FILES
+==========================================================
+
+STATUS: PARTIALLY AVAILABLE
+
+SEARCH COVERAGE:
+- MASTER_RESEARCH_PROJECT/03_EVIDENCE/SOURCE_PAGES/ — EMPTY (no files present per G0-001 spec; 
+  G0-001 noted these as "NOT YET RECEIVED — HIGH priority — Expected: 03_EVIDENCE/SOURCE_PAGES/")
+- G0-001 audit document (MASTER_RESEARCH_DIRECTION_METHODOLOGY_AUDIT_V1.docx) contains some statistical 
+  content and references, but full statistical reports not located
+- Some source file references exist in the audit document, but full source files not found
+- G0-001 Missing Assets Register: "Previous statistics reports and definitions — HIGH priority — NOT 
+  YET RECEIVED — Expected: 03_EVIDENCE/SOURCE_PAGES/ — Request from statistics team; verify spreadsheet 
+  sheets and data"
+
+PARTIAL AVAILABILITY DETAILS:
+- Some statistical content present in G0-001 audit V1 document
+- Specific spreadsheet sheets and data definitions referenced but not as separate complete files
+- Source file references exist in audit document context
+- Full reports and separate source files not yet located
+
+ACTION: Record as "Partially available — some content in audit document, full reports pending" in 
+updated Missing Assets Register.
+NOTATION: This is a HIGH priority asset. While some statistical context is available from the 
+audit document, complete separate reports are needed for full statistical analysis and validation.
+
+VERIFICATION:
+- Partial: Some statistical content available in G0-001 audit document ✓
+- Full: Complete separate statistical reports NOT yet located ✗
+- SHA-256: N/A (no complete separate files found)
+- Readability: VERIFIED — audit document content readable ✓
+- Completeness: PARTIAL — audit document content only, full reports pending ✗
+
+PRIORITY: HIGH (as designated in G0-001 and G0-002)
+NOTATION: Some statistical context is available from the existing audit document, but 
+complete statistical reports and separate source files are needed for full analysis.
+
+NEXT STEP: Search for complete statistical reports in additional archives or request from 
+statistics team. Partial availability documented; full availability to be sought.

@@ -1,0 +1,21 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G5_001_06_REDUNDANCY_AND_CONFLICT_REGISTER.xlsx
+SIZE: 4859 bytes
+MTIME: 2026-11-13T19:18:31.664007
+================================================================================
+{
+  "sheets": [
+    {
+      "name": "Sheet1",
+      "max_row": 1,
+      "max_column": 3,
+      "sample": [
+        [
+          "ParagraphID",
+          "Issue",
+          "Resolution"
+        ]
+      ]
+    }
+  ],
+  "error": null
+}

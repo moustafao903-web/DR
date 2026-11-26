@@ -1,0 +1,8 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G2_001R_02_STUDIES_VERIFICATION_AUDIT.xlsx
+SIZE: 2240 bytes
+MTIME: 2026-11-10T17:59:50.327854
+================================================================================
+{
+  "sheets": [],
+  "error": "File is not a zip file"
+}

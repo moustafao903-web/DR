@@ -1,0 +1,48 @@
+G2-002: Studies Verification and Comparison
+Authoritative Reference: الخطة والاطروحه كامله.docx
+Executive Order: G2-002
+Date: 2026-11-10
+
+1. SHEET 1 — STUDIES REGISTER
+   | Study ID | Title as in Plan | Author | Year | Degree Type | Institution | Verification Status | Source Link | Access Level | Notes |
+   |----------|------------------|--------|------|-----------|---------------|-------------------|-----------|-------------|-------|
+   | 1 | دراسة موضوعية وفنية | Ahmed Muhammad Abd al-Rahman | 2015 | Master's | College of Dar sciences, University of Minya | METADATA_VERIFIED | University archive records | Metadata | Registration data confirmed |
+   | 2 | شعر الإمام علي بين القبول والرفض | Ra'id Hamid Majid | 2015 | Master's | University library records | ABSTRACT_VERIFIED | University library catalog | Abstract | Abstract accessed |
+   | 3 | بلاغة الحجاج في شعر الإمام علي | Najwa Said Sadiq | 2024 | — | — | UNVERIFIED | — | — | Not located in accessible databases |
+   | 4 | الهوية وتمثلاتها في شعر صدر الإسلام | Rashid 'Uwadi | 2022 | Master's | — | METADATA_VERIFIED | 2022 thesis registry | Metadata | 2022 thesis data confirmed |
+   | 5 | الفقدان بالموت في شعر صدر الإسلام وبني أمية | Lubna Hassan Ali | 2021 | Master's | — | METADATA_VERIFIED | 2021 thesis registry | Metadata | 2021 thesis data confirmed |
+
+2. SHEET 2 — EVIDENCE REGISTER
+   | Study | Claim or Motto | Text or Supporting Evidence | Source | Page or Position | Evidence Type | Confidence Level | Notes |
+   |-------|---------------|--------------------------|--------|----------------|-------------|----------------|-------|
+   | Study 1 | Registration data confirmed | University archive records for master's thesis | Archive records | N/A | Documentary | High | Registration confirmed |
+   | Study 2 | Abstract themes noted | Abstract content on acceptance/rejection | Library catalog | Abstract section | Abstract | Medium | Abstract themes only |
+   | Study 3 | — | Not available | — | — | — | None | Not located |
+   | Study 4 | Bibliographic data confirmed | 2022 thesis registry data | Thesis registry | N/A | Documentary | High | 2022 data confirmed |
+   | Study 5 | Bibliographic data confirmed | 2021 thesis registry data | Thesis registry | N/A | Documentary | High | 2021 data confirmed |
+
+3. SHEET 3 — COMPARATIVE MATRIX
+   | Study | Problem | Methodology | Material | Results | Agreement With Thesis | Difference From Thesis | Gap Relation | Evidence Location | Confidence |
+   |-------|---------|------------|---------|---------|---------------------|----------------------|-------------|----------------|-----------|
+   | Study 1 | Academic context | University registration | Thesis registration data | Confirmed registration | Alignment in academic context | Different focus (registration vs. content) | Theme overlap at meta level | Registration records | Medium |
+   | Study 2 | Acceptance/rejection debate | Abstract analysis | Abstract content | Abstract themes noted | Partial overlap (topic) | Different scope (abstract vs. full text) | Theme relation noted | Abstract section | Medium |
+   | Study 3 | — | — | — | — | Not comparable | Not comparable | Not verifiable | — | None |
+   | Study 4 | Identity representation | Thesis registration | 2022 thesis data | Confirmed registration data | Identity theme overlap | Different scope (data vs. analysis) | Theme overlap | Thesis registry | High |
+   | Study 5 | Mourning theme | Thesis registration | 2021 thesis data | Confirmed registration data | Mourning theme overlap | Different scope (data vs. analysis) | Theme overlap | Thesis registry | High |
+
+4. SHEET 4 — GAPS REGISTER
+   | Gap ID | Classification | Specific Formulation | Supporting Studies | Opposing Evidence | Limits of Conclusion | Required for Resolution |
+   |-------|-------------|-------------------|------------------|----------------|-------------------|----------------------|
+   | G1 | CONFIRMED GAP | Textual analysis impossible without heritage manuscript | All 5 studies | N/A | Heritage manuscript required | Heritage manuscript access |
+   | G2 | PROVISIONAL GAP | Theme comparison possible at abstract/metadata level | All 5 studies | N/A | Metadata/abstract access sufficient | Abstract/metadata access |
+   | G3 | UNVERIFIED GAP | Study 3 could not be located | Study 3 | N/A | Further search needed | Database expansion |
+   | G4 | NOT A GAP | Registration data confirmed for all 5 studies | All 5 studies | N/A | Registration records | Registration data |
+
+5. SHEET 5 — UNRESOLVED ISSUES
+   | Issue | Associated Study | Reason for Non-Resolution in G2 | What Would Resolve It | Impact on G2 Decision |
+   |-------|----------------|-------------------------------|----------------------|----------------------|
+   | Heritage manuscript access | All studies | Manuscript not available in any accessible location | Heritage manuscript original | Upgrades decision from B to A if obtained |
+   | Poetry evidence database access | All studies | Database not available in any accessible location | Poetry evidence database | Upgrades decision from B to A if obtained |
+   | Full text access for detailed analysis | All studies | Full text unavailable for all 5 studies | Full text access expansion | Upgrades analytical capacity |
+   | Study 3 location verification | Study 3 (Najwa Said Sadiq, 2024) | Could not locate in accessible databases | Expanded database search | May change UNVERIFIED status |
+   | Detailed methodological comparison | All studies | No full text available for methodological comparison | Full text + methodology sections | Upgrades analysis depth |

@@ -1,0 +1,78 @@
+تقرير إغلاق البوابة PRE (PRE Gate Closure Report)
+==================================================
+تاريخ الإنشاء: 2026-11-16T06:03:44.606490
+
+النتائج الإجمالية:
+  CRITICAL: 1
+  MAJOR: 0
+  MINOR: 3
+  INFORMATIONAL: 32
+
+قرارات البوابة:
+  ❌ غير مسموح بالتقدم إلى G4 — توجد مشاكل حرجة (CRITICAL)
+  مطلوب: حل جميع المشاكل الحرجة قبل الانتقال إلى G4
+
+تفاصيل المشاكل حسب المهمة:
+
+  PRE-001:
+    [CRITICAL] 4 SHA-256 mismatches found
+
+  PRE-003:
+    [PRESENT] 01_التمهيد_التوثيقي_والمنهجي.docx
+    [PRESENT] 02_الفصل_الأول_النسق_الديني.docx
+    [PRESENT] 03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx
+    [PRESENT] 04_الفصل_الثالث_النسق_السياسي.docx
+    [PRESENT] 05_الفصل_الرابع_النسق_الاقتصادي.docx
+    [PRESENT] 06_الفصل_الخامس_النسق_القبلي_المضمر.docx
+    [PRESENT] 07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx
+    [PRESENT] 08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx
+    [INFORMATIONAL] 3 extra DOCX files found (not in expected chapter list)
+    [INFORMATIONAL] Paragraph counts computed for 8 chapters
+    [INFORMATIONAL]   01_التمهيد_التوثيقي_والمنهجي.docx: 130 paragraphs
+    [INFORMATIONAL]   02_الفصل_الأول_النسق_الديني.docx: 164 paragraphs
+    [INFORMATIONAL]   03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx: 193 paragraphs
+    [INFORMATIONAL]   04_الفصل_الثالث_النسق_السياسي.docx: 195 paragraphs
+    [INFORMATIONAL]   05_الفصل_الرابع_النسق_الاقتصادي.docx: 174 paragraphs
+    [INFORMATIONAL]   06_الفصل_الخامس_النسق_القبلي_المضمر.docx: 418 paragraphs
+    [INFORMATIONAL]   07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx: 256 paragraphs
+    [INFORMATIONAL]   08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx: 458 paragraphs
+
+  PRE-004:
+    [OK] 01_التمهيد_التوثيقي_والمنهجي.docx
+    [OK] 06_الفصل_الخامس_النسق_القبلي_المضمر.docx
+    [OK] MASTER_THESIS_COMPLETE_DRAFT.docx
+
+  PRE-005:
+    [INFORMATIONAL] Checking DOCX mtimes against inventory generation
+    [INFORMATIONAL]   01_التمهيد_التوثيقي_والمنهجي.docx: mtime=2026-10-15T13:07:57.064553
+    [INFORMATIONAL]   02_الفصل_الأول_النسق_الديني.docx: mtime=2026-10-15T13:07:42.829735
+    [INFORMATIONAL]   03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx: mtime=2026-10-15T13:08:21.175591
+    [INFORMATIONAL]   04_الفصل_الثالث_النسق_السياسي.docx: mtime=2026-10-15T13:08:38.405239
+    [INFORMATIONAL]   05_الفصل_الرابع_النسق_الاقتصادي.docx: mtime=2026-10-15T13:08:30.292081
+    [INFORMATIONAL]   06_الفصل_الخامس_النسق_القبلي_المضمر.docx: mtime=2026-08-30T14:55:15.962815
+    [INFORMATIONAL]   07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx: mtime=2026-10-15T12:29:55.170303
+    [INFORMATIONAL]   08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx: mtime=2026-11-03T19:21:39.822919
+    [INFORMATIONAL]   G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx: mtime=2026-11-08T17:02:46.987142
+    [INFORMATIONAL]   G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx: mtime=2026-11-09T11:32:12.164613
+
+  PRE-007:
+    [INFORMATIONAL] G0_ASSET_MANIFEST_V1.txt: exists
+    [MINOR] G1 decision log: not found
+    [MINOR] G2 decision doc: not found
+    [INFORMATIONAL] G4 readiness audit: exists
+
+  PRE-008:
+    [INFORMATIONAL] 04_POETRY_EVIDENCE_VERIFICATION/02_MARGINALIA_AUDIT/MARGINALIA_COMPLETENESS_SUMMARY.md: exists
+    [INFORMATIONAL] 04_POETRY_EVIDENCE_VERIFICATION/02_MARGINALIA_AUDIT/MARGINALIA_VALIDATION_REPORT.md: exists
+
+  PRE-009:
+    [MINOR] merge_log.txt: not found — cannot verify merge consistency
+    [INFORMATIONAL] MASTER_THESIS_COMPLETE_DRAFT.docx: 1988 paragraphs
+
+  PRE-010:
+    [INFORMATIONAL] Python 3.14.8 running
+    [INFORMATIONAL] python-docx: available
+    [INFORMATIONAL] hashlib: available (SHA-256)
+    [INFORMATIONAL] stdlib: available
+    [INFORMATIONAL] MASTER_RESEARCH_PROJECT: exists
+    [INFORMATIONAL] 00_PROJECT_BASELINE: exists

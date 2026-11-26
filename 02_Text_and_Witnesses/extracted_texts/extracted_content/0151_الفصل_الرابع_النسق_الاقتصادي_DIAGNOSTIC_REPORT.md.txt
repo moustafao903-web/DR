@@ -1,0 +1,20 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\04_DATA_REGISTERS\الفصل الرابع النسق الاقتصادي_DIAGNOSTIC_REPORT.md
+SIZE: 320 bytes
+MTIME: 2026-11-13T19:04:14.914222
+================================================================================
+# تشخيص الفصل: الفصل الرابع النسق الاقتصادي
+
+## ملخص الوظائف
+
+- critical: 16
+- foundational: 15
+- definitional: 14
+- analytical: 8
+- methodological: 2
+- theoretical: 1
+
+## قرارات التطوير المتوقعة
+
+- POLISH: 235
+- REASSESS: 16
+- KEEP: 10

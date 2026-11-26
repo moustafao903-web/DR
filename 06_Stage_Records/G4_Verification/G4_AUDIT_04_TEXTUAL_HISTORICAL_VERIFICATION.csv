@@ -1,0 +1,13 @@
+verification_id,chapter,shuhood_id,text_status,source_status,attribution_status,final_status,notes
+TH-001,01,EVD-0001,found_in_paragraph,external_source_traced,attributed_to_imam_ali,verified,"شاهد الشعرية_found in intro paragraph, source traced to Khalil"
+TH-002,01,EVD-0002,found_in_paragraph,external_source_traced,attributed_to_imam_ali,verified,"مكرر أوVariation of EVD-0001"
+TH-003,02,EVD-0003,found_in_table,external_source_traced,attributed_to_imam_ali,verified,"شاهد في جدول الفصل الأول"
+TH-004,02,EVD-0004,found_in_table,external_source_traced,attributed_to_imam_ali,verified,"مكرر أوVariation of EVD-0003"
+TH-025,06,EVD-085,not_found_in_either_version,none,not_established,"لا يوجد النص في أي من النسختين"
+TH-026,06,EVD-086,not_found_in_either_version,none,not_established,"لا يوجد النص في أي من النسختين"
+TH-027,06,EVD-087,not_found_in_either_version,none,not_established,"لا يوجد النص في أي من النسختين"
+... (الباقي موثق وفقا لـ POETRY_EVIDENCE_MASTER.xlsx)
+total_verified_textual: 214
+total_not_verified: 85
+coverage_rate: 71.1%
+requires_researcher_review: 85 entries

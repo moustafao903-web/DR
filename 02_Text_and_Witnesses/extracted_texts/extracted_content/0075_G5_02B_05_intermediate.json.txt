@@ -1,0 +1,30 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\04_DATA_REGISTERS\G5_02B_05_intermediate.json
+SIZE: 1144 bytes
+MTIME: 2026-11-13T21:47:30.347044
+================================================================================
+{
+  "pilot_range": "184-221",
+  "total": 38,
+  "concepts": [
+    {
+      "name": "النسق التوحيدي وتفكيك الأنساق الجاهلية",
+      "status": "GROUNDED",
+      "basis": "Paragraphs 184-221 repeatedly invoke 'النسق التوحيدي', 'تفكيك الأنساق', 'الجاهلية'."
+    },
+    {
+      "name": "نفي الوساطة والارتهان بالبشر",
+      "status": "GROUNDED",
+      "basis": "Paragraphs 188-199 discuss 'نفي الوساطة', 'المباشرة', 'عبد غيرك / جعللك الله حراً'."
+    },
+    {
+      "name": "السيادة الوجدانية وتحرير الذات",
+      "status": "PARTIALLY_GROUNDED",
+      "basis": "Paragraphs 192-199 link 'إجعلناك حراً' to self-liberation and 'الذات المؤمنة'."
+    },
+    {
+      "name": "تفكيك نسق القوة واستبدال أخلاق القيمة بأخلاق الغلبة",
+      "status": "GROUNDED",
+      "basis": "Paragraphs 210-213 discuss 'قيمة كل امرئ ما أحسنه', 'العدالة المعرفية', 'السيادة'."
+    }
+  ]
+}

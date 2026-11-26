@@ -1,0 +1,34 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\AGENT_GATEWAY.md
+SIZE: 1593 bytes
+MTIME: 2026-11-19T11:34:40.632857
+================================================================================
+# ?? ����� ������� �������� (AGENT_GATEWAY.md)
+**���� ����� ������ ������ ������ ��������� �� ����� ������ ���������**
+
+---
+
+## ?? 1. ����� �� ���� ������ (Agent Welcome)
+�� ����� ������ ��� ������� (`MASTER_RESEARCH_PROJECT/`) ������ ������� ���� ������ ���ɡ ��� ����� �� ����� �� ������. ���� �������� ���� ������� ��� ����� �� ����.
+
+---
+
+## ??? 2. ����� ������ ������� (Quick Navigation Map)
+- ?? **������� ��������:** `MASTER_RESEARCH_PROJECT/00_PROJECT_GOVERNANCE/`
+- ?? **������� ���������:** `MASTER_RESEARCH_PROJECT/01_PROJECT_ADMINISTRATION/`
+- ?? **������� ��������:** `MASTER_RESEARCH_PROJECT/02_SOURCE_MATERIALS/`
+- ?? **�������� �������:** `MASTER_RESEARCH_PROJECT/03_THESIS_MASTER_FILES/` (**����� ������� ��������**)
+- ?? **����� ��������:** `MASTER_RESEARCH_PROJECT/04_RESEARCH_DATABASES/`
+- ?? **������� G4:** `MASTER_RESEARCH_PROJECT/07_G4_RESEARCH_VERIFICATION/`
+- ?? **�������� ������ ��������:** `MASTER_RESEARCH_PROJECT/10_REPORTS_AND_DASHBOARDS/`
+- ?? **�������:** `MASTER_RESEARCH_PROJECT/90_ARCHIVE/`
+
+---
+
+## ?? 3. ������������ ������� ������� (Golden Rules)
+1. **���� ������ �����:** ��� ������� �� ���ϡ ���� �� ��� `_MANIFEST.csv` ������ ������ �������� ����.
+2. **���� ��� ����� ������:** ����� ����� ����� ��� �� ����� ����� �������� �� ����� ������ ������� ������� �� ����� G4-R04 ��� ��� ����.
+3. **����� ������ ��������:** ������ `CSV` �� `JSON` ������ �� ������ ����� ����� ������� ������ �������.
+4. **��� ���� ������:** �� ������ ��� `AGENT_SESSION_STATE.json` ��� ����� �� ���� ������.
+
+---
+*����� �������: 18 ������ 2026*

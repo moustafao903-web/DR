@@ -1,0 +1,122 @@
+# CHAPTER_01 POETRY SOURCE SEARCH LOG - FIELD INVESTIGATION STATUS
+# Religious Discourse Chapter (Niẓm al-Dīn) - 17 Witnesses (EVD-0013 to EVD-0029)
+# Search Scope: Local Shamela library (F:\shamela\database\book), 370 downloaded books
+# Investigation Date: In progress
+# Director: G4-DRAFT-001 Revised Research Doctrine
+
+## SEARCH METADATA
+- **Overall Search Date:** In progress
+- **Search Scope:** Downloaded library only (370 books on device)
+- **Search Method:** AND-search with phrase variation
+- **Corpus:** Shamela downloaded library + local library
+- **Total Witnesses:** 17 (EVD-0013 to EVD-0029)
+
+## INITIAL THEMATIC SEARCHES (Per Directive Section 6)
+
+### Search 1: "التوحيد" (Monotheism)
+- **Total Pages Matching:** 451
+- **Books Searched:** 370 (all downloaded)
+- **Returned Samples:** 20 (first page of results)
+- **Key Findings:** 
+  - Pages found across multiple books/authors
+  - Includes references to poetry attributed to Imam Ali
+  - Mix of authentic reports and citations in other poets' works
+- **Status:** Completed - baseline established
+- **Witnesses Related:** To be identified from results
+
+### Search 2: "القضاء والقدر" (Predestination)
+- **Total Pages Matching:** 42
+- **Books Searched:** 370 (all downloaded)
+- **Returned Samples:** 20 (first page of results)
+- **Key Findings:**
+  - Fewer results than full phrase search
+  - More focused matches
+  - Includes citations in books like al-Kamil, Kitaab al-Qadar, etc.
+- **Status:** Completed - baseline established
+- **Witnesses Related:** To be identified from results
+
+### Search 3: "قال علي" (Said Ali)
+- **Total Pages Matching:** 1418
+- **Books Searched:** 370 (all downloaded)
+- **Returned Samples:** 20 (first page of results)
+- **Key Findings:**
+  - Very common phrase - hadith, reports, poetry all include "said Ali"
+  - Need to distinguish poetry from hadith reports
+- **Status:** Completed - baseline established
+- **Witnesses Related:** To be distinguished from hadith
+
+### Search 4: "يا أيها الناس" (O People)
+- **Total Pages Matching:** 300
+- **Books Searched:** 370 (all downloaded)
+- **Returned Samples:** 20 (first page of results)
+- **Key Findings:**
+  - Very common phrase in Islamic text
+  - Includes hadith and poetry
+- **Status:** Completed - baseline established
+
+### Search 5: "حمداً لله" (Praise be to God)
+- **Total Pages Matching:** 9
+- **Books Searched:** 370 (all downloaded)
+- **Returned Samples:** 9 (all results)
+- **Key Findings:**
+  - Specific to praise poetry
+  - Includes in book introductions and margins
+- **Status:** Completed - baseline established
+
+## WITNESS SEARCH PROTOCOL (Per Directive Section 6)
+
+For each of the 17 witnesses (EVD-0013 to EVD-0029), the following must be performed:
+
+| # | Search Expression | Library | Result Status | Notes |
+|---|------------------|---------|--------------|-------|
+| 1 | Full poetry text | Shamela | To be performed | - |
+| 2 | Abbreviated/bait search | Shamela | To be performed | - |
+| 3 | Distinctive words search | Shamela | To be performed | - |
+| 4 | Alternative readings search | Shamela | To be performed | - |
+| 5 | Imam Ali name search | Shamela | To be performed | - |
+| 6 | Other poets' names search | Shamela | To be performed | - |
+| 7 | Prose origins search | Shamela | To be performed | - |
+| 8 | Older sources search | Shamela | To be performed | - |
+| 9 | Results: positive and negative | Shamela | To be performed | - |
+
+## CURRENT SEARCH RESULTS SUMMARY
+
+| Search Type | Positive Results | Negative Results | Key Sources Searched |
+|------------|-----------------|------------------|---------------------|
+| "التوحيد" | 451 pages | - | 370 downloaded books |
+| "القضاء والقدر" | 42 pages | - | 370 downloaded books |
+| "قال علي" | 1418 pages | - | 370 downloaded books |
+| "يا أيها الناس" | 300 pages | - | 370 downloaded books |
+| "حمداً لله" | 9 pages | - | 370 downloaded books |
+
+## WITNESS DOCUMENTATION STATUS
+
+| Entry ID | Search Performed | Source Found | Page | Edition | Grade (أ-هـ) | Notes |
+|----------|-----------------|---------------|------|---------|--------------|-------|
+| EVD-0013 | ⏳ Not yet | -- | -- | -- | -- | -- |
+| EVD-0014 | ⏳ Not yet | -- | -- | -- | -- | -- |
+| EVD-0015 | ⏳ Not yet | -- | -- | -- | -- | -- |
+| EVD-0016 | ⏳ Not yet | -- | -- | -- | -- | -- |
+| EVD-0017 | ⏳ Not yet | -- | -- | -- | -- | -- |
+| EVD-0018 | ⏳ Not yet | -- | -- | -- | -- | -- |
+| EVD-0019 | ⏳ Not yet | -- | -- | -- | -- | -- |
+| EVD-0020 | ⏳ Not yet | -- | -- | -- | -- | -- |
+| EVD-0021 | ⏳ Not yet | -- | -- | -- | -- | -- |
+| EVD-0022 | ⏳ Not yet | -- | -- | -- | -- | -- |
+| EVD-0023 | ⏳ Not yet | -- | -- | -- | -- | -- |
+| EVD-0024 | ⏳ Not yet | -- | -- | -- | -- | -- |
+| EVD-0025 | ⏳ Not yet | -- | -- | -- | -- | -- |
+| EVD-0026 | ⏳ Not yet | -- | -- | -- | -- | -- |
+| EVD-0027 | ⏳ Not yet | -- | -- | -- | -- | -- |
+| EVD-0028 | ⏳ Not only | -- | -- | -- | -- | -- |
+| EVD-0029 | ⏳ Not yet | -- | -- | -- | -- | -- |
+
+## NEXT IMMEDIATE STEPS
+1. Perform targeted search for each EVD witness in Shamela database
+2. For each witness: identify source book, page, edition, verify text
+3. Cross-match with Diwan Shawti (Dar al-Ghadid 2021)
+4. Assign historical grade (أ-هـ) per revised scale
+5. Assess cultural circulation patterns
+6. Document all search expressions in POETRY_SOURCE_SEARCH_LOG
+7. Cross-reference with Source Verification and Footnotes Audit
+8. When all 17 witnesses addressed, stop and await researcher review

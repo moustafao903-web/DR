@@ -1,0 +1,8 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G4_R02_TEXTUAL_HISTORICAL_MASTER.xlsx
+SIZE: 3480 bytes
+MTIME: 2026-11-16T08:29:20.151864
+================================================================================
+{
+  "sheets": [],
+  "error": "File is not a zip file"
+}

@@ -1,0 +1,7 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\REFERENCE_CANDIDATES.csv
+SIZE: 414 bytes
+MTIME: 2026-11-14T16:55:12.311777
+================================================================================
+﻿name,size_bytes,sha256,para_count,word_count,desc
+MASTER_THESIS_COMPLETE_DRAFT.docx,574006,4509f76bf960b56a364c8523c660b0d221ad4dcd3b4d6c70b49d69a17c2a0b7f,1988,91848,Master thesis complete draft (G1/G3 reference)
+الخطة والاطروحه كامله.docx,713941,feeae95d8ea977bfbb55c7c6290429af272b77474a64627d19cc8405d16a94cb,2168,85856,Plan and thesis full copy (explicit researcher-approved version)

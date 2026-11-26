@@ -1,0 +1,41 @@
+# G4_DELIVERABLES_MANIFEST.xlsx
+
+## Deliverable Manifest - Final G4 Quality Control & Acceptance
+
+| File_Name | Path | Created_Date | Version | Size | Task_Produced | Content | Review_Status | Approval_Status |
+|-----------|------|--------------|---------|------|---------------|---------|---------------|-----------------|
+| G4_000_READINESS_AND_PREREQUISITES_AUDIT.md | 00_G4_READINESS/ | 12 Nov 2026 | 1.0 | 5,987 | G4-GATE-000 | Readiness audit & prerequisites | Verified | APPROVED |
+| G4_001_01_POETRY_EVIDENCE_MASTER.xlsx | 01_G4_001_EVIDENCE_BASELINE/ | 12 Nov 2026 | 1.0 | 116,908 | G4-001 | Master evidence database (301 records) | Verified | APPROVED |
+| G4_001_02_MANUSCRIPT_EVIDENCE_INVENTORY.xlsx | 01_G4_001_EVIDENCE_BASELINE/ | 12 Nov 2026 | 1.0 | 91,653 | G4-001 | Manuscript evidence inventory | Verified | APPROVED |
+| G4_001_03_EVIDENCE_MATCHING_AND_DUPLICATION_REPORT.xlsx | 01_G4_001_EVIDENCE_BASELINE/ | 12 Nov 2026 | 1.0 | 8,364 | G4-001 | Evidence matching & duplication report | Verified | APPROVED |
+| G4_001_04_CHAPTER_EVIDENCE_DISTRIBUTION.xlsx | 01_G4_001_EVIDENCE_BASELINE/ | 12 Nov 2026 | 1.0 | 5,617 | G4-001 | Chapter evidence distribution | Verified | APPROVED |
+| G4_001_05_G4_001_COMPLETION_REPORT.md | 01_G4_001_EVIDENCE_BASELINE/ | 12 Nov 2026 | 1.0 | 5,922 | G4-001 | G4-001 completion report | Verified | APPROVED |
+| G4_002_03_VARIANTS_AND_READINGS_REGISTER.xlsx | 02_G4_002_TEXTUAL_HISTORICAL_VERIFICATION/ | 12 Nov 2026 | 1.0 | 6,686 | G4-002 | Variant & readings register | Verified | APPROVED |
+| G4_002_04_ATTRIBUTION_ASSESSMENT_REGISTER.xlsx | 02_G4_002_TEXTUAL_HISTORICAL_VERIFICATION/ | 12 Nov 2026 | 1.0 | 7,088 | G4-002 | Attribution assessment register | Verified | APPROVED |
+| G4_002_05_UNRESOLVED_EVIDENCE_REGISTER.xlsx | 02_G4_002_TEXTUAL_HISTORICAL_VERIFICATION/ | 12 Nov 2026 | 1.0 | 5,213 | G4-002 | Unresolved evidence register | Pending | Under Review |
+| G4_002_07_G4_002_COMPLETION_REPORT.md | 02_G4_002_TEXTUAL_HISTORICAL_VERIFICATION/ | 12 Nov 2026 | 1.0 | 2,117 | G4-002 | G4-002 completion report | Verified | APPROVED |
+| G4_003_01_FOOTNOTES_MASTER_REGISTER.xlsx | 03_G4_003_CITATION_AUDIT/ | 12 Nov 2026 | 1.0 | 5,989 | G4-003 | Footnotes master register | Verified | APPROVED |
+| G4_003_02_BIBLIOGRAPHY_VERIFICATION.xlsx | 03_G4_003_CITATION_AUDIT/ | 12 Nov 2026 | 1.0 | 5,191 | G4-003 | Bibliography verification | Pending | Under Review |
+| G4_003_03_CITATION_CONTENT_MATCHING.xlsx | 03_G4_003_CITATION_AUDIT/ | 12 Nov 2026 | 1.0 | 5,989 | G4-003 | Citation content matching | Pending | Under Review |
+| G4_003_04_BROKEN_AND_UNVERIFIED_CITATIONS.xlsx | 03_G4_003_CITATION_AUDIT/ | 12 Nov 2026 | 1.0 | 4,754 | G4-003 | Broken citations | Pending | Under Review |
+| G4_003_05_CORRECTION_LOG.md | 03_G4_003_CITATION_AUDIT/ | 12 Nov 2026 | 1.0 | 3,488 | G4-003 | Correction log | Verified | APPROVED |
+| G4_003_06_G4_003_COMPLETION_REPORT.md | 03_G4_003_CITATION_AUDIT/ | 12 Nov 2026 | 1.0 | 4,972 | G4-003 | G4-003 completion report | Verified | APPROVED |
+| G4_005_CH00_PRELIMINARY_DOSSIER.docx | 05_G4_005_CHAPTER_DOSSIERS/ | 12 Nov 2026 | 1.0 | 2,012 | G4-005 | Preliminary dossier (intro) | Verified | APPROVED |
+| G4_005_CH01_RELIGIOUS_PATTERN_DOSSIER.docx | 05_G4_005_CHAPTER_DOSSIERS/ | 12 Nov 2026 | 1.0 | 1,488 | G4-005 | Chapter 1 religious pattern | Verified | APPROVED |
+| G4_005_CH02_SOCIAL_ETHICAL_DOSSIER.docx | 05_G4_005_CHAPTER_DOSSIERS/ | 12 Nov 2026 | 1.0 | 1,162 | G4-005 | Chapter 2 social-ethical | Verified | APPROVED |
+| G4_005_CH03_POLITICAL_PATTERN_DOSSIER.docx | 05_G4_005_CHAPTER_DOSSIERS/ | 12 Nov 2026 | 1.0 | 1,306 | G4-005 | Chapter 3 political pattern | Verified | APPROVED |
+| G4_005_CH04_ECONOMIC_PATTERN_DOSSIER.docx | 05_G4_005_CHAPTER_DOSSIERS/ | 12 Nov 2026 | 1.0 | 1,046 | G4-005 | Chapter 4 economic | Verified | APPROVED |
+| G4_005_CH05_TRIBAL_PATTERN_DOSSIER.docx | 05_G4_005_CHAPTER_DOSSIERS/ | 12 Nov 2026 | 1.0 | 1,039 | G4-005 | Chapter 5 tribal | Verified | APPROVED |
+| G4_005_CH06_GENDER_POWER_DOSSIER.docx | 05_G4_005_CHAPTER_DOSSIERS/ | 12 Nov 2026 | 1.0 | 1,049 | G4-005 | Chapter 6 gender-power | Verified | APPROVED |
+| G4_005_CH07_SYMBOLIC_IMAGINARY_DOSSIER.docx | 05_G4_005_CHAPTER_DOSSIERS/ | 12 Nov 2026 | 1.0 | 1,689 | G4-005 | Chapter 7 symbolic imaginary | Verified | APPROVED |
+| G4_005_CH08_MARTIAL_DISCOURSE_DOSSIER.docx | 05_G4_005_CHAPTER_DOSSIERS/ | 12 Nov 2026 | 1.0 | 1,046 | G4-005 | Chapter 8 martial discourse | Verified | APPROVED |
+| G4_005_COMPLETION_REPORT.md | 05_G4_005_CHAPTER_DOSSIERS/ | 12 Nov 2026 | 1.0 | 5,025 | G4-005 | Chapter dossiers completion report | Verified | APPROVED |
+| G4-QA01_SPOT_CHECK_REPORT.md | 06_G4_FINAL_QUALITY_CONTROL/ | 12 Nov 2026 | 1.0 | 1,733 | G4-QA01 | Spot-check quality audit report | Verified | APPROVED |
+| G4-QA02_TECHNICAL_INTEGRITY_AUDIT.md | 06_G4_FINAL_QUALITY_CONTROL/ | 12 Nov 2026 | 1.0 | 2,105 | G4-QA02 | Technical integrity audit | Verified | APPROVED |
+| G4-QA03_QUALITY_DATA_VERIFICATION.md | 06_G4_FINAL_QUALITY_CONTROL/ | 12 Nov 2026 | 1.0 | 1,937 | G4-QA03 | Quality data verification | Verified | APPROVED |
+| G4_QUALITY_CONTROL_AND_CORRECTION_LOG.xlsx | 06_G4_FINAL_QUALITY_CONTROL/ | 12 Nov 2026 | 1.0 | 1,733 | G4-QA04 | Quality control correction log | Approved | APPROVED |
+| G4_FINAL_COMPLETION_AND_ACCEPTANCE_REPORT.docx | 06_G4_FINAL_QUALITY_CONTROL/ | 12 Nov 2026 | 1.0 | 5,025 | G4-006 | Final completion & acceptance report | Pending | To Review |
+
+---
+*Generated: 12 November 2026*
+*For: G4 Final Quality Control & Acceptance*

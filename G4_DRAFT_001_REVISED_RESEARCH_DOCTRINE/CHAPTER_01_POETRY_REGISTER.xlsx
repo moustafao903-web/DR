@@ -1,0 +1,97 @@
+# CHAPTER_01_POETRY_REGISTER.xlsx
+
+## Chapter 1 Poetry Register
+
+### Register Metadata
+- **Chapter:** 1
+- **Poetry Register Date:** In progress (field investigation)
+- **Source Material:** V1 religious discourse chapter (tawhīd, qadar, human power)
+- **Total Poems Registered:** 17/17 (EVD-0013 to EVD-0029) - field investigation in progress
+
+### Poetry Entries - 17 Witnesses for Religious discourse Chapter
+
+| Entry ID | Poem Text | As Recorded in Draft | Source Book | Author | Page | Margin | Nature of Narration | Historical Grade (أ-هـ) | Cultural Grade | Notes |
+|----------|-----------|---------------------|-------------|--------|------|--------|---------------------|------------------------|----------------|-------|
+| EVD-0013 | To be extracted | To be identified | To be identified | To be identified | To be identified | To be identified | -- | -- | -- | -- |
+| EVD-0014 | To be extracted | To be extracted | To be identified | To be identified | To be identified | To be identified | -- | -- | -- | -- |
+| EVD-0015 | To be extracted | To be extracted | To be identified | To be identified | To be identified | To be identified | -- | -- | -- | -- |
+| EVD-0016 | To be extracted | To be extracted | To be identified | To be identified | To be identified | To be identified | -- | -- | -- | -- |
+| EVD-0017 | To be extracted | To be extracted | To be identified | To be identified | To be identified | To be identified | -- | -- | -- | -- |
+| EVD-0018 | To be extracted | To be extracted | To be identified | To be identified | To be identified | To be identified | -- | -- | -- | -- |
+| EVD-0019 | To be extracted | To be extracted | To be identified | To be identified | To be identified | To be identified | -- | -- | -- | -- |
+| EVD-0020 | To be extracted | To be extracted | To be identified | To be identified | To be identified | To be identified | -- | -- | -- | -- |
+| EVD-0021 | To be extracted | To be extracted | To be identified | To be identified | To be identified | To be identified | -- | -- | -- | -- |
+| EVD-0022 | To be extracted | To be extracted | To be identified | To be identified | To be identified | To be identified | -- | -- | -- | -- |
+| EVD-0023 | To be extracted | To be extracted | To be identified | To be identified | To be identified | To be identified | -- | -- | -- | -- |
+| EVD-0024 | To be extracted | To be extracted | To be identified | To be identified | To be identified | To be identified | -- | -- | -- | -- |
+| EVD-0025 | To be extracted | To be extracted | To be identified | To be identified | To be identified | To be identified | -- | -- | -- | -- |
+| EVD-0026 | To be extracted | To be extracted | To be identified | To be identified | To be identified | To be identified | -- | -- | -- | -- |
+| EVD-0027 | To be extracted | To be extracted | To be identified | To be identified | To be identified | To be identified | -- | -- | -- | -- |
+| EVD-0028 | To be extracted | To be extracted | To be identified | To be identified | To be identified | To be identified | -- | -- | -- | -- |
+| EVD-0029 | To be extracted | To be extracted | To be identified | To be identified | To be identified | To be identified | -- | -- | -- | -- |
+
+### Poetry Classification per Revised Scale
+
+| Entry ID | Grade | Description | Mature Justification | Sources |
+|----------|-------|-------------|----------------------|---------|
+| To be recorded | -- | -- | -- | -- |
+
+### where: Grade Scale (Revised)
+- **أ:** Strong historical narration supported by early historical evidence and credible transmission chains
+- **ب:** Probable or old-circulation narration but evidence doesn't reach certainty
+- **ج:** Disputed or weak evidence, late or non-independent sources
+- **د:** Positive evidence of attribution to another poet, or pre-poetic prose origin
+- **هـ:** Unknown attribution, disturbed text, insufficient evidence
+
+### Narration Nature Classification
+| Entry ID | Type | Description | Chain Status | Assessment |
+|----------|------|-------------|--------------|------------|
+| To be recorded | -- | -- | -- | -- |
+
+Types:
+- **مسندة (Isnadled):** With complete chain of transmission
+- **مرسلة (Released):** Missing some chain links
+- ** بلا إسناد (Without isnad):** No chain at all
+- **منقولة عن مصدر سابق (Transferred from previous source):** Clearly derived from earlier work
+- **غير محددة (Undetermined):** Chain nature cannot be determined
+
+### Attribution Analysis
+| Entry ID | Attested To | Source | Supporting Evidence | Contradictory Evidence | Grade |
+|----------|-------------|--------|--------------------|------------------------|-------|
+| To be recorded | Imam Ali | To be identified | To be documented | To be documented | To be assessed |
+
+### Independence Assessment
+For each poem, assess source independence:
+| Entry ID | Source 1 Independence | Source 2 Independence | ... | Overall Assessment |
+|----------|----------------------|----------------------|-----|-------------------|
+| To be recorded | -- | -- | -- | -- |
+
+Assessment codes:
+- **مستقل (Independent):** Independent transmission chain
+- **تبع (Dependent):** Depends on earlier source
+- **متناقل (Circulated):** Widely circulated, chain unknown
+- **مجهول (Unknown):** Independence cannot be determined
+
+### Search Documentation (Linked to POETRY_SOURCE_SEARCH_LOG)
+For each poem, link to search records:
+| Entry ID | Search IDs Found In | Positive Results | Negative Results | Key Sources Searched |
+|----------|--------------------|-----------------|------------------|---------------------|
+| To be recorded | To be recorded | To be recorded | To be recorded | To be recorded |
+
+### Critical Notes per Investigation Axis
+1. **Textual Axis:** Stability of poetry text, variant readings, possible reconstructions
+2. **Historical Axis:** Strength of historical attribution, quality of evidence, date assessment
+3. **Circulation Axis:** Sources that transmitted the poetry, patterns of circulation, temporal spread
+4. **Cultural Axis:** Cultural functions of the poetry, representational patterns, symbolic values
+
+### Currently Registered Poems
+(Empty - to be populated after material recovery from Chapter 1)
+
+### Next Steps
+1. Populate register with poems recovered from Chapter 1 material
+2. Conduct full textual analysis of each poem
+3. Perform historical attribution analysis for each poem
+4. Assess cultural circulation patterns
+5. Assign grades per revised scale (أ-هـ)
+6. Document all search expressions in POETRY_SOURCE_SEARCH_LOG
+7. Cross-reference with source verification records

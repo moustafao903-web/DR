@@ -1,0 +1,54 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\04_DATA_REGISTERS\PRE_CLOSURE_TABLE.csv
+SIZE: 5024 bytes
+MTIME: 2026-11-16T06:03:44.605198
+================================================================================
+﻿المهمة,الدرجة,الدليل,المشكلة,الإجراء_المطلوب
+PRE-001,CRITICAL,4 SHA-256 mismatches found,,تحليل
+PRE-003,PRESENT,01_التمهيد_التوثيقي_والمنهجي.docx,,مراقبة
+PRE-003,PRESENT,02_الفصل_الأول_النسق_الديني.docx,,مراقبة
+PRE-003,PRESENT,03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx,,مراقبة
+PRE-003,PRESENT,04_الفصل_الثالث_النسق_السياسي.docx,,مراقبة
+PRE-003,PRESENT,05_الفصل_الرابع_النسق_الاقتصادي.docx,,مراقبة
+PRE-003,PRESENT,06_الفصل_الخامس_النسق_القبلي_المضمر.docx,,مراقبة
+PRE-003,PRESENT,07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx,,مراقبة
+PRE-003,PRESENT,08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx,,مراقبة
+PRE-003,INFORMATIONAL,3 extra DOCX files found (not in expected chapter list),,مراقبة
+PRE-003,INFORMATIONAL,Paragraph counts computed for 8 chapters,,مراقبة
+PRE-003,INFORMATIONAL,  01_التمهيد_التوثيقي_والمنهجي.docx: 130 paragraphs,,مراقبة
+PRE-003,INFORMATIONAL,  02_الفصل_الأول_النسق_الديني.docx: 164 paragraphs,,مراقبة
+PRE-003,INFORMATIONAL,  03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx: 193 paragraphs,,مراقبة
+PRE-003,INFORMATIONAL,  04_الفصل_الثالث_النسق_السياسي.docx: 195 paragraphs,,مراقبة
+PRE-003,INFORMATIONAL,  05_الفصل_الرابع_النسق_الاقتصادي.docx: 174 paragraphs,,مراقبة
+PRE-003,INFORMATIONAL,  06_الفصل_الخامس_النسق_القبلي_المضمر.docx: 418 paragraphs,,مراقبة
+PRE-003,INFORMATIONAL,  07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx: 256 paragraphs,,مراقبة
+PRE-003,INFORMATIONAL,  08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx: 458 paragraphs,,مراقبة
+PRE-004,OK,01_التمهيد_التوثيقي_والمنهجي.docx,,مراقبة
+PRE-004,OK,06_الفصل_الخامس_النسق_القبلي_المضمر.docx,,مراقبة
+PRE-004,OK,MASTER_THESIS_COMPLETE_DRAFT.docx,,مراقبة
+PRE-005,INFORMATIONAL,Checking DOCX mtimes against inventory generation,,مراقبة
+PRE-005,INFORMATIONAL,  01_التمهيد_التوثيقي_والمنهجي.docx: mtime=2026-10-15T13:07:57.064553,,مراقبة
+PRE-005,INFORMATIONAL,  02_الفصل_الأول_النسق_الديني.docx: mtime=2026-10-15T13:07:42.829735,,مراقبة
+PRE-005,INFORMATIONAL,  03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx: mtime=2026-10-15T13:08:21.175591,,مراقبة
+PRE-005,INFORMATIONAL,  04_الفصل_الثالث_النسق_السياسي.docx: mtime=2026-10-15T13:08:38.405239,,مراقبة
+PRE-005,INFORMATIONAL,  05_الفصل_الرابع_النسق_الاقتصادي.docx: mtime=2026-10-15T13:08:30.292081,,مراقبة
+PRE-005,INFORMATIONAL,  06_الفصل_الخامس_النسق_القبلي_المضمر.docx: mtime=2026-08-30T14:55:15.962815,,مراقبة
+PRE-005,INFORMATIONAL,  07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx: mtime=2026-10-15T12:29:55.170303,,مراقبة
+PRE-005,INFORMATIONAL,  08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx: mtime=2026-11-03T19:21:39.822919,,مراقبة
+PRE-005,INFORMATIONAL,  G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx: mtime=2026-11-08T17:02:46.987142,,مراقبة
+PRE-005,INFORMATIONAL,  G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx: mtime=2026-11-09T11:32:12.164613,,مراقبة
+PRE-007,INFORMATIONAL,G0_ASSET_MANIFEST_V1.txt: exists,,مراقبة
+PRE-007,MINOR,G1 decision log: not found,,تسجيل
+PRE-007,MINOR,G2 decision doc: not found,,تسجيل
+PRE-007,INFORMATIONAL,G4 readiness audit: exists,,مراقبة
+PRE-008,INFORMATIONAL,04_POETRY_EVIDENCE_VERIFICATION/02_MARGINALIA_AUDIT/MARGINALIA_COMPLETENESS_SUMMARY.md: exists,,مراقبة
+PRE-008,INFORMATIONAL,04_POETRY_EVIDENCE_VERIFICATION/02_MARGINALIA_AUDIT/MARGINALIA_VALIDATION_REPORT.md: exists,,مراقبة
+PRE-009,MINOR,merge_log.txt: not found — cannot verify merge consistency,,تسجيل
+PRE-009,INFORMATIONAL,MASTER_THESIS_COMPLETE_DRAFT.docx: 1988 paragraphs,,مراقبة
+PRE-010,INFORMATIONAL,Python 3.14.8 running,,مراقبة
+PRE-010,INFORMATIONAL,python-docx: available,,مراقبة
+PRE-010,INFORMATIONAL,hashlib: available (SHA-256),,مراقبة
+PRE-010,INFORMATIONAL,stdlib: available,,مراقبة
+PRE-010,INFORMATIONAL,MASTER_RESEARCH_PROJECT: exists,,مراقبة
+PRE-010,INFORMATIONAL,00_PROJECT_BASELINE: exists,,مراقبة
+PRE-002,PASS,لا مشاكل مكتشفة,,لا شيء
+PRE-006,PASS,لا مشاكل مكتشفة,,لا شيء

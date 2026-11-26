@@ -1,0 +1,1611 @@
+﻿======================================================================
+PART A: MOVE 5 LEFTOVER FILES FROM 05_DOCX_THESIS
+======================================================================
+
+Moving '02_الفصل_السابع_بهوامش_سفلية_رسمية.docx' -> 'F:\\DR\\05_Chapter_Evidence\\CH07_Symbolic_Imaginary_System\\04_Reviews':
+  OK: moved to 'F:\\DR\\05_Chapter_Evidence\\CH07_Symbolic_Imaginary_System\\04_Reviews\\02_الفصل_السابع_بهوامش_سفلية_رسمية.docx'
+
+Moving '.~lock.الفصل الثامن نسخه نها~ئيه.docx#' -> 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old':
+  OK: moved to 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old\\.~lock.الفصل الثامن نسخه نها~ئيه.docx#'
+
+Moving '.~lock.مراجع الفصل 8.docx#' -> 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old':
+  OK: moved to 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old\\.~lock.مراجع الفصل 8.docx#'
+
+Moving '.~lock.مسودة الفصل 8.docx#' -> 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old':
+  OK: moved to 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old\\.~lock.مسودة الفصل 8.docx#'
+
+Moving 'تقرير توثيق المراجع الشامل والموحد لأطروحة الدكتوراه.odt' -> 'F:\\DR\\03_Sources_and_References':
+  OK: moved to 'F:\\DR\\03_Sources_and_References\\تقرير توثيق المراجع الشامل والموحد لأطروحة الدكتوراه.odt'
+======================================================================
+PART B: VERIFY 05_DOCX_THESIS IS EMPTY, THEN ARCHIVE SHELL
+======================================================================
+Remaining items in 05_DOCX_THESIS: 0
+
+05_DOCX_THESIS is empty. Moving shell to archive:
+  src: 'F:\\DR\\05_DOCX_THESIS'
+  dst: 'F:\\DR\\90_Archive\\05_DOCX_THESIS_SHELL'
+  OK: moved empty shell to 'F:\\DR\\90_Archive\\05_DOCX_THESIS_SHELL'
+======================================================================
+PART C: FULL INVENTORY OF 04_DATA_REGISTERS
+======================================================================
+  [FILE] 'AGENTS.md' | 1014 bytes
+  [FILE] 'AGENT_EXECUTION_PLAN.md' | 4460 bytes
+  [FILE] 'ANOMALIES_REPORT.md' | 1870 bytes
+  [FILE] 'APPROVAL_GATE_CHECKLIST.csv' | 826 bytes
+  [FILE] 'APPROVAL_GATE_FILE_MANIFEST.csv' | 1729 bytes
+  [FILE] 'APPROVED_LIBRARY_CANDIDATES.xlsx' | 71533 bytes
+  [FILE] 'ATTRIBUTION_EVIDENCE_REGISTER.xlsx' | 6980 bytes
+  [FILE] 'BASELINE_VERIFICATION_REPORT.md' | 1863 bytes
+  [FILE] 'BIBLIOGRAPHY_AUDIT_REPORT.md' | 62 bytes
+  [FILE] 'BIBLIOGRAPHY_MATCH_REPORT.csv' | 1820 bytes
+  [FILE] 'CHANGE_HISTORY_LOG.txt' | 975 bytes
+  [FILE] 'CHAPTER_STATUS_REPORT.md' | 822 bytes
+  [FILE] 'CONTENT_DUPLICATES_DATA.json' | 1502 bytes
+  [FILE] 'CONTENT_DUPLICATES_REPORT.md' | 1605 bytes
+  [FILE] 'CORE_RESEARCH_SOURCES.xlsx' | 63600 bytes
+  [FILE] 'DELETE_DUPLICATES_DATA.json' | 1721 bytes
+  [FILE] 'DELETE_DUPLICATES_REPORT.md' | 2855 bytes
+  [FILE] 'ENVIRONMENT_CHECK.txt' | 1693 bytes
+  [FILE] 'EXECUTION_REPORT_G0-001.txt' | 1126 bytes
+  [FILE] 'EXEC_SUMMARY_G0-001.txt' | 4361 bytes
+  [FILE] 'FILE_INTEGRITY_REPORT.txt' | 5089 bytes
+  [FILE] 'FILE_INVENTORY.csv' | 101394 bytes
+  [FILE] 'FILE_INVENTORY.json' | 156149 bytes
+  [FILE] 'FILE_SHA256.csv' | 18809 bytes
+  [FILE] 'FILE_SHA256.json' | 24905 bytes
+  [FILE] 'FILE_SHA256_DEDUPED.csv' | 23434 bytes
+  [FILE] 'FILE_STATUS_REPORT.txt' | 2073 bytes
+  [FILE] 'FINAL_LIBRARY_SELECTION_REVIEW.md' | 903 bytes
+  [FILE] 'FINAL_THESIS_STRUCTURE_AND_CHAPTER_MAP.xlsx' | 8078 bytes
+  [FILE] 'FULL_REFERENCES_AUDIT_REPORT.md' | 4708 bytes
+  [FILE] 'G0-002_ASSET01.txt' | 1150 bytes
+  [FILE] 'G0-002_ASSET02.txt' | 931 bytes
+  [FILE] 'G0-002_ASSET03.txt' | 1077 bytes
+  [FILE] 'G0-002_ASSET04.txt' | 1583 bytes
+  [FILE] 'G0-002_ASSET05.txt' | 1349 bytes
+  [FILE] 'G0-002_ASSET06.txt' | 1194 bytes
+  [FILE] 'G0-002_ASSET07.txt' | 1177 bytes
+  [FILE] 'G0-002_ASSET08.txt' | 1645 bytes
+  [FILE] 'G0-002_ASSET09.txt' | 2288 bytes
+  [FILE] 'G0-002_EXEC_SUMMARY.txt' | 635 bytes
+  [FILE] 'G0-002_HEADERS.txt' | 447 bytes
+  [FILE] 'G0_ASSET_MANIFEST_V1.txt' | 691 bytes
+  [FILE] 'G0_FINAL_CLOSURE_SUMMARY.txt' | 6002 bytes
+  [FILE] 'G0_GATE_CLOSURE_REPORT.txt' | 5009 bytes
+  [FILE] 'G0_GATE_STATUS.txt' | 930 bytes
+  [FILE] 'G1-001_ASSET_IDENTITY_AUDIT.xlsx' | 1802 bytes
+  [FILE] 'G1-001_BASELINE_AND_STRUCTURE.xlsx' | 2888 bytes
+  [FILE] 'G1-001_EXECUTION_LOG.txt' | 5385 bytes
+  [FILE] 'G1-001_EXECUTION_REPORT.txt' | 1442 bytes
+  [FILE] 'G1-001_EXEC_SUMMARY.txt' | 1097 bytes
+  [FILE] 'G1-002_EXECUTION_LOG.md' | 3734 bytes
+  [FILE] 'G1_002R_01_REFERENCE_VERSION_VERIFICATION.xlsx' | 4056 bytes
+  [FILE] 'G1_002R_04_CHAPTER_CONSISTENCY_MATRIX.xlsx' | 4267 bytes
+  [FILE] 'G1_002R_05_EVIDENCE_AND_CITATION_RECONCILIATION.xlsx' | 4628 bytes
+  [FILE] 'G1_002R_06_CORRECTED_SCIENTIFIC_GAPS_REGISTER.xlsx' | 7729 bytes
+  [FILE] 'G1_002R_08_EXECUTION_LOG.md' | 5788 bytes
+  [FILE] 'G1_002_03_RESEARCH_PLAN_EXECUTION_MATRIX.xlsx' | 2543 bytes
+  [FILE] 'G1_002_05_POETRY_EVIDENCE_DIAGNOSTIC.xlsx' | 3316 bytes
+  [FILE] 'G1_002_06_FOOTNOTES_BIBLIOGRAPHY_DIAGNOSTIC.xlsx' | 2717 bytes
+  [FILE] 'G1_002_07_SCIENTIFIC_GAPS_REGISTER.xlsx' | 5198 bytes
+  [FILE] 'G1_002_08_CHAPTER_COMPLETENESS_MATRIX.xlsx' | 2621 bytes
+  [FILE] 'G1_002_09_EXECUTION_AND_EVIDENCE_LOG.md' | 5251 bytes
+  [FILE] 'G1_004_FOOTNOTES_AND_EVIDENCE_SAMPLE_AUDIT.xlsx' | 5197 bytes
+  [FILE] 'G1_005_SCIENTIFIC_GAPS_REGISTER.xlsx' | 820 bytes
+  [FILE] 'G1_G2_G3_CROSS_GATE_TRACEABILITY.xlsx' | 8419 bytes
+  [FILE] 'G1_MISSING_EVIDENCE_REGISTER.xlsx' | 808 bytes
+  [FILE] 'G1_POETRY_EVIDENCE_STRUCTURE_REPORT.xlsx' | 5320 bytes
+  [FILE] 'G2_001R_01_COPY.xlsx' | 2326 bytes
+  [FILE] 'G2_001R_02_COPY.xlsx' | 2240 bytes
+  [FILE] 'G2_001R_03_COPY.xlsx' | 2829 bytes
+  [FILE] 'G2_001R_04_COMPARATIVE_MATRIX_VALIDATION.xlsx' | 1779 bytes
+  [FILE] 'G2_001R_08_COPY.xlsx' | 3363 bytes
+  [FILE] 'G2_001R_10_COPY.md' | 3961 bytes
+  [FILE] 'G2_001_03_COPY.xlsx' | 1149 bytes
+  [FILE] 'G2_001_04_COPY.xlsx' | 1406 bytes
+  [FILE] 'G2_001_06_COMPARATIVE_STUDIES_MATRIX.xlsx' | 2954 bytes
+  [FILE] 'G2_001_09_COPY.md' | 4019 bytes
+  [FILE] 'G2_001_13_COPY.md' | 5631 bytes
+  [FILE] 'G2_002_02_COPY.xlsx' | 5858 bytes
+  [FILE] 'G2_FINAL_CORRECTED_COMPARATIVE_MATRIX.xlsx' | 9111 bytes
+  [FILE] 'G2_FINAL_EVIDENCE_AND_LIMITATIONS_LOG.md' | 6534 bytes
+  [FILE] 'G3_001_01_REFERENCE_FILE_SHA256_VERIFICATION.txt' | 1448 bytes
+  [FILE] 'G3_001_02_COMPARATIVE_STUDIES_MASTER_REGISTER.xlsx' | 3768 bytes
+  [FILE] 'G3_001_06_G3_GATE_COMPLETION_REPORT.md' | 3379 bytes
+  [FILE] 'G3_002_02_OPERATIONAL_METHODOLOGY_MATRIX.xlsx' | 24792 bytes
+  [FILE] 'G3_002_03_STANDARD_EVIDENCE_ANALYSIS_TEMPLATE.xlsx' | 14546 bytes
+  [FILE] 'G3_002_05_METHOD_TO_CHAPTER_TRACEABILITY.xlsx' | 9204 bytes
+  [FILE] 'G3_002_06_METHOD_DECISIONS_AND_LIMITATIONS_LOG.md' | 6444 bytes
+  [FILE] 'G4-QA01_SPOT_CHECK_REPORT.md' | 3661 bytes
+  [FILE] 'G4-QA02_TECHNICAL_INTEGRITY_AUDIT.md' | 1887 bytes
+  [FILE] 'G4-QA03_QUALITY_DATA_VERIFICATION.md' | 2496 bytes
+  [FILE] 'G4_000_READINESS_AND_PREREQUISITES_AUDIT.md' | 10344 bytes
+  [FILE] 'G4_001_01_POETRY_EVIDENCE_MASTER.xlsx' | 116908 bytes
+  [FILE] 'G4_001_02_MANUSCRIPT_EVIDENCE_INVENTORY.xlsx' | 91653 bytes
+  [FILE] 'G4_001_03_EVIDENCE_MATCHING_AND_DUPLICATION_REPORT.xlsx' | 8364 bytes
+  [FILE] 'G4_001_04_CHAPTER_EVIDENCE_DISTRIBUTION.xlsx' | 5617 bytes
+  [FILE] 'G4_001_05_G4_001_COMPLETION_REPORT.md' | 592 bytes
+  [FILE] 'G4_001_VERIFICATION_REPORT.json' | 740 bytes
+  [FILE] 'G4_002_03_VARIANTS_AND_READINGS_REGISTER.xlsx' | 6686 bytes
+  [FILE] 'G4_002_04_ATTRIBUTION_ASSESSMENT_REGISTER.xlsx' | 7088 bytes
+  [FILE] 'G4_005_COMPLETION_REPORT.md' | 5025 bytes
+  [FILE] 'G4_AUDIT_01_FILE_MANIFEST.csv' | 5764 bytes
+  [FILE] 'G4_AUDIT_01_FILE_MANIFEST.json' | 349 bytes
+  [FILE] 'G4_AUDIT_02_EVIDENCE_STATISTICS.json' | 3533 bytes
+  [FILE] 'G4_AUDIT_02_RECORD_VALIDATION.csv' | 1357 bytes
+  [FILE] 'G4_AUDIT_03_UNRESOLVED_RECONCILIATION.xlsx' | 2585 bytes
+  [FILE] 'G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.csv' | 1224 bytes
+  [FILE] 'G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.json' | 4173 bytes
+  [FILE] 'G4_AUDIT_05_REFERENCES_VERIFICATION.json' | 3929 bytes
+  [FILE] 'G4_AUDIT_06_CULTURAL_ANALYSIS.json' | 4437 bytes
+  [FILE] 'G4_AUDIT_07_CHAPTER_EVIDENCE_PACKAGES.json' | 3752 bytes
+  [FILE] 'G4_AUDIT_08_PRE_ISSUES.json' | 4407 bytes
+  [FILE] 'G4_AUDIT_09_QA_RECONCILIATION.json' | 908 bytes
+  [FILE] 'G4_AUDIT_10_INVENTORY_SHA256.json' | 3301 bytes
+  [FILE] 'G4_CLOSURE_AUDIT_FINAL_REPORT.json' | 1840 bytes
+  [FILE] 'G4_DELIVERABLES_MANIFEST.xlsx' | 5585 bytes
+  [FILE] 'G4_QUALITY_CONTROL_AND_CORRECTION_LOG.xlsx' | 5438 bytes
+  [FILE] 'G4_R01_DECISION_REQUIRED.csv' | 3283 bytes
+  [FILE] 'G4_R01_RECONCILIATION.xlsx' | 3067 bytes
+  [FILE] 'G4_R01_RECONCILIATION_REPORT.json' | 4974 bytes
+  [FILE] 'G4_R01_SUMMARY.json' | 2744 bytes
+  [FILE] 'G4_R02_SUMMARY.json' | 4465 bytes
+  [FILE] 'G4_R02_TEXTUAL_HISTORICAL_MASTER.xlsx' | 3480 bytes
+  [FILE] 'G4_R02_UNRESOLVED_RECORDS.xlsx' | 3596 bytes
+  [FILE] 'G4_R02_VERIFICATION_REPORT.json' | 5683 bytes
+  [FILE] 'G4_R03_REFERENCE_AUDIT.json' | 853 bytes
+  [FILE] 'G4_R03_REFERENCE_MASTER.xlsx' | 5127 bytes
+  [FILE] 'G4_R03_SUMMARY.json' | 1448 bytes
+  [FILE] 'G4_R04_CULTURAL_ANALYSIS_AUDIT.xlsx' | 5777 bytes
+  [FILE] 'G4_R04_CULTURAL_ANALYSIS_REPORT.json' | 5791 bytes
+  [FILE] 'G4_R04_DOCUMENTATION_GAPS.xlsx' | 3686 bytes
+  [FILE] 'G4_R04_RESEARCHER_DECISIONS.xlsx' | 5708 bytes
+  [FILE] 'G4_R04_SOURCE_TRACEABILITY.csv' | 5139 bytes
+  [FILE] 'G4_R04_SUMMARY.json' | 3156 bytes
+  [FILE] 'G5_001_01_CLASSIFICATION_REPORT.md' | 532 bytes
+  [FILE] 'G5_001_01_PARAGRAPH_INVENTORY.xlsx' | 91643 bytes
+  [FILE] 'G5_001_01_PARAGRAPH_INVENTORY_CLASSIFIED.xlsx' | 2031349 bytes
+  [FILE] 'G5_001_02_PARAGRAPH_DECISION_MATRIX.xlsx' | 4853 bytes
+  [FILE] 'G5_001_04_REBUILD_QUEUE.xlsx' | 4856 bytes
+  [FILE] 'G5_001_05_APPROVED_CONTENT_TO_RETAIN.xlsx' | 4848 bytes
+  [FILE] 'G5_001_06_REDUNDANCY_AND_CONFLICT_REGISTER.xlsx' | 4859 bytes
+  [FILE] 'G5_001_07_FINAL_DIAGNOSTIC_REPORT.md' | 1679 bytes
+  [FILE] 'G5_02B_01_EXECUTION_LOG.md' | 530 bytes
+  [FILE] 'G5_02B_01_GLYPH_SHIFT_AUDIT_REPORT.txt' | 6387 bytes
+  [FILE] 'G5_02B_01_PROJECT_ARTIFACT_AUDIT.xlsx' | 10403 bytes
+  [FILE] 'G5_02B_02_REFERENCE_COMPARISON.xlsx' | 5134 bytes
+  [FILE] 'G5_02B_03_PARAGRAPH_CROSSWALK.xlsx' | 162992 bytes
+  [FILE] 'G5_02B_03_PILOT_SECTION_REEXTRACTION.xlsx' | 422524 bytes
+  [FILE] 'G5_02B_04_EVIDENCE_SCIENTIFIC_AUDIT.xlsx' | 18787 bytes
+  [FILE] 'G5_02B_04_intermediate.json' | 344264 bytes
+  [FILE] 'G5_02B_05_CULTURAL_CLAIMS_AUDIT.xlsx' | 5599 bytes
+  [FILE] 'G5_02B_05_intermediate.json' | 1144 bytes
+  [FILE] 'G5_02B_06_VALIDATED_DECISION_MATRIX.xlsx' | 18050 bytes
+  [FILE] 'G5_02B_06_intermediate.json' | 53134 bytes
+  [FILE] 'G5_02B_07_STATISTICS_RECONCILIATION.xlsx' | 7276 bytes
+  [FILE] 'G5_02B_07_intermediate.json' | 419 bytes
+  [FILE] 'G5_02B_08_G4_DEPENDENCY_AUDIT.xlsx' | 6081 bytes
+  [FILE] 'G5_02B_10_DIAGNOSTIC_SCHEMA.xlsx' | 6110 bytes
+  [FILE] 'G5_02B_11_ISSUES_AND_BLOCKERS_REGISTER.xlsx' | 5927 bytes
+  [FILE] 'G5_02B_13_EXECUTION_LOG.md' | 3510 bytes
+  [FILE] 'G5_02B_paras_intermediate.json' | 25209 bytes
+  [FILE] 'MANIFEST_SUMMARY.txt' | 1543 bytes
+  [FILE] 'MARGINALIA_ANOMALIES.csv' | 3049 bytes
+  [FILE] 'MARGINALIA_COMPLETENESS_SUMMARY.md' | 1230 bytes
+  [FILE] 'MARGINALIA_EXACT_MATCH_AUDIT.csv' | 3280 bytes
+  [FILE] 'MARGINALIA_FINAL_STATISTICS.csv' | 192 bytes
+  [FILE] 'MARGINALIA_VALIDATION_REPORT.md' | 2405 bytes
+  [FILE] 'METHODOLOGY_APPROVAL_RECOMMENDATION.md' | 465 bytes
+  [FILE] 'METHODOLOGY_CLARIFICATION.txt' | 1520 bytes
+  [FILE] 'METHODOLOGY_FINAL_APPROVAL_REQUEST.md' | 249 bytes
+  [FILE] 'METHODOLOGY_GAPS_REPORT.md' | 664 bytes
+  [FILE] 'METHODOLOGY_V2_APPROVAL_DOSSIER.md' | 7355 bytes
+  [FILE] 'METHODOLOGY_V2_FINAL_APPROVAL_REQUEST.md' | 2835 bytes
+  [FILE] 'MISSING_ASSETS_REGISTER.txt' | 4354 bytes
+  [FILE] 'MISSING_REFERENCES.csv' | 7313 bytes
+  [FILE] 'NARRATIVE_VARIANTS_REGISTER_V2.xlsx' | 7302 bytes
+  [FILE] 'PARENT_FOLDERS_COMPARE_DATA.json' | 141584 bytes
+  [FILE] 'PARENT_FOLDERS_COMPARE_REPORT.md' | 8028 bytes
+  [FILE] 'PHASE2_SEARCH_REPORT.md' | 8360 bytes
+  [FILE] 'PHASE3_DOCUMENTATION_REPORT.md' | 2543 bytes
+  [FILE] 'PHASE4_AUDIT_REPORT.md' | 8434 bytes
+  [FILE] 'PHASE4_FINAL_REPORT.md' | 1301 bytes
+  [FILE] 'POETIC_CITATIONS_CLASSIFICATION_REPORT.md' | 277 bytes
+  [FILE] 'POETIC_CITATIONS_EXTRACTION_PLAN.md' | 4847 bytes
+  [FILE] 'POETIC_CITATIONS_FINAL_OUTPUT.md' | 205658 bytes
+  [FILE] 'POETIC_CITATIONS_VERIFICATION_PLAN.md' | 10294 bytes
+  [FILE] 'POETIC_CITATIONS_VERIFIED_REPORT.md' | 112115 bytes
+  [FILE] 'POETRY_EVIDENCE_MASTER.xlsx' | 89314 bytes
+  [FILE] 'POETRY_EVIDENCE_MASTER_V2.xlsx' | 14577 bytes
+  [FILE] 'POETRY_EVIDENCE_METHODOLOGY.md' | 535 bytes
+  [FILE] 'POETRY_EVIDENCE_PROGRESS_REPORT.md' | 347 bytes
+  [FILE] 'PRE-001_ASSET_INTEGRITY.txt' | 142 bytes
+  [FILE] 'PRE-001_ASSET_INTEGRITY_FIXED.txt' | 717 bytes
+  [FILE] 'PRE-002_REF_CONSISTENCY.txt' | 400 bytes
+  [FILE] 'PRE-003_CHAPTER_COMPLETE.txt' | 1863 bytes
+  [FILE] 'PRE-004_SHA_AUDIT.txt' | 330 bytes
+  [FILE] 'PRE-005_NO_MODIFICATION.txt' | 2543 bytes
+  [FILE] 'PRE-006_METADATA.txt' | 134 bytes
+  [FILE] 'PRE-007_TRACEABILITY.txt' | 311 bytes
+  [FILE] 'PRE-008_EVIDENCE.txt' | 366 bytes
+  [FILE] 'PRE-009_MERGE.txt' | 286 bytes
+  [FILE] 'PRE-010_ENV.txt' | 410 bytes
+  [FILE] 'PRE_CLOSURE_JSON.json' | 8126 bytes
+  [FILE] 'PRE_CLOSURE_SUMMARY.txt' | 4734 bytes
+  [FILE] 'PRE_CLOSURE_TABLE.csv' | 5024 bytes
+  [FILE] 'PROJECT_ACTUAL_FILE_INVENTORY.xlsx' | 29312 bytes
+  [FILE] 'PROJECT_BASELINE_SUMMARY.md' | 5448 bytes
+  [FILE] 'PROJECT_DISCREPANCIES_REPORT.md' | 513 bytes
+  [FILE] 'PROJECT_FINAL_ACCEPTANCE_REGISTER.xlsx' | 33762 bytes
+  [FILE] 'PROJECT_FINAL_VALIDATION_EXECUTION_LOG.md' | 5895 bytes
+  [FILE] 'PROJECT_INVENTORY.csv' | 5013 bytes
+  [FILE] 'PROJECT_INVENTORY.xlsx' | 8899 bytes
+  [FILE] 'PROJECT_SHA256_MANIFEST.csv' | 4005 bytes
+  [FILE] 'QA-01_SCIENTIFIC_REVIEW.json' | 2554 bytes
+  [FILE] 'QA-02_REFERENCES_AUDIT.json' | 203 bytes
+  [FILE] 'QA-03_LANGUAGE_REVIEW.json' | 224 bytes
+  [FILE] 'QA-04_TECHNICAL_FORMATTING.json' | 246 bytes
+  [FILE] 'QA-05_FINAL_REPORT.json' | 4064 bytes
+  [FILE] 'README.txt' | 2625 bytes
+  [FILE] 'REFERENCES_DETAILED.csv' | 134 bytes
+  [FILE] 'REFERENCES_EXTRACTED.csv' | 626184 bytes
+  [FILE] 'REFERENCES_SUMMARY.txt' | 786 bytes
+  [FILE] 'REFERENCE_CANDIDATES.csv' | 414 bytes
+  [FILE] 'REVISED_METHODOLOGY_V2.md' | 333 bytes
+  [FILE] 'SAMPLE_10_REAUDIT_REPORT.md' | 1116 bytes
+  [FILE] 'SAMPLE_10_SCIENTIFIC_AUDIT.csv' | 601 bytes
+  [FILE] 'SCAN_INVENTORY_DATA.json' | 92947 bytes
+  [FILE] 'SCAN_INVENTORY_REPORT.md' | 33187 bytes
+  [FILE] 'SHA256_AUDIT_BASELINE.csv' | 8591 bytes
+  [FILE] 'SHA256_REFERENCE_CANDIDATES.csv' | 297 bytes
+  [FILE] 'SHAMELA_DISSERTATION_RELEVANT_BOOKS.md' | 171507 bytes
+  [FILE] 'SHAMELA_INVENTORY_SUMMARY.md' | 647 bytes
+  [FILE] 'SHAMELA_MASTER_CATALOG.csv' | 1049821 bytes
+  [FILE] 'SOURCE_INDEPENDENCE_ANALYSIS.xlsx' | 6669 bytes
+  [FILE] 'SOURCE_PRIORITY_CLASSIFICATION.xlsx' | 526418 bytes
+  [FILE] 'STATISTICAL_CONSISTENCY_REPORT.md' | 2422 bytes
+  [FILE] 'THESIS_LIBRARY_COMPLETION_REPORT.md' | 209 bytes
+  [FILE] 'THESIS_LIBRARY_COPY_LOG.csv' | 23199 bytes
+  [FILE] 'THESIS_LIBRARY_SHA256_MANIFEST.csv' | 14 bytes
+  [FILE] 'THESIS_LIBRARY_STRUCTURE_REPORT.md' | 206 bytes
+  [FILE] 'THESIS_MARGINALIA_REFERENCES.csv' | 62838 bytes
+  [FILE] 'UNBOUND_CITATIONS.md' | 83634 bytes
+  [FILE] 'UPDATED_MISSING_REGISTER_G0-002.txt' | 3705 bytes
+  [FILE] 'VERIFY_PHASE0.txt' | 940 bytes
+  [FILE] 'WITNESS_2_FINAL_REVIEW.md' | 3865 bytes
+  [FILE] 'WITNESS_53_FINAL_REVIEW.md' | 1698 bytes
+  [FILE] 'WORK_SUMMARY.md' | 6604 bytes
+  [FILE] 'antigravity.yaml' | 49 bytes
+  [FILE] 'book_mapping.json' | 42806 bytes
+  [FILE] 'chapter_structure.json' | 7567 bytes
+  [FILE] 'check_topic_books.py' | 726 bytes
+  [FILE] 'docx_analysis.json' | 1346 bytes
+  [FILE] 'extract_relevant_books.py' | 2000 bytes
+  [FILE] 'extraction_output.txt' | 13518 bytes
+  [FILE] 'file_inventory_raw.csv' | 4057637 bytes
+  [FILE] 'g1_inventory.csv' | 6673 bytes
+  [FILE] 'g2_inventory.csv' | 236 bytes
+  [FILE] 'g3_inventory.csv' | 2012 bytes
+  [FILE] 'g4_001_data.json' | 578554 bytes
+  [FILE] 'g4_001_final_report.json' | 61195 bytes
+  [FILE] 'g4_cols_output.txt' | 3335 bytes
+  [FILE] 'g4_prompt_extracted.txt' | 51444 bytes
+  [FILE] 'inspect2_report.txt' | 32107 bytes
+  [FILE] 'inspect3_report.txt' | 23900 bytes
+  [FILE] 'inspect4_report.txt' | 28975 bytes
+  [FILE] 'inspect5_report.txt' | 14542 bytes
+  [FILE] 'inventory_raw.json' | 89569 bytes
+  [FILE] 'new-mcp-server-1.yaml' | 160 bytes
+  [FILE] 'new-rule.md' | 66 bytes
+  [FILE] 'plan_text.txt' | 11712 bytes
+  [FILE] 'ref_thesis.csv' | 262 bytes
+  [FILE] 'results.txt' | 12702 bytes
+  [FILE] 'summary.txt' | 60 bytes
+  [FILE] 'summary_final.txt' | 2926 bytes
+  [FILE] 'verify_pages.py' | 378 bytes
+  [FILE] 'verify_shamela.py' | 492 bytes
+  [FILE] 'الباب الثاني - الفصل ٥ - نسخ_DIAGNOSTIC_REPORT.md' | 349 bytes
+  [FILE] 'الباب الثاني - الفصل ٥_DIAGNOSTIC_REPORT.md' | 366 bytes
+  [FILE] 'الباب الثاني الفصل السابع .xml' | 614767 bytes
+  [FILE] 'الباب الثاني الفصل السابع7  _DIAGNOSTIC_REPORT.md' | 370 bytes
+  [FILE] 'الباب الثاني الفصل السابع_DIAGNOSTIC_REPORT.md' | 371 bytes
+  [FILE] 'الباب الثاني الفصل السادس_DIAGNOSTIC_REPORT.md' | 347 bytes
+  [FILE] 'الفصل الاول_DIAGNOSTIC_REPORT.md' | 340 bytes
+  [FILE] 'الفصل الثالث_النسق السياسي__DIAGNOSTIC_REPORT.md' | 312 bytes
+  [FILE] 'الفصل الثالث٣_DIAGNOSTIC_REPORT.md' | 287 bytes
+  [FILE] 'الفصل الثاني٢٢٢٢_DIAGNOSTIC_REPORT.md' | 291 bytes
+  [FILE] 'الفصل الرابع النسق الاقتصادي_DIAGNOSTIC_REPORT.md' | 320 bytes
+  [FILE] 'الفصل الرابع ١_DIAGNOSTIC_REPORT.md' | 275 bytes
+  [FILE] 'خريطة_أوعية_الشاملة_المعتمدة.json' | 33033 bytes
+  [FILE] 'سجل_المصادر_والمراجع_المعتمدة_الشامل.md' | 23282 bytes
+  [FILE] 'سجل_النسخة_العاملة_المعتمدة.json' | 8056 bytes
+  [FILE] 'سجل_النسخة_العاملة_وحالة_الفصول.md' | 7977 bytes
+  [FILE] 'سجل_حصر_الشواهد_الشعرية_للأطروحة.csv' | 246393 bytes
+  [FILE] 'سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx' | 57816 bytes
+  [FILE] 'مراجع الفصل 8_DIAGNOSTIC_REPORT.md' | 291 bytes
+  [FILE] 'مراجع الفصل السادس _DIAGNOSTIC_REPORT.md' | 226 bytes
+  [FILE] 'مسودة الفصل 8_DIAGNOSTIC_REPORT.md' | 345 bytes
+  [FILE] 'مسوده الفصل 7_DIAGNOSTIC_REPORT.md' | 361 bytes
+
+--- Summary ---
+  Total items: 298
+  Total files: 298
+  Total folders: 0
+  Total size: 13907782 bytes (13.2635 MB)
+======================================================================
+PART D: CLASSIFY AND MOVE 04_DATA_REGISTERS
+======================================================================
+  OK: created/verified 'F:\\DR\\00_Project_Management\\Registers'
+  OK: created/verified 'F:\\DR\\02_Text_and_Witnesses'
+  OK: created/verified 'F:\\DR\\03_Sources_and_References'
+  OK: created/verified 'F:\\DR\\04_Methodology_and_Analysis'
+  OK: created/verified 'F:\\DR\\06_Stage_Records\\G0_Initial'
+  OK: created/verified 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+  OK: created/verified 'F:\\DR\\06_Stage_Records\\G2_Research_Identity'
+  OK: created/verified 'F:\\DR\\06_Stage_Records\\G3_Methodology'
+  OK: created/verified 'F:\\DR\\06_Stage_Records\\G4_Verification'
+  OK: created/verified 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+--- Classifying 298 files ---
+
+  'AGENTS.md' -> R15
+    MOVED to 'F:\\DR\\00_Project_Management'
+
+  'AGENT_EXECUTION_PLAN.md' -> R15
+    MOVED to 'F:\\DR\\00_Project_Management'
+
+  'ANOMALIES_REPORT.md' -> R11
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers'
+
+  'APPROVAL_GATE_CHECKLIST.csv' -> R11
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers'
+
+  'APPROVAL_GATE_FILE_MANIFEST.csv' -> R11
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers'
+
+  'APPROVED_LIBRARY_CANDIDATES.xlsx' -> R12
+    MOVED to 'F:\\DR\\03_Sources_and_References'
+
+  'ATTRIBUTION_EVIDENCE_REGISTER.xlsx' -> R13
+    MOVED to 'F:\\DR\\02_Text_and_Witnesses'
+
+  'BASELINE_VERIFICATION_REPORT.md' -> R11
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers'
+
+  'BIBLIOGRAPHY_AUDIT_REPORT.md' -> R12
+    MOVED to 'F:\\DR\\03_Sources_and_References'
+
+  'BIBLIOGRAPHY_MATCH_REPORT.csv' -> R12
+    MOVED to 'F:\\DR\\03_Sources_and_References'
+
+  'CHANGE_HISTORY_LOG.txt' -> R11
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers'
+
+  'CHAPTER_STATUS_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'CONTENT_DUPLICATES_DATA.json' -> R10
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers'
+
+  'CONTENT_DUPLICATES_REPORT.md' -> R10
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers'
+
+  'CORE_RESEARCH_SOURCES.xlsx' -> R12
+    MOVED to 'F:\\DR\\03_Sources_and_References'
+
+  'DELETE_DUPLICATES_DATA.json' -> R10
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers'
+
+  'DELETE_DUPLICATES_REPORT.md' -> R10
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers'
+
+  'ENVIRONMENT_CHECK.txt' -> R11
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers'
+
+  'EXECUTION_REPORT_G0-001.txt' -> R8
+    MOVED to 'F:\\DR\\06_Stage_Records\\G0_Initial'
+
+  'EXEC_SUMMARY_G0-001.txt' -> R8
+    MOVED to 'F:\\DR\\06_Stage_Records\\G0_Initial'
+
+  'FILE_INTEGRITY_REPORT.txt' -> R9
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers'
+
+  'FILE_INVENTORY.csv' -> R9
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers'
+
+  'FILE_INVENTORY.json' -> R9
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers'
+
+  'FILE_SHA256.csv' -> R9
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers'
+
+  'FILE_SHA256.json' -> R9
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers'
+
+  'FILE_SHA256_DEDUPED.csv' -> R9
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers'
+
+  'FILE_STATUS_REPORT.txt' -> R9
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers'
+
+  'FINAL_LIBRARY_SELECTION_REVIEW.md' -> R12
+    MOVED to 'F:\\DR\\03_Sources_and_References'
+
+  'FINAL_THESIS_STRUCTURE_AND_CHAPTER_MAP.xlsx' -> R14
+    MOVED to 'F:\\DR\\04_Methodology_and_Analysis'
+
+  'FULL_REFERENCES_AUDIT_REPORT.md' -> R12
+    MOVED to 'F:\\DR\\03_Sources_and_References'
+
+  'G0-002_ASSET01.txt' -> R1
+    MOVED to 'F:\\DR\\06_Stage_Records\\G0_Initial'
+
+  'G0-002_ASSET02.txt' -> R1
+    MOVED to 'F:\\DR\\06_Stage_Records\\G0_Initial'
+
+  'G0-002_ASSET03.txt' -> R1
+    MOVED to 'F:\\DR\\06_Stage_Records\\G0_Initial'
+
+  'G0-002_ASSET04.txt' -> R1
+    MOVED to 'F:\\DR\\06_Stage_Records\\G0_Initial'
+
+  'G0-002_ASSET05.txt' -> R1
+    MOVED to 'F:\\DR\\06_Stage_Records\\G0_Initial'
+
+  'G0-002_ASSET06.txt' -> R1
+    MOVED to 'F:\\DR\\06_Stage_Records\\G0_Initial'
+
+  'G0-002_ASSET07.txt' -> R1
+    MOVED to 'F:\\DR\\06_Stage_Records\\G0_Initial'
+
+  'G0-002_ASSET08.txt' -> R1
+    MOVED to 'F:\\DR\\06_Stage_Records\\G0_Initial'
+
+  'G0-002_ASSET09.txt' -> R1
+    MOVED to 'F:\\DR\\06_Stage_Records\\G0_Initial'
+
+  'G0-002_EXEC_SUMMARY.txt' -> R2
+    MOVED to 'F:\\DR\\06_Stage_Records\\G0_Initial'
+
+  'G0-002_HEADERS.txt' -> R2
+    MOVED to 'F:\\DR\\06_Stage_Records\\G0_Initial'
+
+  'G0_ASSET_MANIFEST_V1.txt' -> R2
+    MOVED to 'F:\\DR\\06_Stage_Records\\G0_Initial'
+
+  'G0_FINAL_CLOSURE_SUMMARY.txt' -> R2
+    MOVED to 'F:\\DR\\06_Stage_Records\\G0_Initial'
+
+  'G0_GATE_CLOSURE_REPORT.txt' -> R2
+    MOVED to 'F:\\DR\\06_Stage_Records\\G0_Initial'
+
+  'G0_GATE_STATUS.txt' -> R2
+    MOVED to 'F:\\DR\\06_Stage_Records\\G0_Initial'
+
+  'G1-001_ASSET_IDENTITY_AUDIT.xlsx' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1-001_BASELINE_AND_STRUCTURE.xlsx' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1-001_EXECUTION_LOG.txt' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1-001_EXECUTION_REPORT.txt' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1-001_EXEC_SUMMARY.txt' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1-002_EXECUTION_LOG.md' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1_002R_01_REFERENCE_VERSION_VERIFICATION.xlsx' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1_002R_04_CHAPTER_CONSISTENCY_MATRIX.xlsx' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1_002R_05_EVIDENCE_AND_CITATION_RECONCILIATION.xlsx' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1_002R_06_CORRECTED_SCIENTIFIC_GAPS_REGISTER.xlsx' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1_002R_08_EXECUTION_LOG.md' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1_002_03_RESEARCH_PLAN_EXECUTION_MATRIX.xlsx' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1_002_05_POETRY_EVIDENCE_DIAGNOSTIC.xlsx' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1_002_06_FOOTNOTES_BIBLIOGRAPHY_DIAGNOSTIC.xlsx' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1_002_07_SCIENTIFIC_GAPS_REGISTER.xlsx' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1_002_08_CHAPTER_COMPLETENESS_MATRIX.xlsx' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1_002_09_EXECUTION_AND_EVIDENCE_LOG.md' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1_004_FOOTNOTES_AND_EVIDENCE_SAMPLE_AUDIT.xlsx' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1_005_SCIENTIFIC_GAPS_REGISTER.xlsx' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1_G2_G3_CROSS_GATE_TRACEABILITY.xlsx' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1_MISSING_EVIDENCE_REGISTER.xlsx' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G1_POETRY_EVIDENCE_STRUCTURE_REPORT.xlsx' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'G2_001R_01_COPY.xlsx' -> R4
+    MOVED to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity'
+
+  'G2_001R_02_COPY.xlsx' -> R4
+    MOVED to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity'
+
+  'G2_001R_03_COPY.xlsx' -> R4
+    MOVED to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity'
+
+  'G2_001R_04_COMPARATIVE_MATRIX_VALIDATION.xlsx' -> R4
+    MOVED to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity'
+
+  'G2_001R_08_COPY.xlsx' -> R4
+    MOVED to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity'
+
+  'G2_001R_10_COPY.md' -> R4
+    MOVED to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity'
+
+  'G2_001_03_COPY.xlsx' -> R4
+    MOVED to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity'
+
+  'G2_001_04_COPY.xlsx' -> R4
+    MOVED to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity'
+
+  'G2_001_06_COMPARATIVE_STUDIES_MATRIX.xlsx' -> R4
+    MOVED to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity'
+
+  'G2_001_09_COPY.md' -> R4
+    MOVED to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity'
+
+  'G2_001_13_COPY.md' -> R4
+    MOVED to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity'
+
+  'G2_002_02_COPY.xlsx' -> R4
+    MOVED to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity'
+
+  'G2_FINAL_CORRECTED_COMPARATIVE_MATRIX.xlsx' -> R4
+    MOVED to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity'
+
+  'G2_FINAL_EVIDENCE_AND_LIMITATIONS_LOG.md' -> R4
+    MOVED to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity'
+
+  'G3_001_01_REFERENCE_FILE_SHA256_VERIFICATION.txt' -> R5
+    MOVED to 'F:\\DR\\06_Stage_Records\\G3_Methodology'
+
+  'G3_001_02_COMPARATIVE_STUDIES_MASTER_REGISTER.xlsx' -> R5
+    MOVED to 'F:\\DR\\06_Stage_Records\\G3_Methodology'
+
+  'G3_001_06_G3_GATE_COMPLETION_REPORT.md' -> R5
+    MOVED to 'F:\\DR\\06_Stage_Records\\G3_Methodology'
+
+  'G3_002_02_OPERATIONAL_METHODOLOGY_MATRIX.xlsx' -> R5
+    MOVED to 'F:\\DR\\06_Stage_Records\\G3_Methodology'
+
+  'G3_002_03_STANDARD_EVIDENCE_ANALYSIS_TEMPLATE.xlsx' -> R5
+    MOVED to 'F:\\DR\\06_Stage_Records\\G3_Methodology'
+
+  'G3_002_05_METHOD_TO_CHAPTER_TRACEABILITY.xlsx' -> R5
+    MOVED to 'F:\\DR\\06_Stage_Records\\G3_Methodology'
+
+  'G3_002_06_METHOD_DECISIONS_AND_LIMITATIONS_LOG.md' -> R5
+    MOVED to 'F:\\DR\\06_Stage_Records\\G3_Methodology'
+
+  'G4-QA01_SPOT_CHECK_REPORT.md' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4-QA02_TECHNICAL_INTEGRITY_AUDIT.md' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4-QA03_QUALITY_DATA_VERIFICATION.md' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_000_READINESS_AND_PREREQUISITES_AUDIT.md' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_001_01_POETRY_EVIDENCE_MASTER.xlsx' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_001_02_MANUSCRIPT_EVIDENCE_INVENTORY.xlsx' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_001_03_EVIDENCE_MATCHING_AND_DUPLICATION_REPORT.xlsx' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_001_04_CHAPTER_EVIDENCE_DISTRIBUTION.xlsx' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_001_05_G4_001_COMPLETION_REPORT.md' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_001_VERIFICATION_REPORT.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_002_03_VARIANTS_AND_READINGS_REGISTER.xlsx' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_002_04_ATTRIBUTION_ASSESSMENT_REGISTER.xlsx' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_005_COMPLETION_REPORT.md' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_AUDIT_01_FILE_MANIFEST.csv' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_AUDIT_01_FILE_MANIFEST.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_AUDIT_02_EVIDENCE_STATISTICS.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_AUDIT_02_RECORD_VALIDATION.csv' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_AUDIT_03_UNRESOLVED_RECONCILIATION.xlsx' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.csv' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_AUDIT_05_REFERENCES_VERIFICATION.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_AUDIT_06_CULTURAL_ANALYSIS.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_AUDIT_07_CHAPTER_EVIDENCE_PACKAGES.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_AUDIT_08_PRE_ISSUES.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_AUDIT_09_QA_RECONCILIATION.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_AUDIT_10_INVENTORY_SHA256.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_CLOSURE_AUDIT_FINAL_REPORT.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_DELIVERABLES_MANIFEST.xlsx' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_QUALITY_CONTROL_AND_CORRECTION_LOG.xlsx' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_R01_DECISION_REQUIRED.csv' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_R01_RECONCILIATION.xlsx' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_R01_RECONCILIATION_REPORT.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_R01_SUMMARY.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_R02_SUMMARY.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_R02_TEXTUAL_HISTORICAL_MASTER.xlsx' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_R02_UNRESOLVED_RECORDS.xlsx' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_R02_VERIFICATION_REPORT.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_R03_REFERENCE_AUDIT.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_R03_REFERENCE_MASTER.xlsx' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_R03_SUMMARY.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_R04_CULTURAL_ANALYSIS_AUDIT.xlsx' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_R04_CULTURAL_ANALYSIS_REPORT.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_R04_DOCUMENTATION_GAPS.xlsx' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_R04_RESEARCHER_DECISIONS.xlsx' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_R04_SOURCE_TRACEABILITY.csv' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G4_R04_SUMMARY.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'G5_001_01_CLASSIFICATION_REPORT.md' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_001_01_PARAGRAPH_INVENTORY.xlsx' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_001_01_PARAGRAPH_INVENTORY_CLASSIFIED.xlsx' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_001_02_PARAGRAPH_DECISION_MATRIX.xlsx' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_001_04_REBUILD_QUEUE.xlsx' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_001_05_APPROVED_CONTENT_TO_RETAIN.xlsx' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_001_06_REDUNDANCY_AND_CONFLICT_REGISTER.xlsx' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_001_07_FINAL_DIAGNOSTIC_REPORT.md' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_02B_01_EXECUTION_LOG.md' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_02B_01_GLYPH_SHIFT_AUDIT_REPORT.txt' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_02B_01_PROJECT_ARTIFACT_AUDIT.xlsx' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_02B_02_REFERENCE_COMPARISON.xlsx' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_02B_03_PARAGRAPH_CROSSWALK.xlsx' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_02B_03_PILOT_SECTION_REEXTRACTION.xlsx' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_02B_04_EVIDENCE_SCIENTIFIC_AUDIT.xlsx' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_02B_04_intermediate.json' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_02B_05_CULTURAL_CLAIMS_AUDIT.xlsx' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_02B_05_intermediate.json' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_02B_06_VALIDATED_DECISION_MATRIX.xlsx' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_02B_06_intermediate.json' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_02B_07_STATISTICS_RECONCILIATION.xlsx' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_02B_07_intermediate.json' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_02B_08_G4_DEPENDENCY_AUDIT.xlsx' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_02B_10_DIAGNOSTIC_SCHEMA.xlsx' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_02B_11_ISSUES_AND_BLOCKERS_REGISTER.xlsx' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_02B_13_EXECUTION_LOG.md' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'G5_02B_paras_intermediate.json' -> R7
+    MOVED to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics'
+
+  'MANIFEST_SUMMARY.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'MARGINALIA_ANOMALIES.csv' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'MARGINALIA_COMPLETENESS_SUMMARY.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'MARGINALIA_EXACT_MATCH_AUDIT.csv' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'MARGINALIA_FINAL_STATISTICS.csv' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'MARGINALIA_VALIDATION_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'METHODOLOGY_APPROVAL_RECOMMENDATION.md' -> R14
+    MOVED to 'F:\\DR\\04_Methodology_and_Analysis'
+
+  'METHODOLOGY_CLARIFICATION.txt' -> R14
+    MOVED to 'F:\\DR\\04_Methodology_and_Analysis'
+
+  'METHODOLOGY_FINAL_APPROVAL_REQUEST.md' -> R14
+    MOVED to 'F:\\DR\\04_Methodology_and_Analysis'
+
+  'METHODOLOGY_GAPS_REPORT.md' -> R14
+    MOVED to 'F:\\DR\\04_Methodology_and_Analysis'
+
+  'METHODOLOGY_V2_APPROVAL_DOSSIER.md' -> R14
+    MOVED to 'F:\\DR\\04_Methodology_and_Analysis'
+
+  'METHODOLOGY_V2_FINAL_APPROVAL_REQUEST.md' -> R14
+    MOVED to 'F:\\DR\\04_Methodology_and_Analysis'
+
+  'MISSING_ASSETS_REGISTER.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'MISSING_REFERENCES.csv' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'NARRATIVE_VARIANTS_REGISTER_V2.xlsx' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PARENT_FOLDERS_COMPARE_DATA.json' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PARENT_FOLDERS_COMPARE_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PHASE2_SEARCH_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PHASE3_DOCUMENTATION_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PHASE4_AUDIT_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PHASE4_FINAL_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'POETIC_CITATIONS_CLASSIFICATION_REPORT.md' -> R13
+    MOVED to 'F:\\DR\\02_Text_and_Witnesses'
+
+  'POETIC_CITATIONS_EXTRACTION_PLAN.md' -> R13
+    MOVED to 'F:\\DR\\02_Text_and_Witnesses'
+
+  'POETIC_CITATIONS_FINAL_OUTPUT.md' -> R13
+    MOVED to 'F:\\DR\\02_Text_and_Witnesses'
+
+  'POETIC_CITATIONS_VERIFICATION_PLAN.md' -> R13
+    MOVED to 'F:\\DR\\02_Text_and_Witnesses'
+
+  'POETIC_CITATIONS_VERIFIED_REPORT.md' -> R13
+    MOVED to 'F:\\DR\\02_Text_and_Witnesses'
+
+  'POETRY_EVIDENCE_MASTER.xlsx' -> R13
+    MOVED to 'F:\\DR\\02_Text_and_Witnesses'
+
+  'POETRY_EVIDENCE_MASTER_V2.xlsx' -> R13
+    MOVED to 'F:\\DR\\02_Text_and_Witnesses'
+
+  'POETRY_EVIDENCE_METHODOLOGY.md' -> R13
+    MOVED to 'F:\\DR\\02_Text_and_Witnesses'
+
+  'POETRY_EVIDENCE_PROGRESS_REPORT.md' -> R13
+    MOVED to 'F:\\DR\\02_Text_and_Witnesses'
+
+  'PRE-001_ASSET_INTEGRITY.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PRE-001_ASSET_INTEGRITY_FIXED.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PRE-002_REF_CONSISTENCY.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PRE-003_CHAPTER_COMPLETE.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PRE-004_SHA_AUDIT.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PRE-005_NO_MODIFICATION.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PRE-006_METADATA.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PRE-007_TRACEABILITY.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PRE-008_EVIDENCE.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PRE-009_MERGE.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PRE-010_ENV.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PRE_CLOSURE_JSON.json' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PRE_CLOSURE_SUMMARY.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PRE_CLOSURE_TABLE.csv' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PROJECT_ACTUAL_FILE_INVENTORY.xlsx' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PROJECT_BASELINE_SUMMARY.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PROJECT_DISCREPANCIES_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PROJECT_FINAL_ACCEPTANCE_REGISTER.xlsx' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PROJECT_FINAL_VALIDATION_EXECUTION_LOG.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PROJECT_INVENTORY.csv' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PROJECT_INVENTORY.xlsx' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'PROJECT_SHA256_MANIFEST.csv' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'QA-01_SCIENTIFIC_REVIEW.json' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'QA-02_REFERENCES_AUDIT.json' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'QA-03_LANGUAGE_REVIEW.json' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'QA-04_TECHNICAL_FORMATTING.json' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'QA-05_FINAL_REPORT.json' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'README.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'REFERENCES_DETAILED.csv' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'REFERENCES_EXTRACTED.csv' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'REFERENCES_SUMMARY.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'REFERENCE_CANDIDATES.csv' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'REVISED_METHODOLOGY_V2.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'SAMPLE_10_REAUDIT_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'SAMPLE_10_SCIENTIFIC_AUDIT.csv' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'SCAN_INVENTORY_DATA.json' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'SCAN_INVENTORY_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'SHA256_AUDIT_BASELINE.csv' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'SHA256_REFERENCE_CANDIDATES.csv' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'SHAMELA_DISSERTATION_RELEVANT_BOOKS.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'SHAMELA_INVENTORY_SUMMARY.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'SHAMELA_MASTER_CATALOG.csv' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'SOURCE_INDEPENDENCE_ANALYSIS.xlsx' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'SOURCE_PRIORITY_CLASSIFICATION.xlsx' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'STATISTICAL_CONSISTENCY_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'THESIS_LIBRARY_COMPLETION_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'THESIS_LIBRARY_COPY_LOG.csv' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'THESIS_LIBRARY_SHA256_MANIFEST.csv' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'THESIS_LIBRARY_STRUCTURE_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'THESIS_MARGINALIA_REFERENCES.csv' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'UNBOUND_CITATIONS.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'UPDATED_MISSING_REGISTER_G0-002.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'VERIFY_PHASE0.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'WITNESS_2_FINAL_REVIEW.md' -> R13
+    MOVED to 'F:\\DR\\02_Text_and_Witnesses'
+
+  'WITNESS_53_FINAL_REVIEW.md' -> R13
+    MOVED to 'F:\\DR\\02_Text_and_Witnesses'
+
+  'WORK_SUMMARY.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'antigravity.yaml' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'book_mapping.json' -> R12
+    MOVED to 'F:\\DR\\03_Sources_and_References'
+
+  'chapter_structure.json' -> R14
+    MOVED to 'F:\\DR\\04_Methodology_and_Analysis'
+
+  'check_topic_books.py' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'docx_analysis.json' -> R14
+    MOVED to 'F:\\DR\\04_Methodology_and_Analysis'
+
+  'extract_relevant_books.py' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'extraction_output.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'file_inventory_raw.csv' -> R9
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers'
+
+  'g1_inventory.csv' -> R3
+    MOVED to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis'
+
+  'g2_inventory.csv' -> R4
+    MOVED to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity'
+
+  'g3_inventory.csv' -> R5
+    MOVED to 'F:\\DR\\06_Stage_Records\\G3_Methodology'
+
+  'g4_001_data.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'g4_001_final_report.json' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'g4_cols_output.txt' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'g4_prompt_extracted.txt' -> R6
+    MOVED to 'F:\\DR\\06_Stage_Records\\G4_Verification'
+
+  'inspect2_report.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'inspect3_report.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'inspect4_report.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'inspect5_report.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'inventory_raw.json' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'new-mcp-server-1.yaml' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'new-rule.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'plan_text.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'ref_thesis.csv' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'results.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'summary.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'summary_final.txt' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'verify_pages.py' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'verify_shamela.py' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'الباب الثاني - الفصل ٥ - نسخ_DIAGNOSTIC_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'الباب الثاني - الفصل ٥_DIAGNOSTIC_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'الباب الثاني الفصل السابع .xml' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'الباب الثاني الفصل السابع7  _DIAGNOSTIC_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'الباب الثاني الفصل السابع_DIAGNOSTIC_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'الباب الثاني الفصل السادس_DIAGNOSTIC_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'الفصل الاول_DIAGNOSTIC_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'الفصل الثالث_النسق السياسي__DIAGNOSTIC_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'الفصل الثالث٣_DIAGNOSTIC_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'الفصل الثاني٢٢٢٢_DIAGNOSTIC_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'الفصل الرابع النسق الاقتصادي_DIAGNOSTIC_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'الفصل الرابع ١_DIAGNOSTIC_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'خريطة_أوعية_الشاملة_المعتمدة.json' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'سجل_المصادر_والمراجع_المعتمدة_الشامل.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'سجل_النسخة_العاملة_المعتمدة.json' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'سجل_النسخة_العاملة_وحالة_الفصول.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'سجل_حصر_الشواهد_الشعرية_للأطروحة.csv' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'مراجع الفصل 8_DIAGNOSTIC_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'مراجع الفصل السادس _DIAGNOSTIC_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'مسودة الفصل 8_DIAGNOSTIC_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+  'مسوده الفصل 7_DIAGNOSTIC_REPORT.md' -> R16_UNCLASSIFIED
+    UNCLASSIFIED
+
+--- Classification summary ---
+  Total files processed: 298
+  Moved: 188
+  Unclassified: 110
+======================================================================
+PART E: MOVE UNCLASSIFIED TO 98_Unclassified
+======================================================================
+  OK: created/verified 'F:\\DR\\98_Unclassified'
+
+Moving unclassified 'CHAPTER_STATUS_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\CHAPTER_STATUS_REPORT.md'
+
+Moving unclassified 'MANIFEST_SUMMARY.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\MANIFEST_SUMMARY.txt'
+
+Moving unclassified 'MARGINALIA_ANOMALIES.csv' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\MARGINALIA_ANOMALIES.csv'
+
+Moving unclassified 'MARGINALIA_COMPLETENESS_SUMMARY.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\MARGINALIA_COMPLETENESS_SUMMARY.md'
+
+Moving unclassified 'MARGINALIA_EXACT_MATCH_AUDIT.csv' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\MARGINALIA_EXACT_MATCH_AUDIT.csv'
+
+Moving unclassified 'MARGINALIA_FINAL_STATISTICS.csv' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\MARGINALIA_FINAL_STATISTICS.csv'
+
+Moving unclassified 'MARGINALIA_VALIDATION_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\MARGINALIA_VALIDATION_REPORT.md'
+
+Moving unclassified 'MISSING_ASSETS_REGISTER.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\MISSING_ASSETS_REGISTER.txt'
+
+Moving unclassified 'MISSING_REFERENCES.csv' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\MISSING_REFERENCES.csv'
+
+Moving unclassified 'NARRATIVE_VARIANTS_REGISTER_V2.xlsx' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\NARRATIVE_VARIANTS_REGISTER_V2.xlsx'
+
+Moving unclassified 'PARENT_FOLDERS_COMPARE_DATA.json' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PARENT_FOLDERS_COMPARE_DATA.json'
+
+Moving unclassified 'PARENT_FOLDERS_COMPARE_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PARENT_FOLDERS_COMPARE_REPORT.md'
+
+Moving unclassified 'PHASE2_SEARCH_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PHASE2_SEARCH_REPORT.md'
+
+Moving unclassified 'PHASE3_DOCUMENTATION_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PHASE3_DOCUMENTATION_REPORT.md'
+
+Moving unclassified 'PHASE4_AUDIT_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PHASE4_AUDIT_REPORT.md'
+
+Moving unclassified 'PHASE4_FINAL_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PHASE4_FINAL_REPORT.md'
+
+Moving unclassified 'PRE-001_ASSET_INTEGRITY.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PRE-001_ASSET_INTEGRITY.txt'
+
+Moving unclassified 'PRE-001_ASSET_INTEGRITY_FIXED.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PRE-001_ASSET_INTEGRITY_FIXED.txt'
+
+Moving unclassified 'PRE-002_REF_CONSISTENCY.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PRE-002_REF_CONSISTENCY.txt'
+
+Moving unclassified 'PRE-003_CHAPTER_COMPLETE.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PRE-003_CHAPTER_COMPLETE.txt'
+
+Moving unclassified 'PRE-004_SHA_AUDIT.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PRE-004_SHA_AUDIT.txt'
+
+Moving unclassified 'PRE-005_NO_MODIFICATION.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PRE-005_NO_MODIFICATION.txt'
+
+Moving unclassified 'PRE-006_METADATA.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PRE-006_METADATA.txt'
+
+Moving unclassified 'PRE-007_TRACEABILITY.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PRE-007_TRACEABILITY.txt'
+
+Moving unclassified 'PRE-008_EVIDENCE.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PRE-008_EVIDENCE.txt'
+
+Moving unclassified 'PRE-009_MERGE.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PRE-009_MERGE.txt'
+
+Moving unclassified 'PRE-010_ENV.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PRE-010_ENV.txt'
+
+Moving unclassified 'PRE_CLOSURE_JSON.json' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PRE_CLOSURE_JSON.json'
+
+Moving unclassified 'PRE_CLOSURE_SUMMARY.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PRE_CLOSURE_SUMMARY.txt'
+
+Moving unclassified 'PRE_CLOSURE_TABLE.csv' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PRE_CLOSURE_TABLE.csv'
+
+Moving unclassified 'PROJECT_ACTUAL_FILE_INVENTORY.xlsx' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PROJECT_ACTUAL_FILE_INVENTORY.xlsx'
+
+Moving unclassified 'PROJECT_BASELINE_SUMMARY.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PROJECT_BASELINE_SUMMARY.md'
+
+Moving unclassified 'PROJECT_DISCREPANCIES_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PROJECT_DISCREPANCIES_REPORT.md'
+
+Moving unclassified 'PROJECT_FINAL_ACCEPTANCE_REGISTER.xlsx' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PROJECT_FINAL_ACCEPTANCE_REGISTER.xlsx'
+
+Moving unclassified 'PROJECT_FINAL_VALIDATION_EXECUTION_LOG.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PROJECT_FINAL_VALIDATION_EXECUTION_LOG.md'
+
+Moving unclassified 'PROJECT_INVENTORY.csv' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PROJECT_INVENTORY.csv'
+
+Moving unclassified 'PROJECT_INVENTORY.xlsx' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PROJECT_INVENTORY.xlsx'
+
+Moving unclassified 'PROJECT_SHA256_MANIFEST.csv' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\PROJECT_SHA256_MANIFEST.csv'
+
+Moving unclassified 'QA-01_SCIENTIFIC_REVIEW.json' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\QA-01_SCIENTIFIC_REVIEW.json'
+
+Moving unclassified 'QA-02_REFERENCES_AUDIT.json' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\QA-02_REFERENCES_AUDIT.json'
+
+Moving unclassified 'QA-03_LANGUAGE_REVIEW.json' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\QA-03_LANGUAGE_REVIEW.json'
+
+Moving unclassified 'QA-04_TECHNICAL_FORMATTING.json' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\QA-04_TECHNICAL_FORMATTING.json'
+
+Moving unclassified 'QA-05_FINAL_REPORT.json' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\QA-05_FINAL_REPORT.json'
+
+Moving unclassified 'README.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\README.txt'
+
+Moving unclassified 'REFERENCES_DETAILED.csv' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\REFERENCES_DETAILED.csv'
+
+Moving unclassified 'REFERENCES_EXTRACTED.csv' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\REFERENCES_EXTRACTED.csv'
+
+Moving unclassified 'REFERENCES_SUMMARY.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\REFERENCES_SUMMARY.txt'
+
+Moving unclassified 'REFERENCE_CANDIDATES.csv' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\REFERENCE_CANDIDATES.csv'
+
+Moving unclassified 'REVISED_METHODOLOGY_V2.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\REVISED_METHODOLOGY_V2.md'
+
+Moving unclassified 'SAMPLE_10_REAUDIT_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\SAMPLE_10_REAUDIT_REPORT.md'
+
+Moving unclassified 'SAMPLE_10_SCIENTIFIC_AUDIT.csv' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\SAMPLE_10_SCIENTIFIC_AUDIT.csv'
+
+Moving unclassified 'SCAN_INVENTORY_DATA.json' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\SCAN_INVENTORY_DATA.json'
+
+Moving unclassified 'SCAN_INVENTORY_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\SCAN_INVENTORY_REPORT.md'
+
+Moving unclassified 'SHA256_AUDIT_BASELINE.csv' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\SHA256_AUDIT_BASELINE.csv'
+
+Moving unclassified 'SHA256_REFERENCE_CANDIDATES.csv' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\SHA256_REFERENCE_CANDIDATES.csv'
+
+Moving unclassified 'SHAMELA_DISSERTATION_RELEVANT_BOOKS.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\SHAMELA_DISSERTATION_RELEVANT_BOOKS.md'
+
+Moving unclassified 'SHAMELA_INVENTORY_SUMMARY.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\SHAMELA_INVENTORY_SUMMARY.md'
+
+Moving unclassified 'SHAMELA_MASTER_CATALOG.csv' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\SHAMELA_MASTER_CATALOG.csv'
+
+Moving unclassified 'SOURCE_INDEPENDENCE_ANALYSIS.xlsx' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\SOURCE_INDEPENDENCE_ANALYSIS.xlsx'
+
+Moving unclassified 'SOURCE_PRIORITY_CLASSIFICATION.xlsx' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\SOURCE_PRIORITY_CLASSIFICATION.xlsx'
+
+Moving unclassified 'STATISTICAL_CONSISTENCY_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\STATISTICAL_CONSISTENCY_REPORT.md'
+
+Moving unclassified 'THESIS_LIBRARY_COMPLETION_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\THESIS_LIBRARY_COMPLETION_REPORT.md'
+
+Moving unclassified 'THESIS_LIBRARY_COPY_LOG.csv' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\THESIS_LIBRARY_COPY_LOG.csv'
+
+Moving unclassified 'THESIS_LIBRARY_SHA256_MANIFEST.csv' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\THESIS_LIBRARY_SHA256_MANIFEST.csv'
+
+Moving unclassified 'THESIS_LIBRARY_STRUCTURE_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\THESIS_LIBRARY_STRUCTURE_REPORT.md'
+
+Moving unclassified 'THESIS_MARGINALIA_REFERENCES.csv' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\THESIS_MARGINALIA_REFERENCES.csv'
+
+Moving unclassified 'UNBOUND_CITATIONS.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\UNBOUND_CITATIONS.md'
+
+Moving unclassified 'UPDATED_MISSING_REGISTER_G0-002.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\UPDATED_MISSING_REGISTER_G0-002.txt'
+
+Moving unclassified 'VERIFY_PHASE0.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\VERIFY_PHASE0.txt'
+
+Moving unclassified 'WORK_SUMMARY.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\WORK_SUMMARY.md'
+
+Moving unclassified 'antigravity.yaml' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\antigravity.yaml'
+
+Moving unclassified 'check_topic_books.py' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\check_topic_books.py'
+
+Moving unclassified 'extract_relevant_books.py' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\extract_relevant_books.py'
+
+Moving unclassified 'extraction_output.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\extraction_output.txt'
+
+Moving unclassified 'inspect2_report.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\inspect2_report.txt'
+
+Moving unclassified 'inspect3_report.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\inspect3_report.txt'
+
+Moving unclassified 'inspect4_report.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\inspect4_report.txt'
+
+Moving unclassified 'inspect5_report.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\inspect5_report.txt'
+
+Moving unclassified 'inventory_raw.json' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\inventory_raw.json'
+
+Moving unclassified 'new-mcp-server-1.yaml' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\new-mcp-server-1.yaml'
+
+Moving unclassified 'new-rule.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\new-rule.md'
+
+Moving unclassified 'plan_text.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\plan_text.txt'
+
+Moving unclassified 'ref_thesis.csv' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\ref_thesis.csv'
+
+Moving unclassified 'results.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\results.txt'
+
+Moving unclassified 'summary.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\summary.txt'
+
+Moving unclassified 'summary_final.txt' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\summary_final.txt'
+
+Moving unclassified 'verify_pages.py' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\verify_pages.py'
+
+Moving unclassified 'verify_shamela.py' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\verify_shamela.py'
+
+Moving unclassified 'الباب الثاني - الفصل ٥ - نسخ_DIAGNOSTIC_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\الباب الثاني - الفصل ٥ - نسخ_DIAGNOSTIC_REPORT.md'
+
+Moving unclassified 'الباب الثاني - الفصل ٥_DIAGNOSTIC_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\الباب الثاني - الفصل ٥_DIAGNOSTIC_REPORT.md'
+
+Moving unclassified 'الباب الثاني الفصل السابع .xml' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\الباب الثاني الفصل السابع .xml'
+
+Moving unclassified 'الباب الثاني الفصل السابع7  _DIAGNOSTIC_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\الباب الثاني الفصل السابع7  _DIAGNOSTIC_REPORT.md'
+
+Moving unclassified 'الباب الثاني الفصل السابع_DIAGNOSTIC_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\الباب الثاني الفصل السابع_DIAGNOSTIC_REPORT.md'
+
+Moving unclassified 'الباب الثاني الفصل السادس_DIAGNOSTIC_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\الباب الثاني الفصل السادس_DIAGNOSTIC_REPORT.md'
+
+Moving unclassified 'الفصل الاول_DIAGNOSTIC_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\الفصل الاول_DIAGNOSTIC_REPORT.md'
+
+Moving unclassified 'الفصل الثالث_النسق السياسي__DIAGNOSTIC_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\الفصل الثالث_النسق السياسي__DIAGNOSTIC_REPORT.md'
+
+Moving unclassified 'الفصل الثالث٣_DIAGNOSTIC_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\الفصل الثالث٣_DIAGNOSTIC_REPORT.md'
+
+Moving unclassified 'الفصل الثاني٢٢٢٢_DIAGNOSTIC_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\الفصل الثاني٢٢٢٢_DIAGNOSTIC_REPORT.md'
+
+Moving unclassified 'الفصل الرابع النسق الاقتصادي_DIAGNOSTIC_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\الفصل الرابع النسق الاقتصادي_DIAGNOSTIC_REPORT.md'
+
+Moving unclassified 'الفصل الرابع ١_DIAGNOSTIC_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\الفصل الرابع ١_DIAGNOSTIC_REPORT.md'
+
+Moving unclassified 'خريطة_أوعية_الشاملة_المعتمدة.json' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\خريطة_أوعية_الشاملة_المعتمدة.json'
+
+Moving unclassified 'سجل_المصادر_والمراجع_المعتمدة_الشامل.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\سجل_المصادر_والمراجع_المعتمدة_الشامل.md'
+
+Moving unclassified 'سجل_النسخة_العاملة_المعتمدة.json' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\سجل_النسخة_العاملة_المعتمدة.json'
+
+Moving unclassified 'سجل_النسخة_العاملة_وحالة_الفصول.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\سجل_النسخة_العاملة_وحالة_الفصول.md'
+
+Moving unclassified 'سجل_حصر_الشواهد_الشعرية_للأطروحة.csv' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\سجل_حصر_الشواهد_الشعرية_للأطروحة.csv'
+
+Moving unclassified 'سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx'
+
+Moving unclassified 'مراجع الفصل 8_DIAGNOSTIC_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\مراجع الفصل 8_DIAGNOSTIC_REPORT.md'
+
+Moving unclassified 'مراجع الفصل السادس _DIAGNOSTIC_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\مراجع الفصل السادس _DIAGNOSTIC_REPORT.md'
+
+Moving unclassified 'مسودة الفصل 8_DIAGNOSTIC_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\مسودة الفصل 8_DIAGNOSTIC_REPORT.md'
+
+Moving unclassified 'مسوده الفصل 7_DIAGNOSTIC_REPORT.md' -> 98_Unclassified\:
+  OK: moved to 'F:\\DR\\98_Unclassified\\مسوده الفصل 7_DIAGNOSTIC_REPORT.md'
+
+  WROTE REASON.txt to 'F:\\DR\\98_Unclassified\\REASON.txt'
+======================================================================
+PART F: VERIFY
+======================================================================
+
+--- 1. Remaining items in 04_DATA_REGISTERS ---
+  Count: 0
+
+  04_DATA_REGISTERS is empty. Moving shell to archive:
+    src: 'F:\\DR\\04_DATA_REGISTERS'
+    dst: 'F:\\DR\\90_Archive\\04_DATA_REGISTERS_SHELL'
+    OK: moved empty shell to 'F:\\DR\\90_Archive\\04_DATA_REGISTERS_SHELL'
+
+--- 2. File counts in target folders ---
+  00_Project_Management\Registers: 18 file(s)
+  02_Text_and_Witnesses: 12 file(s)
+  03_Sources_and_References: 8 file(s)
+  04_Methodology_and_Analysis: 9 file(s)
+  06_Stage_Records\G0_Initial: 17 file(s)
+  06_Stage_Records\G1_Diagnosis: 34 file(s)
+  06_Stage_Records\G2_Research_Identity: 26 file(s)
+  06_Stage_Records\G3_Methodology: 14 file(s)
+  06_Stage_Records\G4_Verification: 61 file(s)
+  06_Stage_Records\G5_Diagnostics: 36 file(s)
+  98_Unclassified: 111 file(s)
+======================================================================
+SAVE OUTPUT TO FILE
+======================================================================

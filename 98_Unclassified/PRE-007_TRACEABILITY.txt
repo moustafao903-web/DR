@@ -1,0 +1,9 @@
+PRE-007 Cross-Gate Traceability Review
+=============================================
+Generated: 2026-11-16T06:01:04.747893
+
+Issues:
+  [INFORMATIONAL] G0_ASSET_MANIFEST_V1.txt: exists
+  [MINOR] G1 decision log: not found
+  [MINOR] G2 decision doc: not found
+  [INFORMATIONAL] G4 readiness audit: exists

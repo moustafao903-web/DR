@@ -1,0 +1,16 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\مراجع الفصل السادس _DIAGNOSTIC_REPORT.md
+SIZE: 226 bytes
+MTIME: 2026-11-13T19:04:14.945464
+================================================================================
+# تشخيص الفصل: مراجع الفصل السادس 
+
+## ملخص الوظائف
+
+- foundational: 4
+- historical: 1
+- definitional: 1
+
+## قرارات التطوير المتوقعة
+
+- POLISH: 6
+- KEEP: 5

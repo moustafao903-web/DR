@@ -1,0 +1,51 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\04_DATA_REGISTERS\DELETE_DUPLICATES_DATA.json
+SIZE: 1721 bytes
+MTIME: 2026-11-17T16:22:09.643525
+================================================================================
+{
+  "delete_date": "2026-11-17T16:22:09.642331",
+  "base_dir": "c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه/النسخة العاملة المعتمدة - مرحلة الإقفال",
+  "backup_dir": "c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه/النسخة العاملة المعتمدة - مرحلة الإقفال\\BACKUP_BEFORE_DELETE",
+  "deleted_files": [
+    "=",
+    "list.txt",
+    "map_shamela_books.py",
+    "05_THESIS_FULL_REFERENCES_AUDIT/SAMPLE_10_FINAL_VERIFICATION.csv",
+    "FILE_INVENTORY_DEDUPED.csv",
+    "00_PROJECT_BASELINE/FOOTNOTES_AUDIT_REPORT.md",
+    "00_PROJECT_BASELINE/POETRY_EVIDENCE_AUDIT_REPORT.md"
+  ],
+  "kept_files": [
+    "'import os",
+    "FILE_INVENTORY.csv",
+    "00_PROJECT_BASELINE/BIBLIOGRAPHY_AUDIT_REPORT.md"
+  ],
+  "errors": [],
+  "groups": {
+    "group_1_empty": {
+      "keep": "'import os",
+      "delete": [
+        "=",
+        "list.txt",
+        "map_shamela_books.py",
+        "05_THESIS_FULL_REFERENCES_AUDIT/SAMPLE_10_FINAL_VERIFICATION.csv"
+      ],
+      "note": "ملفات فارغة بحجم 0 بايت - محتوى متطابق"
+    },
+    "group_2_inventory": {
+      "keep": "FILE_INVENTORY.csv",
+      "delete": [
+        "FILE_INVENTORY_DEDUPED.csv"
+      ],
+      "note": "ملف مكرر بالمحتوى - 101,394 بايت"
+    },
+    "group_3_reports": {
+      "keep": "00_PROJECT_BASELINE/BIBLIOGRAPHY_AUDIT_REPORT.md",
+      "delete": [
+        "00_PROJECT_BASELINE/FOOTNOTES_AUDIT_REPORT.md",
+        "00_PROJECT_BASELINE/POETRY_EVIDENCE_AUDIT_REPORT.md"
+      ],
+      "note": "ملفات مكررة بالمحتوى - 62 بايت لكل منها"
+    }
+  }
+}

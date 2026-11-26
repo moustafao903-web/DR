@@ -1,0 +1,23 @@
+G0-002 ASSET #6: APPROVED_LIBRARY_CANDIDATES.xlsx
+===============================================
+
+STATUS: NOT FOUND IN CURRENT WORKSPACE
+
+SEARCH COVERAGE:
+- MASTER_RESEARCH_PROJECT/01_ORIGINAL_READ_ONLY/APPROVED_SOURCES/ — EMPTY (placeholder only, per G0-001 spec)
+- Original downloads: Not found in initial exploration of the Downloads directory
+- The G0-001 audit document (MASTER_RESEARCH_DIRECTION_METHODOLOGY_AUDIT_V1.docx) mentions approved sources 
+  and library candidates conceptually, but no separate APPROVED_LIBRARY_CANDIDATES.xlsx file found
+- G0-001 Missing Assets Register: "APPROVED_LIBRARY_CANDIDATES.xlsx — HIGH priority — NOT YET RECEIVED"
+
+ACTION: Asset not located. Record as "Not found after search" in updated Missing Assets Register.
+Next step: May be in separate archive or to be provided by user.
+NOTATION: This is a HIGH priority asset. While not CRITICAL for G1 start, it is needed for 
+full source cataloging and bibliography work.
+
+VERIFICATION: N/A — asset not found
+SHA-256: N/A
+Readability: N/A
+Completeness: N/A
+Original/Working-copy: N/A (not found)
+NEXT STEP: Search additional archives or request from user/primary researcher.

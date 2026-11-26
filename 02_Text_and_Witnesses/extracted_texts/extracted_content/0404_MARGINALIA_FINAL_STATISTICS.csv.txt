@@ -1,0 +1,12 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\MARGINALIA_FINAL_STATISTICS.csv
+SIZE: 192 bytes
+MTIME: 2026-11-07T20:55:03.437396
+================================================================================
+category,count,percentage
+Exact Matches,84,27.9
+Format Differences,15,5.0
+PENDING,32,10.6
+Narrative Variants,45,15.0
+Unclassified,5,1.7
+Need Source Verification,120,39.9
+Total,301,100.0

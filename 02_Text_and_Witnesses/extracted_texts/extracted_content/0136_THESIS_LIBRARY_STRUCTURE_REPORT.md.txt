@@ -1,0 +1,8 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\04_DATA_REGISTERS\THESIS_LIBRARY_STRUCTURE_REPORT.md
+SIZE: 206 bytes
+MTIME: 2026-11-07T16:03:44.067424
+================================================================================
+# THESIS_LIBRARY_STRUCTURE_REPORT
+
+- تم تنظيم المكتبة في 9 مجلدات فرعية حسب التصنيف البحثي.
+- تم الحفاظ على معرفات الكتب الأصلية.

@@ -1,0 +1,8 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G1_004_FOOTNOTES_AND_EVIDENCE_SAMPLE_AUDIT.xlsx
+SIZE: 5197 bytes
+MTIME: 2026-11-08T14:59:52.931642
+================================================================================
+{
+  "sheets": [],
+  "error": "File is not a zip file"
+}

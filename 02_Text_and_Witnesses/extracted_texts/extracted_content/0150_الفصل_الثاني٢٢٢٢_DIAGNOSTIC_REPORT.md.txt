@@ -1,0 +1,20 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\04_DATA_REGISTERS\الفصل الثاني٢٢٢٢_DIAGNOSTIC_REPORT.md
+SIZE: 291 bytes
+MTIME: 2026-11-13T19:04:14.914222
+================================================================================
+# تشخيص الفصل: الفصل الثاني٢٢٢٢
+
+## ملخص الوظائف
+
+- foundational: 24
+- definitional: 17
+- critical: 12
+- analytical: 5
+- empirical: 1
+- historical: 1
+
+## قرارات التطوير المتوقعة
+
+- POLISH: 174
+- REASSESS: 13
+- KEEP: 6

@@ -1,0 +1,25 @@
+ENVIRONMENT_CHECK — Phase 0.1
+============================================================
+Timestamp : 2026-11-14T16:41:10
+CWD       : C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال
+Platform  : Windows-10-10.0.19045-SP0
+Python    : 3.14.8
+Executable: C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\.venv\Scripts\python.exe
+python-docx: AVAILABLE
+XML reader : AVAILABLE (xml.etree.ElementTree)
+R/W test   : OK
+
+INVENTORY SUMMARY (0.2 / 0.3)
+============================================================
+Total relevant files inventoried : 301
+DOCX candidates (SHA-256 computed): 51
+Unreadable files                 : 0
+  (none)
+
+OUTPUT FILES
+============================================================
+C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\FILE_INVENTORY.csv
+C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\FILE_INVENTORY.json
+C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\FILE_SHA256.csv
+C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\FILE_SHA256.json
+C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\ENVIRONMENT_CHECK.txt

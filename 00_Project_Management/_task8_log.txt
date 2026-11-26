@@ -1,0 +1,245 @@
+﻿======================================================================
+PART A: INVENTORY OF 08_AGENT_WORKSPACE
+======================================================================
+  [FILE] 'AGENT_WORKSPACE_INDEX.md' | 4213 bytes
+  [FILE] '_audit_inventory.json' | 2905624 bytes
+  [FILE] '_audit_summary.json' | 5506 bytes
+  [FILE] '_extraction_index.json' | 218851 bytes
+  [FILE] '_extraction_log.txt' | 36393 bytes
+  [FILE] '_folder_analysis_log.txt' | 9125 bytes
+  [FILE] '_folder_file_mapping.json' | 2074722 bytes
+  [FILE] '_folder_grouping.json' | 2392401 bytes
+  [FILE] '_folder_report.md' | 707530 bytes
+  [FILE] '_folder_structure_report.md' | 13238 bytes
+  [FILE] '_script_log.txt' | 1643 bytes
+  [FILE] 'agent_config.json' | 881 bytes
+  [FILE] 'books_ali_data.json' | 240770 bytes
+  [FILE] 'books_ali_report.csv' | 87565 bytes
+  [FILE] 'books_ali_report.txt' | 1805 bytes
+  [FILE] 'citations_references_list.txt' | 14317 bytes
+  [DIR] 'extracted_content' | 0 bytes
+    recursive_file_count: 478
+    total_recursive_size_bytes: 11272322
+    first_5_children:
+      [FILE] '0000_AGENT_GATEWAY.md.txt' | 3167 bytes
+      [FILE] '0001_README.md.txt' | 3849 bytes
+      [FILE] '0002_thesis_structure.txt.txt' | 3496 bytes
+      [FILE] '0003_AGENTS.md.txt' | 1258 bytes
+      [FILE] '0004_AGENT_EXECUTION_PLAN.md.txt' | 4711 bytes
+  [DIR] 'thesis_latex_template' | 0 bytes
+    recursive_file_count: 1
+    total_recursive_size_bytes: 3689
+    first_5_children:
+      [FILE] 'thesis.tex' | 3689 bytes
+======================================================================
+PART B: CLASSIFY AND MOVE 08_AGENT_WORKSPACE CONTENTS
+======================================================================
+  OK: created/verified 'F:\\DR\\00_Project_Management\\Registers\\agent_workspace_archive'
+  OK: created/verified 'F:\\DR\\02_Text_and_Witnesses\\extracted_texts'
+  OK: created/verified 'F:\\DR\\03_Sources_and_References'
+  OK: created/verified 'F:\\DR\\04_Methodology_and_Analysis'
+
+--- Classifying 18 items ---
+
+  'AGENT_WORKSPACE_INDEX.md' -> R4
+    MOVED to 'F:\\DR\\00_Project_Management'
+
+  '_audit_inventory.json' -> R3
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers\\agent_workspace_archive'
+
+  '_audit_summary.json' -> R3
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers\\agent_workspace_archive'
+
+  '_extraction_index.json' -> R3
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers\\agent_workspace_archive'
+
+  '_extraction_log.txt' -> R3
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers\\agent_workspace_archive'
+
+  '_folder_analysis_log.txt' -> R3
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers\\agent_workspace_archive'
+
+  '_folder_file_mapping.json' -> R3
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers\\agent_workspace_archive'
+
+  '_folder_grouping.json' -> R3
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers\\agent_workspace_archive'
+
+  '_folder_report.md' -> R3
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers\\agent_workspace_archive'
+
+  '_folder_structure_report.md' -> R3
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers\\agent_workspace_archive'
+
+  '_script_log.txt' -> R3
+    MOVED to 'F:\\DR\\00_Project_Management\\Registers\\agent_workspace_archive'
+
+  'agent_config.json' -> R4
+    MOVED to 'F:\\DR\\00_Project_Management'
+
+  'books_ali_data.json' -> R6
+    MOVED to 'F:\\DR\\03_Sources_and_References'
+
+  'books_ali_report.csv' -> R6
+    MOVED to 'F:\\DR\\03_Sources_and_References'
+
+  'books_ali_report.txt' -> R6
+    MOVED to 'F:\\DR\\03_Sources_and_References'
+
+  'citations_references_list.txt' -> R6
+    MOVED to 'F:\\DR\\03_Sources_and_References'
+
+  'extracted_content' -> R1
+    MOVED to 'F:\\DR\\02_Text_and_Witnesses\\extracted_texts'
+
+  'thesis_latex_template' -> R2
+    MOVED to 'F:\\DR\\04_Methodology_and_Analysis\\thesis_latex_template'
+
+--- Classification summary ---
+  Total items processed: 18
+  Moved: 18
+  Unclassified: 0
+======================================================================
+PART C: PREVIEW 98_Unclassified (READ ONLY)
+======================================================================
+  [FILE] 'CHAPTER_STATUS_REPORT.md' | 822 bytes
+  [FILE] 'MANIFEST_SUMMARY.txt' | 1543 bytes
+  [FILE] 'MARGINALIA_ANOMALIES.csv' | 3049 bytes
+  [FILE] 'MARGINALIA_COMPLETENESS_SUMMARY.md' | 1230 bytes
+  [FILE] 'MARGINALIA_EXACT_MATCH_AUDIT.csv' | 3280 bytes
+  [FILE] 'MARGINALIA_FINAL_STATISTICS.csv' | 192 bytes
+  [FILE] 'MARGINALIA_VALIDATION_REPORT.md' | 2405 bytes
+  [FILE] 'MISSING_ASSETS_REGISTER.txt' | 4354 bytes
+  [FILE] 'MISSING_REFERENCES.csv' | 7313 bytes
+  [FILE] 'NARRATIVE_VARIANTS_REGISTER_V2.xlsx' | 7302 bytes
+  [FILE] 'PARENT_FOLDERS_COMPARE_DATA.json' | 141584 bytes
+  [FILE] 'PARENT_FOLDERS_COMPARE_REPORT.md' | 8028 bytes
+  [FILE] 'PHASE2_SEARCH_REPORT.md' | 8360 bytes
+  [FILE] 'PHASE3_DOCUMENTATION_REPORT.md' | 2543 bytes
+  [FILE] 'PHASE4_AUDIT_REPORT.md' | 8434 bytes
+  [FILE] 'PHASE4_FINAL_REPORT.md' | 1301 bytes
+  [FILE] 'PRE-001_ASSET_INTEGRITY.txt' | 142 bytes
+  [FILE] 'PRE-001_ASSET_INTEGRITY_FIXED.txt' | 717 bytes
+  [FILE] 'PRE-002_REF_CONSISTENCY.txt' | 400 bytes
+  [FILE] 'PRE-003_CHAPTER_COMPLETE.txt' | 1863 bytes
+  [FILE] 'PRE-004_SHA_AUDIT.txt' | 330 bytes
+  [FILE] 'PRE-005_NO_MODIFICATION.txt' | 2543 bytes
+  [FILE] 'PRE-006_METADATA.txt' | 134 bytes
+  [FILE] 'PRE-007_TRACEABILITY.txt' | 311 bytes
+  [FILE] 'PRE-008_EVIDENCE.txt' | 366 bytes
+  [FILE] 'PRE-009_MERGE.txt' | 286 bytes
+  [FILE] 'PRE-010_ENV.txt' | 410 bytes
+  [FILE] 'PRE_CLOSURE_JSON.json' | 8126 bytes
+  [FILE] 'PRE_CLOSURE_SUMMARY.txt' | 4734 bytes
+  [FILE] 'PRE_CLOSURE_TABLE.csv' | 5024 bytes
+  [FILE] 'PROJECT_ACTUAL_FILE_INVENTORY.xlsx' | 29312 bytes
+  [FILE] 'PROJECT_BASELINE_SUMMARY.md' | 5448 bytes
+  [FILE] 'PROJECT_DISCREPANCIES_REPORT.md' | 513 bytes
+  [FILE] 'PROJECT_FINAL_ACCEPTANCE_REGISTER.xlsx' | 33762 bytes
+  [FILE] 'PROJECT_FINAL_VALIDATION_EXECUTION_LOG.md' | 5895 bytes
+  [FILE] 'PROJECT_INVENTORY.csv' | 5013 bytes
+  [FILE] 'PROJECT_INVENTORY.xlsx' | 8899 bytes
+  [FILE] 'PROJECT_SHA256_MANIFEST.csv' | 4005 bytes
+  [FILE] 'QA-01_SCIENTIFIC_REVIEW.json' | 2554 bytes
+  [FILE] 'QA-02_REFERENCES_AUDIT.json' | 203 bytes
+  [FILE] 'QA-03_LANGUAGE_REVIEW.json' | 224 bytes
+  [FILE] 'QA-04_TECHNICAL_FORMATTING.json' | 246 bytes
+  [FILE] 'QA-05_FINAL_REPORT.json' | 4064 bytes
+  [FILE] 'README.txt' | 2625 bytes
+  [FILE] 'REASON.txt' | 3806 bytes
+  [FILE] 'REFERENCES_DETAILED.csv' | 134 bytes
+  [FILE] 'REFERENCES_EXTRACTED.csv' | 626184 bytes
+  [FILE] 'REFERENCES_SUMMARY.txt' | 786 bytes
+  [FILE] 'REFERENCE_CANDIDATES.csv' | 414 bytes
+  [FILE] 'REVISED_METHODOLOGY_V2.md' | 333 bytes
+  [FILE] 'SAMPLE_10_REAUDIT_REPORT.md' | 1116 bytes
+  [FILE] 'SAMPLE_10_SCIENTIFIC_AUDIT.csv' | 601 bytes
+  [FILE] 'SCAN_INVENTORY_DATA.json' | 92947 bytes
+  [FILE] 'SCAN_INVENTORY_REPORT.md' | 33187 bytes
+  [FILE] 'SHA256_AUDIT_BASELINE.csv' | 8591 bytes
+  [FILE] 'SHA256_REFERENCE_CANDIDATES.csv' | 297 bytes
+  [FILE] 'SHAMELA_DISSERTATION_RELEVANT_BOOKS.md' | 171507 bytes
+  [FILE] 'SHAMELA_INVENTORY_SUMMARY.md' | 647 bytes
+  [FILE] 'SHAMELA_MASTER_CATALOG.csv' | 1049821 bytes
+  [FILE] 'SOURCE_INDEPENDENCE_ANALYSIS.xlsx' | 6669 bytes
+  [FILE] 'SOURCE_PRIORITY_CLASSIFICATION.xlsx' | 526418 bytes
+  [FILE] 'STATISTICAL_CONSISTENCY_REPORT.md' | 2422 bytes
+  [FILE] 'THESIS_LIBRARY_COMPLETION_REPORT.md' | 209 bytes
+  [FILE] 'THESIS_LIBRARY_COPY_LOG.csv' | 23199 bytes
+  [FILE] 'THESIS_LIBRARY_SHA256_MANIFEST.csv' | 14 bytes
+  [FILE] 'THESIS_LIBRARY_STRUCTURE_REPORT.md' | 206 bytes
+  [FILE] 'THESIS_MARGINALIA_REFERENCES.csv' | 62838 bytes
+  [FILE] 'UNBOUND_CITATIONS.md' | 83634 bytes
+  [FILE] 'UPDATED_MISSING_REGISTER_G0-002.txt' | 3705 bytes
+  [FILE] 'VERIFY_PHASE0.txt' | 940 bytes
+  [FILE] 'WORK_SUMMARY.md' | 6604 bytes
+  [FILE] 'antigravity.yaml' | 49 bytes
+  [FILE] 'check_topic_books.py' | 726 bytes
+  [FILE] 'extract_relevant_books.py' | 2000 bytes
+  [FILE] 'extraction_output.txt' | 13518 bytes
+  [FILE] 'inspect2_report.txt' | 32107 bytes
+  [FILE] 'inspect3_report.txt' | 23900 bytes
+  [FILE] 'inspect4_report.txt' | 28975 bytes
+  [FILE] 'inspect5_report.txt' | 14542 bytes
+  [FILE] 'inventory_raw.json' | 89569 bytes
+  [FILE] 'new-mcp-server-1.yaml' | 160 bytes
+  [FILE] 'new-rule.md' | 66 bytes
+  [FILE] 'plan_text.txt' | 11712 bytes
+  [FILE] 'ref_thesis.csv' | 262 bytes
+  [FILE] 'results.txt' | 12702 bytes
+  [FILE] 'summary.txt' | 60 bytes
+  [FILE] 'summary_final.txt' | 2926 bytes
+  [FILE] 'verify_pages.py' | 378 bytes
+  [FILE] 'verify_shamela.py' | 492 bytes
+  [FILE] 'الباب الثاني - الفصل ٥ - نسخ_DIAGNOSTIC_REPORT.md' | 349 bytes
+  [FILE] 'الباب الثاني - الفصل ٥_DIAGNOSTIC_REPORT.md' | 366 bytes
+  [FILE] 'الباب الثاني الفصل السابع .xml' | 614767 bytes
+  [FILE] 'الباب الثاني الفصل السابع7  _DIAGNOSTIC_REPORT.md' | 370 bytes
+  [FILE] 'الباب الثاني الفصل السابع_DIAGNOSTIC_REPORT.md' | 371 bytes
+  [FILE] 'الباب الثاني الفصل السادس_DIAGNOSTIC_REPORT.md' | 347 bytes
+  [FILE] 'الفصل الاول_DIAGNOSTIC_REPORT.md' | 340 bytes
+  [FILE] 'الفصل الثالث_النسق السياسي__DIAGNOSTIC_REPORT.md' | 312 bytes
+  [FILE] 'الفصل الثالث٣_DIAGNOSTIC_REPORT.md' | 287 bytes
+  [FILE] 'الفصل الثاني٢٢٢٢_DIAGNOSTIC_REPORT.md' | 291 bytes
+  [FILE] 'الفصل الرابع النسق الاقتصادي_DIAGNOSTIC_REPORT.md' | 320 bytes
+  [FILE] 'الفصل الرابع ١_DIAGNOSTIC_REPORT.md' | 275 bytes
+  [FILE] 'خريطة_أوعية_الشاملة_المعتمدة.json' | 33033 bytes
+  [FILE] 'سجل_المصادر_والمراجع_المعتمدة_الشامل.md' | 23282 bytes
+  [FILE] 'سجل_النسخة_العاملة_المعتمدة.json' | 8056 bytes
+  [FILE] 'سجل_النسخة_العاملة_وحالة_الفصول.md' | 7977 bytes
+  [FILE] 'سجل_حصر_الشواهد_الشعرية_للأطروحة.csv' | 246393 bytes
+  [FILE] 'سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx' | 57816 bytes
+  [FILE] 'مراجع الفصل 8_DIAGNOSTIC_REPORT.md' | 291 bytes
+  [FILE] 'مراجع الفصل السادس _DIAGNOSTIC_REPORT.md' | 226 bytes
+  [FILE] 'مسودة الفصل 8_DIAGNOSTIC_REPORT.md' | 345 bytes
+  [FILE] 'مسوده الفصل 7_DIAGNOSTIC_REPORT.md' | 361 bytes
+
+--- Group counts ---
+  Starts with G0-G5: 0
+  Starts with EXEC/EXECUTION/EXEC_SUMMARY: 0
+  Contains REPORT/REVIEW/AUDIT/SUMMARY: 49
+  Starts with '_' (internal): 0
+  Anything else: 62
+
+--- REASON.txt content ---
+======================================================================
+PART D: VERIFY
+======================================================================
+
+--- 1. Remaining items in 08_AGENT_WORKSPACE ---
+  Count: 0
+
+  08_AGENT_WORKSPACE is empty. Moving shell to archive:
+    src: 'F:\\DR\\08_AGENT_WORKSPACE'
+    dst: 'F:\\DR\\90_Archive\\08_AGENT_WORKSPACE_SHELL'
+    OK: moved empty shell to 'F:\\DR\\90_Archive\\08_AGENT_WORKSPACE_SHELL'
+
+--- 2. File counts in target folders ---
+  00_Project_Management\Registers\agent_workspace_archive: 10 file(s)
+  02_Text_and_Witnesses\extracted_texts: 0 file(s)
+  03_Sources_and_References: 12 file(s)
+  04_Methodology_and_Analysis: 9 file(s)
+  98_Unclassified: 111 file(s)
+======================================================================
+SAVE OUTPUT TO FILE
+======================================================================

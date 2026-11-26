@@ -1,0 +1,38 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\CONTENT_DUPLICATES_REPORT.md
+SIZE: 1605 bytes
+MTIME: 2026-11-17T16:17:52.555029
+================================================================================
+# تقرير الملفات المكررة بالمحتوى (SHA256)
+تاريخ الإنشاء: 2026-11-17 16:17:52
+المجلد: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه/النسخة العاملة المعتمدة - مرحلة الإقفال
+
+⚠️ تحليل فقط - لم يتم تعديل أو حذف أي ملف
+
+## الملخص
+- إجمالي الملفات المفحوصة: 402
+- مجموعات ذات حجم مكرر: 10
+- مجموعات مكررة بالمحتوى الفعلي: 3
+- إجمالي الملفات المكررة: 10
+
+## الملفات المكررة بالمحتوى
+### مجموعة 1 (الهاش: e3b0c44298fc1c14...)
+- `'import os` - 0 بايت
+- `=` - 0 بايت
+- `list.txt` - 0 بايت
+- `map_shamela_books.py` - 0 بايت
+- `05_THESIS_FULL_REFERENCES_AUDIT\SAMPLE_10_FINAL_VERIFICATION.csv` - 0 بايت
+
+### مجموعة 2 (الهاش: 2b433311aa95b621...)
+- `FILE_INVENTORY.csv` - 101,394 بايت
+- `FILE_INVENTORY_DEDUPED.csv` - 101,394 بايت
+
+### مجموعة 3 (الهاش: 7ddda368495127b0...)
+- `00_PROJECT_BASELINE\BIBLIOGRAPHY_AUDIT_REPORT.md` - 62 بايت
+- `00_PROJECT_BASELINE\FOOTNOTES_AUDIT_REPORT.md` - 62 بايت
+- `00_PROJECT_BASELINE\POETRY_EVIDENCE_AUDIT_REPORT.md` - 62 بايت
+
+
+## التوصيات
+1. الاحتفاظ بنسخة واحدة من كل مجموعة مكررة
+2. نقل النسخ المكررة إلى مجلد أرشيف أو حذفها بعد نسخ احتياطي
+3. تحديث السجلات والمراجع التي تشير إلى الملفات المحذوفة

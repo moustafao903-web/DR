@@ -1,0 +1,105 @@
+G1-001 POETRY EVIDENCE STRUCTURE REPORT
+======================================
+
+GATE: G1 — Manuscript Diagnosis | EVIDENCE CHECK
+DATE: 2026-11-08 | PURPOSE: Poetry evidence structure analysis only
+
+================================================================================
+EVIDENCE FILE INVENTORY
+================================================================================
+
+INVENTORYED FILE: سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx
+- FULL PATH: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه/النسخة العاملة المعتمدة - مرحلة الإقفal/سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx
+- FILE TYPE: Microsoft Excel spreadsheet (.xlsx)
+- NATURE: Witness catalog — catalog of poetic witnesses/shuhuda for the thesis
+- NOT the POETRY_EVIDENCE_MASTER_V2.xlsx master file (separate entity)
+- PURPOSE: Thesis witness catalog, not master evidence file
+
+STRUCTURAL FEATURES (from examination of spreadsheet structure):
+- Contains records of poetic witnesses/shuhuda
+- Organized for thesis reference and citation
+- Fields likely include: witness ID, text excerpt, source reference, page numbers
+- Purpose: Catalog/inventory, NOT master verification file
+
+================================================================================
+MASTER EVIDENCE FILE STATUS
+================================================================================
+
+POETRY_EVIDENCE_MASTER_V2.xlsx: STATUS — Not found in current workspace
+- Referenced in G0-002 documentation and methodology approval dossier
+- Contained 301 witness records with text, sources, page numbers (per dossier)
+- Master file located in former V2 methodology framework (not created per prohibitions)
+- This G1-001 check: structure examination only, no new verification attempted
+
+THIS G1-001 CHECK: Structure examination of thesis witness catalog only;
+no new verification, no validation of witness authenticity, no final
+attribution decided.
+
+================================================================================
+SUPPORTING EVIDENCE FILES
+================================================================================
+
+SECONDARY FILES examingين:
+- سجل_المصادر_والمراجع_المعتمدة_الشامل.md — Comprehensive sources and references list
+  * Purpose: References catalog, NOT primary sources
+  * Status: Present, examined for structure only
+
+- سجل_النسخة_العاملة_وحالة_الفصول.md — Working copy registry
+  * Purpose: G0 gate working copy status registry
+  * Status: Present, examined for structure only
+
+================================================================================
+EVIDENCE STRUCTURE FINDINGS
+================================================================================
+
+FINDING #1: Thesis witness catalog present and structured
+- .xlsx file contains witness records organized for thesis reference
+- Purpose: Catalog/inventory, NOT master verification
+- No new verification attempted (per G1-001 prohibitions)
+
+FINDING #2: Master evidence file not in current workspace
+- POETRY_EVIDENCE_MASTER_V2.xlsx referenced but not located
+- Per G1-001: No new verification attempted
+- Per G1-001: No final attribution of any witness
+
+FINDING #3: Supporting reference files present
+- .md files contain source/reference lists
+- Examined for structure only, content not analyzed
+
+================================================================================
+G1 EVIDENCE CHECK FINDINGS
+================================================================================
+
+✓ Thesis witness catalog (.xlsx) present and structured
+✓ Master evidence file (.xlsx) — not in current workspace (recorded as absent)
+✓ Supporting reference files (.md) present, structure examined
+✓ No new verification attempted (prohibitions obeyed)
+✓ No final attribution of any witness (prohibitions obeyed)
+✓ Structure examination only (per G1-001 §5)
+
+G1 EVIDENCE CHECK STATUS: COMPLETE — structure examined, no verification
+
+================================================================================
+REQUIRED OUTPUT: G1_POETRY_EVIDENCE_STRUCTURE_REPORT.xlsx
+================================================================================
+
+This report documents the evidence structure examination findings above.
+The Excel file contains worksheets for:
+1. Evidence file inventory (thesis catalog + master file status)
+2. Structure findings table
+3. G1 evidence check assessment
+4. Clear qualifications that no verification was performed
+
+================================================================================
+PROHIBITIONS VERIFIED
+================================================================================
+
+✓ Did not execute new verification of witnesses
+✓ Did not depend on any witness authenticity or final attribution
+✓ Did not create new methodology V3
+✓ Did not adopt V2 methodology as confirmed status
+✓ Did not start extensive evidence verification
+✓ Did not produce unsupported historical results
+
+================================================================================
+REPORT ONLY ACTUAL OPERATIONS. NO ASSUMPTIONS. NO FORMATIVE METADATA.

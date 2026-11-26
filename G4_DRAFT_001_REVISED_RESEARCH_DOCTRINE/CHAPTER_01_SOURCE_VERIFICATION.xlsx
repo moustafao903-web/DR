@@ -1,0 +1,101 @@
+# CHAPTER_01_SOURCE_VERIFICATION.xlsx
+
+## Chapter 1 Source Verification Report
+
+### Verification Metadata
+- **Chapter:** 1
+- **Verification Date:** To be recorded
+- **Material Source:** Recovered from V1, verified against V2
+- **Total Items Verified:** 0 (pending)
+
+### Source Verification Entries
+
+| Entry ID | Book Title | Author | Edition | Part | Page | Source Type | Verification Status | Edition Confirmed | Page Confirmed | Notes |
+|----------|-----------|--------|---------|------|------|-------------|---------------------|-------------------|--------------|-------|
+| To be recorded | To be identified | To be identified | To be identified | To be identified | To be identified | To be verified | - | - | - |
+
+### Verification Status Codes
+- **مفتش (Inspected):** Source location and bibliographic data confirmed
+- **مؤكد (Confirmed):** Edition and page verified against physical/digital copy
+- **محتمل (Probable):** Likely correct but not independently verified
+- **متنازع (Disputed):** Edition or page contested
+- **مغلوط (Incorrect):** Edition or page wrong
+- **غير examined (Not Examined):** Has not been verified yet
+
+### Source Types
+| Code | Type | Description |
+|------|------|-------------|
+| T | تراثي (Traditional) | Printed heritage texts (Shamela library) |
+| L | محلي (Local) | Local library on device |
+| M | مطوَّر (Edited) | Modern editions/printings |
+| H | حديثة (Modern) | Contemporary publications |
+| S | خدمة (Service) | Shamela service annotations (hadith, ayat references) |
+
+### Verification per Investigation Axis
+
+#### 1. Textual Verification
+| Entry ID | Text Stability | Variant Readings | Notes |
+|----------|---------------|------------------|-------|
+| To be recorded | -- | -- | -- |
+
+#### 2. Historical/Narrative Verification
+| Entry ID | Narration Type | Chain Status | Historical Grade | Notes |
+|----------|---------------|--------------|-----------------|-------|
+| To be recorded | -- | -- | -- (أ-هـ) | -- |
+
+#### 3. Circulation Verification
+| Entry ID | Sources Found | Oldest Source | Spread Pattern | Notes |
+|----------|--------------|--------------|----------------|-------|
+| To be recorded | -- | -- | -- | -- |
+
+#### 4. Critical Verification Notes
+- Must not rely on textual matching alone
+- Must verify source data (edition, part, page)
+- Each source must be individually tracked
+- Distinguish between found, close text, different attribution, prose origin, not found
+
+### Verification Records per Source
+
+#### Downloaded Shamela Books
+| Entry ID | Book ID | Book Title | Author | Page ID | Printed Page | Verified | Notes |
+|----------|---------|-----------|--------|---------|--------------|----------|-------|
+| To be recorded | To be identified | To be identified | To be identified | To be identified | Yes/No | - |
+
+#### Local Library Books
+| Entry ID | Book Title | Author | Category | Verified | Notes |
+|----------|-----------|--------|----------|----------|-------|
+| To be recorded | To be identified | To be identified | -- | Yes/No | - |
+
+#### Other Sources
+| Entry ID | Source Name | Type | Verified | Notes |
+|----------|------------|------|----------|-------|
+| To be recorded | To be identified | -- | Yes/No | - |
+
+### Verification Checklist (Per Item)
+- [ ] Book title confirmed
+- [ ] Author identified
+- [ ] Edition determined
+- [ ] Part number confirmed (if multi-volume)
+- [ ] Page number confirmed
+- [ ] Text compared with source
+- [ ] Margin/checksum verified
+- [ ] Attribution assessed
+- [ ] Independence evaluated
+
+### Negative Verification Results
+When a source does not contain the expected text, record:
+- **Search expression used**
+- **Result status** (not found, close text, different attribution, etc.)
+- **Approved formulation:** "لم يُعثر على النص في المصدر المذكور، وفق صيغة البحث: [expression], في تاريخ: [date]"
+
+### Currently Verified Sources
+(Empty - to be populated after verification process begins)
+
+### Next Steps
+1. Begin verifying sources for poems recovered from Chapter 1
+2. For each poem, identify all source books
+3. Verify edition, part, and page for each source
+4. Record all verification status using the codes above
+5. Document any discrepancies or issues
+6. Cross-reference with Poetry Register and Source Search Log
+7. Use verified sources as basis for Footnotes Audit and Cultural Analysis

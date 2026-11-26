@@ -1,0 +1,76 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G5_02B_08_G4_DEPENDENCY_AUDIT.xlsx
+SIZE: 6081 bytes
+MTIME: 2026-11-13T21:56:39.415812
+================================================================================
+{
+  "sheets": [
+    {
+      "name": "G4_Dependency_Audit",
+      "max_row": 7,
+      "max_column": 10,
+      "sample": [
+        [
+          "ParagraphIndex",
+          "ParagraphID",
+          "VerseText",
+          "ParagraphTextSnippet",
+          "G4Matched",
+          "G4EvidenceID",
+          "G4MatchedText",
+          "G4MatchedProse",
+          "DependencyStatus",
+          "Notes"
+        ],
+        [
+          "188",
+          "G5-P-000188",
+          "إِذَا الْمَرْءُ لَمْ يَدْنَسْ مِنَ اللُّؤْمِ عِرْضُهُ",
+          "إِذَا الْمَرْءُ لَمْ يَدْنَسْ مِنَ اللُّؤْمِ عِرْضُهُ",
+          "YES",
+          "EVD-0002",
+          "ويُبرز هذا الدور التأسيسي للحكمة في قوله: ... إِذَا الْمَرْءُ لَمْ يَدْنَسْ مِنَ اللُّؤْمِ عِرْضُهُ",
+          "ويبرز هذا الدور التاسيسي للحكمه في قوله: ... اذا المرء لم يدنس من اللوم عرضه",
+          "RESOLVED_IN_G4",
+          "Matched in G4 master"
+        ],
+        [
+          "189",
+          "G5-P-000189",
+          "فَكُلُّ رِدَاءٍ يَرْتَدِيهِ جَمِيل",
+          "فَكُلُّ رِدَاءٍ يَرْتَدِيهِ جَمِيلُ()",
+          "NO",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "No G4 dependency found"
+        ],
+        [
+          "195",
+          "G5-P-000195",
+          "لَا تَكُنْ عَبْدَ غَيْرِكَ وَقَدْ جَعَلَكَ اللَّهُ حُرًّا",
+          "لَا تَكُنْ عَبْدَ غَيْرِكَ وَقَدْ جَعَلَكَ اللَّهُ حُرَّا()",
+          "NO",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "No G4 dependency found"
+        ],
+        [
+          "210",
+          "G5-P-000210",
+          "قِيمَةُ كُلِّ امْرِئٍ مَا يُحْسِنُهُ",
+          "قِيمَةُ كُلِّ امْرِئٍ مَا يُحْسِنُهُ()",
+          "NO",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "No G4 dependency found"
+        ]
+      ]
+    }
+  ],
+  "error": null
+}

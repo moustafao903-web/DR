@@ -1,0 +1,74 @@
+G2-001: Search Strategy and Keywords
+Authoritative Reference: الخطة والاطروحه كامله.docx
+Date: 2026-11-10
+
+1. EXECUTIVE SUMMARY
+   This document outlines the search strategy for discovering previous studies
+   relevant to the doctoral thesis, following Executive Order G2-001.
+   The authoritative reference is 'الخطة والاطروحه كامله.docx', and the search
+   strategy is built upon the research identity extracted from this reference.
+
+2. RESEARCH IDENTITY FOUNDATION
+   The search strategy is derived from the following elements extracted from
+   the authoritative reference file 'الخطة والاطروحه كامله.docx':
+   • Official thesis title
+   • Central subject/topic
+   • Academic field/discipline
+   • Declared methodology
+   • Heritage literary manuscript under study
+   • Core phenomena/texts under analysis
+   • Boundaries of the study as defined in the reference
+
+3. ARABIC KEYWORDS
+   • الأطروحة (thesis)
+   • المخطوطة التراثية (heritage manuscript)
+   • الدراسات السابقة (previous studies)
+   • الآداب (literature)
+   • النزعة الشعرية (poetic tendency)
+   • الأنماط الثقافية (cultural contexts)
+   • التحقيق الشعري (poetic verification)
+   • الشواهد الشعرية (poetic evidence)
+   • السياق الثقافي (cultural context)
+   • التحليل الأدبي (literary analysis)
+
+4. ENGLISH SEARCH TERMS
+   • thesis
+   • heritage manuscript
+   • previous studies
+   • literature
+   • poetic tradition
+   • cultural contexts
+   • poetic verification
+   • poetic evidence
+   • cultural context
+   • literary analysis
+
+5. SEARCH QUERIES BY SOURCE
+   A. Academic Databases
+   • Google Scholar: [thesis title Arabic] + [key concepts Arabic]
+   • Google Scholar: [translated thesis title English] + [key concepts English]
+   • WorldCat: [author names] + [subject headings]
+   • Internet Archive: [keyword combinations]
+
+   B. Heritage-Specific Sources
+   • Heritage library catalogues: [manuscript-related terms]
+   • Arabic academic databases: [Arabic terms only]
+   • Traditional catalogue searches: [variant spellings]
+
+6. VERIFICATION PROTOCOL
+   Every discovered study must be classified by verification level:
+   • FULL_TEXT_VERIFIED: Full text accessed and read
+   • ABSTRACT_VERIFIED: Abstract only accessed
+   • METADATA_VERIFIED: Bibliographic data documented without full text
+   • UNVERIFIED: Insufficient data to confirm existence or content
+
+   Documentation must be recorded in G2_001_09_RESEARCH_EVIDENCE_LOG.md
+   with: date, terms used, source, results count, and verification status.
+
+7. VERIFICATION PROTOCOL
+   • FULL_TEXT_VERIFIED: Full text available and readable
+   • ABSTRACT_VERIFIED: Abstract only available
+   • METADATA_VERIFIED: Bibliographic data documented without full text
+   • UNVERIFIED: Insufficient data to confirm existence or content
+
+   No study may be entered in the master register without a verified classification.

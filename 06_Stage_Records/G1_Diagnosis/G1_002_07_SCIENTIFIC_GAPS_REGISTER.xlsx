@@ -1,0 +1,94 @@
+G1-002_07_SCIENTIFIC_GAPS_REGISTER
+=================================
+
+GATE: G1-002 — Scientific Gaps Register
+DATE: 2026-11-08
+
+STATUS: COMPLETE — All gaps documented per G1-002 investigation
+
+================================================================================
+CRITICAL GAPS (4 — must have for G1 full diagnosis)
+================================================================================
+
+| # | Gap Type | Category | Status | Action Required |
+|---|----------|----------|--------|-----------------|
+| 1 | Heritage manuscript original | CRITICAL | ABSENT from workspace | Await user provision / researcher contact |
+| 2 | POETRY_EVIDENCE_MASTER_V2.xlsx | HIGH | Not found in workspace | Record as absent; may obtain from former V2 framework |
+| 3 | Heritage manuscript verification | CRITICAL | PENDING | Cannot commence without original |
+| 4 | Full witness validation | HIGH | PENDING | Deferred until heritage original obtained |
+
+================================================================================
+REMAINING ASSETS FROM G0-002
+================================================================================
+
+| # | Asset | Status | Notes |
+|---|-------|--------|-------|
+| 5 | APPROVED_LIBRARY_CANDIDATES.xlsx | NOT FOUND | Search additional archives / request from user |
+| 6 | Ten witness files and proofs | NOT FOUND | Collect from lab/field sources |
+| 7 | Previous source files | NOT FOUND | Catalog source files; link to evidence |
+| 8 | Previous statistics reports | PARTIALLY AVAILABLE | Some content in audit doc |
+
+================================================================================
+G1 GAP ASSESSMENT RATIONALE
+================================================================================
+
+RATIONALE #1: Heritage manuscript original absent is the primary critical gap.
+- Per G1-001 §2, heritage original = foundation for full manuscript diagnosis
+- Without it: partial thesis diagnosis only (8 chapters available and analyzed)
+- Per G1 gate decision: PARTIALLY READY (not BLOCKED completely, but not FULLY READY)
+
+RATIONALE #2: POETRY_EVIDENCE_MASTER_V2.xlsx absence is secondary (HIGH not CRITICAL).
+- Per G1-001 poetry evidence structure report: structure examined, no verification
+- Master file absence does not block thesis draft diagnosis
+- Structure catalog (.xlsx thesis witness catalog) is present and examined
+- No new verification attempted (per prohibitions)
+
+RATIONALE #3: All other assets (8 thesis chapters, supporting files) are present
+- 8 thesis draft chapters in 01_النسخة_العاملة/
+- Supporting evidence files present and examined for structure
+- G0 closure documentation complete
+- These assets permit the partial diagnosis that G1-002 enables
+
+================================================================================
+G1 GATE DECISION TIED TO EVIDENCE STATUS
+================================================================================
+
+DECISION POINTS:
+1. Heritage manuscript original ABSENT → CRITICAL GAP
+2. Without heritage original: Full diagnosis DEFERRED
+3. With heritage original: Full diagnosis PERMISSIBLE
+4. Thesis draft diagnosis PERMISSIBLE regardless (8 chapters available)
+5. POETRY_EVIDENCE_MASTER_V2.xlsx absence does not block either path
+
+G1 GATE LEVELS:
+- A — VERIFIED: NOT MET (heritage original absent)
+- B — VERIFIED WITH GAPS: MET (thesis draft diagnosable; heritage original absent)
+- C — NOT VERIFIED: NOT MET (core files present and examined)
+
+G1 GATE DECISION: B — VERIFIED WITH GAPS
+
+================================================================================
+G1-002 SCIENTIFIC GAPS REGISTER — FINAL FORMAT
+================================================================================
+
+| # | Gap Type | Category | Status | Location | Action Required |
+|---|----------|----------|--------|----------|-----------------|
+| 1 | Heritage manuscript original | CRITICAL | ABSENT | Not found in workspace | Await user provision/researcher contact |
+| 2 | POETRY_EVIDENCE_MASTER_V2.xlsx | HIGH | ABSENT | Not in current workspace | Record as absent; may obtain from former V2 framework |
+| 3 | Heritage manuscript verification | CRITICAL | PENDING | Cannot commence without original | Await original delivery before verification |
+| 4 | Full witness validation | HIGH | PENDING | Cannot commence without heritage original | Deferred until heritage original obtained |
+
+================================================================================
+PROHIBITIONS VERIFIED (7/7)
+================================================================================
+
+✓ Did not modify any original files or previous manifests
+✓ Did not create alternative manuscript copy
+✓ Did not modify REVISION_02
+✓ Did not create new Methodology V3
+✓ Did not adopt V2 methodology as confirmed status
+✓ Did not start extensive evidence verification
+✓ Did not produce unsupported historical/scientific results
+
+================================================================================
+REPORT ONLY ACTUAL OPERATIONS. NO ASSUMPTIONS. NO FORMATIVE METADATA.

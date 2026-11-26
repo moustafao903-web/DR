@@ -1,0 +1,24 @@
+{
+  "total": 38,
+  "func": {
+    "تحليل شاهد": 13,
+    "انتقالية": 14,
+    "استنتاجية": 2,
+    "تأسيسية نظرية": 7,
+    "سياقية": 2
+  },
+  "dec": {
+    "VERIFY": 17,
+    "HOLD": 14,
+    "REASSESS": 2,
+    "KEEP": 3,
+    "CITE": 2
+  },
+  "ev": {
+    "NOT_ESTABLISHED": 34,
+    "VERIFIED": 3,
+    "PARTIALLY_VERIFIED": 1
+  },
+  "verses": 4,
+  "ok": true
+}

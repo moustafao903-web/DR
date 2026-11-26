@@ -1,0 +1,78 @@
+# V1_V2_COMPARISON_REPORT.xlsx
+
+## V1 vs V2 Comparison Report
+
+### Comparison Metadata
+- **V1 File:** `al-khata wa-al-uthra wa-kamla.docx` (713 KB, 911 margins declared)
+- **V2 File:** Working derivative copy
+- **Comparison Date:** To be recorded
+- **Comparator:** To be recorded
+
+### Margin Comparison
+
+| Metric | V1 | V2 | Difference | Status |
+|--------|-----|-----|------------|--------|
+| Total Margins | 911 | ? | ? | Needs verification |
+| Missing Margins | - | 131 (reported) | -131 | Needs identification |
+| Matching Margins | - | ? | ? | To be computed |
+
+### Missing Margins Identification
+| Margin Number | V1 Position | V2 Status | Notes |
+|--------------|-------------|-----------|-------|
+| To be identified | To be identified | Missing | From reported 131 missing margins |
+
+### Textual Differences
+
+| Section | V1 Content | V2 Content | Difference Type | Impact |
+|---------|-----------|-----------|----------------|--------|
+| To be analyzed | To be extracted | To be extracted | - | - |
+
+### Paragraph Analysis
+
+| Metric | V1 | V2 | Difference |
+|--------|-----|-----|------------|
+| Total Paragraphs | To be counted | To be counted | - |
+| Added Paragraphs | - | - | - |
+| Removed Paragraphs | - | - | - |
+
+### Word Count Analysis
+
+| Metric | V1 | V2 | Difference |
+|--------|-----|-----|------------|
+| Total Words | To be computed | To be computed | - |
+| Added Words | - | - | - |
+| Removed Words | - | - | - |
+
+### Structural Differences
+
+| Element Type | V1 Status | V2 Status | Difference |
+|-------------|-----------|-----------|------------|
+| Tables | To be verified | To be verified | - |
+| Headings | To be verified | To be verified | - |
+| Footnotes | To be verified | To be verified | - |
+| Other elements | To be verified | To be verified | - |
+
+### Verification Status
+- [ ] V1 XML structure fully analyzed
+- [ ] V2 XML structure fully analyzed
+- [ ] 131 missing margins identified and documented
+- [ ] All textual differences cataloged
+- [ ] Paragraph differences recorded
+- [ ] Word count differences recorded
+- [ ] Structural differences documented
+- [ ] Independent work copies created and verified
+
+### Notes
+1. V1 is the primary reference - must not be modified directly
+2. V2 is a working copy for comparison only
+3. All findings must be documented before thesis reconstruction begins
+4. Any material excluded from V2 must be preserved in exclusion records with decision reasons
+5. Comparison must be completed before proceeding to Chapter 1 material recovery
+
+### Next Steps
+1. Complete XML-based margin and textual comparison
+2. Identify all 131 missing margins with precise locations
+3. Document all differences in the tables above
+4. Verify integrity per protection rules
+5. Create independent work copies for ongoing comparison
+6. Use verified comparison results to inform Chapter 1 material recovery

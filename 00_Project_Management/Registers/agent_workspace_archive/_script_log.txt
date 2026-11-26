@@ -1,0 +1,22 @@
+Loaded 6580 records
+Folder report written.
+# PhD Project Workspace - Inventory Analysis
+
+Total files: 6580
+
+## Top-level folder distribution
+
+- **00_BACKUP_ORIGINAL_FULL\-خطة البحث عبدالرحمن سليمان - قابلة للتعديل-١.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\.~lock.الفصل الثامن نسخه نها~ئيه.docx#**: 1 files | .docx#:1
+- **00_BACKUP_ORIGINAL_FULL\.~lock.مراجع الفصل 8.docx#**: 1 files | .docx#:1
+- **00_BACKUP_ORIGINAL_FULL\.~lock.مسودة الفصل 8.docx#**: 1 files | .docx#:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_01_FINAL_METHODOLOGICAL_PROTOCOL.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_02_OPERATIONAL_METHODOLOGY_MATRIX.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_03_STANDARD_EVIDENCE_ANALYSIS_TEMPLATE.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_04_METHODOLOGY_PILOT_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_05_METHOD_TO_CHAPTER_TRACEABILITY.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_07_G3_GATE_FINAL_COMPLETION_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY\G3_002_01_FINAL_METHODOLOGICAL_PROTOCOL.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY\G3_002_02_OPERATIONAL_METHODOLOGY_MATRIX.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY\G3_002_03_STANDARD_EVIDENCE_ANALYSIS_TEMPLATE.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY\G3_002_04_METHODOLOGY_PILOT_VALIDATION_REPORT.docx**: 1 files

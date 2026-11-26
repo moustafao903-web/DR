@@ -1,0 +1,5 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\05_PRE_PROJECT_AUDIT\_MANIFEST.csv
+SIZE: 49 bytes
+MTIME: 2026-11-18T15:23:13.604912
+================================================================================
+﻿file_name,relative_path,size_bytes,extension

@@ -1,0 +1,446 @@
+﻿======================================================================
+PART A: CREATE FOLDER STRUCTURE
+======================================================================
+
+Creating 'CH00_Preliminary':
+  OK: created 'CH00_Preliminary'
+  OK: created 'CH00_Preliminary'\'01_Draft'
+  OK: created 'CH00_Preliminary'\'02_Witnesses'
+  OK: created 'CH00_Preliminary'\'03_Analyses'
+  OK: created 'CH00_Preliminary'\'04_Reviews'
+  OK: created 'CH00_Preliminary'\'05_Approved'
+
+Creating 'CH01_Religious_System':
+  OK: created 'CH01_Religious_System'
+  OK: created 'CH01_Religious_System'\'01_Draft'
+  OK: created 'CH01_Religious_System'\'02_Witnesses'
+  OK: created 'CH01_Religious_System'\'03_Analyses'
+  OK: created 'CH01_Religious_System'\'04_Reviews'
+  OK: created 'CH01_Religious_System'\'05_Approved'
+
+Creating 'CH02_Social_Ethical_System':
+  OK: created 'CH02_Social_Ethical_System'
+  OK: created 'CH02_Social_Ethical_System'\'01_Draft'
+  OK: created 'CH02_Social_Ethical_System'\'02_Witnesses'
+  OK: created 'CH02_Social_Ethical_System'\'03_Analyses'
+  OK: created 'CH02_Social_Ethical_System'\'04_Reviews'
+  OK: created 'CH02_Social_Ethical_System'\'05_Approved'
+
+Creating 'CH03_Political_System':
+  OK: created 'CH03_Political_System'
+  OK: created 'CH03_Political_System'\'01_Draft'
+  OK: created 'CH03_Political_System'\'02_Witnesses'
+  OK: created 'CH03_Political_System'\'03_Analyses'
+  OK: created 'CH03_Political_System'\'04_Reviews'
+  OK: created 'CH03_Political_System'\'05_Approved'
+
+Creating 'CH04_Economic_System':
+  OK: created 'CH04_Economic_System'
+  OK: created 'CH04_Economic_System'\'01_Draft'
+  OK: created 'CH04_Economic_System'\'02_Witnesses'
+  OK: created 'CH04_Economic_System'\'03_Analyses'
+  OK: created 'CH04_Economic_System'\'04_Reviews'
+  OK: created 'CH04_Economic_System'\'05_Approved'
+
+Creating 'CH05_Tribal_System':
+  OK: created 'CH05_Tribal_System'
+  OK: created 'CH05_Tribal_System'\'01_Draft'
+  OK: created 'CH05_Tribal_System'\'02_Witnesses'
+  OK: created 'CH05_Tribal_System'\'03_Analyses'
+  OK: created 'CH05_Tribal_System'\'04_Reviews'
+  OK: created 'CH05_Tribal_System'\'05_Approved'
+
+Creating 'CH06_Gender_Power_System':
+  OK: created 'CH06_Gender_Power_System'
+  OK: created 'CH06_Gender_Power_System'\'01_Draft'
+  OK: created 'CH06_Gender_Power_System'\'02_Witnesses'
+  OK: created 'CH06_Gender_Power_System'\'03_Analyses'
+  OK: created 'CH06_Gender_Power_System'\'04_Reviews'
+  OK: created 'CH06_Gender_Power_System'\'05_Approved'
+
+Creating 'CH07_Symbolic_Imaginary_System':
+  OK: created 'CH07_Symbolic_Imaginary_System'
+  OK: created 'CH07_Symbolic_Imaginary_System'\'01_Draft'
+  OK: created 'CH07_Symbolic_Imaginary_System'\'02_Witnesses'
+  OK: created 'CH07_Symbolic_Imaginary_System'\'03_Analyses'
+  OK: created 'CH07_Symbolic_Imaginary_System'\'04_Reviews'
+  OK: created 'CH07_Symbolic_Imaginary_System'\'05_Approved'
+
+Creating 'CH08_Civilizational_System':
+  OK: created 'CH08_Civilizational_System'
+  OK: created 'CH08_Civilizational_System'\'01_Draft'
+  OK: created 'CH08_Civilizational_System'\'02_Witnesses'
+  OK: created 'CH08_Civilizational_System'\'03_Analyses'
+  OK: created 'CH08_Civilizational_System'\'04_Reviews'
+  OK: created 'CH08_Civilizational_System'\'05_Approved'
+======================================================================
+PART B: MOVE CHAPTER DOCX FILES TO 01_Draft\
+======================================================================
+
+--- Moving 8 chapter files ---
+
+Moving '01_التمهيد_التوثيقي_والمنهجي.docx' -> 'CH00_Preliminary'\'01_Draft':
+  OK: moved to 'F:\\DR\\05_Chapter_Evidence\\CH00_Preliminary\\01_Draft\\01_التمهيد_التوثيقي_والمنهجي.docx'
+
+Moving '02_الفصل_الأول_النسق_الديني.docx' -> 'CH01_Religious_System'\'01_Draft':
+  OK: moved to 'F:\\DR\\05_Chapter_Evidence\\CH01_Religious_System\\01_Draft\\02_الفصل_الأول_النسق_الديني.docx'
+
+Moving '03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx' -> 'CH02_Social_Ethical_System'\'01_Draft':
+  OK: moved to 'F:\\DR\\05_Chapter_Evidence\\CH02_Social_Ethical_System\\01_Draft\\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx'
+
+Moving '04_الفصل_الثالث_النسق_السياسي.docx' -> 'CH03_Political_System'\'01_Draft':
+  OK: moved to 'F:\\DR\\05_Chapter_Evidence\\CH03_Political_System\\01_Draft\\04_الفصل_الثالث_النسق_السياسي.docx'
+
+Moving '05_الفصل_الرابع_النسق_الاقتصادي.docx' -> 'CH04_Economic_System'\'01_Draft':
+  OK: moved to 'F:\\DR\\05_Chapter_Evidence\\CH04_Economic_System\\01_Draft\\05_الفصل_الرابع_النسق_الاقتصادي.docx'
+
+Moving '06_الفصل_الخامس_النسق_القبلي_المضمر.docx' -> 'CH05_Tribal_System'\'01_Draft':
+  OK: moved to 'F:\\DR\\05_Chapter_Evidence\\CH05_Tribal_System\\01_Draft\\06_الفصل_الخامس_النسق_القبلي_المضمر.docx'
+
+Moving '07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx' -> 'CH06_Gender_Power_System'\'01_Draft':
+  OK: moved to 'F:\\DR\\05_Chapter_Evidence\\CH06_Gender_Power_System\\01_Draft\\07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx'
+
+Moving '08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx' -> 'CH07_Symbolic_Imaginary_System'\'01_Draft':
+  OK: moved to 'F:\\DR\\05_Chapter_Evidence\\CH07_Symbolic_Imaginary_System\\01_Draft\\08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx'
+
+--- Moving chapter 8 drafts to CH08_Civilizational_System\01_Draft\ ---
+
+Moving 'مسودة الفصل 8.docx' -> CH08_Civilizational_System\01_Draft\:
+  OK: moved to 'F:\\DR\\05_Chapter_Evidence\\CH08_Civilizational_System\\01_Draft\\مسودة الفصل 8.docx'
+
+--- Moving references to 02_Witnesses\ ---
+
+Moving 'مراجع الفصل 8.docx' -> 'CH08_Civilizational_System'\'02_Witnesses':
+  OK: moved to 'F:\\DR\\05_Chapter_Evidence\\CH08_Civilizational_System\\02_Witnesses\\مراجع الفصل 8.docx'
+
+Moving 'مراجع الفصل السادس .docx' -> 'CH06_Gender_Power_System'\'02_Witnesses':
+  OK: moved to 'F:\\DR\\05_Chapter_Evidence\\CH06_Gender_Power_System\\02_Witnesses\\مراجع الفصل السادس .docx'
+======================================================================
+PART C: MOVE COMBINED DRAFTS TO 01_Thesis
+======================================================================
+
+--- Moving combined drafts ---
+
+Moving 'الخطة والاطروحه كامله.docx' -> 01_Thesis\:
+  OK: moved to 'F:\\DR\\01_Thesis\\الخطة والاطروحه كامله.docx'
+
+Moving 'MASTER_THESIS_COMPLETE_DRAFT.docx' -> 01_Thesis\:
+  OK: moved to 'F:\\DR\\01_Thesis\\MASTER_THESIS_COMPLETE_DRAFT.docx'
+======================================================================
+PART D: MOVE G1-G5 REPORTS TO 06_Stage_Records
+======================================================================
+  OK: created 'G1_Diagnosis'
+  OK: created 'G2_Research_Identity'
+  OK: created 'G3_Methodology'
+  OK: created 'G4_Verification'
+  OK: created 'G5_Diagnostics'
+
+--- Scanning for G1-G5 report files ---
+Found 61 DOCX files in 05_DOCX_THESIS
+
+Moving 'G1_002R_02_PREVIOUS_DIAGNOSIS_REVALIDATION.docx' -> 06_Stage_Records\'G1_Diagnosis':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis\\G1_002R_02_PREVIOUS_DIAGNOSIS_REVALIDATION.docx'
+
+Moving 'G1_002R_03_CHAPTER_EIGHT_COMPLETENESS_AUDIT.docx' -> 06_Stage_Records\'G1_Diagnosis':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis\\G1_002R_03_CHAPTER_EIGHT_COMPLETENESS_AUDIT.docx'
+
+Moving 'G1_002R_07_RESEARHDR_DECISION_REPORT.docx' -> 06_Stage_Records\'G1_Diagnosis':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis\\G1_002R_07_RESEARHDR_DECISION_REPORT.docx'
+
+Moving 'G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx' -> 06_Stage_Records\'G1_Diagnosis':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis\\G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx'
+
+Moving 'G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx' -> 06_Stage_Records\'G1_Diagnosis':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis\\G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx'
+
+Moving 'G1_002_04_THESIS_LOGICAL_STRUCTURE_MAP.docx' -> 06_Stage_Records\'G1_Diagnosis':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis\\G1_002_04_THESIS_LOGICAL_STRUCTURE_MAP.docx'
+
+Moving 'G1_002_GENERAL_THESIS_DIAGNOSIS.docx' -> 06_Stage_Records\'G1_Diagnosis':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis\\G1_002_GENERAL_THESIS_DIAGNOSIS.docx'
+
+Moving 'G1_003_CHAPTER_EIGHT_DIAGNOSIS.docx' -> 06_Stage_Records\'G1_Diagnosis':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis\\G1_003_CHAPTER_EIGHT_DIAGNOSIS.docx'
+
+Moving 'G1_MANUSCRIPT_STRUCTURE_REPORT.docx' -> 06_Stage_Records\'G1_Diagnosis':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis\\G1_MANUSCRIPT_STRUCTURE_REPORT.docx'
+
+Moving 'G1_RESEARCH_PLAN_DIAGNOSTIC_REPORT.docx' -> 06_Stage_Records\'G1_Diagnosis':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis\\G1_RESEARCH_PLAN_DIAGNOSTIC_REPORT.docx'
+
+Moving 'G2_001R_07_CHAPTER_IMPLICATIONS_REVIEW.docx' -> 06_Stage_Records\'G2_Research_Identity':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity\\G2_001R_07_CHAPTER_IMPLICATIONS_REVIEW.docx'
+
+Moving 'G2_001_01_THESIS_RESEARCH_IDENTITY.docx' -> 06_Stage_Records\'G2_Research_Identity':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity\\G2_001_01_THESIS_RESEARCH_IDENTITY.docx'
+
+Moving 'G2_001_02_SEARCH_STRATEGY_AND_KEYWORDS.docx' -> 06_Stage_Records\'G2_Research_Identity':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity\\G2_001_02_SEARCH_STRATEGY_AND_KEYWORDS.docx'
+
+Moving 'G2_001_05_COPY.docx' -> 06_Stage_Records\'G2_Research_Identity':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity\\G2_001_05_COPY.docx'
+
+Moving 'G2_001_07_COPY.docx' -> 06_Stage_Records\'G2_Research_Identity':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity\\G2_001_07_COPY.docx'
+
+Moving 'G2_001_08_COPY.docx' -> 06_Stage_Records\'G2_Research_Identity':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity\\G2_001_08_COPY.docx'
+
+Moving 'G2_001_10_COPY.docx' -> 06_Stage_Records\'G2_Research_Identity':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity\\G2_001_10_COPY.docx'
+
+Moving 'G2_001_11_COPY.docx' -> 06_Stage_Records\'G2_Research_Identity':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity\\G2_001_11_COPY.docx'
+
+Moving 'G2_001_12_COPY.docx' -> 06_Stage_Records\'G2_Research_Identity':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity\\G2_001_12_COPY.docx'
+
+Moving 'G2_002_01_COPY.docx' -> 06_Stage_Records\'G2_Research_Identity':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity\\G2_002_01_COPY.docx'
+
+Moving 'G2_FINAL_CORRECTED_DIRECT_STUDIES_ANALYSIS.docx' -> 06_Stage_Records\'G2_Research_Identity':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G2_Research_Identity\\G2_FINAL_CORRECTED_DIRECT_STUDIES_ANALYSIS.docx'
+
+Moving 'G3_001_03_CRITICAL_COMPARATIVE_ANALYSIS_REPORT.docx' -> 06_Stage_Records\'G3_Methodology':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G3_Methodology\\G3_001_03_CRITICAL_COMPARATIVE_ANALYSIS_REPORT.docx'
+
+Moving 'G3_001_04_RESEARCH_GAP_AND_CONTRIBUTION_STATEMENT.docx' -> 06_Stage_Records\'G3_Methodology':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G3_Methodology\\G3_001_04_RESEARCH_GAP_AND_CONTRIBUTION_STATEMENT.docx'
+
+Moving 'G3_001_05_THESIS_CHAPTERS_DEVELOPMENT_IMPACT.docx' -> 06_Stage_Records\'G3_Methodology':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G3_Methodology\\G3_001_05_THESIS_CHAPTERS_DEVELOPMENT_IMPACT.docx'
+
+Moving 'G3_002_01_FINAL_METHODOLOGICAL_PROTOCOL.docx' -> 06_Stage_Records\'G3_Methodology':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G3_Methodology\\G3_002_01_FINAL_METHODOLOGICAL_PROTOCOL.docx'
+
+Moving 'G3_002_04_METHODOLOGY_PILOT_VALIDATION_REPORT.docx' -> 06_Stage_Records\'G3_Methodology':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G3_Methodology\\G3_002_04_METHODOLOGY_PILOT_VALIDATION_REPORT.docx'
+
+Moving 'G3_002_07_G3_GATE_FINAL_COMPLETION_REPORT.docx' -> 06_Stage_Records\'G3_Methodology':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G3_Methodology\\G3_002_07_G3_GATE_FINAL_COMPLETION_REPORT.docx'
+
+Moving 'G4_005_CH00_PRELIMINARY_DOSSIER.docx' -> 06_Stage_Records\'G4_Verification':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G4_Verification\\G4_005_CH00_PRELIMINARY_DOSSIER.docx'
+
+Moving 'G4_005_CH01_RELIGIOUS_PATTERN_DOSSIER.docx' -> 06_Stage_Records\'G4_Verification':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G4_Verification\\G4_005_CH01_RELIGIOUS_PATTERN_DOSSIER.docx'
+
+Moving 'G4_005_CH02_SOCIAL_ETHICAL_DOSSIER.docx' -> 06_Stage_Records\'G4_Verification':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G4_Verification\\G4_005_CH02_SOCIAL_ETHICAL_DOSSIER.docx'
+
+Moving 'G4_005_CH03_POLITICAL_PATTERN_DOSSIER.docx' -> 06_Stage_Records\'G4_Verification':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G4_Verification\\G4_005_CH03_POLITICAL_PATTERN_DOSSIER.docx'
+
+Moving 'G4_005_CH04_ECONOMIC_PATTERN_DOSSIER.docx' -> 06_Stage_Records\'G4_Verification':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G4_Verification\\G4_005_CH04_ECONOMIC_PATTERN_DOSSIER.docx'
+
+Moving 'G4_005_CH05_TRIBAL_PATTERN_DOSSIER.docx' -> 06_Stage_Records\'G4_Verification':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G4_Verification\\G4_005_CH05_TRIBAL_PATTERN_DOSSIER.docx'
+
+Moving 'G4_005_CH06_GENDER_POWER_DOSSIER.docx' -> 06_Stage_Records\'G4_Verification':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G4_Verification\\G4_005_CH06_GENDER_POWER_DOSSIER.docx'
+
+Moving 'G4_005_CH07_SYMBOLIC_IMAGINARY_DOSSIER.docx' -> 06_Stage_Records\'G4_Verification':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G4_Verification\\G4_005_CH07_SYMBOLIC_IMAGINARY_DOSSIER.docx'
+
+Moving 'G4_005_CH08_MARTIAL_DISCOURSE_DOSSIER.docx' -> 06_Stage_Records\'G4_Verification':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G4_Verification\\G4_005_CH08_MARTIAL_DISCOURSE_DOSSIER.docx'
+
+Moving 'G4_CLOSURE_AUDIT_FINAL_REPORT.docx' -> 06_Stage_Records\'G4_Verification':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G4_Verification\\G4_CLOSURE_AUDIT_FINAL_REPORT.docx'
+
+Moving 'G4_FINAL_COMPLETION_AND_ACCEPTANCE_REPORT.docx' -> 06_Stage_Records\'G4_Verification':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G4_Verification\\G4_FINAL_COMPLETION_AND_ACCEPTANCE_REPORT.docx'
+
+Moving 'G5_001_00_READINESS_GATE_REPORT.docx' -> 06_Stage_Records\'G5_Diagnostics':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics\\G5_001_00_READINESS_GATE_REPORT.docx'
+
+Moving 'G5_001_03_CHAPTER_DIAGNOSTIC_REPORT.docx' -> 06_Stage_Records\'G5_Diagnostics':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics\\G5_001_03_CHAPTER_DIAGNOSTIC_REPORT.docx'
+
+Moving 'G5_001_07_FINAL_DIAGNOSTIC_REPORT.docx' -> 06_Stage_Records\'G5_Diagnostics':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics\\G5_001_07_FINAL_DIAGNOSTIC_REPORT.docx'
+
+Moving 'G5_02B_02_REFERENCE_AUTHORITY_REPORT.docx' -> 06_Stage_Records\'G5_Diagnostics':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics\\G5_02B_02_REFERENCE_AUTHORITY_REPORT.docx'
+
+Moving 'G5_02B_09_METHODOLOGY_STRESS_TEST.docx' -> 06_Stage_Records\'G5_Diagnostics':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics\\G5_02B_09_METHODOLOGY_STRESS_TEST.docx'
+
+Moving 'G5_02B_10_UNIFIED_DIAGNOSTIC_PROTOCOL.docx' -> 06_Stage_Records\'G5_Diagnostics':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics\\G5_02B_10_UNIFIED_DIAGNOSTIC_PROTOCOL.docx'
+
+Moving 'G5_02B_12_FINAL_VALIDATION_REPORT.docx' -> 06_Stage_Records\'G5_Diagnostics':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics\\G5_02B_12_FINAL_VALIDATION_REPORT.docx'
+
+Moving 'MASTER_AUDIT_V1.docx' -> 06_Stage_Records\'G1_Diagnosis':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G1_Diagnosis\\MASTER_AUDIT_V1.docx'
+
+Moving 'PROJECT_FINAL_VALIDATION_REPORT.docx' -> 06_Stage_Records\'G5_Diagnostics':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics\\PROJECT_FINAL_VALIDATION_REPORT.docx'
+
+Moving 'REFERENCE_VERSION_FINAL_VERIFICATION.docx' -> 06_Stage_Records\'G5_Diagnostics':
+  OK: moved to 'F:\\DR\\06_Stage_Records\\G5_Diagnostics\\REFERENCE_VERSION_FINAL_VERIFICATION.docx'
+======================================================================
+PART E: ARCHIVE OLD/SUPERSEDED DRAFTS
+======================================================================
+
+Creating archive directory: 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old'
+  OK: created 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old'
+
+--- Scanning remaining DOCX files for archiving ---
+
+Archiving '-خطة البحث عبدالرحمن سليمان - قابلة للتعديل-١.docx' -> 90_Archive\05_DOCX_THESIS_old\:
+  OK: moved to 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old\\-خطة البحث عبدالرحمن سليمان - قابلة للتعديل-١.docx'
+
+Archiving '01_النسخة_المرجعية_المطهرة_لغوياً.docx' -> 90_Archive\05_DOCX_THESIS_old\:
+  OK: moved to 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old\\01_النسخة_المرجعية_المطهرة_لغوياً.docx'
+
+Archiving 'Microsoft Word Document جديد.docx' -> 90_Archive\05_DOCX_THESIS_old\:
+  OK: moved to 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old\\Microsoft Word Document جديد.docx'
+
+Archiving 'الباب الثاني - الفصل ٥.docx' -> 90_Archive\05_DOCX_THESIS_old\:
+  OK: moved to 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old\\الباب الثاني - الفصل ٥.docx'
+
+Archiving 'الباب الثاني الفصل السابع.docx' -> 90_Archive\05_DOCX_THESIS_old\:
+  OK: moved to 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old\\الباب الثاني الفصل السابع.docx'
+
+Archiving 'الباب الثاني الفصل السابع7  .docx' -> 90_Archive\05_DOCX_THESIS_old\:
+  OK: moved to 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old\\الباب الثاني الفصل السابع7  .docx'
+
+Archiving 'الفصل الثالث٣.docx' -> 90_Archive\05_DOCX_THESIS_old\:
+  OK: moved to 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old\\الفصل الثالث٣.docx'
+
+Archiving 'الفصل الرابع النسق الاقتصادي.docx' -> 90_Archive\05_DOCX_THESIS_old\:
+  OK: moved to 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old\\الفصل الرابع النسق الاقتصادي.docx'
+
+Archiving 'النسق الديني.docx' -> 90_Archive\05_DOCX_THESIS_old\:
+  OK: moved to 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old\\النسق الديني.docx'
+
+Archiving 'تقسيم الرسالة.docx' -> 90_Archive\05_DOCX_THESIS_old\:
+  OK: moved to 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old\\تقسيم الرسالة.docx'
+
+Archiving 'رسالة الدكتوراه  المادة الأولية.docx' -> 90_Archive\05_DOCX_THESIS_old\:
+  OK: moved to 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old\\رسالة الدكتوراه  المادة الأولية.docx'
+
+Archiving 'مسوده الفصل 7.docx' -> 90_Archive\05_DOCX_THESIS_old\:
+  OK: moved to 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old\\مسوده الفصل 7.docx'
+
+--- Archiving non-DOCX files ---
+
+Archiving 'files_list.txt' -> 90_Archive\05_DOCX_THESIS_old\:
+  OK: moved to 'F:\\DR\\90_Archive\\05_DOCX_THESIS_old\\files_list.txt'
+
+Total archived: 13
+======================================================================
+PART F: VERIFY AND REPORT
+======================================================================
+
+--- 1. Remaining DOCX in 05_DOCX_THESIS top level ---
+Count: 1
+  '02_الفصل_السابع_بهوامش_سفلية_رسمية.docx'
+
+--- 2. Tree of 05_Chapter_Evidence (depth 2) ---
+
+  CH00_Preliminary:
+    01_Draft: 1 file(s)
+    02_Witnesses: 0 file(s)
+    03_Analyses: 0 file(s)
+    04_Reviews: 0 file(s)
+    05_Approved: 0 file(s)
+
+  CH01_Religious_System:
+    01_Draft: 1 file(s)
+    02_Witnesses: 0 file(s)
+    03_Analyses: 0 file(s)
+    04_Reviews: 0 file(s)
+    05_Approved: 0 file(s)
+
+  CH02_Social_Ethical_System:
+    01_Draft: 1 file(s)
+    02_Witnesses: 0 file(s)
+    03_Analyses: 0 file(s)
+    04_Reviews: 0 file(s)
+    05_Approved: 0 file(s)
+
+  CH03_Political_System:
+    01_Draft: 1 file(s)
+    02_Witnesses: 0 file(s)
+    03_Analyses: 0 file(s)
+    04_Reviews: 0 file(s)
+    05_Approved: 0 file(s)
+
+  CH04_Economic_System:
+    01_Draft: 1 file(s)
+    02_Witnesses: 0 file(s)
+    03_Analyses: 0 file(s)
+    04_Reviews: 0 file(s)
+    05_Approved: 0 file(s)
+
+  CH05_Tribal_System:
+    01_Draft: 1 file(s)
+    02_Witnesses: 0 file(s)
+    03_Analyses: 0 file(s)
+    04_Reviews: 0 file(s)
+    05_Approved: 0 file(s)
+
+  CH06_Gender_Power_System:
+    01_Draft: 1 file(s)
+    02_Witnesses: 1 file(s)
+    03_Analyses: 0 file(s)
+    04_Reviews: 0 file(s)
+    05_Approved: 0 file(s)
+
+  CH07_Symbolic_Imaginary_System:
+    01_Draft: 1 file(s)
+    02_Witnesses: 0 file(s)
+    03_Analyses: 0 file(s)
+    04_Reviews: 0 file(s)
+    05_Approved: 0 file(s)
+
+  CH08_Civilizational_System:
+    01_Draft: 1 file(s)
+    02_Witnesses: 1 file(s)
+    03_Analyses: 0 file(s)
+    04_Reviews: 0 file(s)
+    05_Approved: 0 file(s)
+
+--- 3. Tree of 01_Thesis ---
+  File count: 2
+    [FILE] 'MASTER_THESIS_COMPLETE_DRAFT.docx' | 574006 bytes
+    [FILE] 'الخطة والاطروحه كامله.docx' | 713941 bytes
+
+--- 4. Tree of 06_Stage_Records ---
+  G1_Diagnosis: 11 file(s)
+  G2_Research_Identity: 11 file(s)
+  G3_Methodology: 6 file(s)
+  G4_Verification: 11 file(s)
+  G5_Diagnostics: 9 file(s)
+
+--- 5. Files archived to 90_Archive\05_DOCX_THESIS_old\ ---
+  Count: 13
+    '-خطة البحث عبدالرحمن سليمان - قابلة للتعديل-١.docx'
+    '01_النسخة_المرجعية_المطهرة_لغوياً.docx'
+    'Microsoft Word Document جديد.docx'
+    'الباب الثاني - الفصل ٥.docx'
+    'الباب الثاني الفصل السابع.docx'
+    'الباب الثاني الفصل السابع7  .docx'
+    'الفصل الثالث٣.docx'
+    'الفصل الرابع النسق الاقتصادي.docx'
+    'النسق الديني.docx'
+    'تقسيم الرسالة.docx'
+    'رسالة الدكتوراه  المادة الأولية.docx'
+    'مسوده الفصل 7.docx'
+    'files_list.txt'
+
+--- 6. Is 05_DOCX_THESIS empty? ---
+  Total items remaining: 5
+    '.~lock.الفصل الثامن نسخه نها~ئيه.docx#'
+    '.~lock.مراجع الفصل 8.docx#'
+    '.~lock.مسودة الفصل 8.docx#'
+    '02_الفصل_السابع_بهوامش_سفلية_رسمية.docx'
+    'تقرير توثيق المراجع الشامل والموحد لأطروحة الدكتوراه.odt'
+  05_DOCX_THESIS has leftovers
+======================================================================
+SAVE OUTPUT TO FILE
+======================================================================

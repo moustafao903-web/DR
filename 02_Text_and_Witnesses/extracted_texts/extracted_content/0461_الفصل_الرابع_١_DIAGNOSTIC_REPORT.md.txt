@@ -1,0 +1,19 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\الفصل الرابع ١_DIAGNOSTIC_REPORT.md
+SIZE: 275 bytes
+MTIME: 2026-11-13T19:04:14.929843
+================================================================================
+# تشخيص الفصل: الفصل الرابع ١
+
+## ملخص الوظائف
+
+- critical: 16
+- foundational: 15
+- definitional: 14
+- analytical: 8
+- methodological: 3
+
+## قرارات التطوير المتوقعة
+
+- POLISH: 147
+- REASSESS: 16
+- KEEP: 11

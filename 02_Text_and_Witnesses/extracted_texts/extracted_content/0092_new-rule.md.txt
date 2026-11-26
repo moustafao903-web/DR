@@ -1,0 +1,9 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\04_DATA_REGISTERS\new-rule.md
+SIZE: 66 bytes
+MTIME: 2026-11-16T20:25:22.025128
+================================================================================
+---
+description: A description of your rule
+---
+
+Your rule content

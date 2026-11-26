@@ -1,0 +1,6586 @@
+# PhD Project Workspace - Inventory Analysis
+
+Total files: 6580
+
+## Top-level folder distribution
+
+- **00_BACKUP_ORIGINAL_FULL\-خطة البحث عبدالرحمن سليمان - قابلة للتعديل-١.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\.~lock.الفصل الثامن نسخه نها~ئيه.docx#**: 1 files | .docx#:1
+- **00_BACKUP_ORIGINAL_FULL\.~lock.مراجع الفصل 8.docx#**: 1 files | .docx#:1
+- **00_BACKUP_ORIGINAL_FULL\.~lock.مسودة الفصل 8.docx#**: 1 files | .docx#:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_01_FINAL_METHODOLOGICAL_PROTOCOL.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_02_OPERATIONAL_METHODOLOGY_MATRIX.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_03_STANDARD_EVIDENCE_ANALYSIS_TEMPLATE.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_04_METHODOLOGY_PILOT_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_05_METHOD_TO_CHAPTER_TRACEABILITY.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_07_G3_GATE_FINAL_COMPLETION_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY\G3_002_01_FINAL_METHODOLOGICAL_PROTOCOL.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY\G3_002_02_OPERATIONAL_METHODOLOGY_MATRIX.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY\G3_002_03_STANDARD_EVIDENCE_ANALYSIS_TEMPLATE.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY\G3_002_04_METHODOLOGY_PILOT_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY\G3_002_05_METHOD_TO_CHAPTER_TRACEABILITY.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY\G3_002_06_METHOD_DECISIONS_AND_LIMITATIONS_LOG.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY\G3_002_07_G3_GATE_FINAL_COMPLETION_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_01_CLASSIFICATION_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_01_PARAGRAPH_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_01_PARAGRAPH_INVENTORY_CLASSIFIED.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_02_PARAGRAPH_DECISION_MATRIX.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_04_REBUILD_QUEUE.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_05_APPROVED_CONTENT_TO_RETAIN.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_06_REDUNDANCY_AND_CONFLICT_REGISTER.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_07_FINAL_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الباب الثاني - الفصل ٥ - نسخ_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الباب الثاني - الفصل ٥_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الباب الثاني الفصل السابع7  _DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الباب الثاني الفصل السابع_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الباب الثاني الفصل السادس_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الفصل الاول_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الفصل الثالث_النسق السياسي__DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الفصل الثالث٣_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الفصل الثاني٢٢٢٢_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الفصل الرابع النسق الاقتصادي_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الفصل الرابع ١_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\مراجع الفصل 8_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\مراجع الفصل السادس _DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\مسودة الفصل 8_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\مسوده الفصل 7_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\build_g2_corrective.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\analyze_g4.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\analyze_records.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\build_g3_002_01.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\build_g3_002_02.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\build_g3_002_03.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\build_g3_002_04.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\build_g3_002_05.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\build_g3_002_06.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\build_g3_002_07.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\build_g4_006.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\build_g4_006_final.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\build_g4_006_full.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\build_g4_006_g5.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\build_g4_006_part1.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\build_g4_006_qc.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\build_inventory_data.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\build_master_acceptance_register.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\build_validation_core_artifacts.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\check_ahs.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\check_paths.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\check_qc.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\check_structure.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\check_val_dir.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\compare_ch7_variants.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\compare_ref_draft.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\data\size.inf**: 1 files | .inf:1
+- **00_BACKUP_ORIGINAL_FULL\deep_scan.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\explore_paths.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\extract_plan.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\find_all_gate_files.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\find_g2_g3.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\find_manuscript_chapters.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\g4_prompt_extracted.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\generate_final_report_and_log.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\generate_g2_docx.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\generate_g2_matrix_and_log.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\inspect_evidence_data.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\inspect_g1_g3_ref.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\inspect_g2_g3_content.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\inspect_individual_chapters.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\inspect_paths.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\inventory_raw.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\list_target_dir.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\process_g4.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\read_bad_zip.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\read_ch8_desktop.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\read_end_of_thesis.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\read_evidence_xlsx.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\read_fake_docx_xlsx.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\read_g1_r3.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\read_g3_ref.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\read_text_xlsx.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\sample_witnesses.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\verify_all_generated_outputs.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\verify_g3_002_outputs.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\الباب الثاني - الفصل ٥ - نسخ.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\الباب الثاني - الفصل ٥.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\الباب الثاني الفصل السابع .xml**: 1 files | .xml:1
+- **00_BACKUP_ORIGINAL_FULL\الباب الثاني الفصل السابع.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\الباب الثاني الفصل السابع7  .docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\الباب الثاني الفصل السادس.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\التمهيد(١)-1.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\الخطة والاطروحه كامله.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\الفصل الاول.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\الفصل الثالث_النسق السياسي_.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\الفصل الثالث٣.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\الفصل الثاني٢٢٢٢.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\الفصل الرابع النسق الاقتصادي.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\الفصل الرابع ١.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النس Craig العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\06_G4_FINAL_QUALITY_CONTROL\G4-QA02_TECHNICAL_INTEGRITY_AUDIT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النس Craig العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\06_G4_FINAL_QUALITY_CONTROL\G4-QA03_QUALITY_DATA_VERIFICATION.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النس Craig العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\06_G4_FINAL_QUALITY_CONTROL\G4_DELIVERABLES_MANIFEST.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النس Craig العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\06_G4_FINAL_QUALITY_CONTROL\G4_FINAL_COMPLETION_AND_ACCEPTANCE_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النس Craig العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\06_G4_FINAL_QUALITY_CONTROL\G4_QUALITY_CONTROL_AND_CORRECTION_LOG.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النس.channels العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\create_g4_005.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسCraig العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\create_g4_qc.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسCraig العاملة المعتمدة - مرحلة الإقفال\الخطة والاطروحه كامله.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\BASELINE_VERIFICATION_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\BIBLIOGRAPHY_AUDIT_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\FOOTNOTES_AUDIT_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\POETRY_EVIDENCE_AUDIT_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\PROJECT_BASELINE_SUMMARY.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\PROJECT_DISCREPANCIES_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_01_REFERENCE_VERSION_VERIFICATION.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_02_PREVIOUS_DIAGNOSIS_REVALIDATION.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_03_CHAPTER_EIGHT_COMPLETENESS_AUDIT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_04_CHAPTER_CONSISTENCY_MATRIX.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_05_EVIDENCE_AND_CITATION_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_06_CORRECTED_SCIENTIFIC_GAPS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_07_RESEARHDR_DECISION_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_08_EXECUTION_LOG.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\04_G1_CLOSEOUT\extract_content.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\الخطة والاطروحه كامله.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفal\EXEC_SUMMARY_G0-001.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفal\الخطة والاطروحه كامله.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\'import os**: 1 files | (none):1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\BASELINE_VERIFICATION_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\BIBLIOGRAPHY_AUDIT_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\CHAPTER_STATUS_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\PROJECT_BASELINE_SUMMARY.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\PROJECT_DISCREPANCIES_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\PROJECT_INVENTORY.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\PROJECT_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\PROJECT_SHA256_MANIFEST.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\docx_analysis.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_مراجع_ووثائق_تأطيرية_مساندة\-خطة البحث عبدالرحمن سليمان - قابلة للتعديل-١.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_مراجع_ووثائق_تأطيرية_مساندة\تقرير توثيق المراجع الشامل والموحد لأطروحة الدكتوراه.odt**: 1 files | .odt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_مراجع_ووثائق_تأطيرية_مساندة\تقسيم الرسالة.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_مراجع_ووثائق_تأطيرية_مساندة\مراجع الفصل السادس .docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\01_SCAN_AND_INVENTORY.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\01_SHAMELA_INVENTORY\BIBLIOGRAPHY_MATCH_REPORT.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\01_SHAMELA_INVENTORY\MISSING_REFERENCES.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\01_SHAMELA_INVENTORY\SHAMELA_INVENTORY_SUMMARY.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\01_SHAMELA_INVENTORY\SHAMELA_MASTER_CATALOG.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\01_التمهيد_التوثيقي_والمنهجي.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\02_COMPARE_PARENT_FOLDERS.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\02_RESEARCH_LIBRARY_SELECTION\APPROVED_LIBRARY_CANDIDATES.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\02_RESEARCH_LIBRARY_SELECTION\CORE_RESEARCH_SOURCES.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\02_RESEARCH_LIBRARY_SELECTION\FINAL_LIBRARY_SELECTION_REVIEW.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\02_RESEARCH_LIBRARY_SELECTION\SOURCE_PRIORITY_CLASSIFICATION.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\02_الفصل_الأول_النسق_الديني.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_FIND_CONTENT_DUPLICATES.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_METHODOLOGY_APPROVAL_GATE\APPROVAL_GATE_CHECKLIST.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_METHODOLOGY_APPROVAL_GATE\APPROVAL_GATE_FILE_MANIFEST.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_METHODOLOGY_APPROVAL_GATE\METHODOLOGY_V2_APPROVAL_DOSSIER.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_THESIS_RESEARCH_LIBRARY\THESIS_LIBRARY_COMPLETION_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_THESIS_RESEARCH_LIBRARY\THESIS_LIBRARY_COPY_LOG.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_THESIS_RESEARCH_LIBRARY\THESIS_LIBRARY_SHA256_MANIFEST.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_THESIS_RESEARCH_LIBRARY\THESIS_LIBRARY_STRUCTURE_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_DELETE_EXACT_DUPLICATES.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\01_SAMPLE_AUDIT\METHODOLOGY_APPROVAL_RECOMMENDATION.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\01_SAMPLE_AUDIT\METHODOLOGY_GAPS_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\01_SAMPLE_AUDIT\SAMPLE_10_SCIENTIFIC_AUDIT.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_MARGINALIA_AUDIT\MARGINALIA_ANOMALIES.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_MARGINALIA_AUDIT\MARGINALIA_COMPLETENESS_SUMMARY.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_MARGINALIA_AUDIT\MARGINALIA_EXACT_MATCH_AUDIT.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_MARGINALIA_AUDIT\MARGINALIA_VALIDATION_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_REVISED_AUDIT\ATTRIBUTION_EVIDENCE_REGISTER.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_REVISED_AUDIT\METHODOLOGY_FINAL_APPROVAL_REQUEST.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_REVISED_AUDIT\NARRATIVE_VARIANTS_REGISTER_V2.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_REVISED_AUDIT\POETRY_EVIDENCE_MASTER_V2.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_REVISED_AUDIT\REVISED_METHODOLOGY_V2.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_REVISED_AUDIT\SAMPLE_10_REAUDIT_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_REVISED_AUDIT\SOURCE_INDEPENDENCE_ANALYSIS.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\POETRY_EVIDENCE_METHODOLOGY.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\POETRY_EVIDENCE_PROGRESS_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\THESIS_MARGINALIA_REFERENCES.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_الفصل_الثالث_النسق_السياسي.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\ANOMALIES_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\APPROVAL_GATE_CHECKLIST.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\FULL_REFERENCES_AUDIT_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\MARGINALIA_FINAL_STATISTICS.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\METHODOLOGY_V2_FINAL_APPROVAL_REQUEST.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\REFERENCES_DETAILED.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\REFERENCES_EXTRACTED.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\REFERENCES_SUMMARY.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\STATISTICAL_CONSISTENCY_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\WITNESS_2_FINAL_REVIEW.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\WITNESS_53_FINAL_REVIEW.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\summary_final.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_الفصل_الرابع_النسق_الاقتصادي.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\06_الفصل_الخامس_النسق_القبلي_المضمر.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\AGENTS.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE\00_PROJECT_BASELINE\FOOTNOTES_AUDIT_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE\00_PROJECT_BASELINE\POETRY_EVIDENCE_AUDIT_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE\05_THESIS_FULL_REFERENCES_AUDIT\SAMPLE_10_FINAL_VERIFICATION.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE\=**: 1 files | (none):1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE\FILE_INVENTORY_DEDUPED.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE\list.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE\map_shamela_books.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\CONTENT_DUPLICATES_DATA.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\CONTENT_DUPLICATES_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\DELETE_DUPLICATES_DATA.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\DELETE_DUPLICATES_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\ENVIRONMENT_CHECK.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\EXECUTION_REPORT_G0-001.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\FILE_INVENTORY.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\FILE_INVENTORY.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\FILE_SHA256.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\FILE_SHA256.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\FILE_SHA256_DEDUPED.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_ASSET01.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_ASSET02.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_ASSET03.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_ASSET04.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_ASSET05.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_ASSET06.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_ASSET07.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_ASSET08.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_ASSET09.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_EXEC_SUMMARY.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_HEADERS.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0_FINAL_CLOSURE_SUMMARY.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0_GATE_CLOSURE_REPORT.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0_GATE_STATUS.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1-001_ASSET_IDENTITY_AUDIT.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1-001_BASELINE_AND_STRUCTURE.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1-001_EXECUTION_LOG.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1-001_EXECUTION_REPORT.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1-001_EXEC_SUMMARY.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1-002_EXECUTION_LOG.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_002_GENERAL_THESIS_DIAGNOSIS.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_003_CHAPTER_EIGHT_DIAGNOSIS.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_004_FOOTNOTES_AND_EVIDENCE_SAMPLE_AUDIT.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_005_SCIENTIFIC_GAPS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_MANUSCRIPT_STRUCTURE_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_MISSING_EVIDENCE_REGISTER.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_POETRY_EVIDENCE_STRUCTURE_REPORT.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_RESEARCH_PLAN_DIAGNOSTIC_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_001_VERIFICATION_REPORT.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_01_FILE_MANIFEST.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_01_FILE_MANIFEST.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_02_EVIDENCE_STATISTICS.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_02_RECORD_VALIDATION.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_03_UNRESOLVED_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_05_REFERENCES_VERIFICATION.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_06_CULTURAL_ANALYSIS.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_07_CHAPTER_EVIDENCE_PACKAGES.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_08_PRE_ISSUES.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_09_QA_RECONCILIATION.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_10_INVENTORY_SHA256.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_CLOSURE_AUDIT_FINAL_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_CLOSURE_AUDIT_FINAL_REPORT.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\01_EVIDENCE_RECONCILIATION\G4_R01_DECISION_REQUIRED.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\01_EVIDENCE_RECONCILIATION\G4_R01_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\01_EVIDENCE_RECONCILIATION\G4_R01_RECONCILIATION_REPORT.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\01_EVIDENCE_RECONCILIATION\G4_R01_SUMMARY.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\02_TEXTUAL_HISTORICAL_VERIFICATION\G4_R02_SUMMARY.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\02_TEXTUAL_HISTORICAL_VERIFICATION\G4_R02_TEXTUAL_HISTORICAL_MASTER.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\02_TEXTUAL_HISTORICAL_VERIFICATION\G4_R02_UNRESOLVED_RECORDS.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\02_TEXTUAL_HISTORICAL_VERIFICATION\G4_R02_VERIFICATION_REPORT.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\03_REFERENCE_VERIFICATION\G4_R03_REFERENCE_AUDIT.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\03_REFERENCE_VERIFICATION\G4_R03_REFERENCE_MASTER.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\03_REFERENCE_VERIFICATION\G4_R03_SUMMARY.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\04_CULTURAL_ANALYSIS\G4_R04_CULTURAL_ANALYSIS_AUDIT.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\04_CULTURAL_ANALYSIS\G4_R04_CULTURAL_ANALYSIS_REPORT.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\04_CULTURAL_ANALYSIS\G4_R04_DOCUMENTATION_GAPS.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\04_CULTURAL_ANALYSIS\G4_R04_RESEARCHER_DECISIONS.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\04_CULTURAL_ANALYSIS\G4_R04_SOURCE_TRACEABILITY.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\04_CULTURAL_ANALYSIS\G4_R04_SUMMARY.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MANIFEST_SUMMARY.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\DECISION_LOG\README.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\G0_ASSET_MANIFEST_V1.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\MASTER_AUDIT_V1.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\FINAL_THESIS_STRUCTURE_AND_CHAPTER_MAP.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\G1_G2_G3_CROSS_GATE_TRACEABILITY.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\G2_FINAL_CORRECTED_COMPARATIVE_MATRIX.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\G2_FINAL_CORRECTED_DIRECT_STUDIES_ANALYSIS.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\G2_FINAL_EVIDENCE_AND_LIMITATIONS_LOG.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\PROJECT_ACTUAL_FILE_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\PROJECT_FINAL_ACCEPTANCE_REGISTER.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\PROJECT_FINAL_VALIDATION_EXECUTION_LOG.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\PROJECT_FINAL_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\REFERENCE_VERSION_FINAL_VERIFICATION.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\build_phase1.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_G4_READINESS\G4_000_READINESS_AND_PREREQUISITES_AUDIT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\02_G1_002_THESIS_DIAGNOSIS\G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\02_G1_002_THESIS_DIAGNOSIS\G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\02_G1_002_THESIS_DIAGNOSIS\G1_002_03_RESEARCH_PLAN_EXECUTION_MATRIX.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\02_G1_002_THESIS_DIAGNOSIS\G1_002_04_THESIS_LOGICAL_STRUCTURE_MAP.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\02_G1_002_THESIS_DIAGNOSIS\G1_002_05_POETRY_EVIDENCE_DIAGNOSTIC.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\02_G1_002_THESIS_DIAGNOSIS\G1_002_06_FOOTNOTES_BIBLIOGRAPHY_DIAGNOSTIC.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\02_G1_002_THESIS_DIAGNOSIS\G1_002_07_SCIENTIFIC_GAPS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\02_G1_002_THESIS_DIAGNOSIS\G1_002_08_CHAPTER_COMPLETENESS_MATRIX.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\02_G1_002_THESIS_DIAGNOSIS\G1_002_09_EXECUTION_AND_EVIDENCE_LOG.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_01_REFERENCE_VERSION_VERIFICATION.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_02_PREVIOUS_DIAGNOSIS_REVALIDATION.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_03_CHAPTER_EIGHT_COMPLETENESS_AUDIT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_04_CHAPTER_CONSISTENCY_MATRIX.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_05_EVIDENCE_AND_CITATION_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\04_LOGS\CHANGE_HISTORY\CHANGE_HISTORY_LOG.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\04_LOGS\FILE_INVENTORY\FILE_INTEGRITY_REPORT.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\04_LOGS\VALIDATION\MISSING_ASSETS_REGISTER.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\02_G3_002_FINAL_METHODOLOGY\G3_002_01_FINAL_METHODOLOGICAL_PROTOCOL.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\02_G3_002_FINAL_METHODOLOGY\G3_002_02_OPERATIONAL_METHODOLOGY_MATRIX.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\02_G3_002_FINAL_METHODOLOGY\G3_002_03_STANDARD_EVIDENCE_ANALYSIS_TEMPLATE.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\02_G3_002_FINAL_METHODOLOGY\G3_002_04_METHODOLOGY_PILOT_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\02_G3_002_FINAL_METHODOLOGY\G3_002_05_METHOD_TO_CHAPTER_TRACEABILITY.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\02_G3_002_FINAL_METHODOLOGY\G3_002_06_METHOD_DECISIONS_AND_LIMITATIONS_LOG.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\02_G3_002_FINAL_METHODOLOGY\G3_002_07_G3_GATE_FINAL_COMPLETION_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\00_G4_READINESS\G4_000_READINESS_AND_PREREQUISITES_AUDIT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\01_G4_001_EVIDENCE_BASELINE\G4_001_01_POETRY_EVIDENCE_MASTER.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\01_G4_001_EVIDENCE_BASELINE\G4_001_02_MANUSCRIPT_EVIDENCE_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\01_G4_001_EVIDENCE_BASELINE\G4_001_03_EVIDENCE_MATCHING_AND_DUPLICATION_REPORT.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\01_G4_001_EVIDENCE_BASELINE\G4_001_04_CHAPTER_EVIDENCE_DISTRIBUTION.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\01_G4_001_EVIDENCE_BASELINE\G4_001_05_G4_001_COMPLETION_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\01_G4_001_EVIDENCE_BASELINE\g4_001_data.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\02_G4_002_TEXTUAL_HISTORICAL_VERIFICATION\BATCH_01_EVD0001_TO_0025\G4_002_03_VARIANTS_AND_READINGS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\02_G4_002_TEXTUAL_HISTORICAL_VERIFICATION\BATCH_01_EVD0001_TO_0025\G4_002_04_ATTRIBUTION_ASSESSMENT_REGISTER.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_CH00_PRELIMINARY_DOSSIER.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_CH01_RELIGIOUS_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_CH02_SOCIAL_ETHICAL_DOSSIER.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_CH03_POLITICAL_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_CH04_ECONOMIC_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_CH05_TRIBAL_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_CH06_GENDER_POWER_DOSSIER.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_CH07_SYMBOLIC_IMAGINARY_DOSSIER.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_CH08_MARTIAL_DISCOURSE_DOSSIER.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_COMPLETION_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\06_G4_FINAL_QUALITY_CONTROL\G4-QA01_SPOT_CHECK_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\06_G4_FINAL_QUALITY_CONTROL\G4_QUALITY_CONTROL_AND_CORRECTION_LOG.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\07_PRODUCTION_PHASE\01_النسخة_المرجعية_المطهرة_لغوياً.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\07_PRODUCTION_PHASE\02_الفصل_السابع_بهوامش_سفلية_رسمية.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\07_PRODUCTION_PHASE\Microsoft Word Document جديد.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_00_READINESS_GATE_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_01_PARAGRAPH_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_02_PARAGRAPH_DECISION_MATRIX.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_03_CHAPTER_DIAGNOSTIC_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_04_REBUILD_QUEUE.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_05_APPROVED_CONTENT_TO_RETAIN.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_06_REDUNDANCY_AND_CONFLICT_REGISTER.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_07_FINAL_DIAGNOSTIC_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5-02B_01_PROJECT_ARTIFACT_AUDIT.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5-02B_02_REFERENCE_AUTHORITY.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5-02B_03_PILOT_REEXTRACT.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5-02B_GLYPH_SHIFT_AUDIT.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_01_EXECUTION_LOG.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_01_GLYPH_SHIFT_AUDIT_REPORT.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_01_PROJECT_ARTIFACT_AUDIT.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_02_REFERENCE_AUTHORITY_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_02_REFERENCE_COMPARISON.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_03_PARAGRAPH_CROSSWALK.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_03_PILOT_SECTION_REEXTRACTION.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_04_EVIDENCE_SCIENTIFIC_AUDIT.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_04_intermediate.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_05_CULTURAL_CLAIMS_AUDIT.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_05_intermediate.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_06_VALIDATED_DECISION_MATRIX.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_06_intermediate.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_07_STATISTICS_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_07_intermediate.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_08_G4_DEPENDENCY_AUDIT.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_09_METHODOLOGY_STRESS_TEST.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_10_DIAGNOSTIC_SCHEMA.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_10_UNIFIED_DIAGNOSTIC_PROTOCOL.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_11_ISSUES_AND_BLOCKERS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_12_FINAL_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_13_EXECUTION_LOG.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_paras_intermediate.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\WORK_SUMMARY.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\build_g4_001_master.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\check_g4_dirs.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\create_g4_dirs.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\find_inventory.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\g4_001_part1.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\g4_001_part2a.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\g4_001_part2b.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\g4_002_analyze.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\read_inventory.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\run_check.bat**: 1 files | .bat:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_THESIS_COMPLETE_DRAFT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\METHODOLOGY_CLARIFICATION.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PARENT_FOLDERS_COMPARE_DATA.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PARENT_FOLDERS_COMPARE_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\POETRY_EVIDENCE_MASTER.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-001_ASSET_INTEGRITY.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-001_ASSET_INTEGRITY_FIXED.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-002_REF_CONSISTENCY.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-003_CHAPTER_COMPLETE.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-004_SHA_AUDIT.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-005_NO_MODIFICATION.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-006_METADATA.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-007_TRACEABILITY.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-008_EVIDENCE.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-009_MERGE.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-010_ENV.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE_CLOSURE_JSON.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE_CLOSURE_SUMMARY.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE_CLOSURE_TABLE.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\QA-01_SCIENTIFIC_REVIEW.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\QA-02_REFERENCES_AUDIT.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\QA-03_LANGUAGE_REVIEW.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\QA-04_TECHNICAL_FORMATTING.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\QA-05_FINAL_REPORT.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\REFERENCE_CANDIDATES.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\SCAN_INVENTORY_DATA.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\SCAN_INVENTORY_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\SHA256_AUDIT.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\SHA256_AUDIT_BASELINE.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\SHA256_REFERENCE_CANDIDATES.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\UPDATED_MISSING_REGISTER_G0-002.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\VERIFY_PHASE0.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\antigravity.yaml**: 1 files | .yaml:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\book_mapping.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\build_g4_001.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\build_master_references.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\build_research_library.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\chapter_structure.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\check_g4_cols.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\check_refs.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\classify_sources.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\convert_footnotes.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\convert_footnotes_part2.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\convert_footnotes_v2.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\create_master_v2.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\debug_schema.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\debug_verses.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\expand_shamela_verification.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\export_thesis_refs.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\extract_real_refs.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\extract_refs.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\extraction_output.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\final_review.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\final_review_v2.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\find_abnormal.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\find_files.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\fix_pre001_duplicates.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\g4_001_final_report.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\g4_001_part1.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\g4_001_part2.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\g4_001_part3.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\g4_001_part4.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\g4_001_part5.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\g4_001_part6a.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\g4_001_part6b.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\g4_cols_output.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\generate_catalog.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect2.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect2_report.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect3.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect3_report.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect4.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect4_report.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect5.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect5_report.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect_ch7.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect_env.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect_master.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect_records.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inventory_scanner.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\investigate_dup_paths.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\investigate_duplicates.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\map_shamela_core.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\merge_auto.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\merge_chapters.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\merge_chapters_debug.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\merge_chapters_no_pkg.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\merge_word_com.ps1**: 1 files | .ps1:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\merge_word_com_utf8.ps1**: 1 files | .ps1:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\perform_verification_stub.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\phase0_inventory.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\plan_text.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre000_compare_refs.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre001_asset_integrity.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre001_fixed_final.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre002_ref_consistency.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre003_chapter_complete.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre004_sha_audit.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre005_no_mod.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre006_metadata.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre007_traceability.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre008_evidence.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre009_merge.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre010_env.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre_closure_report.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\process_batch_1.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\repair_glyphs.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\results.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\run_qas.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\run_qqa.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\run_qqa_enhanced.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\shamela_local_engine.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\summary.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\summary_final.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task1_glyph_audit.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task2_part1.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task2_part2.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task2_part2b.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_08.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_09.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_10_protocol.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_10_schema.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_11.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_12.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_13.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_part1.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_part2.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_part2b.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_part3.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\test_edit.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\test_footnotes.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\verify_ch7.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\verify_evidences.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\verify_g5_outputs.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\verify_output.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\verify_outputs.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\verify_phase0.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\work\chapter_structure.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\الباب الثاني الفصل السابع.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\الخطة والاطروحه كامله.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\خريطة_أوعية_الشاملة_المعتمدة.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\سجل_المصادر_والمراجع_المعتمدة_الشامل.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\سجل_النسخة_العاملة_المعتمدة.json**: 1 files | .json:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\سجل_النسخة_العاملة_وحالة_الفصول.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\سجل_حصر_الشواهد_الشعرية_للأطروحة.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسق الديني.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\تقرير توثيق المراجع الشامل والموحد لأطروحة الدكتوراه.odt**: 1 files | .odt:1
+- **00_BACKUP_ORIGINAL_FULL\تقسيم الرسالة.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\حق_structure.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة الدكتوراه  المادة الأولية.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتور0ahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_09_FINAL_G2_REVIEW_DECISION.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_01_COPY.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_02_COPY.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_03_COPY.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_04_COPY.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_05_COPY.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_06_COPY.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_07_COPY.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_08_COPY.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_09_COPY.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_10_COPY.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_01_COPY.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_02_COPY.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_03_COPY.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_04_COPY.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_05_COPY.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_06_COPY.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_07_COPY.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_08_COPY.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_09_COPY.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_10_COPY.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_11_COPY.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_12_COPY.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_13_COPY.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_002_01_COPY.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_002_02_COPY.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_01_THESIS_RESEARCH_IDENTITY.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_02_SEARCH_STRATEGY_AND_KEYWORDS.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_03_PREVIOUS_STUDIES_MASTER_REGISTER.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_04_SOURCE_VERIFICATION_REGISTER.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_05_DIRECT_STUDIES_ANALYSIS.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_06_COMPARATIVE_STUDIES_MATRIX.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_07_RESEARCH_GAP_ANALYSIS.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_08_SCIENTIFIC_CONTRIBUTION_ASSESSMENT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_09_RESEARCH_EVIDENCE_LOG.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_10_THESIS_CHAPTER_IMPLICATIONS.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_11_LIMITATIONS_AND_UNRESOLVED_QUESTIONS.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_12_G2_INITIAL_GATE_DECISION.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_13_EXECUTION_LOG.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\g2_001_01.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\g2_001_02.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_01_DELIVERABLES_INTEGRITY_AUDIT.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_02_STUDIES_VERIFICATION_AUDIT.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_03_RELEVANCE_AND_CLASSIFICATION_AUDIT.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_04_COMPARATIVE_MATRIX_VALIDATION.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_05_RESEARCH_GAP_CRITICAL_REVIEW.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_06_SCIENTIFIC_CONTRIBUTION_REVIEW.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_07_CHAPTER_IMPLICATIONS_REVIEW.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_08_Corrections_and_Unresolved_Issues.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_09_Final_G2_Review_Decision.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_10_EXECUTION_LOG.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\03_G2_002_DIRECT_STUDIES_ANALYSIS\G2_002_01_DIRECT_STUDIES_CRITICAL_ANALYSIS.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\03_G2_002_DIRECT_STUDIES_ANALYSIS\G2_002_02_STUDIES_VERIFICATION_AND_COMPARISON.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\01_G3_001_EXECUTION\G3_001_01_REFERENCE_FILE_SHA256_VERIFICATION.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\01_G3_001_EXECUTION\G3_001_02_COMPARATIVE_STUDIES_MASTER_REGISTER.xlsx**: 1 files | .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\01_G3_001_EXECUTION\G3_001_03_CRITICAL_COMPARATIVE_ANALYSIS_REPORT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\01_G3_001_EXECUTION\G3_001_04_RESEARCH_GAP_AND_CONTRIBUTION_STATEMENT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\01_G3_001_EXECUTION\G3_001_05_THESIS_CHAPTERS_DEVELOPMENT_IMPACT.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\01_G3_001_EXECUTION\G3_001_06_G3_GATE_COMPLETION_REPORT.md**: 1 files | .md:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\FILE_STATUS_REPORT.txt**: 1 files | .txt:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\build_g3_execution.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\execute_g3_001.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\file_inventory_raw.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\g1_inventory.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\g2_inventory.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\g3_inventory.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\ref_thesis.csv**: 1 files | .csv:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\verify_script.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\04_G1_CLOSEOUT\extract_content.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\04_G1_CLOSEOUT\find_files.py**: 1 files | .py:1
+- **00_BACKUP_ORIGINAL_FULL\مراجع الفصل 8.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\مراجع الفصل السادس .docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\مسودة الفصل 8.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\مسوده الفصل 7.docx**: 1 files | .docx:1
+- **00_BACKUP_ORIGINAL_FULL\مسوده نهائيه للفصل 7.docx**: 1 files | .docx:1
+- **01_SOURCE_ORIGINAL\size.inf**: 1 files | .inf:1
+- **03_SCRIPTS_TOOLS\01_SCAN_AND_INVENTORY.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\02_COMPARE_PARENT_FOLDERS.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\03_FIND_CONTENT_DUPLICATES.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\04_DELETE_EXACT_DUPLICATES.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\G5-02B_01_PROJECT_ARTIFACT_AUDIT.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\G5-02B_02_REFERENCE_AUTHORITY.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\G5-02B_03_PILOT_REEXTRACT.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\G5-02B_GLYPH_SHIFT_AUDIT.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\SHA256_AUDIT.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\analyze_current_state.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\analyze_g4.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\analyze_records.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\analyze_shamela_books.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_ali_books.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_ali_books2.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_g2_corrective.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_g3_002_01.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_g3_002_02.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_g3_002_03.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_g3_002_04.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_g3_002_05.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_g3_002_06.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_g3_002_07.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_g3_execution.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_g4_001.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_g4_001_master.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_g4_006.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_g4_006_final.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_g4_006_full.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_g4_006_g5.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_g4_006_part1.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_g4_006_qc.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_inventory_data.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_master_acceptance_register.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_master_references.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_phase1.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_research_library.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_shamela_catalog.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\build_validation_core_artifacts.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\chapter_structure.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\check_ahs.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\check_g4_cols.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\check_g4_dirs.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\check_paths.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\check_qc.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\check_refs.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\check_service_db.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\check_structure.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\check_val_dir.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\citations_list.txt**: 1 files | .txt:1
+- **03_SCRIPTS_TOOLS\classify_sources.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\compare_ch7_variants.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\compare_ref_draft.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\convert_footnotes.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\convert_footnotes_part2.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\convert_footnotes_v2.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\create_g4_005.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\create_g4_dirs.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\create_g4_qc.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\create_master_v2.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\debug_schema.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\debug_verses.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\decompress_S1.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\deep_scan.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\execute_g3_001.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\expand_shamela_verification.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\explore_books.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\explore_paths.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\explore_shamela_index.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\export_thesis_refs.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\extract_ali_books.log**: 1 files | .log:1
+- **03_SCRIPTS_TOOLS\extract_ali_books.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\extract_content.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\extract_plan.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\extract_real_refs.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\extract_references2.log**: 1 files | .log:1
+- **03_SCRIPTS_TOOLS\extract_references2.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\extract_refs.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\extract_shamela.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\extract_shamela_data.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\final_review.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\final_review_v2.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\find_abnormal.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\find_all_gate_files.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\find_files.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\find_g2_g3.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\find_inventory.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\find_manuscript_chapters.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\fix_pre001_duplicates.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\g2_001_01.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\g2_001_02.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\g4_001_part1.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\g4_001_part2.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\g4_001_part2a.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\g4_001_part2b.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\g4_001_part3.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\g4_001_part4.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\g4_001_part5.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\g4_001_part6a.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\g4_001_part6b.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\g4_002_analyze.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\generate_catalog.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\generate_final_report_and_log.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\generate_g2_docx.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\generate_g2_matrix_and_log.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\inspect2.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\inspect3.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\inspect4.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\inspect5.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\inspect_ch7.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\inspect_env.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\inspect_evidence_data.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\inspect_g1_g3_ref.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\inspect_g2_g3_content.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\inspect_individual_chapters.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\inspect_master.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\inspect_paths.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\inspect_records.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\inventory_scanner.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\investigate_dup_paths.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\investigate_duplicates.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\list_target_dir.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\map_shamela_books.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\map_shamela_core.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\merge_auto.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\merge_chapters.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\merge_chapters_debug.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\merge_chapters_no_pkg.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\merge_word_com.ps1**: 1 files | .ps1:1
+- **03_SCRIPTS_TOOLS\merge_word_com_utf8.ps1**: 1 files | .ps1:1
+- **03_SCRIPTS_TOOLS\perform_verification_stub.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\phase0_inventory.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\phase3_documentation.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\pre000_compare_refs.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\pre001_asset_integrity.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\pre001_fixed_final.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\pre002_ref_consistency.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\pre003_chapter_complete.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\pre004_sha_audit.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\pre005_no_mod.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\pre006_metadata.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\pre007_traceability.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\pre008_evidence.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\pre009_merge.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\pre010_env.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\pre_closure_report.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\process_batch_1.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\process_g4.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\process_references.log**: 1 files | .log:1
+- **03_SCRIPTS_TOOLS\read_bad_zip.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\read_ch8_desktop.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\read_end_of_thesis.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\read_evidence_xlsx.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\read_fake_docx_xlsx.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\read_g1_r3.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\read_g3_ref.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\read_inventory.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\read_text_xlsx.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\repair_glyphs.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\run_check.bat**: 1 files | .bat:1
+- **03_SCRIPTS_TOOLS\run_qas.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\run_qqa.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\run_qqa_enhanced.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\sample_witnesses.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\scan_shamela_pages.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\shamela_extract\app\lucene\2\done.manifest**: 1 files | .manifest:1
+- **03_SCRIPTS_TOOLS\shamela_extract\app\win\32\bin\no_arm64**: 1 files | (none):1
+- **03_SCRIPTS_TOOLS\shamela_extract\app\win\32\bin\release_update.txt**: 1 files | .txt:1
+- **03_SCRIPTS_TOOLS\shamela_extract\app\win\32\jre\2\done.manifest**: 1 files | .manifest:1
+- **03_SCRIPTS_TOOLS\shamela_extract\app\win\64\bin\no_arm64**: 1 files | (none):1
+- **03_SCRIPTS_TOOLS\shamela_extract\app\win\64\bin\release_update.txt**: 1 files | .txt:1
+- **03_SCRIPTS_TOOLS\shamela_extract\app\win\64\jre\2\done.manifest**: 1 files | .manifest:1
+- **03_SCRIPTS_TOOLS\shamela_extract\database\service\S2.db-wal**: 1 files | .db-wal:1
+- **03_SCRIPTS_TOOLS\shamela_local_engine.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\task1_glyph_audit.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\task2_part1.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\task2_part2.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\task2_part2b.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\task_g5_08.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\task_g5_09.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\task_g5_10_protocol.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\task_g5_10_schema.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\task_g5_11.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\task_g5_12.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\task_g5_13.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\task_g5_part1.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\task_g5_part2.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\task_g5_part2b.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\task_g5_part3.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\test_edit.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\test_footnotes.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\verify_all_generated_outputs.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\verify_ch7.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\verify_evidences.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\verify_g3_002_outputs.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\verify_g5_outputs.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\verify_output.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\verify_outputs.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\verify_phase0.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\verify_script.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\حق_structure.py**: 1 files | .py:1
+- **03_SCRIPTS_TOOLS\خريطة_أوعية_الشاملة_المعتمدة.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\AGENTS.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\AGENT_EXECUTION_PLAN.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\ANOMALIES_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\APPROVAL_GATE_CHECKLIST.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\APPROVAL_GATE_FILE_MANIFEST.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\APPROVED_LIBRARY_CANDIDATES.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\ATTRIBUTION_EVIDENCE_REGISTER.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\BASELINE_VERIFICATION_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\BIBLIOGRAPHY_AUDIT_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\BIBLIOGRAPHY_MATCH_REPORT.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\CHANGE_HISTORY_LOG.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\CHAPTER_STATUS_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\CONTENT_DUPLICATES_DATA.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\CONTENT_DUPLICATES_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\CORE_RESEARCH_SOURCES.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\DELETE_DUPLICATES_DATA.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\DELETE_DUPLICATES_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\ENVIRONMENT_CHECK.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\EXECUTION_REPORT_G0-001.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\EXEC_SUMMARY_G0-001.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\FILE_INTEGRITY_REPORT.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\FILE_INVENTORY.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\FILE_INVENTORY.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\FILE_SHA256.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\FILE_SHA256.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\FILE_SHA256_DEDUPED.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\FILE_STATUS_REPORT.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\FINAL_LIBRARY_SELECTION_REVIEW.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\FINAL_THESIS_STRUCTURE_AND_CHAPTER_MAP.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\FULL_REFERENCES_AUDIT_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G0-002_ASSET01.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G0-002_ASSET02.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G0-002_ASSET03.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G0-002_ASSET04.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G0-002_ASSET05.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G0-002_ASSET06.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G0-002_ASSET07.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G0-002_ASSET08.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G0-002_ASSET09.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G0-002_EXEC_SUMMARY.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G0-002_HEADERS.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G0_ASSET_MANIFEST_V1.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G0_FINAL_CLOSURE_SUMMARY.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G0_GATE_CLOSURE_REPORT.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G0_GATE_STATUS.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G1-001_ASSET_IDENTITY_AUDIT.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G1-001_BASELINE_AND_STRUCTURE.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G1-001_EXECUTION_LOG.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G1-001_EXECUTION_REPORT.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G1-001_EXEC_SUMMARY.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G1-002_EXECUTION_LOG.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G1_002R_01_REFERENCE_VERSION_VERIFICATION.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G1_002R_04_CHAPTER_CONSISTENCY_MATRIX.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G1_002R_05_EVIDENCE_AND_CITATION_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G1_002R_06_CORRECTED_SCIENTIFIC_GAPS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G1_002R_08_EXECUTION_LOG.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G1_002_03_RESEARCH_PLAN_EXECUTION_MATRIX.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G1_002_05_POETRY_EVIDENCE_DIAGNOSTIC.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G1_002_06_FOOTNOTES_BIBLIOGRAPHY_DIAGNOSTIC.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G1_002_07_SCIENTIFIC_GAPS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G1_002_08_CHAPTER_COMPLETENESS_MATRIX.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G1_002_09_EXECUTION_AND_EVIDENCE_LOG.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G1_004_FOOTNOTES_AND_EVIDENCE_SAMPLE_AUDIT.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G1_005_SCIENTIFIC_GAPS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G1_G2_G3_CROSS_GATE_TRACEABILITY.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G1_MISSING_EVIDENCE_REGISTER.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G1_POETRY_EVIDENCE_STRUCTURE_REPORT.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G2_001R_01_COPY.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G2_001R_02_COPY.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G2_001R_03_COPY.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G2_001R_04_COMPARATIVE_MATRIX_VALIDATION.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G2_001R_08_COPY.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G2_001R_10_COPY.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G2_001_03_COPY.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G2_001_04_COPY.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G2_001_06_COMPARATIVE_STUDIES_MATRIX.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G2_001_09_COPY.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G2_001_13_COPY.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G2_002_02_COPY.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G2_FINAL_CORRECTED_COMPARATIVE_MATRIX.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G2_FINAL_EVIDENCE_AND_LIMITATIONS_LOG.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G3_001_01_REFERENCE_FILE_SHA256_VERIFICATION.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G3_001_02_COMPARATIVE_STUDIES_MASTER_REGISTER.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G3_001_06_G3_GATE_COMPLETION_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G3_002_02_OPERATIONAL_METHODOLOGY_MATRIX.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G3_002_03_STANDARD_EVIDENCE_ANALYSIS_TEMPLATE.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G3_002_05_METHOD_TO_CHAPTER_TRACEABILITY.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G3_002_06_METHOD_DECISIONS_AND_LIMITATIONS_LOG.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G4-QA01_SPOT_CHECK_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G4-QA02_TECHNICAL_INTEGRITY_AUDIT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G4-QA03_QUALITY_DATA_VERIFICATION.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G4_000_READINESS_AND_PREREQUISITES_AUDIT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G4_001_01_POETRY_EVIDENCE_MASTER.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G4_001_02_MANUSCRIPT_EVIDENCE_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G4_001_03_EVIDENCE_MATCHING_AND_DUPLICATION_REPORT.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G4_001_04_CHAPTER_EVIDENCE_DISTRIBUTION.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G4_001_05_G4_001_COMPLETION_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G4_001_VERIFICATION_REPORT.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G4_002_03_VARIANTS_AND_READINGS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G4_002_04_ATTRIBUTION_ASSESSMENT_REGISTER.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G4_005_COMPLETION_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G4_AUDIT_01_FILE_MANIFEST.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\G4_AUDIT_01_FILE_MANIFEST.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G4_AUDIT_02_EVIDENCE_STATISTICS.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G4_AUDIT_02_RECORD_VALIDATION.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\G4_AUDIT_03_UNRESOLVED_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G4_AUDIT_05_REFERENCES_VERIFICATION.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G4_AUDIT_06_CULTURAL_ANALYSIS.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G4_AUDIT_07_CHAPTER_EVIDENCE_PACKAGES.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G4_AUDIT_08_PRE_ISSUES.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G4_AUDIT_09_QA_RECONCILIATION.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G4_AUDIT_10_INVENTORY_SHA256.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G4_CLOSURE_AUDIT_FINAL_REPORT.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G4_DELIVERABLES_MANIFEST.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G4_QUALITY_CONTROL_AND_CORRECTION_LOG.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G4_R01_DECISION_REQUIRED.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\G4_R01_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G4_R01_RECONCILIATION_REPORT.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G4_R01_SUMMARY.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G4_R02_SUMMARY.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G4_R02_TEXTUAL_HISTORICAL_MASTER.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G4_R02_UNRESOLVED_RECORDS.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G4_R02_VERIFICATION_REPORT.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G4_R03_REFERENCE_AUDIT.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G4_R03_REFERENCE_MASTER.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G4_R03_SUMMARY.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G4_R04_CULTURAL_ANALYSIS_AUDIT.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G4_R04_CULTURAL_ANALYSIS_REPORT.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G4_R04_DOCUMENTATION_GAPS.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G4_R04_RESEARCHER_DECISIONS.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G4_R04_SOURCE_TRACEABILITY.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\G4_R04_SUMMARY.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G5_001_01_CLASSIFICATION_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G5_001_01_PARAGRAPH_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G5_001_01_PARAGRAPH_INVENTORY_CLASSIFIED.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G5_001_02_PARAGRAPH_DECISION_MATRIX.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G5_001_04_REBUILD_QUEUE.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G5_001_05_APPROVED_CONTENT_TO_RETAIN.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G5_001_06_REDUNDANCY_AND_CONFLICT_REGISTER.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G5_001_07_FINAL_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G5_02B_01_EXECUTION_LOG.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G5_02B_01_GLYPH_SHIFT_AUDIT_REPORT.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\G5_02B_01_PROJECT_ARTIFACT_AUDIT.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G5_02B_02_REFERENCE_COMPARISON.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G5_02B_03_PARAGRAPH_CROSSWALK.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G5_02B_03_PILOT_SECTION_REEXTRACTION.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G5_02B_04_EVIDENCE_SCIENTIFIC_AUDIT.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G5_02B_04_intermediate.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G5_02B_05_CULTURAL_CLAIMS_AUDIT.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G5_02B_05_intermediate.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G5_02B_06_VALIDATED_DECISION_MATRIX.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G5_02B_06_intermediate.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G5_02B_07_STATISTICS_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G5_02B_07_intermediate.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\G5_02B_08_G4_DEPENDENCY_AUDIT.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G5_02B_10_DIAGNOSTIC_SCHEMA.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G5_02B_11_ISSUES_AND_BLOCKERS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\G5_02B_13_EXECUTION_LOG.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\G5_02B_paras_intermediate.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\MANIFEST_SUMMARY.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\MARGINALIA_ANOMALIES.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\MARGINALIA_COMPLETENESS_SUMMARY.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\MARGINALIA_EXACT_MATCH_AUDIT.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\MARGINALIA_FINAL_STATISTICS.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\MARGINALIA_VALIDATION_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\METHODOLOGY_APPROVAL_RECOMMENDATION.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\METHODOLOGY_CLARIFICATION.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\METHODOLOGY_FINAL_APPROVAL_REQUEST.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\METHODOLOGY_GAPS_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\METHODOLOGY_V2_APPROVAL_DOSSIER.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\METHODOLOGY_V2_FINAL_APPROVAL_REQUEST.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\MISSING_ASSETS_REGISTER.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\MISSING_REFERENCES.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\NARRATIVE_VARIANTS_REGISTER_V2.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\PARENT_FOLDERS_COMPARE_DATA.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\PARENT_FOLDERS_COMPARE_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\PHASE2_SEARCH_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\PHASE3_DOCUMENTATION_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\PHASE4_AUDIT_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\PHASE4_FINAL_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\POETIC_CITATIONS_CLASSIFICATION_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\POETIC_CITATIONS_EXTRACTION_PLAN.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\POETIC_CITATIONS_FINAL_OUTPUT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\POETIC_CITATIONS_VERIFICATION_PLAN.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\POETIC_CITATIONS_VERIFIED_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\POETRY_EVIDENCE_MASTER.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\POETRY_EVIDENCE_MASTER_V2.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\POETRY_EVIDENCE_METHODOLOGY.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\POETRY_EVIDENCE_PROGRESS_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\PRE-001_ASSET_INTEGRITY.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\PRE-001_ASSET_INTEGRITY_FIXED.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\PRE-002_REF_CONSISTENCY.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\PRE-003_CHAPTER_COMPLETE.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\PRE-004_SHA_AUDIT.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\PRE-005_NO_MODIFICATION.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\PRE-006_METADATA.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\PRE-007_TRACEABILITY.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\PRE-008_EVIDENCE.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\PRE-009_MERGE.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\PRE-010_ENV.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\PRE_CLOSURE_JSON.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\PRE_CLOSURE_SUMMARY.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\PRE_CLOSURE_TABLE.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\PROJECT_ACTUAL_FILE_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\PROJECT_BASELINE_SUMMARY.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\PROJECT_DISCREPANCIES_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\PROJECT_FINAL_ACCEPTANCE_REGISTER.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\PROJECT_FINAL_VALIDATION_EXECUTION_LOG.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\PROJECT_INVENTORY.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\PROJECT_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\PROJECT_SHA256_MANIFEST.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\QA-01_SCIENTIFIC_REVIEW.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\QA-02_REFERENCES_AUDIT.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\QA-03_LANGUAGE_REVIEW.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\QA-04_TECHNICAL_FORMATTING.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\QA-05_FINAL_REPORT.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\README.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\REFERENCES_DETAILED.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\REFERENCES_EXTRACTED.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\REFERENCES_SUMMARY.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\REFERENCE_CANDIDATES.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\REVISED_METHODOLOGY_V2.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\SAMPLE_10_REAUDIT_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\SAMPLE_10_SCIENTIFIC_AUDIT.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\SCAN_INVENTORY_DATA.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\SCAN_INVENTORY_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\SHA256_AUDIT_BASELINE.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\SHA256_REFERENCE_CANDIDATES.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\SHAMELA_DISSERTATION_RELEVANT_BOOKS.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\SHAMELA_INVENTORY_SUMMARY.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\SHAMELA_MASTER_CATALOG.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\SOURCE_INDEPENDENCE_ANALYSIS.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\SOURCE_PRIORITY_CLASSIFICATION.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\STATISTICAL_CONSISTENCY_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\THESIS_LIBRARY_COMPLETION_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\THESIS_LIBRARY_COPY_LOG.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\THESIS_LIBRARY_SHA256_MANIFEST.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\THESIS_LIBRARY_STRUCTURE_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\THESIS_MARGINALIA_REFERENCES.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\UNBOUND_CITATIONS.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\UPDATED_MISSING_REGISTER_G0-002.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\VERIFY_PHASE0.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\WITNESS_2_FINAL_REVIEW.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\WITNESS_53_FINAL_REVIEW.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\WORK_SUMMARY.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\antigravity.yaml**: 1 files | .yaml:1
+- **04_DATA_REGISTERS\book_mapping.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\chapter_structure.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\check_topic_books.py**: 1 files | .py:1
+- **04_DATA_REGISTERS\docx_analysis.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\extract_relevant_books.py**: 1 files | .py:1
+- **04_DATA_REGISTERS\extraction_output.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\file_inventory_raw.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\g1_inventory.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\g2_inventory.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\g3_inventory.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\g4_001_data.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\g4_001_final_report.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\g4_cols_output.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\g4_prompt_extracted.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\inspect2_report.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\inspect3_report.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\inspect4_report.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\inspect5_report.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\inventory_raw.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\new-mcp-server-1.yaml**: 1 files | .yaml:1
+- **04_DATA_REGISTERS\new-rule.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\plan_text.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\ref_thesis.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\results.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\summary.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\summary_final.txt**: 1 files | .txt:1
+- **04_DATA_REGISTERS\verify_pages.py**: 1 files | .py:1
+- **04_DATA_REGISTERS\verify_shamela.py**: 1 files | .py:1
+- **04_DATA_REGISTERS\الباب الثاني - الفصل ٥ - نسخ_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\الباب الثاني - الفصل ٥_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\الباب الثاني الفصل السابع .xml**: 1 files | .xml:1
+- **04_DATA_REGISTERS\الباب الثاني الفصل السابع7  _DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\الباب الثاني الفصل السابع_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\الباب الثاني الفصل السادس_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\الفصل الاول_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\الفصل الثالث_النسق السياسي__DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\الفصل الثالث٣_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\الفصل الثاني٢٢٢٢_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\الفصل الرابع النسق الاقتصادي_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\الفصل الرابع ١_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\خريطة_أوعية_الشاملة_المعتمدة.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\سجل_المصادر_والمراجع_المعتمدة_الشامل.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\سجل_النسخة_العاملة_المعتمدة.json**: 1 files | .json:1
+- **04_DATA_REGISTERS\سجل_النسخة_العاملة_وحالة_الفصول.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\سجل_حصر_الشواهد_الشعرية_للأطروحة.csv**: 1 files | .csv:1
+- **04_DATA_REGISTERS\سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx**: 1 files | .xlsx:1
+- **04_DATA_REGISTERS\مراجع الفصل 8_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\مراجع الفصل السادس _DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\مسودة الفصل 8_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **04_DATA_REGISTERS\مسوده الفصل 7_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **05_DOCX_THESIS\-خطة البحث عبدالرحمن سليمان - قابلة للتعديل-١.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\.~lock.الفصل الثامن نسخه نها~ئيه.docx#**: 1 files | .docx#:1
+- **05_DOCX_THESIS\.~lock.مراجع الفصل 8.docx#**: 1 files | .docx#:1
+- **05_DOCX_THESIS\.~lock.مسودة الفصل 8.docx#**: 1 files | .docx#:1
+- **05_DOCX_THESIS\01_التمهيد_التوثيقي_والمنهجي.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\01_النسخة_المرجعية_المطهرة_لغوياً.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\02_الفصل_الأول_النسق_الديني.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\02_الفصل_السابع_بهوامش_سفلية_رسمية.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx.bak_phase2**: 1 files | .bak_phase2:1
+- **05_DOCX_THESIS\04_الفصل_الثالث_النسق_السياسي.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\04_الفصل_الثالث_النسق_السياسي.docx.bak_phase2**: 1 files | .bak_phase2:1
+- **05_DOCX_THESIS\05_الفصل_الرابع_النسق_الاقتصادي.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\05_الفصل_الرابع_النسق_الاقتصادي.docx.bak_phase2**: 1 files | .bak_phase2:1
+- **05_DOCX_THESIS\06_الفصل_الخامس_النسق_القبلي_المضمر.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G1_002R_02_PREVIOUS_DIAGNOSIS_REVALIDATION.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G1_002R_03_CHAPTER_EIGHT_COMPLETENESS_AUDIT.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G1_002R_07_RESEARHDR_DECISION_REPORT.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G1_002_04_THESIS_LOGICAL_STRUCTURE_MAP.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G1_002_GENERAL_THESIS_DIAGNOSIS.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G1_003_CHAPTER_EIGHT_DIAGNOSIS.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G1_MANUSCRIPT_STRUCTURE_REPORT.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G1_RESEARCH_PLAN_DIAGNOSTIC_REPORT.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G2_001R_05_COPY.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G2_001R_06_COPY.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G2_001R_07_CHAPTER_IMPLICATIONS_REVIEW.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G2_001R_09_COPY.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G2_001_01_THESIS_RESEARCH_IDENTITY.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G2_001_02_SEARCH_STRATEGY_AND_KEYWORDS.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G2_001_05_COPY.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G2_001_07_COPY.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G2_001_08_COPY.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G2_001_10_COPY.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G2_001_11_COPY.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G2_001_12_COPY.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G2_002_01_COPY.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G2_FINAL_CORRECTED_DIRECT_STUDIES_ANALYSIS.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G3_001_03_CRITICAL_COMPARATIVE_ANALYSIS_REPORT.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G3_001_04_RESEARCH_GAP_AND_CONTRIBUTION_STATEMENT.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G3_001_05_THESIS_CHAPTERS_DEVELOPMENT_IMPACT.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G3_002_01_FINAL_METHODOLOGICAL_PROTOCOL.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G3_002_04_METHODOLOGY_PILOT_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G3_002_07_G3_GATE_FINAL_COMPLETION_REPORT.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G4_005_CH00_PRELIMINARY_DOSSIER.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G4_005_CH01_RELIGIOUS_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G4_005_CH02_SOCIAL_ETHICAL_DOSSIER.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G4_005_CH03_POLITICAL_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G4_005_CH04_ECONOMIC_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G4_005_CH05_TRIBAL_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G4_005_CH06_GENDER_POWER_DOSSIER.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G4_005_CH07_SYMBOLIC_IMAGINARY_DOSSIER.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G4_005_CH08_MARTIAL_DISCOURSE_DOSSIER.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G4_CLOSURE_AUDIT_FINAL_REPORT.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G4_FINAL_COMPLETION_AND_ACCEPTANCE_REPORT.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G5_001_00_READINESS_GATE_REPORT.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G5_001_03_CHAPTER_DIAGNOSTIC_REPORT.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G5_001_07_FINAL_DIAGNOSTIC_REPORT.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G5_02B_02_REFERENCE_AUTHORITY_REPORT.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G5_02B_09_METHODOLOGY_STRESS_TEST.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G5_02B_10_UNIFIED_DIAGNOSTIC_PROTOCOL.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\G5_02B_12_FINAL_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\MASTER_AUDIT_V1.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\MASTER_THESIS_COMPLETE_DRAFT.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\Microsoft Word Document جديد.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\PROJECT_FINAL_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\REFERENCE_VERSION_FINAL_VERIFICATION.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\files_list.txt**: 1 files | .txt:1
+- **05_DOCX_THESIS\الباب الثاني - الفصل ٥.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\الباب الثاني الفصل السابع.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\الباب الثاني الفصل السابع7  .docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\الخطة والاطروحه كامله.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\الفصل الثالث٣.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\الفصل الرابع النسق الاقتصادي.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\النسق الديني.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\تقرير توثيق المراجع الشامل والموحد لأطروحة الدكتوراه.odt**: 1 files | .odt:1
+- **05_DOCX_THESIS\تقسيم الرسالة.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\رسالة الدكتوراه  المادة الأولية.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\مراجع الفصل 8.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\مراجع الفصل السادس .docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\مسودة الفصل 8.docx**: 1 files | .docx:1
+- **05_DOCX_THESIS\مسوده الفصل 7.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\'import os**: 1 files | (none):1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\=**: 1 files | (none):1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\FILE_INVENTORY_DEDUPED.csv**: 1 files | .csv:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\FOOTNOTES_AUDIT_REPORT.md**: 1 files | .md:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001R_01_DELIVERABLES_INTEGRITY_AUDIT.xlsx**: 1 files | .xlsx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001R_02_STUDIES_VERIFICATION_AUDIT.xlsx**: 1 files | .xlsx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001R_03_RELEVANCE_AND_CLASSIFICATION_AUDIT.xlsx**: 1 files | .xlsx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001R_04_COPY.xlsx**: 1 files | .xlsx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001R_08_Corrections_and_Unresolved_Issues.xlsx**: 1 files | .xlsx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001R_10_EXECUTION_LOG.md**: 1 files | .md:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001_03_PREVIOUS_STUDIES_MASTER_REGISTER.xlsx**: 1 files | .xlsx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001_04_SOURCE_VERIFICATION_REGISTER.xlsx**: 1 files | .xlsx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001_06_COPY.xlsx**: 1 files | .xlsx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001_09_RESEARCH_EVIDENCE_LOG.md**: 1 files | .md:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001_13_EXECUTION_LOG.md**: 1 files | .md:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_002_02_STUDIES_VERIFICATION_AND_COMPARISON.xlsx**: 1 files | .xlsx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\POETRY_EVIDENCE_AUDIT_REPORT.md**: 1 files | .md:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\SAMPLE_10_FINAL_VERIFICATION.csv**: 1 files | .csv:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\list.txt**: 1 files | .txt:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\new-mcp-server.yaml**: 1 files | .yaml:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001R_05_RESEARCH_GAP_CRITICAL_REVIEW.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001R_06_SCIENTIFIC_CONTRIBUTION_REVIEW.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001R_07_COPY.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001R_09_FINAL_G2_REVIEW_DECISION.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001_01_COPY.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001_02_COPY.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001_05_DIRECT_STUDIES_ANALYSIS.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001_07_RESEARCH_GAP_ANALYSIS.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001_08_SCIENTIFIC_CONTRIBUTION_ASSESSMENT.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001_10_THESIS_CHAPTER_IMPLICATIONS.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001_11_LIMITATIONS_AND_UNRESOLVED_QUESTIONS.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001_12_G2_INITIAL_GATE_DECISION.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_002_01_DIRECT_STUDIES_CRITICAL_ANALYSIS.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\الباب الثاني - الفصل ٥ - نسخ.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\الباب الثاني الفصل السادس.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\التمهيد(١)-1.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\الفصل الاول.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\الفصل الثالث_النسق السياسي_.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\الفصل الثاني٢٢٢٢.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\الفصل الرابع ١.docx**: 1 files | .docx:1
+- **06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\مسوده نهائيه للفصل 7.docx**: 1 files | .docx:1
+- **07_CLEAN_ROOT_FOR_AGENT.py**: 1 files | .py:1
+- **07_CLEAN_ROOT_REPORT.md**: 1 files | .md:1
+- **08_AGENT_WORKSPACE\AGENT_WORKSPACE_INDEX.md**: 1 files | .md:1
+- **08_AGENT_WORKSPACE\agent_config.json**: 1 files | .json:1
+- **08_AGENT_WORKSPACE\books_ali_data.json**: 1 files | .json:1
+- **08_AGENT_WORKSPACE\books_ali_report.csv**: 1 files | .csv:1
+- **08_AGENT_WORKSPACE\books_ali_report.txt**: 1 files | .txt:1
+- **08_AGENT_WORKSPACE\citations_references_list.txt**: 1 files | .txt:1
+- **08_AGENT_WORKSPACE\thesis_latex_template\thesis.tex**: 1 files | .tex:1
+- **08_ARCHIVE_EMPTY_FOLDERS.py**: 1 files | .py:1
+- **08_ARCHIVE_EMPTY_FOLDERS_REPORT.md**: 1 files | .md:1
+- **09_EXECUTION_ARCHIVE\00_FULL_SCAN_DATA.json**: 1 files | .json:1
+- **09_EXECUTION_ARCHIVE\00_FULL_SCAN_PARENT.py**: 1 files | .py:1
+- **09_EXECUTION_ARCHIVE\00_FULL_SCAN_REPORT.md**: 1 files | .md:1
+- **09_EXECUTION_ARCHIVE\01_REORGANIZE_REPORT.md**: 1 files | .md:1
+- **09_EXECUTION_ARCHIVE\01_REORGANIZE_STRUCTURE.py**: 1 files | .py:1
+- **09_EXECUTION_ARCHIVE\02_MOVE_FILES_BY_TYPE.py**: 1 files | .py:1
+- **09_EXECUTION_ARCHIVE\02_MOVE_FILES_REPORT.md**: 1 files | .md:1
+- **09_EXECUTION_ARCHIVE\03_DUPLICATE_FOLDERS_REPORT.md**: 1 files | .md:1
+- **09_EXECUTION_ARCHIVE\03_HANDLE_DUPLICATE_FOLDERS.py**: 1 files | .py:1
+- **09_EXECUTION_ARCHIVE\04_DELETE_CONTENT_DUPLICATES.py**: 1 files | .py:1
+- **09_EXECUTION_ARCHIVE\04_DELETE_DUPLICATES_REPORT.md**: 1 files | .md:1
+- **09_EXECUTION_ARCHIVE\05_AGENT_WORKSPACE_INDEX.py**: 1 files | .py:1
+- **09_EXECUTION_ARCHIVE\05_FINAL_ORGANIZATION_REPORT.md**: 1 files | .md:1
+- **09_EXECUTION_ARCHIVE\06_DELETE_ALL_CONTENT_DUPLICATES.py**: 1 files | .py:1
+- **09_EXECUTION_ARCHIVE\06_DELETE_ALL_DUPLICATES_REPORT.md**: 1 files | .md:1
+- **09_REMOVE_EMPTY_FOLDERS.py**: 1 files | .py:1
+- **09_REMOVE_EMPTY_FOLDERS_REPORT.md**: 1 files | .md:1
+- **AGENT_GATEWAY.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\00_PROJECT_GOVERNANCE\README.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\00_PROJECT_GOVERNANCE\_MANIFEST.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\00_FULL_SCAN_PARENT.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\01_REORGANIZE_STRUCTURE.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\01_SCAN_AND_INVENTORY.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\02_COMPARE_PARENT_FOLDERS.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\02_MOVE_FILES_BY_TYPE.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\03_FIND_CONTENT_DUPLICATES.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\03_HANDLE_DUPLICATE_FOLDERS.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\04_DELETE_CONTENT_DUPLICATES.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\04_DELETE_EXACT_DUPLICATES.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\05_AGENT_WORKSPACE_INDEX.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\06_DELETE_ALL_CONTENT_DUPLICATES.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\07_CLEAN_ROOT_FOR_AGENT.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\08_ARCHIVE_EMPTY_FOLDERS.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\09_REMOVE_EMPTY_FOLDERS.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\Activate.ps1**: 1 files | .ps1:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ArgType.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ArgTypeAndIndex.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\Attribute.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\AttributeType.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\AvifImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\BdfFontFile.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\BlpImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\BmpImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\BoxRFDGNN.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\BufrStubImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\Checkpoint.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ContainerIO.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\CurImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\DcxImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\DdsImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\DefaultSorter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\DeprecatedKernelCreateInfos.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\DeprecatedNodeIndexAndKernelDefHash.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\DeprecatedSessionState.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\DeprecatedSubGraphSessionState.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\Dimension.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\DimensionValue.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\DimensionValueType.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\DocumentLayoutAnalyzer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\EdgeEnd.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ElementInclude.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ElementSoup.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\EpsImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ExifTags.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\FitsImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\FliImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\FloatProperty.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\FontFile.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\FpxImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\FtexImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\G1_MANUSCRIPT_STRUCTURE_REPORT.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\G4_001_02_MANUSCRIPT_EVIDENCE_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\G5-02B_01_PROJECT_ARTIFACT_AUDIT.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\G5-02B_02_REFERENCE_AUTHORITY.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\G5-02B_03_PILOT_REEXTRACT.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\G5-02B_GLYPH_SHIFT_AUDIT.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\GbrImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\GdImageFile.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\GifImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\GimpGradientFile.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\GimpPaletteFile.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\GlobalConfig.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\GribStubImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\HTMLGenerator.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\Hdf5StubImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\IcnsImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\IcoImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageChops.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageCms.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageColor.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageDraw.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageDraw2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageEnhance.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageFeatureExtractorV1.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageFeatureExtractorV2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageFile.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageFilter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageFont.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageGrab.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageMath.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageMode.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageMorph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageOps.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImagePalette.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImagePath.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageQt.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageSequence.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageShow.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageStat.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageText.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageTk.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageTransform.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImageWin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ImtImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\InferenceSession.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\IntProperty.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\IptcImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\Jpeg2KImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\JpegImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\JpegPresets.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\KernelTypeStrArgsEntry.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\KernelTypeStrResolver.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\KeyValue.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\LayoutProbAnalyzer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\MapType.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\MarkdownGenerator.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\MarkdownHTMLTableGenerator.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\McIdasImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\MicImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\Model.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ModuleState.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\MpegImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\MpoImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\MspImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\MultiProcessWrapper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\Node.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\NodeEdge.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\NodeType.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\NodesToOptimizeIndices.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\OpIdKernelTypeStrArgsEntry.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\OperatorSetId.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\OptimizerGroup.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\PSDraw.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\PaletteFile.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\PalmImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ParameterOptimizerState.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\PcdImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\PcfFontFile.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\PcxImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\PdfImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\PdfParser.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\PixarImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\PngImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\PpmImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\PropertyBag.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\PsdImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\QoiImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\README.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\RuntimeOptimizationRecord.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\RuntimeOptimizationRecordContainerEntry.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\RuntimeOptimizations.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\SHA256_AUDIT.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\SequenceType.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\SgiImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\SparseTensor.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\SpiderImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\StringProperty.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\StringStringEntry.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\SunImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\TableGridExtractor.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\TableGridExtractorV1A.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\TableGridExtractorV1B.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\TableGridExtractorV2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\TableGridExtractorV2A.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\TableGridExtractorV2B.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\TableGridExtractorV3.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\TarIO.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\Tensor.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\TensorDataType.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\TensorTypeAndShape.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\TgaImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\TiffImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\TiffTags.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\TrtTable.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\TypeInfo.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\TypeInfoValue.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ValueInfo.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\WalImageFile.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\WebPImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\WmfImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\XVThumbImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\XbmImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\XpmImagePlugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_3d.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_MANIFEST.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\__config__.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\__init__.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\__main__.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\__pip-runner__.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\__version__.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_add_docstring.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_add_newdocs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_add_newdocs_scalars.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_api.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_apply_pages.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_array_api_info.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_array_like.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_array_utils_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_arraypad_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_arraysetops_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_arrayterator_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_arrow_string_mixins.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_arrow_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_asarray.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_backend.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_base.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_base_connection.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_binary.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_build.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_calamine.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_cell_widths.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_char_codes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_chart.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_cmd.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_collections.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_color_data.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_common.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_compat.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_configtool.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_constants.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_conversions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_core.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_cpu.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_ctypeslib.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_datasource.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_decorators.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_deprecate.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_diffcommand.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_difflib.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_distributor_init.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_dists.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_distutils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_doctools.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_dtype.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_dtype_ctypes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_dtype_like.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_elementpath.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_elffile.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_emoji_codes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_emoji_replace.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_envs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_exceptions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_expired_attrs_2_0.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_export_format.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_extended_precision.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_extension.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_factories.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_fileno.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_format_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_function_base_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_globals.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_helper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_histograms_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_html5builder.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_in_process.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_index_tricks_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_inspect.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_internal.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_internal_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_io.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_iotools.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_isocbind.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_jaraco_text.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_json.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_ld_preload.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_linalg.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_locales.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_log.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_log_render.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_loop.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_macos.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_main.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_manylinux.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_mapping.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_meson.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_methods.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_misc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_mixins.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_multiarray_umath.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_musllinux.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_nanfunctions_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_natype.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_nbit.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_nbit_base.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_nested_sequence.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_normalize.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_npyio_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_ntuples.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_null_file.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_odfreader.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_odswriter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_openpyxl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_openssl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_optional.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_palettes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_parser.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_pep440.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_pick.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_pickle.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_pocketfft.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_polybase.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_polynomial_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_print_versions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_psaix.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_psbsd.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_pslinux.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_psosx.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_psposix.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_pssunos.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_pswindows.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_pybind_state.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_pytesttester.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_pyxlsb.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_ranges.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_ratio.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_re.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_read_only.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_reader.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_regex_core.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_request_methods.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_scalars.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_scimath_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_setmixin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_shape.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_shape_base_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_spdx.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_spinners.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_src_pyf.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_ssl_constants.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_stack.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_stride_tricks_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_string_helpers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_structures.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_sysconfig.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_table_headers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_table_refine.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_table_schema.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_table_spans.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_table_union.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_test_decorators.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_tester.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_timer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_tkinter_finder.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_tokenizer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_twodim_base_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_type_aliases.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_type_check_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_types.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_typing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_tzdata_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_tzfile.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_tzpath.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_ufunc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_ufunc_config.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_ufunclike_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_user_array_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_util.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_utils_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_validators.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_version.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_version_meson.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_warnings.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_win32_console.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_windows.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_windows_renderer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_wrap.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_write_only.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_writer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_wxcolors.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_xdg.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_xlrd.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\_xlsxwriter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\abc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\abstract.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\accessor.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\accessors.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\accumulate.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\activate.bat**: 1 files | .bat:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\activation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\adapter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\adapters.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\add_trans_cast.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\adjacency.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\adjlist.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\affinity_helper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\algebraicconnectivity.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\algorithms.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\aliases.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\align.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\alignment.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\all.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\analyze_formatting.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\analyze_g4.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\analyze_page.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\analyze_records.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\analyze_ref.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\android.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ansi.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\any.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\any_pb2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\api.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\api_implementation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\api_pb2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\appdirs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\apply.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\apply_formatting.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\apply_v2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\arabrepr.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\araby.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\araby_const.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\area_chart.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\argmax.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\arithmetic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\array.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\array_constructors.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\array_like.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\array_ops.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\array_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\arraylike.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\arrayprint.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\arrayterator.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\arrow_parser_wrapper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\asserters.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\astar.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\asteroidal.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\astype.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\asyn_fluid.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\atlas.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\attention.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\attracting.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\attrmatrix.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\auth.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\author.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\autocompletion.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\auxfuncs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\axis.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\backend.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\backend_rep.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\backends.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\bar.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\bar_chart.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\base.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\base_command.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\base_operator.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\base_parser.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\base_quantizer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\base_test.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\basic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\batch_converter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\bazaar.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\beamsearch.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\benchmark.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\benchmark_all.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\benchmark_controlnet.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\benchmark_e2e.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\benchmark_gpt2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\benchmark_helper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\benchmark_longformer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\benchmark_sam2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\bert_perf_test.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\bert_test_data.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\bethehessianmatrix.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\betweenness.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\betweenness_subset.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\biconnected.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\binary.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\binary_op.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\bipartitions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\bitwise_ops.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\blkcntnr.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\blocks.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\bmp.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\boolean.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\borders.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\bound_dictionary.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\boundary.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\boundary_scorer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\box.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\boxplot.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\boykovkolmogorov.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\branchings.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\breadth_first_search.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\bridges.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\broadcasting.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\bubble_chart.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\buffer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_and_package_info.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_g2_corrective.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_g3_002_01.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_g3_002_02.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_g3_002_03.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_g3_002_04.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_g3_002_05.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_g3_002_06.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_g3_002_07.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_g3_execution.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_g4_001.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_g4_001_master.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_g4_006.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_g4_006_final.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_g4_006_full.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_g4_006_g5.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_g4_006_part1.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_g4_006_qc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_inventory_data.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_master_acceptance_register.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_master_references.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_phase1.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_research_library.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_tracker.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\build_validation_core_artifacts.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\builder.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\builtins.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\c_parser_wrapper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cache.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\calibrate.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\candidate.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\candidates.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\capacityscaling.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\capi_maps.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cast.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\casting.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\categorical.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\category.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cb_rules.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cell.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cell_range.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cell_style.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cell_watch.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cells.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\centrality.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\certs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cfuncs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\chains.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\chapter_structure.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\chartsheet.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\chartspace.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\chebyshev.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\check.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\check_ahs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\check_docx.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\check_g4_cols.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\check_g4_dirs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\check_onnx_model_mobile_usability.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\check_paths.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\check_qc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\check_refs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\check_structure.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\check_val_dir.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\child.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\chordal.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\chunk_assembler.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\chunked_document.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\classic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\classify_sources.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\clean.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cli.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\clipboards.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\clique.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\closeness.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cluster.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\clustering_coefficient.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cmdoptions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\codec.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\coding.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cographs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\col.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\collector.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\color.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\color_triplet.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\colors.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\column.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\columns.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\command_context.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\comment_sheet.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\comments.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\common.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\common_rules.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\common_util.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\communicability_alg.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\community.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\community_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\compare_bert_results.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\compare_ch7_variants.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\compare_ref_draft.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\comparisons.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\compat.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\compatibility_tags.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\completion.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\composer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\compute_ocr_features.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\concat.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\config.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\config_init.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\configs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\configuration.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\conftest.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\connected.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\connection.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\connectionpool.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\connectivity.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\connector.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\console.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\constants.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\constrain.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\construction.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\constructor.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\constructors.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\container.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\containers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\contexts.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\contraction.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\control.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\controller.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\controls.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\conv.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\convert.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\convert_footnotes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\convert_footnotes_part2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\convert_footnotes_v2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\convert_generation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\convert_matrix.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\convert_npz_to_onnx_adapter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\convert_onnx_models_to_ort.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\convert_tf_models_to_pytorch.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\convert_to_onnx.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\convert_to_packing_mode.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\converter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cookies.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\copier.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\core.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\coreprops.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\coreviews.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\correlation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\covering.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cow.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cpp_message.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\crackfortran.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\create_g4_005.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\create_g4_dirs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\create_g4_qc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\create_master_v2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\criterion.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\css.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cssselect.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\csvs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cuda_quantizer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\current_flow_betweenness.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\current_flow_betweenness_subset.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\current_flow_closeness.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\custom.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cuts.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cversions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cyaml.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cycles.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\cytoscape.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\d_separation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dag.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\data_source.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dataframe.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dataframe_protocol.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\datavalidation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dates.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\datetime.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\datetimelike.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\datetimelike_accumulations.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\datetimes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\deactivate.bat**: 1 files | .bat:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\debug.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\debug_schema.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\debug_verses.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\decoder.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\decomposition.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\decorators.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\deep_scan.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\default_styles.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\defchararray.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\defined_name.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\defmatrix.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\defs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\degree_alg.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\degree_seq.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\demo_txt2img.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\demo_txt2img_xl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\demo_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dense.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\density.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dependency_groups.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\deprecation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\depth_first_search.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\describe.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\descriptor.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\descriptor_database.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\descriptor_pb2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\descriptor_pool.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\descriptors.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\detect_rapidocr.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\diagnose.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\diff.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\differential.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\diffusion_models.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\diffusion_schedulers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\digraph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dim2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dimensions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dinitz_alg.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\direct_q8.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\direct_url.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\direct_url_helpers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\directed.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\disjoint_paths.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dispatch.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dispatch_interface.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dispersion.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\display.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dist_settings.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\distance_measures.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\distance_regular.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\distro.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\divisive.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dml.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\doctestcompare.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\document.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\document_layout.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\docx.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dominance.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dominating.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dominating_set.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\download.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\drawing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\drawings.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dtype.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dtypes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dumper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\duplication.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\duration.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\duration_pb2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\dynamo_onnx_helper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\easter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\edge_augmentation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\edge_kcomponents.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\edgebfs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\edgedfs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\edgelist.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\edmondskarp.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\effect.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\efficiency_measures.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\egg_link.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ego.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\eigenvector.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\einsumfunc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\embed_layernorm.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\emitter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\emoji.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\empty_pb2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\emscripten_fetch_worker.js**: 1 files | .js:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\encode.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\encoder.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\encoding.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\engine_builder.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\engine_builder_ort_cuda.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\engine_builder_ort_trt.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\engine_builder_tensorrt.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\engine_builder_torch.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\engines.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\entrypoints.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\enum_type_wrapper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\equitable_coloring.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\error.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\error_bar.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\errors.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\escape.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\euler.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\eval.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\eval_squad.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\events.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ewm.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\excel.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\exception.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\exceptions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\exec_ocr_interface.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\execute_g3_001.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\execute_migration.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\executor.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\expand_shamela_verification.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\expanders.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\expanding.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\explore_paths.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\export.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\export_thesis_refs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\expr.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\expressions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ext.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\extbuild.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\extendability.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\extended.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\extending.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\extending_distributions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\extension.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\extension_dict.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\extension_types.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\extensions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\external.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\external_reference.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\extra.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\extract_content.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\extract_plan.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\extract_real_refs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\extract_refs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\extras.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\f2py2e.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\f90mod_rules.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\factory.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fallback.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\feather_format.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\feature_computation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\features.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fetch.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\field_mask.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\field_mask_pb2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fields.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\file_cache.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\file_proxy.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\file_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\filepost.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\filesize.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\filesystem.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\filetypes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\filewrapper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fill.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fills.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\filter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\filters.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\final_review.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\final_review_v2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\find_abnormal.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\find_all_gate_files.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\find_files.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\find_g2_g3.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\find_inventory.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\find_manuscript_chapters.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fix_pre001_duplicates.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\flags.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\flatiter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\flexbuffers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\float16.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\floating.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\flow_matrix.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\font.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fonts.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\format.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\format_control.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\formatter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\formatting.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\formfill.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\formula.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\formulas.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\found_candidates.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\frame.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\freeze.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\frequencies.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\from_dataframe.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fromnumeric.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\frozen.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\func2subr.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\function.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\function_base.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\function_group.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\functions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_attention.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_attention_clip.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_attention_sam2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_attention_unet.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_attention_vae.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_bart_attention.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_base.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_bias_add.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_biasgelu.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_biassplitgelu.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_conformer_attention.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_constant_fold.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_embedlayer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_fastgelu.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_gelu.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_gelu_approximation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_gemmfastgelu.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_gpt_attention.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_gpt_attention_megatron.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_gpt_attention_no_past.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_group_norm.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_layernorm.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_lpnorm.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_mha_dit.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_mha_mmdit.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_nhwc_conv.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_options.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_qordered_attention.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_qordered_gelu.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_qordered_layernorm.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_qordered_matmul.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_quickgelu.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_reshape.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_rotary_attention.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_shape.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_simplified_layernorm.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_skip_group_norm.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_skiplayernorm.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_spacetodepth.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_transpose.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\fusion_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\g2_001_01.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\g2_001_02.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\g4_001_part1.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\g4_001_part2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\g4_001_part2a.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\g4_001_part2b.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\g4_001_part3.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\g4_001_part4.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\g4_001_part5.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\g4_001_part6a.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\g4_001_part6b.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\g4_002_analyze.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\gather.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\gavgpool.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\gemm.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\gen_qnn_ctx_onnx_model.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\generate_catalog.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\generate_final_report_and_log.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\generate_g2_docx.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\generate_g2_matrix_and_log.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\generate_legacy_storage_files.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\generate_test_data.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\generators.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\generic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\geometric.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\geometry.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\get_culled_pixmap.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\get_text_lines.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\getitem.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\getlimits.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\gexf.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\gif.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\git.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\glibc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\gml.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\gomory_hu.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\gpt2_helper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\gpt2_parity.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\gpt2_tester.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\graph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\graph6.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\graph_hashing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\graphic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\graphical.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\graphmatrix.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\graphml.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\graphviews.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\greedy_coloring.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\group.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\groupby.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\grouper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\harary_graph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\harmonic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\hash.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\hashes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\hashing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\hdrftr.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\header_footer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\heaps.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\help.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\helpers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\hermite.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\hermite_e.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\heuristics.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\hierarchy.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\highlighter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\hist.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\historical_tests.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\hits_alg.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\holiday.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\hook-numpy.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\hooks.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\html.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\html5parser.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\huggingface_models.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\hybrid.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\hyperlink.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\iceberg.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\idnadata.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\image.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\image_decoder.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\image_encoder.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\import_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\incremental_tree.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\index.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\index_command.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\index_tricks.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\indexed_list.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\indexing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\inference.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\inference_example.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\info.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\inspect.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\inspect2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\inspect3.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\inspect4.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\inspect5.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\inspect_ch7.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\inspect_env.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\inspect_evidence_data.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\inspect_g1_g3_ref.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\inspect_g2_g3_content.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\inspect_individual_chapters.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\inspect_master.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\inspect_paths.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\inspect_records.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\install.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\installation_report.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\installed.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\installer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\integer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\interface.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\internals.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\internet_as_graphs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\intersection.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\interval.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\interval_graph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\intranges.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\introspect.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\invalid.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\inventory_scanner.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\investigate_dup_paths.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\investigate_duplicates.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\io.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\io_binding_helper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ismags.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\isolate.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\isomorph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\isomorphvf2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\isoparser.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\joint_degree_seq.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\jpeg.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\json.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\json_enumvalue_options_pb2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\json_format.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\json_format_benchmark.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\json_options_pb2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\jupyter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\kalima.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\katz.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\kclique.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\kcomponents.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\kcutsets.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\label.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\label_propagation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\laguerre.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\laplacian.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\laplacianmatrix.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\large_model_exporter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\latent.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\lattice.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\layout.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\lazy_imports.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\lazy_wheel.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\leda.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\legend.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\legendre.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\leiden.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\lexer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\lib_user_array.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\lib_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\lib_version.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\line.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\line_chart.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\link.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\link_analysis.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\link_prediction.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\list.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\list_target_dir.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\literal.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\live.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\live_render.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\llama_inputs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\llama_parity.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\llama_torch.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\load.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\loader.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\local.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\localization.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\lock.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\logger.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\logging.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\longformer_helper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\louvain.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\lowest_common_ancestors.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\lstm.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\lukes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ma.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\machine_info.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\macos.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\main.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\main_parser.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\make_dynamic_shape_fixed.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\managers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\manifest.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\map_shamela_books.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\map_shamela_core.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\mapped_queue.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\marker.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\markers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\markup.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\mask_decoder.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\mask_ops.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\masked.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\masked_accumulations.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\masked_reductions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\masked_shared.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\matchhelpers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\matching.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\matlib.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\matmul.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\matmul_bnb4_quantizer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\matmul_nbits_quantizer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\matrix.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\maxcut.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\maxflow.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\maxpool.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\mean_.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\measure.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\melt.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\memmap.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\mercurial.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\merge.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\merge_auto.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\merge_chapters.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\merge_chapters_debug.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\merge_chapters_no_pkg.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\merge_word_com.ps1**: 1 files | .ps1:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\merge_word_com_utf8.ps1**: 1 files | .ps1:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\message.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\message_benchmark.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\message_factory.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\message_listener.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\metadata.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\metadata_editable.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\methods.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\metrics.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\min_max_.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\mincost.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\mis.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\misc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\missing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\mixed_precision_overrides_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\mixing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\mixins.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\mod.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\modeline.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\models.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\modularity_max.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\modularitymatrix.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\modules.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\moral.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\mrecords.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\mst.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\multi.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\multi_column.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\multiarray.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\multidigraph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\multigraph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\multiline_adjlist.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\mupdf.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\mupdf_info.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\mycielski.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\mypy_plugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\named.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\named_const.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\named_styles.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\namespace.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\nanops.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ndarray_conversion.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ndarray_misc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ndarray_shape_manipulation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\nditer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\neighbor_degree.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\nested.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\networksimplex.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\node_classification.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\node_link.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\nodes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\non_randomness.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\nonisomorphic_trees.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\noop.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\norm.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\normalize.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\npyio.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ns.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\numba_.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\number.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\number_const.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\number_types.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\numbering.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\numbers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\numeric.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\numerictypes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\numpy_.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\nvtx_helper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\nx_agraph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\nx_latex.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\nx_pydot.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\nx_pylab.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\object_array.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\objects.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\offline_tuning.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\offsets.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ole.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\online.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_exporter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_model.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_model_bart.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_model_bert.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_model_bert_keras.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_model_bert_tf.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_model_clip.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_model_conformer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_model_gpt2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_model_mmdit.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_model_phi.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_model_sam2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_model_t5.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_model_tnlr.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_model_unet.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_model_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_model_vae.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_quantizer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_randomizer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnx_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnxruntime_collect_build_info.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnxruntime_inference_collection.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnxruntime_test.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\onnxruntime_validation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\operations.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\operator_type_usage_processors.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ops.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\optimize_onnx_model.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\optimize_pipeline.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\optimize_qdq_model.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\optimizer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\orc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\organize.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ort_model_processor.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ort_optimizer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\overrides.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\oxml.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\p2g.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\package.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\package_data.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\package_finder.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\packages.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\packaging.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\packer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\packuri.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pad.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\padding.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\paddleocr_api.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\paddletess_api.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\page.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pagebreak.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pager.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pagerank_alg.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pairs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pajek.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\palette.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\panel.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\paragraph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\parfmt.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\parity_check_helper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\parquet.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\parse.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\parser.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\parsing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\part.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\past_helper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pdf_markdown_reader.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pep723.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\percolation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\perfect_graph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\perform_verification_stub.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\period.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\phase0_inventory.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\phys_pkg.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pickle.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pickle_compat.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\picture.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pie_chart.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pipeline_stable_diffusion.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pivot.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pkg_resources.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pkgreader.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pkgwriter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\planar_drawing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\planarity.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\plotarea.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\plotting.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\plugin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\plugin_pb2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\png.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\polynomial.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\polynomials.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\polyutils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pooling.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\poolmanager.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pre000_compare_refs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pre001_asset_integrity.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pre001_fixed_final.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pre002_ref_consistency.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pre003_chapter_complete.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pre004_sha_audit.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pre005_no_mod.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pre006_metadata.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pre007_traceability.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pre008_evidence.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pre009_merge.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pre010_env.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pre_closure_report.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\preflowpush.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\prepare.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\preprocess.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pretty.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\print_coercion_tables.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\print_settings.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\printing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\printoptions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\probe.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\process_batch_1.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\process_g4.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\product.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\profile_result_processor.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\profiler.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\progress.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\progress_bar.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\progress_bars.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\projection.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\prompt.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\prompt_encoder.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\propernouns.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\properties.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\protection.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\proto.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\proto_builder.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\proto_json.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\proto_text.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\protocol.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\provider.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\providers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\proxy.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\publish.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\putmask.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pyarrow.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pyclasslookup.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pyinstaller-smoke.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pylock.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pymupdf.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pymupdf_rag.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pymupdf_util.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pymupdf_util_base.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pymupdf_util_edge.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pymupdf_util_ext.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pymupdf_util_imf.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pymupdf_util_jf.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pymupdf_util_rf.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pymupdf_util_yf.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pyopenssl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pyproject.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pytables.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\python.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\python_edition_defaults.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\python_message.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\python_parser.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pytorch_export_contrib_ops.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\pytorch_export_helpers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\qdq_base_operator.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\qdq_loss_debug.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\qdq_quantizer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\quality.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\quant_config.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\quant_kv_dataloader.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\quant_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\quantile.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\quantize.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\quantize_helper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\radar_chart.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ramsey.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\random.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\random_clustered.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\random_graphs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\random_sequence.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\range.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ranges.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\rapidocr_391_backend.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\rapidocr_api.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\rapidocr_onnx_backend.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\rapidtess_api.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\rcm.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\reaching.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\read_bad_zip.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\read_ch8_desktop.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\read_end_of_thesis.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\read_evidence_xlsx.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\read_fake_docx_xlsx.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\read_g1_r3.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\read_g3_ref.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\read_inventory.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\read_only.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\read_text_xlsx.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\reader.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\readers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\rebuild.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\recfunctions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\reciprocity.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\recognition.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\reconstruct.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\record.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\records.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\redis_cache.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\reduce.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\reduced_build_config_parser.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\redundancy.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\reference.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\reflection.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\regexopt.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\region.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\registry.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\regular.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\rel.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\relabel.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\related.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\relation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\relationship.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\relativedelta.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\release_control.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\remove_initializer_from_input.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\repair_glyphs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\replace.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\replace_upsample_with_resize.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\report.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\reporter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\reporters.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\reportviews.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\repr.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\representer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\req_command.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\req_dependency_group.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\req_file.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\req_install.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\req_set.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\req_uninstall.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\request.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\requirements.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\resample.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\reshape.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\reshaping.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\resize.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\resolution.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\resolver.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\resources.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\response.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\retry.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\rich_text.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\richclub.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\roi_pooling.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\rolling.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\roperator.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\rrule.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\rule.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\rules.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\run.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\run_check.bat**: 1 files | .bat:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\run_inventory.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\run_qas.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\run_qqa.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\run_qqa_enhanced.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\run_stage_c.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\runtime_version.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sam2_demo.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sam2_image_onnx_predictor.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sam2_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sample.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sample_witnesses.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sas7bdat.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sas_constants.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sas_xport.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sasreader.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sax.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\scalars.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\scan_files.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\scanner.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\scatter_chart.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\scenario.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\scheme.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\scimath.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\scipy_sparse.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\scope.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\screen.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\scripts.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sdist.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\search.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\search_scope.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\second_order.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\section.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\segment.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\select.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\selection_prefs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\selectn.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\self_outdated_check.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\semiconnected.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sentence_builder.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sequence.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\serialisable.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\serialize.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\serializer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\series.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\series_factory.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\service_reflection.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\session.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sessions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\setitem.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\settings.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\setup.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\shamela_local_engine.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\shape.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\shape_base.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\shape_infer_helper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\shape_inference.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\shape_optimizer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\shape_writer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\shapes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\shared.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\shortestaugmentingpath.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\show.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\show_features.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\similarity.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\simple.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\simple_paths.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\simpletypes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\singleton.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\six.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\slots.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\small.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\smallworld.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\smart_tag.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\smart_tags.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\smetric.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\social.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\socks.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\softmax.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sorting.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\soupparser.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\source_context_pb2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sources.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sparse6.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sparsifiers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\spec.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\specifiers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\spectral.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\spectral_graph_forge.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\spectrum.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sphinxext.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\spinner.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\spinners.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\split.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\spreadsheet_drawing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\spss.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sql.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ssl_.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ssl_match_hostname.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ssltransport.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\stack.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\stata.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\static_quantize_runner.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\status.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\status_codes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\steinertree.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\stochastic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\stock_chart.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\stoerwagner.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\story.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\stride_tricks.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\string.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\string_.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\string_arrow.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\strings.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\strongly_connected.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\struct_pb2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\structs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\structuralholes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\structures.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\style.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\style_render.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\styleable.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\styled.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\styles.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\stylesheet.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\subgraph_alg.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\subprocess.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\subversion.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sudoku.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\sum_.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\summarization.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\surface_chart.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\swap.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\symbol_database.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\symbolic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\symbolic_shape_infer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\syntax.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\t5_decoder.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\t5_encoder.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\t5_encoder_decoder_init.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\t5_helper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\table.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\table_grid_types.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\tabstops.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\tags.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\take.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\target_python.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\task1_glyph_audit.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\task2_part1.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\task2_part2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\task2_part2b.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\task_g5_08.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\task_g5_09.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\task_g5_10_protocol.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\task_g5_10_schema.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\task_g5_11.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\task_g5_12.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\task_g5_13.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\task_g5_part1.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\task_g5_part2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\task_g5_part2b.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\task_g5_part3.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\temp_dir.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\temporalisomorphvf2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\tensor_quant_overrides.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\terminal_theme.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\tesseract_api.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test__all__.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test__datasource.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test__exceptions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test__init.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test__iotools.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test__version.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_abc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_abstract_interface.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_accessor.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_add_prefix_suffix.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_adjacency.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_adjlist.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_aggregate.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_aggregation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_agraph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_algebraic_connectivity.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_algos.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_align.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_all.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_all_methods.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_all_random_functions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_alter_axes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_analytics.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_any_index.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_api.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_append.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_append_common.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_apply.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_approx_clust_coeff.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_argparse.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_argsort.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_arithmetic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_arithmetics.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_array.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_array_api_info.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_array_coercion.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_array_from_pyobj.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_array_interface.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_array_ops.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_array_to_datetime.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_array_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_array_with_attr.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_arraymethod.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_arrayobject.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_arraypad.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_arrayprint.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_arraysetops.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_arrayterator.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_arrow.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_arrow_compat.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_arrow_interface.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_as_unit.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_asfreq.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_asof.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_assert_almost_equal.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_assert_attr_equal.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_assert_categorical_equal.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_assert_extension_array_equal.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_assert_frame_equal.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_assert_index_equal.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_assert_interval_array_equal.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_assert_numpy_array_equal.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_assert_produces_warning.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_assert_series_equal.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_assign.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_assumed_shape.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_astar.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_asteroidal.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_astype.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_asyn_fluid.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_at.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_at_time.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_atlas.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_attracting.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_attrmatrix.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_autocorr.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_backend.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_backends.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_bar.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_base.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_base_indexer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_basic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_beamsearch.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_bethehessian.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_between.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_between_time.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_betweenness_centrality.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_betweenness_centrality_subset.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_bfs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_biconnected.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_bin_groupby.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_binary.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_bipartitions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_block_docstring.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_block_internals.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_bool.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_boundary.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_box_unbox.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_boxplot_method.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_branchings.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_bridges.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_broadcasting.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_business_day.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_business_halfyear.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_business_hour.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_business_month.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_business_quarter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_business_year.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_byteswap.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_c_parser_only.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_calendar.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_callback.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_can_hold_element.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_capi_maps.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_case_justify.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_case_when.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_casting_floatingpoint_errors.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_casting_unittests.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_cat.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_cat_accessor.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_categorical.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_category.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_ccalendar.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_centrality.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_chained_assignment_deprecation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_chaining_and_caching.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_chains.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_character.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_chebyshev.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_check_indexer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_chordal.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_chunksize.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_classes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_classic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_clip.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_clipboard.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_clique.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_closeness_centrality.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_cluster.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_coding.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_coercion.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_cographs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_col.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_coloring.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_combine.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_combine_concat.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_combine_first.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_comment.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_common.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_common_basic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_communicability.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_community.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_compare.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_comparison.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_comparisons.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_compat.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_complex.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_compression.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_concat.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_concatenate_chunks.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_config.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_configtool.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_connected.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_connectivity.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_console.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_construct_from_scalar.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_construct_ndarray.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_construct_object_arr.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_construction.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_constructors.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_contains.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_contraction.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_conversion.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_conversion_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_convert.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_convert_dtypes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_convert_numpy.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_convert_pandas.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_convert_scipy.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_converter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_converters.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_copy.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_copy_deprecation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_core.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_core_functionalities.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_coreviews.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_correlation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_count.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_counting.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_cov_corr.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_covering.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_cpu.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_cpu_dispatcher.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_cpu_features.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_crackfortran.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_crosstab.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_css.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_ctypeslib.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_cumulative.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_current_flow_betweenness_centrality.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_current_flow_betweenness_centrality_subset.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_current_flow_closeness.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_custom_business_day.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_custom_business_hour.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_custom_business_month.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_custom_dtypes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_cut.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_cuts.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_cycles.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_cython.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_cython_aggregations.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_cytoscape.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_d_separation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_dag.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_data.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_data_list.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_dataframe.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_date_range.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_datetime.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_datetime64.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_datetime_index.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_datetimeindex.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_datetimelike.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_datetimes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_decimal.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_decomposition.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_decorators.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_defchararray.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_defmatrix.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_degree_centrality.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_degree_seq.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_delete.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_delitem.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_dense.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_dense_numpy.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_density.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_deprecate.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_deprecate_kwarg.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_deprecate_nonkeyword_arguments.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_deprecated_kwargs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_deprecations.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_describe.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_dfs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_dialect.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_dict_compat.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_diff.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_digraph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_digraph_historical.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_direct.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_directed.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_disjoint_paths.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_dispersion.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_distance_measures.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_distance_regular.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_divisive.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_dlpack.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_docs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_dominance.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_dominating.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_dominating_set.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_dot.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_downcast.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_downstream.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_drop.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_drop_duplicates.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_droplevel.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_dropna.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_dst.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_dt_accessor.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_dtype.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_dtypes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_dtypes_basic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_duplicate_labels.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_duplicated.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_duplicates.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_duplication.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_easter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_edge_augmentation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_edge_kcomponents.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_edgebfs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_edgedfs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_edgelist.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_edit.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_efficiency.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_ego.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_eigenvector_centrality.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_einsum.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_empty.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_encoding.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_eng_formatting.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_engines.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_equals.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_equivalence.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_errors.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_errstate.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_euler.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_eval.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_ewm.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_exceptions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_expanders.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_expanding.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_explode.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_expressions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_extendability.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_extending.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_extension.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_extint128.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_extract.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_extract_array.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_extras.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_f2cmap.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_f2py2e.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_factorize.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_feather.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_federal.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_fields.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_file_buffer_url.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_file_handling.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_fillna.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_filter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_filters.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_finalize.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_find_common_type.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_find_replace.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_find_stack_level.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_finfo.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_first_valid_index.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_fiscal.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_flags.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_float.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_floats.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_footnotes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_format.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_formats.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_frame.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_frame_apply.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_frame_apply_relabeling.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_frame_color.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_frame_groupby.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_frame_legend.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_frame_subplots.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_frame_transform.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_freq_attr.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_freq_code.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_frequencies.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_from_dict.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_from_dummies.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_from_records.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_frozen.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_fsspec.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_function.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_function_base.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_functions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_gcs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_generator_mt19937.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_generator_mt19937_regressions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_generators.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_generic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_geometric.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_get.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_get_dummies.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_get_level_values.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_get_numeric_data.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_get_set.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_get_value.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_getitem.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_getlimits.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_gexf.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_gml.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_gomory_hu.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_graph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_graph6.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_graph_hashing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_graph_historical.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_graphical.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_graphmatrix.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_graphml.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_graphviews.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_group.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_groupby.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_groupby_dropna.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_groupby_shift_diff.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_groupby_subclass.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_grouping.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_half.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_halfyear.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_harary_graph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_harmonic_centrality.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_hashing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_hashtable.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_head_tail.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_header.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_heaps.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_helper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_hermite.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_hermite_e.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_hierarchy.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_highlight.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_hist_box_by.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_hist_method.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_histograms.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_hits.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_holiday.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_html.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_http_headers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_hybrid.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_iat.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_iceberg.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_iloc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_image_comparison_pylab_mpl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_impl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_import.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_index.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_index_as_string.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_index_col.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_index_new.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_index_tricks.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_indexerrors.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_indexers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_indexing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_indexing_slow.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_inf.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_infer_datetimelike.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_infer_dtype.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_infer_objects.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_inference.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_info.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_inplace.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_insert.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_integrity.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_interaction.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_internals.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_internet_as_graphs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_interp_fillna.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_interpolate.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_intersection.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_interval.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_interval_graph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_interval_new.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_interval_pyarrow.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_interval_range.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_interval_tree.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_intervalindex.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_ints.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_invalid.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_invalid_arg.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_io.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_ipython_compat.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_is_full.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_is_homogeneous_dtype.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_is_monotonic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_is_unique.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_isetitem.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_isfile.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_isin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_ismags.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_isna.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_isoc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_isocalendar.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_isolate.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_isomorphism.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_isomorphvf2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_item.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_item_selection.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_iter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_iteration.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_iterator.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_iterrows.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_join.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_joint_degree_seq.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_json.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_json_table_schema.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_json_table_schema_ext_dtype.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_katz_centrality.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_kclique.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_kcomponents.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_kcutsets.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_keys.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_kind.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_kurt.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_label_or_level_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_label_propagation.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_laguerre.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_laplacian.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_laplacian_centrality.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_latex.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_lattice.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_layout.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_lazy_imports.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_lazyloading.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_leda.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_legendre.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_leiden.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_lexsort.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_lib.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_libalgos.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_libfrequencies.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_libgroupby.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_liboffsets.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_libsparse.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_limited_api.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_linalg.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_line.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_link_analysis.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_link_prediction.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_list.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_list_accessor.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_load_centrality.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_loadtxt.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_loc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_local.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_localization.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_logical.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_logical_ops.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_longdouble.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_louvain.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_lowest_common_ancestors.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_lukes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_mangle_dupes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_map.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_mapped_queue.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_mask.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_masked.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_masked_matrix.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_match_helpers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_matching.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_matlib.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_matmul.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_matplotlib.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_matrix.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_matrix_linalg.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_max_weight_clique.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_maxcut.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_maxflow.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_maxflow_large_graph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_melt.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_mem_overlap.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_mem_policy.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_memmap.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_merge.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_merge_antijoin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_merge_asof.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_merge_cross.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_merge_index_as_string.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_merge_ordered.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_methods.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_mincost.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_mis.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_misc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_missing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_mixed.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_mixing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_mixins.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_modularity.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_modularity_max.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_modules.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_moments_consistency_ewm.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_moments_consistency_expanding.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_moments_consistency_rolling.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_monotonic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_month.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_moral.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_mrecords.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_mst.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_multi.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_multi_thread.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_multiarray.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_multidigraph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_multigraph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_multiindex.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_multilevel.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_multiprocessing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_multithreading.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_mycielski.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_na_indexing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_na_scalar.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_na_values.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_names.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_nanfunctions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_nanops.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_nat.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_ndarray_backed.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_nditer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_neighbor_degree.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_nep50_promotions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_network.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_networksimplex.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_nlargest.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_nlargest_nsmallest.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_node_classification.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_node_link.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_non_randomness.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_non_unique.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_nonisomorphic_trees.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_nonunique_indexes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_normalize.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_np_datetime.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_npfuncs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_npy_units.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_nth.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_numba.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_numeric.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_numeric_only.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_numerictypes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_numpy.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_numpy_compat.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_numpy_config.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_numpy_version.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_nunique.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_object.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_observance.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_odf.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_odswriter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_offsets.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_offsets_properties.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_old_base.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_old_ma.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_online.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_openpyxl.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_operations.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_operators.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_ops.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_optional_dependency.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_orc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_other.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_overlaps.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_overrides.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_p2g.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_packbits.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_pagerank.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_pairs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_pairwise.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_pajek.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_pandas.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_parallel_read.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_parameter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_parquet.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_parse_dates.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_parse_iso8601.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_parsing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_partial.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_partial_indexing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_partial_slicing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_pct_change.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_percolation_centrality.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_perfect_graph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_period.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_period_index.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_period_range.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_periodindex.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_pickle.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_pipe.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_pivot.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_pivot_multilevel.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_planar_drawing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_planarity.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_pocketfft.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_polynomial.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_polynomials.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_polyutils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_pop.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_print.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_printing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_product.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_project.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_promote.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_protocols.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_public_api.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_put.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_pydot.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_pyf_src.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_pyinstaller.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_pylab.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_pytables_missing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_python_parser_only.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_qcut.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_quality.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_quantile.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_quarter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_query_eval.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_quoted_character.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_quoting.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_raises.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_ramsey.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_random.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_random_clustered.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_random_graphs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_random_sequence.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_randomstate.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_randomstate_regression.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_range.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_rank.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_rcm.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_reaching.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_read.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_read_errors.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_read_fwf.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_readers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_readlines.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_recfunctions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_reciprocity.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_recognition.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_records.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_reduction.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_reductions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_redundancy.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_regex.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_register_accessor.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_regression.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_regular.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_reindex.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_reindex_like.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_relabel.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_reloading.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_removed_functions_exception_messages.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_rename.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_rename_axis.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_reorder_levels.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_repeat.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_replace.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_reportviews.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_repr.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_resample_api.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_resampler_grouper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_reset_index.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_reshape.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_resolution.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_retain_attributes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_return_character.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_return_complex.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_return_integer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_return_logical.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_return_real.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_rewrite_warning.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_richclub.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_rolling.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_rolling_functions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_rolling_quantile.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_rolling_skew_kurt.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_round.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_round_trip.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_routines.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_runtime.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_s3.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_sample.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_sas.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_sas7bdat.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_scalar.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_scalar_compat.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_scalar_ctors.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_scalar_methods.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_scalarbuffer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_scalarinherit.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_scalarmath.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_scalarprint.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_scripts.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_searchsorted.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_second_order_centrality.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_seed_sequence.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_select.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_select_dtypes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_semicolon_split.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_semiconnected.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_series.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_series_apply.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_series_apply_relabeling.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_series_transform.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_set_axis.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_set_index.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_set_name.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_set_value.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_setitem.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_setops.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_shape_base.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_shares_memory.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_shift.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_show_versions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_simd.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_simd_module.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_similarity.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_simple_paths.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_size.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_skew.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_skiprows.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_slice.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_small.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_smallworld.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_smetric.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_smoke.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_snap.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_sort.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_sort_index.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_sort_values.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_sorted.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_sorting.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_sparse.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_sparse6.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_sparse_accessor.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_sparsifiers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_spec_conformance.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_special.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_spectral_bipartivity.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_spectral_graph_forge.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_spectrum.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_split_partition.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_spss.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_sql.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_stack_unstack.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_stat_reductions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_stata.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_steinertree.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_stochastic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_stoer_wagner.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_store.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_str.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_str_accessor.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_stride_tricks.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_string.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_string_array.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_string_arrow.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_stringdtype.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_strings.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_strongly_connected.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_strptime.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_struct_accessor.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_structuralholes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_style.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_subclass.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_subclassing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_subgraph.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_subgraphviews.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_sudoku.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_summarization.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_swap.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_swaplevel.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_symbol.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_symbolic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_take.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_temporalisomorphvf2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_text.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_textreader.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_threshold.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_ticks.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_time_dependent.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_time_grouper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_time_series.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_timedelta.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_timedelta64.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_timedelta_range.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_timedeltaindex.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_timedeltas.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_timegrouper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_timeseries_window.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_timestamp.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_timestamp_method.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_timezones.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_csv.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_datetime.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_dict.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_dict_of_blocks.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_excel.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_frame.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_html.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_julian_date.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_latex.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_markdown.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_numeric.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_numpy.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_offset.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_period.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_pydatetime.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_records.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_series.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_string.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_time.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_timedelta.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_timestamp.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_typst.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_xarray.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_to_xml.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_tolist.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_tools.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_tooltip.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_tournament.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_transform.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_transpose.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_traveling_salesman.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_tree.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_tree_isomorphism.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_trees.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_treewidth.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_triads.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_trophic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_truncate.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_twodim_base.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_type_check.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_types.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_typing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_tz_convert.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_tz_localize.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_tzconversion.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_ufunc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_ufunclike.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_ujson.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_umath.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_umath_accuracy.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_umath_complex.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_unary.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_unicode.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_union_categoricals.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_unionfind.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_unique.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_unstack.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_unsupported.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_unweighted.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_upcast.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_update.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_usecols_basic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_util.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_uuid.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_validate.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_validate_args.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_validate_args_and_kwargs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_validate_inclusive.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_validate_kwargs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_value_attrspec.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_value_counts.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_values.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_vertex_cover.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_vf2pp.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_vf2pp_helpers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_vf2userfunc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_vitality.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_voronoi.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_voterank.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_walks.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_warnings.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_weakly_connected.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_week.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_weighted.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_where.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_wiener.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_win_type.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_writers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_xlrd.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_xlsxwriter.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_xml.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_xml_dtypes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_xport.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_xs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\test_year.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\testing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\testing_refleaks.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\testutils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\text.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\text_encoding.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\text_format.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\text_source.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\tgif.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\theme.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\themes.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\threshold.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\tiff.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\tile.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\time_dependent.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\time_series.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\timedeltas.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\timeout.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\times.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\timeseries.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\timestamp.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\timestamp_pb2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\title.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\to_dict.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\token.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\token_utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\tokenizer.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\tokens.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\tools.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\torch_onnx_export_helper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\tournament.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\traceback.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\trans.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\transforms.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\translate.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\traveling_salesman.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\tree.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\tree_isomorphism.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\trees.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\treewidth.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\trendline.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\triads.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\trophic.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\trt_utilities.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\type_checkers.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\type_pb2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\types.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\typing_extensions.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\tz.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\tzwin.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ufunc_config.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ufunclike.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\ufuncs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\umath.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\unary.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\uninstall.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\union_find.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\unistring.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\units.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\unix.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\unknown_fields.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\unpacking.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\unshape.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\unweighted.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\update_onnx_opset.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\updown_bars.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\url.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\urls.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\usability_checker.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\use_rules.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\usedoctest.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\user_array.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\util.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\utils.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\uts46data.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\var_.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\venv.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\verify_all_generated_outputs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\verify_ch7.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\verify_evidences.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\verify_g3_002_outputs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\verify_g5_outputs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\verify_output.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\verify_outputs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\verify_phase0.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\verify_script.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\version.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\version_info.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\versioncontrol.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\versions_file.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\vertex_cover.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\vf2pp.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\vf2userfunc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\views.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\virtual.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\virtualenv.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\vitality.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\voronoi.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\voterank_alg.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\wait.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\walks.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\warnings_and_errors.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\weakly_connected.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\web.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\weight_only.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\weighted.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\well_known_types.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\wheel.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\wheel_builder.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\wheel_editable.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\where.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\whisper_chain.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\whisper_decoder.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\whisper_encoder.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\whisper_encoder_decoder_init.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\whisper_helper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\whisper_inputs.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\whisper_jump_times.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\wiener.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\win.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\windows.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\wire_format.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\workbook.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\worker_sizing.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\worksheet.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\wrapper.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\wrappers_pb2.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\xdr.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\xml.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\xmlchemy.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\xmlfile.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\xmlrpc.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION\حق_structure.py**: 1 files | .py:1
+- **MASTER_RESEARCH_PROJECT\02_SOURCE_MATERIALS\CORE_RESEARCH_SOURCES.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\02_SOURCE_MATERIALS\README.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\02_SOURCE_MATERIALS\SOURCE_INDEPENDENCE_ANALYSIS.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\02_SOURCE_MATERIALS\SOURCE_PRIORITY_CLASSIFICATION.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\02_SOURCE_MATERIALS\_MANIFEST.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\01_النسخة_المرجعية_المطهرة_لغوياً.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\02_الفصل_الأول_النسق_الديني.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\02_الفصل_السابع_بهوامش_سفلية_رسمية.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\04_الفصل_الثالث_النسق_السياسي.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\05_الفصل_الرابع_النسق_الاقتصادي.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\06_الفصل_الخامس_النسق_القبلي_المضمر.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\G1_002R_03_CHAPTER_EIGHT_COMPLETENESS_AUDIT.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\G1_002_04_THESIS_LOGICAL_STRUCTURE_MAP.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\G1_002_GENERAL_THESIS_DIAGNOSIS.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\G1_003_CHAPTER_EIGHT_DIAGNOSIS.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\G2_001R_07_CHAPTER_IMPLICATIONS_REVIEW.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\G2_001_01_THESIS_RESEARCH_IDENTITY.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\G2_001_10_THESIS_CHAPTER_IMPLICATIONS.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\G3_001_05_THESIS_CHAPTERS_DEVELOPMENT_IMPACT.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\G5_001_03_CHAPTER_DIAGNOSTIC_REPORT.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\MASTER_THESIS_COMPLETE_DRAFT.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\README.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\_MANIFEST.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\الباب الثاني - الفصل ٥ - نسخ.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\الباب الثاني - الفصل ٥.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\الباب الثاني الفصل السابع.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\الباب الثاني الفصل السابع7  .docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\الباب الثاني الفصل السادس.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\الفصل الاول.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\الفصل الثالث_النسق السياسي_.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\الفصل الثالث٣.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\الفصل الثاني٢٢٢٢.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\الفصل الرابع النسق الاقتصادي.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\الفصل الرابع ١.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\مراجع الفصل 8.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\مراجع الفصل السادس .docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\مسودة الفصل 8.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\مسوده الفصل 7.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES\مسوده نهائيه للفصل 7.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\ATTRIBUTION_EVIDENCE_REGISTER.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G1_002R_05_EVIDENCE_AND_CITATION_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G1_002R_06_CORRECTED_SCIENTIFIC_GAPS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G1_002_05_POETRY_EVIDENCE_DIAGNOSTIC.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G1_002_07_SCIENTIFIC_GAPS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G1_004_FOOTNOTES_AND_EVIDENCE_SAMPLE_AUDIT.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G1_005_SCIENTIFIC_GAPS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G1_MISSING_EVIDENCE_REGISTER.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G1_POETRY_EVIDENCE_STRUCTURE_REPORT.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G2_001_03_PREVIOUS_STUDIES_MASTER_REGISTER.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G2_001_04_SOURCE_VERIFICATION_REGISTER.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G3_001_02_COMPARATIVE_STUDIES_MASTER_REGISTER.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G3_002_03_STANDARD_EVIDENCE_ANALYSIS_TEMPLATE.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G4_001_01_POETRY_EVIDENCE_MASTER.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G4_001_03_EVIDENCE_MATCHING_AND_DUPLICATION_REPORT.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G4_001_04_CHAPTER_EVIDENCE_DISTRIBUTION.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G4_002_03_VARIANTS_AND_READINGS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G4_002_04_ATTRIBUTION_ASSESSMENT_REGISTER.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G4_R02_TEXTUAL_HISTORICAL_MASTER.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G4_R03_REFERENCE_MASTER.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G5_001_06_REDUNDANCY_AND_CONFLICT_REGISTER.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G5_02B_04_EVIDENCE_SCIENTIFIC_AUDIT.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G5_02B_11_ISSUES_AND_BLOCKERS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\NARRATIVE_VARIANTS_REGISTER_V2.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\POETRY_EVIDENCE_MASTER.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\POETRY_EVIDENCE_MASTER_V2.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\PROJECT_FINAL_ACCEPTANCE_REGISTER.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\README.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\SHAMELA_MASTER_CATALOG.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\_MANIFEST.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\05_PRE_PROJECT_AUDIT\README.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\05_PRE_PROJECT_AUDIT\_MANIFEST.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\06_G1_G2_HISTORY\README.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\06_G1_G2_HISTORY\_MANIFEST.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\BASELINE_VERIFICATION_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\BIBLIOGRAPHY_AUDIT_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\FOOTNOTES_AUDIT_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\FULL_REFERENCES_AUDIT_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G1-001_ASSET_IDENTITY_AUDIT.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G1_002R_01_REFERENCE_VERSION_VERIFICATION.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G2_001R_01_DELIVERABLES_INTEGRITY_AUDIT.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G2_001R_02_STUDIES_VERIFICATION_AUDIT.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G2_001R_03_RELEVANCE_AND_CLASSIFICATION_AUDIT.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G2_002_02_STUDIES_VERIFICATION_AND_COMPARISON.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G3_001_01_REFERENCE_FILE_SHA256_VERIFICATION.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4-QA01_SPOT_CHECK_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4-QA02_TECHNICAL_INTEGRITY_AUDIT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4-QA03_QUALITY_DATA_VERIFICATION.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_000_READINESS_AND_PREREQUISITES_AUDIT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_001_05_G4_001_COMPLETION_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_001_EVIDENCE_RECONCILIATION\README.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_001_VERIFICATION_REPORT.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_002_TEXTUAL_HISTORICAL_VERIFICATION\README.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_003_REFERENCE_VERIFICATION\README.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_004_CULTURAL_ANALYSIS\README.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_005_CH00_PRELIMINARY_DOSSIER.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_005_CH01_RELIGIOUS_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_005_CH02_SOCIAL_ETHICAL_DOSSIER.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_005_CH03_POLITICAL_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_005_CH04_ECONOMIC_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_005_CH05_TRIBAL_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_005_CH06_GENDER_POWER_DOSSIER.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_005_CH07_SYMBOLIC_IMAGINARY_DOSSIER.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_005_CH08_MARTIAL_DISCOURSE_DOSSIER.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_005_CHAPTER_EVIDENCE_PACKAGES\README.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_005_COMPLETION_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_AUDIT_01_FILE_MANIFEST.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_AUDIT_01_FILE_MANIFEST.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_AUDIT_02_EVIDENCE_STATISTICS.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_AUDIT_02_RECORD_VALIDATION.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_AUDIT_03_UNRESOLVED_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_AUDIT_05_REFERENCES_VERIFICATION.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_AUDIT_06_CULTURAL_ANALYSIS.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_AUDIT_07_CHAPTER_EVIDENCE_PACKAGES.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_AUDIT_08_PRE_ISSUES.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_AUDIT_09_QA_RECONCILIATION.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_AUDIT_10_INVENTORY_SHA256.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_CLOSURE_AUDIT\README.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_CLOSURE_AUDIT_FINAL_REPORT.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_CLOSURE_AUDIT_FINAL_REPORT.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_DELIVERABLES_MANIFEST.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_FINAL_COMPLETION_AND_ACCEPTANCE_REPORT.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_QUALITY_CONTROL_AND_CORRECTION_LOG.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_R01_DECISION_REQUIRED.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_R01_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_R01_RECONCILIATION_REPORT.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_R01_SUMMARY.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_R02_SUMMARY.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_R02_UNRESOLVED_RECORDS.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_R02_VERIFICATION_REPORT.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_R03_REFERENCE_AUDIT.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_R03_SUMMARY.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_R04_CULTURAL_ANALYSIS_AUDIT.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_R04_CULTURAL_ANALYSIS_REPORT.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_R04_DOCUMENTATION_GAPS.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_R04_RESEARCHER_DECISIONS.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_R04_SOURCE_TRACEABILITY.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_R04_SUMMARY.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_REMEDIATION\README.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G5_02B_01_GLYPH_SHIFT_AUDIT_REPORT.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G5_02B_01_PROJECT_ARTIFACT_AUDIT.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G5_02B_05_CULTURAL_CLAIMS_AUDIT.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G5_02B_08_G4_DEPENDENCY_AUDIT.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\MARGINALIA_EXACT_MATCH_AUDIT.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\MASTER_AUDIT_V1.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\POETRY_EVIDENCE_AUDIT_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\PRE-004_SHA_AUDIT.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\QA-02_REFERENCES_AUDIT.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\README.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\REFERENCE_VERSION_FINAL_VERIFICATION.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\SAMPLE_10_FINAL_VERIFICATION.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\SAMPLE_10_REAUDIT_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\SAMPLE_10_SCIENTIFIC_AUDIT.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\SHA256_AUDIT_BASELINE.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\_MANIFEST.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\g4_001_data.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\g4_001_final_report.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\g4_cols_output.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\g4_prompt_extracted.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\08_G5_THESIS_DEVELOPMENT\README.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\08_G5_THESIS_DEVELOPMENT\_MANIFEST.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\09_G6_SUBMISSION_AND_DEFENSE\README.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\09_G6_SUBMISSION_AND_DEFENSE\_MANIFEST.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\'import os**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\-خطة البحث عبدالرحمن سليمان - قابلة للتعديل-١.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\.f2py_f2cmap**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\.gitignore**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\.rels**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\.~lock.الفصل الثامن نسخه نها~ئيه.docx#**: 1 files | .docx#:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\.~lock.مراجع الفصل 8.docx#**: 1 files | .docx#:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\.~lock.مسودة الفصل 8.docx#**: 1 files | .docx#:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\00_FULL_SCAN_DATA.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\00_FULL_SCAN_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\01_REORGANIZE_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\01_التمهيد_التوثيقي_والمنهجي.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\02_MOVE_FILES_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\03_DUPLICATE_FOLDERS_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx.bak_phase2**: 1 files | .bak_phase2:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\04_DELETE_DUPLICATES_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\04_الفصل_الثالث_النسق_السياسي.docx.bak_phase2**: 1 files | .bak_phase2:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\05_FINAL_ORGANIZATION_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\05_الفصل_الرابع_النسق_الاقتصادي.docx.bak_phase2**: 1 files | .bak_phase2:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\06_DELETE_ALL_DUPLICATES_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\07_CLEAN_ROOT_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\08_ARCHIVE_EMPTY_FOLDERS_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\09_REMOVE_EMPTY_FOLDERS_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\=**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\AB.inc**: 1 files | .inc:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\ACT**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\AGENTS.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\AGENT_WORKSPACE_INDEX.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\ANOMALIES_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\API_CHANGES.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\APPROVAL_GATE_CHECKLIST.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\APPROVAL_GATE_FILE_MANIFEST.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\APPROVED_LIBRARY_CANDIDATES.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\AUTHORS.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\AUTHORS.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Abidjan**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Accra**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Acre**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Adak**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Addis_Ababa**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Adelaide**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Aden**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Alaska**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Aleutian**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Algiers**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Almaty**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Amman**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Amsterdam**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Anadyr**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Anchorage**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Andorra**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Anguilla**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Antananarivo**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Antigua**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Apia**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Aqtau**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Aqtobe**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Araguaina**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Arizona**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Aruba**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Ashgabat**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Ashkhabad**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Asmara**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Asmera**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Astrakhan**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Asuncion**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Athens**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Atikokan**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Atka**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Atlantic**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Atyrau**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Auckland**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Azores**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\BIBLIOGRAPHY_MATCH_REPORT.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\BOTTLENECK_LICENCE**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Baghdad**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Bahia**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Bahia_Banderas**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Bahrain**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\BajaNorte**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\BajaSur**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Baku**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Bamako**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Bangkok**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Bangui**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Banjul**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Barbados**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Barnaul**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Beirut**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Belem**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Belfast**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Belgrade**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Belize**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Berlin**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Bermuda**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Beulah**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Bishkek**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Bissau**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Blanc-Sablon**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Blantyre**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Boa_Vista**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Bogota**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Boise**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Bougainville**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Bratislava**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Brazzaville**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Brisbane**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Broken_Hill**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Brunei**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Brussels**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Bucharest**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Budapest**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Buenos_Aires**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Bujumbura**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Busingen**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\CET**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\CHANGE_HISTORY_LOG.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\CHAPTER_STATUS_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\CONTENT_DUPLICATES_DATA.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\CONTENT_DUPLICATES_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\COPYING**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\CST6CDT**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Cairo**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Calcutta**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Cambridge_Bay**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Campo_Grande**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Canary**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Canberra**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Cancun**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Cape_Verde**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Caracas**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Casablanca**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Casey**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Catamarca**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Cayenne**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Cayman**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Center**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Central**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Ceuta**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Chagos**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Chatham**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Chicago**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Chihuahua**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Chisinau**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Chita**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Choibalsan**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Chongqing**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Christmas**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Chungking**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Chuuk**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Ciudad_Juarez**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Cocos**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Colombo**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\ComodRivadavia**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Comoro**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Conakry**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Continental**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Copenhagen**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Coral_Harbour**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Cordoba**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Costa_Rica**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Coyhaique**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Creston**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Cuba**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Cuiaba**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Curacao**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Currie**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\DATEUTIL_LICENSE**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\DELETE_DUPLICATES_DATA.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\DELETE_DUPLICATES_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\DELVEWHEEL**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Dacca**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Dakar**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Damascus**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Danmarkshavn**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Dar_es_Salaam**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Darwin**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Davis**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Dawson**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Dawson_Creek**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\DeNoronha**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Denver**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Detroit**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Dhaka**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Dili**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Djibouti**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Dominica**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Douala**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Dubai**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Dublin**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\DumontDUrville**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Dushanbe**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\EET**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\ENVIRONMENT_CHECK.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\EST**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\EST5EDT**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\EXECUTION_REPORT_G0-001.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\EXEC_SUMMARY_G0-001.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\East**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\East-Indiana**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Easter**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\EasterIsland**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Eastern**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Edmonton**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Efate**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Egypt**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Eire**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Eirunepe**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\El_Aaiun**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\El_Salvador**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Enderbury**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Ensenada**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Eucla**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\FILE_INTEGRITY_REPORT.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\FILE_INVENTORY.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\FILE_INVENTORY.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\FILE_INVENTORY_DEDUPED.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\FILE_SHA256.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\FILE_SHA256.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\FILE_SHA256_DEDUPED.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\FILE_STATUS_REPORT.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\FINAL_LIBRARY_SELECTION_REVIEW.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\FINAL_THESIS_STRUCTURE_AND_CHAPTER_MAP.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Factory**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Faeroe**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Fakaofo**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Famagusta**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Faroe**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Fiji**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Fort_Nelson**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Fort_Wayne**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Fortaleza**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Freetown**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Funafuti**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G0-002_ASSET01.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G0-002_ASSET02.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G0-002_ASSET03.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G0-002_ASSET04.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G0-002_ASSET05.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G0-002_ASSET06.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G0-002_ASSET07.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G0-002_ASSET08.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G0-002_ASSET09.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G0-002_EXEC_SUMMARY.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G0-002_HEADERS.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G0_ASSET_MANIFEST_V1.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G0_FINAL_CLOSURE_SUMMARY.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G0_GATE_CLOSURE_REPORT.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G0_GATE_STATUS.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G1-001_BASELINE_AND_STRUCTURE.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G1-001_EXECUTION_LOG.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G1-001_EXECUTION_REPORT.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G1-001_EXEC_SUMMARY.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G1-002_EXECUTION_LOG.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G1_002R_02_PREVIOUS_DIAGNOSIS_REVALIDATION.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G1_002R_04_CHAPTER_CONSISTENCY_MATRIX.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G1_002R_07_RESEARHDR_DECISION_REPORT.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G1_002R_08_EXECUTION_LOG.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G1_002_03_RESEARCH_PLAN_EXECUTION_MATRIX.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G1_002_06_FOOTNOTES_BIBLIOGRAPHY_DIAGNOSTIC.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G1_002_08_CHAPTER_COMPLETENESS_MATRIX.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G1_002_09_EXECUTION_AND_EVIDENCE_LOG.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G1_G2_G3_CROSS_GATE_TRACEABILITY.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G1_RESEARCH_PLAN_DIAGNOSTIC_REPORT.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001R_01_COPY.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001R_02_COPY.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001R_03_COPY.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001R_04_COMPARATIVE_MATRIX_VALIDATION.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001R_04_COPY.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001R_05_COPY.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001R_05_RESEARCH_GAP_CRITICAL_REVIEW.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001R_06_COPY.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001R_06_SCIENTIFIC_CONTRIBUTION_REVIEW.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001R_07_COPY.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001R_08_COPY.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001R_08_Corrections_and_Unresolved_Issues.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001R_09_COPY.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001R_09_FINAL_G2_REVIEW_DECISION.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001R_10_COPY.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001R_10_EXECUTION_LOG.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_01_COPY.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_02_COPY.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_02_SEARCH_STRATEGY_AND_KEYWORDS.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_03_COPY.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_04_COPY.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_05_COPY.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_05_DIRECT_STUDIES_ANALYSIS.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_06_COMPARATIVE_STUDIES_MATRIX.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_06_COPY.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_07_COPY.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_07_RESEARCH_GAP_ANALYSIS.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_08_COPY.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_08_SCIENTIFIC_CONTRIBUTION_ASSESSMENT.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_09_COPY.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_09_RESEARCH_EVIDENCE_LOG.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_10_COPY.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_11_COPY.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_11_LIMITATIONS_AND_UNRESOLVED_QUESTIONS.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_12_COPY.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_12_G2_INITIAL_GATE_DECISION.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_13_COPY.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_001_13_EXECUTION_LOG.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_002_01_COPY.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_002_01_DIRECT_STUDIES_CRITICAL_ANALYSIS.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_002_02_COPY.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_FINAL_CORRECTED_COMPARATIVE_MATRIX.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_FINAL_CORRECTED_DIRECT_STUDIES_ANALYSIS.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G2_FINAL_EVIDENCE_AND_LIMITATIONS_LOG.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G3_001_03_CRITICAL_COMPARATIVE_ANALYSIS_REPORT.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G3_001_04_RESEARCH_GAP_AND_CONTRIBUTION_STATEMENT.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G3_001_06_G3_GATE_COMPLETION_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G3_002_01_FINAL_METHODOLOGICAL_PROTOCOL.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G3_002_02_OPERATIONAL_METHODOLOGY_MATRIX.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G3_002_04_METHODOLOGY_PILOT_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G3_002_05_METHOD_TO_CHAPTER_TRACEABILITY.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G3_002_06_METHOD_DECISIONS_AND_LIMITATIONS_LOG.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G3_002_07_G3_GATE_FINAL_COMPLETION_REPORT.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_001_00_READINESS_GATE_REPORT.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_001_01_CLASSIFICATION_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_001_01_PARAGRAPH_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_001_01_PARAGRAPH_INVENTORY_CLASSIFIED.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_001_02_PARAGRAPH_DECISION_MATRIX.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_001_04_REBUILD_QUEUE.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_001_05_APPROVED_CONTENT_TO_RETAIN.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_001_07_FINAL_DIAGNOSTIC_REPORT.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_001_07_FINAL_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_02B_01_EXECUTION_LOG.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_02B_02_REFERENCE_AUTHORITY_REPORT.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_02B_02_REFERENCE_COMPARISON.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_02B_03_PARAGRAPH_CROSSWALK.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_02B_03_PILOT_SECTION_REEXTRACTION.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_02B_04_intermediate.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_02B_05_intermediate.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_02B_06_VALIDATED_DECISION_MATRIX.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_02B_06_intermediate.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_02B_07_STATISTICS_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_02B_07_intermediate.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_02B_09_METHODOLOGY_STRESS_TEST.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_02B_10_DIAGNOSTIC_SCHEMA.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_02B_10_UNIFIED_DIAGNOSTIC_PROTOCOL.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_02B_12_FINAL_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_02B_13_EXECUTION_LOG.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\G5_02B_paras_intermediate.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GB**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GB-Eire**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT+0**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT+1**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT+10**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT+11**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT+12**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT+2**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT+3**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT+4**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT+5**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT+6**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT+7**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT+8**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT+9**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT-0**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT-1**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT-10**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT-11**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT-12**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT-13**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT-14**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT-2**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT-3**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT-4**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT-5**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT-6**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT-7**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT-8**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT-9**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\GMT0**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Gaborone**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Galapagos**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Gambier**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Gaza**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\General**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Gibraltar**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Glace_Bay**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Godthab**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Goose_Bay**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Grand_Turk**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Greenwich**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Grenada**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Guadalcanal**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Guadeloupe**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Guam**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Guatemala**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Guayaquil**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Guernsey**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Guyana**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\HAVEN_LICENSE**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\HAVEN_MIT**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\HST**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Halifax**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Harare**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Harbin**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Havana**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Hawaii**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Hebron**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Helsinki**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Hermosillo**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Ho_Chi_Minh**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Hobart**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Hong_Kong**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Hongkong**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Honolulu**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Hovd**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\INSTALLER**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Iceland**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Indiana-Starke**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Indianapolis**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Inuvik**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Iqaluit**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Iran**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Irkutsk**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Isle_of_Man**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Israel**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Istanbul**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Jakarta**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Jamaica**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Jan_Mayen**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Japan**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Jayapura**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Jersey**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Jerusalem**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Johannesburg**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Johnston**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Juba**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Jujuy**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Juneau**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\KLIB_LICENSE**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kabul**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kaliningrad**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kamchatka**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kampala**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kanton**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Karachi**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kashgar**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kathmandu**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Katmandu**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kerguelen**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Khandyga**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Khartoum**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kiev**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kigali**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kinshasa**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kiritimati**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kirov**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Knox**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Knox_IN**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kolkata**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kosrae**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kralendijk**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Krasnoyarsk**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kuala_Lumpur**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kuching**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kuwait**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kwajalein**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Kyiv**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\LHI**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\LICENCE.python**: 1 files | .python:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\LICENCE.rst**: 1 files | .rst:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\LICENSE**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\LICENSE-APACHE**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\LICENSE-BOOST**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\LICENSE-MIT**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\LICENSE.APACHE**: 1 files | .apache:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\LICENSE.BSD**: 1 files | .bsd:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\LICENSE.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\LICENSE.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\LICENSES.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\LICENSE_APACHE**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\La_Paz**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\La_Rioja**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Lagos**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Libreville**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Libya**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Lima**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Lindeman**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Lisbon**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Ljubljana**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Lome**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\London**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Longyearbyen**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Lord_Howe**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Los_Angeles**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Louisville**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Lower_Princes**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Luanda**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Lubumbashi**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Lusaka**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Luxembourg**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\MANIFEST_SUMMARY.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\MARGINALIA_ANOMALIES.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\MARGINALIA_COMPLETENESS_SUMMARY.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\MARGINALIA_FINAL_STATISTICS.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\MARGINALIA_VALIDATION_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\MET**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\METADATA**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\METHODOLOGY_APPROVAL_RECOMMENDATION.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\METHODOLOGY_CLARIFICATION.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\METHODOLOGY_FINAL_APPROVAL_REQUEST.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\METHODOLOGY_GAPS_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\METHODOLOGY_V2_APPROVAL_DOSSIER.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\METHODOLOGY_V2_FINAL_APPROVAL_REQUEST.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\MISSING_ASSETS_REGISTER.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\MISSING_REFERENCES.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\MST**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\MST7MDT**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\MUSL_LICENSE**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Macao**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Macau**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Maceio**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Macquarie**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Madeira**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Madrid**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Magadan**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Mahe**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Majuro**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Makassar**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Malabo**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Maldives**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Malta**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Managua**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Manaus**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Manila**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Maputo**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Marengo**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Mariehamn**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Marigot**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Marquesas**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Martinique**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Maseru**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Matamoros**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Mauritius**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Mawson**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Mayotte**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Mazatlan**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Mbabane**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\McMurdo**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Melbourne**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Mendoza**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Menominee**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Merida**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Metlakatla**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Mexico_City**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Michigan**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Microsoft Word Document جديد.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Midway**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Minsk**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Miquelon**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Mogadishu**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Monaco**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Moncton**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Monrovia**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Monterrey**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Montevideo**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Monticello**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Montreal**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Montserrat**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Moscow**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Mountain**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Muscat**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\NSW**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\NUMPY_LICENSE**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\NZ**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\NZ-CHAT**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Nairobi**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Nassau**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Nauru**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Navajo**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Ndjamena**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\New_Salem**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\New_York**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Newfoundland**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Niamey**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Nicosia**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Nipigon**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Niue**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Nome**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Norfolk**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Noronha**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\North**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Nouakchott**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Noumea**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Novokuznetsk**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Novosibirsk**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Nuuk**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Ojinaga**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Omsk**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Oral**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Oslo**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Ouagadougou**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PACKAGING_LICENSE**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PARENT_FOLDERS_COMPARE_DATA.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PARENT_FOLDERS_COMPARE_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\POETRY_EVIDENCE_METHODOLOGY.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\POETRY_EVIDENCE_PROGRESS_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PRC**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PRE-001_ASSET_INTEGRITY.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PRE-001_ASSET_INTEGRITY_FIXED.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PRE-002_REF_CONSISTENCY.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PRE-003_CHAPTER_COMPLETE.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PRE-005_NO_MODIFICATION.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PRE-006_METADATA.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PRE-007_TRACEABILITY.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PRE-008_EVIDENCE.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PRE-009_MERGE.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PRE-010_ENV.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PRE_CLOSURE_JSON.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PRE_CLOSURE_SUMMARY.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PRE_CLOSURE_TABLE.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PROJECT_ACTUAL_FILE_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PROJECT_BASELINE_SUMMARY.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PROJECT_DISCREPANCIES_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PROJECT_FINAL_VALIDATION_EXECUTION_LOG.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PROJECT_FINAL_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PROJECT_INVENTORY.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PROJECT_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PROJECT_SHA256_MANIFEST.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PSF_LICENSE**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PST8PDT**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PYPERCLIP_LICENSE**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\PYUPGRADE_LICENSE**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Pacific**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Pago_Pago**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Palau**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Palmer**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Panama**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Pangnirtung**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Paramaribo**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Paris**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Perth**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Petersburg**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Phnom_Penh**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Phoenix**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Pitcairn**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Podgorica**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Pohnpei**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Poland**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Ponape**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Pontianak**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Port-au-Prince**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Port_Moresby**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Port_of_Spain**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Porto-Novo**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Porto_Acre**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Porto_Velho**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Portugal**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Prague**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Privacy.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Puerto_Rico**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Punta_Arenas**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Pyongyang**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\QA-01_SCIENTIFIC_REVIEW.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\QA-03_LANGUAGE_REVIEW.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\QA-04_TECHNICAL_FORMATTING.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\QA-05_FINAL_REPORT.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Qatar**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Qostanay**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Queensland**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Qyzylorda**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\README.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\README.rst**: 1 files | .rst:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\README.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\RECORD**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\REFERENCES_DETAILED.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\REFERENCES_EXTRACTED.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\REFERENCES_SUMMARY.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\REFERENCE_CANDIDATES.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\REQUESTED**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\REVISED_METHODOLOGY_V2.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\RNG2Schtrn.xsl**: 1 files | .xsl:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\ROC**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\ROK**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Rainy_River**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Rangoon**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Rankin_Inlet**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Rarotonga**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Recife**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Regina**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Resolute**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Reunion**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Reykjavik**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Riga**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Rio_Branco**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Rio_Gallegos**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Riyadh**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Rome**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Rosario**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Rothera**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\SAS7BDAT_LICENSE**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\SCAN_INVENTORY_DATA.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\SCAN_INVENTORY_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\SHA256_REFERENCE_CANDIDATES.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\SHAMELA_INVENTORY_SUMMARY.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\STATISTICAL_CONSISTENCY_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\STATSBASE_JL_LICENSE**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Saigon**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Saipan**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Sakhalin**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Salta**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Samara**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Samarkand**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Samoa**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\San_Juan**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\San_Luis**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\San_Marino**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Santa_Isabel**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Santarem**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Santiago**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Santo_Domingo**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Sao_Paulo**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Sao_Tome**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Sarajevo**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Saratov**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Saskatchewan**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Scoresbysund**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Seoul**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Shanghai**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Shiprock**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Simferopol**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Singapore**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Sitka**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Skopje**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Sofia**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\South**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\South_Georgia**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\South_Pole**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Srednekolymsk**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\St_Barthelemy**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\St_Helena**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\St_Johns**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\St_Kitts**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\St_Lucia**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\St_Thomas**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\St_Vincent**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Stanley**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Stockholm**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Swift_Current**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Sydney**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Syowa**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\THESIS_LIBRARY_COMPLETION_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\THESIS_LIBRARY_COPY_LOG.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\THESIS_LIBRARY_SHA256_MANIFEST.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\THESIS_LIBRARY_STRUCTURE_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\THESIS_MARGINALIA_REFERENCES.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tahiti**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Taipei**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tallinn**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tarawa**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tashkent**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tasmania**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tbilisi**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tegucigalpa**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tehran**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tel_Aviv**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tell_City**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Thimbu**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Thimphu**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\ThirdPartyNotices.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Thule**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Thunder_Bay**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tijuana**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Timbuktu**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tirane**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tiraspol**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tokyo**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tomsk**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tongatapu**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Toronto**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tortola**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tripoli**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Troll**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Truk**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tucuman**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Tunis**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Turkey**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\UCT**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\ULTRAJSON_LICENSE**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\UPDATED_MISSING_REGISTER_G0-002.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\UTC**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Ujung_Pandang**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Ulaanbaatar**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Ulan_Bator**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Ulyanovsk**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Universal**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Urumqi**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Ushuaia**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Ust-Nera**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Uzhgorod**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\VERIFY_PHASE0.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Vaduz**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Vancouver**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Vatican**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Vevay**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Victoria**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Vienna**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Vientiane**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Vilnius**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Vincennes**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Virgin**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Vladivostok**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Volgograd**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Vostok**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\W-SU**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\WET**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\WHEEL**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\WITNESS_2_FINAL_REVIEW.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\WITNESS_53_FINAL_REVIEW.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\WORKSPACE_ORGANIZATION_INVENTORY.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\WORKSPACE_REORGANIZATION_BACKUP**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\WORK_SUMMARY.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Wake**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Wallis**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Warsaw**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\West**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Whitehorse**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Winamac**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Windhoek**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Winnipeg**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\XSD2Schtrn.xsl**: 1 files | .xsl:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\XSIMD_LICENSE**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Yakutat**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Yakutsk**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Yancowinna**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Yangon**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Yap**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Yekaterinburg**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Yellowknife**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Yerevan**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Yukon**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Zagreb**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Zaporozhye**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Zulu**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\Zurich**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\[Content_Types].xml**: 1 files | .xml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\_MANIFEST.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\__multiarray_api.c**: 1 files | .c:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\__ufunc_api.c**: 1 files | .c:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\accesstype.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\activate**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\activate.fish**: 1 files | .fish:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\agent_config.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\antigravity.yaml**: 1 files | .yaml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\app.xml**: 1 files | .xml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\assignOnlyModule.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\atlas.dat.gz**: 1 files | .gz:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\block.f**: 1 files | .f:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\bom.cdx.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\book_mapping.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\cacert.pem**: 1 files | .pem:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\chapter_structure.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\char.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\common_with_division.f**: 1 files | .f:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\complex_struct_compat.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\complex_struct_compat.pyf**: 1 files | .pyf:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\constant_array.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\constant_both.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\constant_compound.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\constant_integer.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\constant_non_compound.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\constant_real.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\core.xml**: 1 files | .xml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\coreml_supported_mlprogram_ops.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\coreml_supported_neuralnetwork_ops.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\data.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\data_common.f**: 1 files | .f:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\data_multiplier.f**: 1 files | .f:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\data_stmts.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\data_with_comments.f**: 1 files | .f:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\datonly.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\default-comments.xml**: 1 files | .xml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\default-footer.xml**: 1 files | .xml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\default-header.xml**: 1 files | .xml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\default-settings.xml**: 1 files | .xml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\default-styles.xml**: 1 files | .xml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\default.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\document.xml**: 1 files | .xml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\document.xml.rels**: 1 files | .rels:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\docx_analysis.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\dragon4_LICENSE.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\entry_points.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\extraction_output.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\f77comments.f**: 1 files | .f:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\f77fixedform.f95**: 1 files | .f95:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\f90continuation.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\file_inventory_raw.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\files_list.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\fixed_string.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\fontTable.xml**: 1 files | .xml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\foo.f**: 1 files | .f:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\foo.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\foo77.f**: 1 files | .f:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\foo90.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\foo_deps.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\foo_fixed.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\foo_free.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\foo_mod.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\foo_use.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\fortranobject.c**: 1 files | .c:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\funcfortranname.f**: 1 files | .f:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\funcfortranname.pyf**: 1 files | .pyf:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\g1_inventory.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\g2_inventory.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\g3_inventory.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\generate_umath_validation_data.cpp**: 1 files | .cpp:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\generator_pcg64_np121.pkl.gz**: 1 files | .gz:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\generator_pcg64_np126.pkl.gz**: 1 files | .gz:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh15035.f**: 1 files | .f:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh17797.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh17859.f**: 1 files | .f:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh18335.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh18403_mod.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh19161.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh21665.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh22648.pyf**: 1 files | .pyf:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh23533.f**: 1 files | .f:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh23598.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh23598Warn.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh23879.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh24008.f**: 1 files | .f:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh24662.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh25211.f**: 1 files | .f:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh25211.pyf**: 1 files | .pyf:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh25286.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh25286.pyf**: 1 files | .pyf:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh25286_bc.pyf**: 1 files | .pyf:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh26681.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh27697.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh2848.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gh_22819.pyf**: 1 files | .pyf:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gl1.gpickle.bz2**: 1 files | .bz2:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\global_config.yaml**: 1 files | .yaml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\gw1.gpickle.bz2**: 1 files | .bz2:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\hi77.f**: 1 files | .f:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\hiworld.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\html.tpl**: 1 files | .tpl:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\html_style.tpl**: 1 files | .tpl:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\html_table.tpl**: 1 files | .tpl:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\incfile.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\inout.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\inspect2_report.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\inspect3_report.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\inspect4_report.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\inspect5_report.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\inventory_raw.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\iso-schematron.rng**: 1 files | .rng:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\iso3166.tab**: 1 files | .tab:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\isoCtests.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\isoFortranEnvMap.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\iso_abstract_expand.xsl**: 1 files | .xsl:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\iso_dsdl_include.xsl**: 1 files | .xsl:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\iso_r01_s80.A99**: 1 files | .a99:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\iso_r01_s80.B99**: 1 files | .b99:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\iso_schematron_message.xsl**: 1 files | .xsl:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\iso_schematron_skeleton_for_xslt1.xsl**: 1 files | .xsl:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\iso_svrl_for_xslt1.xsl**: 1 files | .xsl:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\issue_20853.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\item1.xml**: 1 files | .xml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\item1.xml.rels**: 1 files | .rels:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\itemProps1.xml**: 1 files | .xml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\latex.tpl**: 1 files | .tpl:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\latex_longtable.tpl**: 1 files | .tpl:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\latex_table.tpl**: 1 files | .tpl:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\layout_imf1.yaml**: 1 files | .yaml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\layout_rf2.4.1+imf1.yaml**: 1 files | .yaml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\layout_rf2.4.1.yaml**: 1 files | .yaml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\leapseconds**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\limited_api.c**: 1 files | .c:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\list.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\lower_f2py_fortran.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\mcp_config.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\meson.build**: 1 files | .build:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\meson.build.template**: 1 files | .template:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\mod_derived_types.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\module_data_docstring.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\mt19937-testset-1.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\mt19937-testset-2.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\netgen-2.gpickle.bz2**: 1 files | .bz2:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\new-mcp-server-1.yaml**: 1 files | .yaml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\new-mcp-server.yaml**: 1 files | .yaml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\new-rule.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\nnapi_supported_ops.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\numbering.xml**: 1 files | .xml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\numpy.pc**: 1 files | .pc:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\operators.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\output_apply.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\pcg64-testset-1.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\pcg64-testset-2.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\pcg64dxsm-testset-1.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\pcg64dxsm-testset-2.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\philox-testset-1.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\philox-testset-2.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\pillow-13.0.0.cdx.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\plan_text.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\precision.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\privatemod.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\publicmod.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\pubprivmod.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\py.typed**: 1 files | .typed:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\recarray_from_file.fits**: 1 files | .fits:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\ref_thesis.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\research_constitution.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\results.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\scalar_string.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\settings.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\settings.xml**: 1 files | .xml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\sfc64-testset-1.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\sfc64-testset-2.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\sfc64_np126.pkl.gz**: 1 files | .gz:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\si2_b06_m200.A99**: 1 files | .a99:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\si2_b06_m200.B99**: 1 files | .b99:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\size.inf**: 1 files | .inf:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\string.f**: 1 files | .f:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\string.tpl**: 1 files | .tpl:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\styles.xml**: 1 files | .xml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\stylesWithEffects.xml**: 1 files | .xml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\subrout.f**: 1 files | .f:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\subrout.pyf**: 1 files | .pyf:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\summary.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\summary_final.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\test.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\theme1.xml**: 1 files | .xml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\top_level.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\two_mods_with_no_public_entities.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\two_mods_with_one_public_routine.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\typst.tpl**: 1 files | .tpl:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\tzdata.zi**: 1 files | .zi:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-README.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-arccos.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-arccosh.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-arcsin.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-arcsinh.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-arctan.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-arctanh.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-cbrt.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-cos.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-cosh.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-exp.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-exp2.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-expm1.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-log.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-log10.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-log1p.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-log2.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-sin.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-sinh.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-tan.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\umath-validation-set-tanh.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\unicode_comment.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\use_data.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\use_modules.f90**: 1 files | .f90:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\vendor.txt**: 1 files | .txt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\webSettings.xml**: 1 files | .xml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\wlm3.gpickle.bz2**: 1 files | .bz2:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\wrapmodule.c**: 1 files | .c:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\zone.tab**: 1 files | .tab:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\zone1970.tab**: 1 files | .tab:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\zonenow.tab**: 1 files | .tab:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\zones**: 1 files | (none):1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\الباب الثاني - الفصل ٥ - نسخ_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\الباب الثاني - الفصل ٥_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\الباب الثاني الفصل السابع .xml**: 1 files | .xml:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\الباب الثاني الفصل السابع7  _DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\الباب الثاني الفصل السابع_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\الباب الثاني الفصل السادس_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\التمهيد(١)-1.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\الخطة والاطروحه كامله.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\الفصل الاول_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\الفصل الثالث_النسق السياسي__DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\الفصل الثالث٣_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\الفصل الثاني٢٢٢٢_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\الفصل الرابع النسق الاقتصادي_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\الفصل الرابع ١_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\النسخة العاملة المعتمدة - مرحلة الإقفال.code-workspace**: 1 files | .code-workspace:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\النسق الديني.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\تقرير توثيق المراجع الشامل والموحد لأطروحة الدكتوراه.odt**: 1 files | .odt:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\تقسيم الرسالة.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\خريطة_أوعية_الشاملة_المعتمدة.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\رسالة الدكتوراه  المادة الأولية.docx**: 1 files | .docx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\سجل_المصادر_والمراجع_المعتمدة_الشامل.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\سجل_النسخة_العاملة_المعتمدة.json**: 1 files | .json:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\سجل_النسخة_العاملة_وحالة_الفصول.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\سجل_حصر_الشواهد_الشعرية_للأطروحة.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx**: 1 files | .xlsx:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\مراجع الفصل 8_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\مراجع الفصل السادس _DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\مسودة الفصل 8_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\10_REPORTS_AND_DASHBOARDS\مسوده الفصل 7_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\90_ARCHIVE\README.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\90_ARCHIVE\_MANIFEST.csv**: 1 files | .csv:1
+- **MASTER_RESEARCH_PROJECT\AGENT_GATEWAY.md**: 1 files | .md:1
+- **MASTER_RESEARCH_PROJECT\AGENT_SESSION_STATE.json**: 1 files | .json:1
+- **README.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\-خطة البحث عبدالرحمن سليمان - قابلة للتعديل-١.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\.~lock.الفصل الثامن نسخه نها~ئيه.docx#**: 1 files | .docx#:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\.~lock.مراجع الفصل 8.docx#**: 1 files | .docx#:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\.~lock.مسودة الفصل 8.docx#**: 1 files | .docx#:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\G3_002_01_FINAL_METHODOLOGICAL_PROTOCOL.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\G3_002_02_OPERATIONAL_METHODOLOGY_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\G3_002_03_STANDARD_EVIDENCE_ANALYSIS_TEMPLATE.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\G3_002_04_METHODOLOGY_PILOT_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\G3_002_05_METHOD_TO_CHAPTER_TRACEABILITY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\G3_002_07_G3_GATE_FINAL_COMPLETION_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY\G3_002_01_FINAL_METHODOLOGICAL_PROTOCOL.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY\G3_002_02_OPERATIONAL_METHODOLOGY_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY\G3_002_03_STANDARD_EVIDENCE_ANALYSIS_TEMPLATE.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY\G3_002_04_METHODOLOGY_PILOT_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY\G3_002_05_METHOD_TO_CHAPTER_TRACEABILITY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY\G3_002_06_METHOD_DECISIONS_AND_LIMITATIONS_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY\G3_002_07_G3_GATE_FINAL_COMPLETION_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_01_CLASSIFICATION_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_01_PARAGRAPH_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_01_PARAGRAPH_INVENTORY_CLASSIFIED.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_02_PARAGRAPH_DECISION_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_04_REBUILD_QUEUE.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_05_APPROVED_CONTENT_TO_RETAIN.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_06_REDUNDANCY_AND_CONFLICT_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_07_FINAL_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الباب الثاني - الفصل ٥ - نسخ_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الباب الثاني - الفصل ٥_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الباب الثاني الفصل السابع7  _DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الباب الثاني الفصل السابع_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الباب الثاني الفصل السادس_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الفصل الاول_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الفصل الثالث_النسق السياسي__DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الفصل الثالث٣_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الفصل الثاني٢٢٢٢_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الفصل الرابع النسق الاقتصادي_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\الفصل الرابع ١_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\مراجع الفصل 8_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\مراجع الفصل السادس _DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\مسودة الفصل 8_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports\مسوده الفصل 7_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\build_g2_corrective.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\analyze_g4.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\analyze_records.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\build_g3_002_01.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\build_g3_002_02.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\build_g3_002_03.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\build_g3_002_04.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\build_g3_002_05.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\build_g3_002_06.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\build_g3_002_07.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\build_g4_006.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\build_g4_006_final.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\build_g4_006_full.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\build_g4_006_g5.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\build_g4_006_part1.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\build_g4_006_qc.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\build_inventory_data.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\build_master_acceptance_register.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\build_validation_core_artifacts.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\check_ahs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\check_paths.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\check_qc.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\check_structure.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\check_val_dir.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\compare_ch7_variants.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\compare_ref_draft.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\data\size.inf**: 1 files | .inf:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\deep_scan.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\explore_paths.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\extract_plan.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\find_all_gate_files.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\find_g2_g3.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\find_manuscript_chapters.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\g4_prompt_extracted.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\generate_final_report_and_log.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\generate_g2_docx.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\generate_g2_matrix_and_log.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\inspect_evidence_data.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\inspect_g1_g3_ref.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\inspect_g2_g3_content.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\inspect_individual_chapters.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\inspect_paths.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\inventory_raw.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\list_target_dir.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\process_g4.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\read_bad_zip.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\read_ch8_desktop.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\read_end_of_thesis.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\read_evidence_xlsx.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\read_fake_docx_xlsx.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\read_g1_r3.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\read_g3_ref.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\read_text_xlsx.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\sample_witnesses.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\verify_all_generated_outputs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\verify_g3_002_outputs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\الباب الثاني - الفصل ٥ - نسخ.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\الباب الثاني - الفصل ٥.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\الباب الثاني الفصل السابع .xml**: 1 files | .xml:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\الباب الثاني الفصل السابع.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\الباب الثاني الفصل السابع7  .docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\الباب الثاني الفصل السادس.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\التمهيد(١)-1.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\الخطة والاطروحه كامله.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\الفصل الاول.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\الفصل الثالث_النسق السياسي_.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\الفصل الثالث٣.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\الفصل الثاني٢٢٢٢.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\الفصل الرابع النسق الاقتصادي.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\الفصل الرابع ١.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النس Craig العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\06_G4_FINAL_QUALITY_CONTROL\G4-QA02_TECHNICAL_INTEGRITY_AUDIT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النس Craig العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\06_G4_FINAL_QUALITY_CONTROL\G4-QA03_QUALITY_DATA_VERIFICATION.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النس Craig العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\06_G4_FINAL_QUALITY_CONTROL\G4_DELIVERABLES_MANIFEST.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النس Craig العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\06_G4_FINAL_QUALITY_CONTROL\G4_FINAL_COMPLETION_AND_ACCEPTANCE_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النس Craig العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\06_G4_FINAL_QUALITY_CONTROL\G4_QUALITY_CONTROL_AND_CORRECTION_LOG.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النس.channels العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\create_g4_005.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسCraig العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\create_g4_qc.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسCraig العاملة المعتمدة - مرحلة الإقفال\الخطة والاطروحه كامله.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\BASELINE_VERIFICATION_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\BIBLIOGRAPHY_AUDIT_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\FOOTNOTES_AUDIT_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\POETRY_EVIDENCE_AUDIT_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\PROJECT_BASELINE_SUMMARY.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\PROJECT_DISCREPANCIES_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_01_REFERENCE_VERSION_VERIFICATION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_02_PREVIOUS_DIAGNOSIS_REVALIDATION.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_03_CHAPTER_EIGHT_COMPLETENESS_AUDIT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_04_CHAPTER_CONSISTENCY_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_05_EVIDENCE_AND_CITATION_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_06_CORRECTED_SCIENTIFIC_GAPS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_07_RESEARHDR_DECISION_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_08_EXECUTION_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\04_G1_CLOSEOUT\extract_content.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\الخطة والاطروحه كامله.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفal\EXEC_SUMMARY_G0-001.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفal\الخطة والاطروحه كامله.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\'import os**: 1 files | (none):1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\BASELINE_VERIFICATION_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\BIBLIOGRAPHY_AUDIT_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\CHAPTER_STATUS_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\PROJECT_BASELINE_SUMMARY.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\PROJECT_DISCREPANCIES_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\PROJECT_INVENTORY.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\PROJECT_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\PROJECT_SHA256_MANIFEST.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE\docx_analysis.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_مراجع_ووثائق_تأطيرية_مساندة\-خطة البحث عبدالرحمن سليمان - قابلة للتعديل-١.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_مراجع_ووثائق_تأطيرية_مساندة\تقرير توثيق المراجع الشامل والموحد لأطروحة الدكتوراه.odt**: 1 files | .odt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_مراجع_ووثائق_تأطيرية_مساندة\تقسيم الرسالة.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_مراجع_ووثائق_تأطيرية_مساندة\مراجع الفصل السادس .docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\01_SCAN_AND_INVENTORY.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\01_SHAMELA_INVENTORY\BIBLIOGRAPHY_MATCH_REPORT.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\01_SHAMELA_INVENTORY\MISSING_REFERENCES.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\01_SHAMELA_INVENTORY\SHAMELA_INVENTORY_SUMMARY.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\01_SHAMELA_INVENTORY\SHAMELA_MASTER_CATALOG.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\01_التمهيد_التوثيقي_والمنهجي.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\02_COMPARE_PARENT_FOLDERS.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\02_RESEARCH_LIBRARY_SELECTION\APPROVED_LIBRARY_CANDIDATES.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\02_RESEARCH_LIBRARY_SELECTION\CORE_RESEARCH_SOURCES.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\02_RESEARCH_LIBRARY_SELECTION\FINAL_LIBRARY_SELECTION_REVIEW.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\02_RESEARCH_LIBRARY_SELECTION\SOURCE_PRIORITY_CLASSIFICATION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\02_الفصل_الأول_النسق_الديني.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_FIND_CONTENT_DUPLICATES.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_METHODOLOGY_APPROVAL_GATE\APPROVAL_GATE_CHECKLIST.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_METHODOLOGY_APPROVAL_GATE\APPROVAL_GATE_FILE_MANIFEST.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_METHODOLOGY_APPROVAL_GATE\METHODOLOGY_V2_APPROVAL_DOSSIER.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_THESIS_RESEARCH_LIBRARY\THESIS_LIBRARY_COMPLETION_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_THESIS_RESEARCH_LIBRARY\THESIS_LIBRARY_COPY_LOG.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_THESIS_RESEARCH_LIBRARY\THESIS_LIBRARY_SHA256_MANIFEST.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_THESIS_RESEARCH_LIBRARY\THESIS_LIBRARY_STRUCTURE_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_DELETE_EXACT_DUPLICATES.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\01_SAMPLE_AUDIT\METHODOLOGY_APPROVAL_RECOMMENDATION.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\01_SAMPLE_AUDIT\METHODOLOGY_GAPS_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\01_SAMPLE_AUDIT\SAMPLE_10_SCIENTIFIC_AUDIT.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_MARGINALIA_AUDIT\MARGINALIA_ANOMALIES.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_MARGINALIA_AUDIT\MARGINALIA_COMPLETENESS_SUMMARY.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_MARGINALIA_AUDIT\MARGINALIA_EXACT_MATCH_AUDIT.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_MARGINALIA_AUDIT\MARGINALIA_VALIDATION_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_REVISED_AUDIT\ATTRIBUTION_EVIDENCE_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_REVISED_AUDIT\METHODOLOGY_FINAL_APPROVAL_REQUEST.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_REVISED_AUDIT\NARRATIVE_VARIANTS_REGISTER_V2.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_REVISED_AUDIT\POETRY_EVIDENCE_MASTER_V2.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_REVISED_AUDIT\REVISED_METHODOLOGY_V2.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_REVISED_AUDIT\SAMPLE_10_REAUDIT_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\02_REVISED_AUDIT\SOURCE_INDEPENDENCE_ANALYSIS.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\POETRY_EVIDENCE_METHODOLOGY.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\POETRY_EVIDENCE_PROGRESS_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_POETRY_EVIDENCE_VERIFICATION\THESIS_MARGINALIA_REFERENCES.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\04_الفصل_الثالث_النسق_السياسي.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\ANOMALIES_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\APPROVAL_GATE_CHECKLIST.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\FULL_REFERENCES_AUDIT_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\MARGINALIA_FINAL_STATISTICS.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\METHODOLOGY_V2_FINAL_APPROVAL_REQUEST.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\REFERENCES_DETAILED.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\REFERENCES_EXTRACTED.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\REFERENCES_SUMMARY.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\STATISTICAL_CONSISTENCY_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\WITNESS_2_FINAL_REVIEW.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\WITNESS_53_FINAL_REVIEW.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_THESIS_FULL_REFERENCES_AUDIT\summary_final.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\05_الفصل_الرابع_النسق_الاقتصادي.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\06_الفصل_الخامس_النسق_القبلي_المضمر.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\AGENTS.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE\00_PROJECT_BASELINE\FOOTNOTES_AUDIT_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE\00_PROJECT_BASELINE\POETRY_EVIDENCE_AUDIT_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE\05_THESIS_FULL_REFERENCES_AUDIT\SAMPLE_10_FINAL_VERIFICATION.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE\=**: 1 files | (none):1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE\FILE_INVENTORY_DEDUPED.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE\list.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\BACKUP_BEFORE_DELETE\map_shamela_books.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\CONTENT_DUPLICATES_DATA.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\CONTENT_DUPLICATES_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\DELETE_DUPLICATES_DATA.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\DELETE_DUPLICATES_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\ENVIRONMENT_CHECK.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\EXECUTION_REPORT_G0-001.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\FILE_INVENTORY.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\FILE_INVENTORY.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\FILE_SHA256.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\FILE_SHA256.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\FILE_SHA256_DEDUPED.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_ASSET01.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_ASSET02.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_ASSET03.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_ASSET04.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_ASSET05.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_ASSET06.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_ASSET07.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_ASSET08.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_ASSET09.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_EXEC_SUMMARY.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0-002_HEADERS.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0_FINAL_CLOSURE_SUMMARY.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0_GATE_CLOSURE_REPORT.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G0_GATE_STATUS.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1-001_ASSET_IDENTITY_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1-001_BASELINE_AND_STRUCTURE.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1-001_EXECUTION_LOG.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1-001_EXECUTION_REPORT.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1-001_EXEC_SUMMARY.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1-002_EXECUTION_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_002_GENERAL_THESIS_DIAGNOSIS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_003_CHAPTER_EIGHT_DIAGNOSIS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_004_FOOTNOTES_AND_EVIDENCE_SAMPLE_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_005_SCIENTIFIC_GAPS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_MANUSCRIPT_STRUCTURE_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_MISSING_EVIDENCE_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_POETRY_EVIDENCE_STRUCTURE_REPORT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G1_RESEARCH_PLAN_DIAGNOSTIC_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_001_VERIFICATION_REPORT.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_01_FILE_MANIFEST.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_01_FILE_MANIFEST.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_02_EVIDENCE_STATISTICS.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_02_RECORD_VALIDATION.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_03_UNRESOLVED_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_05_REFERENCES_VERIFICATION.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_06_CULTURAL_ANALYSIS.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_07_CHAPTER_EVIDENCE_PACKAGES.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_08_PRE_ISSUES.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_09_QA_RECONCILIATION.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_AUDIT_10_INVENTORY_SHA256.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_CLOSURE_AUDIT_FINAL_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_CLOSURE_AUDIT_FINAL_REPORT.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\01_EVIDENCE_RECONCILIATION\G4_R01_DECISION_REQUIRED.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\01_EVIDENCE_RECONCILIATION\G4_R01_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\01_EVIDENCE_RECONCILIATION\G4_R01_RECONCILIATION_REPORT.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\01_EVIDENCE_RECONCILIATION\G4_R01_SUMMARY.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\02_TEXTUAL_HISTORICAL_VERIFICATION\G4_R02_SUMMARY.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\02_TEXTUAL_HISTORICAL_VERIFICATION\G4_R02_TEXTUAL_HISTORICAL_MASTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\02_TEXTUAL_HISTORICAL_VERIFICATION\G4_R02_UNRESOLVED_RECORDS.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\02_TEXTUAL_HISTORICAL_VERIFICATION\G4_R02_VERIFICATION_REPORT.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\03_REFERENCE_VERIFICATION\G4_R03_REFERENCE_AUDIT.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\03_REFERENCE_VERIFICATION\G4_R03_REFERENCE_MASTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\03_REFERENCE_VERIFICATION\G4_R03_SUMMARY.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\04_CULTURAL_ANALYSIS\G4_R04_CULTURAL_ANALYSIS_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\04_CULTURAL_ANALYSIS\G4_R04_CULTURAL_ANALYSIS_REPORT.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\04_CULTURAL_ANALYSIS\G4_R04_DOCUMENTATION_GAPS.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\04_CULTURAL_ANALYSIS\G4_R04_RESEARCHER_DECISIONS.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\04_CULTURAL_ANALYSIS\G4_R04_SOURCE_TRACEABILITY.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_REMEDIATION\04_CULTURAL_ANALYSIS\G4_R04_SUMMARY.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MANIFEST_SUMMARY.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\DECISION_LOG\README.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\G0_ASSET_MANIFEST_V1.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\MASTER_AUDIT_V1.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\FINAL_THESIS_STRUCTURE_AND_CHAPTER_MAP.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\G1_G2_G3_CROSS_GATE_TRACEABILITY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\G2_FINAL_CORRECTED_COMPARATIVE_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\G2_FINAL_CORRECTED_DIRECT_STUDIES_ANALYSIS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\G2_FINAL_EVIDENCE_AND_LIMITATIONS_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\PROJECT_ACTUAL_FILE_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\PROJECT_FINAL_ACCEPTANCE_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\PROJECT_FINAL_VALIDATION_EXECUTION_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\PROJECT_FINAL_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\REFERENCE_VERSION_FINAL_VERIFICATION.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_CONTROL\PROJECT_FINAL_VALIDATION\build_phase1.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\00_G4_READINESS\G4_000_READINESS_AND_PREREQUISITES_AUDIT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\02_G1_002_THESIS_DIAGNOSIS\G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\02_G1_002_THESIS_DIAGNOSIS\G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\02_G1_002_THESIS_DIAGNOSIS\G1_002_03_RESEARCH_PLAN_EXECUTION_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\02_G1_002_THESIS_DIAGNOSIS\G1_002_04_THESIS_LOGICAL_STRUCTURE_MAP.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\02_G1_002_THESIS_DIAGNOSIS\G1_002_05_POETRY_EVIDENCE_DIAGNOSTIC.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\02_G1_002_THESIS_DIAGNOSIS\G1_002_06_FOOTNOTES_BIBLIOGRAPHY_DIAGNOSTIC.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\02_G1_002_THESIS_DIAGNOSIS\G1_002_07_SCIENTIFIC_GAPS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\02_G1_002_THESIS_DIAGNOSIS\G1_002_08_CHAPTER_COMPLETENESS_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\02_G1_002_THESIS_DIAGNOSIS\G1_002_09_EXECUTION_AND_EVIDENCE_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_01_REFERENCE_VERSION_VERIFICATION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_02_PREVIOUS_DIAGNOSIS_REVALIDATION.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_03_CHAPTER_EIGHT_COMPLETENESS_AUDIT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_04_CHAPTER_CONSISTENCY_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION\G1_002R_05_EVIDENCE_AND_CITATION_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\04_LOGS\CHANGE_HISTORY\CHANGE_HISTORY_LOG.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\04_LOGS\FILE_INVENTORY\FILE_INTEGRITY_REPORT.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\04_LOGS\VALIDATION\MISSING_ASSETS_REGISTER.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\02_G3_002_FINAL_METHODOLOGY\G3_002_01_FINAL_METHODOLOGICAL_PROTOCOL.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\02_G3_002_FINAL_METHODOLOGY\G3_002_02_OPERATIONAL_METHODOLOGY_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\02_G3_002_FINAL_METHODOLOGY\G3_002_03_STANDARD_EVIDENCE_ANALYSIS_TEMPLATE.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\02_G3_002_FINAL_METHODOLOGY\G3_002_04_METHODOLOGY_PILOT_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\02_G3_002_FINAL_METHODOLOGY\G3_002_05_METHOD_TO_CHAPTER_TRACEABILITY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\02_G3_002_FINAL_METHODOLOGY\G3_002_06_METHOD_DECISIONS_AND_LIMITATIONS_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\02_G3_002_FINAL_METHODOLOGY\G3_002_07_G3_GATE_FINAL_COMPLETION_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\00_G4_READINESS\G4_000_READINESS_AND_PREREQUISITES_AUDIT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\01_G4_001_EVIDENCE_BASELINE\G4_001_01_POETRY_EVIDENCE_MASTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\01_G4_001_EVIDENCE_BASELINE\G4_001_02_MANUSCRIPT_EVIDENCE_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\01_G4_001_EVIDENCE_BASELINE\G4_001_03_EVIDENCE_MATCHING_AND_DUPLICATION_REPORT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\01_G4_001_EVIDENCE_BASELINE\G4_001_04_CHAPTER_EVIDENCE_DISTRIBUTION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\01_G4_001_EVIDENCE_BASELINE\G4_001_05_G4_001_COMPLETION_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\01_G4_001_EVIDENCE_BASELINE\g4_001_data.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\02_G4_002_TEXTUAL_HISTORICAL_VERIFICATION\BATCH_01_EVD0001_TO_0025\G4_002_03_VARIANTS_AND_READINGS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\02_G4_002_TEXTUAL_HISTORICAL_VERIFICATION\BATCH_01_EVD0001_TO_0025\G4_002_04_ATTRIBUTION_ASSESSMENT_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_CH00_PRELIMINARY_DOSSIER.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_CH01_RELIGIOUS_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_CH02_SOCIAL_ETHICAL_DOSSIER.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_CH03_POLITICAL_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_CH04_ECONOMIC_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_CH05_TRIBAL_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_CH06_GENDER_POWER_DOSSIER.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_CH07_SYMBOLIC_IMAGINARY_DOSSIER.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_CH08_MARTIAL_DISCOURSE_DOSSIER.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\05_G4_005_CHAPTER_DOSSIERS\G4_005_COMPLETION_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\06_G4_FINAL_QUALITY_CONTROL\G4-QA01_SPOT_CHECK_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\06_G4_FINAL_QUALITY_CONTROL\G4_QUALITY_CONTROL_AND_CORRECTION_LOG.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\07_PRODUCTION_PHASE\01_النسخة_المرجعية_المطهرة_لغوياً.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\07_PRODUCTION_PHASE\02_الفصل_السابع_بهوامش_سفلية_رسمية.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\07_PRODUCTION_PHASE\Microsoft Word Document جديد.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_00_READINESS_GATE_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_01_PARAGRAPH_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_02_PARAGRAPH_DECISION_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_03_CHAPTER_DIAGNOSTIC_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_04_REBUILD_QUEUE.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_05_APPROVED_CONTENT_TO_RETAIN.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_06_REDUNDANCY_AND_CONFLICT_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_001_DEVELOPMENTAL_DIAGNOSTIC\G5_001_07_FINAL_DIAGNOSTIC_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5-02B_01_PROJECT_ARTIFACT_AUDIT.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5-02B_02_REFERENCE_AUTHORITY.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5-02B_03_PILOT_REEXTRACT.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5-02B_GLYPH_SHIFT_AUDIT.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_01_EXECUTION_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_01_GLYPH_SHIFT_AUDIT_REPORT.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_01_PROJECT_ARTIFACT_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_02_REFERENCE_AUTHORITY_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_02_REFERENCE_COMPARISON.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_03_PARAGRAPH_CROSSWALK.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_03_PILOT_SECTION_REEXTRACTION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_04_EVIDENCE_SCIENTIFIC_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_04_intermediate.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_05_CULTURAL_CLAIMS_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_05_intermediate.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_06_VALIDATED_DECISION_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_06_intermediate.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_07_STATISTICS_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_07_intermediate.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_08_G4_DEPENDENCY_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_09_METHODOLOGY_STRESS_TEST.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_10_DIAGNOSTIC_SCHEMA.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_10_UNIFIED_DIAGNOSTIC_PROTOCOL.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_11_ISSUES_AND_BLOCKERS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_12_FINAL_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_13_EXECUTION_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\G5_02B_VERIFICATION_AND_PROTOCOL_DESIGN\G5_02B_paras_intermediate.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\WORK_SUMMARY.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\build_g4_001_master.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\check_g4_dirs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\create_g4_dirs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\find_inventory.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\g4_001_part1.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\g4_001_part2a.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\g4_001_part2b.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\g4_002_analyze.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\read_inventory.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\run_check.bat**: 1 files | .bat:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_THESIS_COMPLETE_DRAFT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\METHODOLOGY_CLARIFICATION.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PARENT_FOLDERS_COMPARE_DATA.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PARENT_FOLDERS_COMPARE_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\POETRY_EVIDENCE_MASTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-001_ASSET_INTEGRITY.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-001_ASSET_INTEGRITY_FIXED.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-002_REF_CONSISTENCY.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-003_CHAPTER_COMPLETE.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-004_SHA_AUDIT.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-005_NO_MODIFICATION.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-006_METADATA.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-007_TRACEABILITY.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-008_EVIDENCE.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-009_MERGE.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-010_ENV.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE_CLOSURE_JSON.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE_CLOSURE_SUMMARY.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE_CLOSURE_TABLE.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\QA-01_SCIENTIFIC_REVIEW.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\QA-02_REFERENCES_AUDIT.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\QA-03_LANGUAGE_REVIEW.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\QA-04_TECHNICAL_FORMATTING.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\QA-05_FINAL_REPORT.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\REFERENCE_CANDIDATES.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\SCAN_INVENTORY_DATA.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\SCAN_INVENTORY_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\SHA256_AUDIT.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\SHA256_AUDIT_BASELINE.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\SHA256_REFERENCE_CANDIDATES.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\UPDATED_MISSING_REGISTER_G0-002.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\VERIFY_PHASE0.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\antigravity.yaml**: 1 files | .yaml:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\book_mapping.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\build_g4_001.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\build_master_references.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\build_research_library.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\chapter_structure.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\check_g4_cols.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\check_refs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\classify_sources.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\convert_footnotes.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\convert_footnotes_part2.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\convert_footnotes_v2.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\create_master_v2.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\debug_schema.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\debug_verses.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\expand_shamela_verification.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\export_thesis_refs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\extract_real_refs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\extract_refs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\extraction_output.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\final_review.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\final_review_v2.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\find_abnormal.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\find_files.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\fix_pre001_duplicates.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\g4_001_final_report.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\g4_001_part1.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\g4_001_part2.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\g4_001_part3.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\g4_001_part4.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\g4_001_part5.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\g4_001_part6a.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\g4_001_part6b.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\g4_cols_output.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\generate_catalog.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect2.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect2_report.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect3.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect3_report.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect4.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect4_report.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect5.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect5_report.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect_ch7.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect_env.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect_master.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inspect_records.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\inventory_scanner.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\investigate_dup_paths.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\investigate_duplicates.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\map_shamela_core.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\merge_auto.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\merge_chapters.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\merge_chapters_debug.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\merge_chapters_no_pkg.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\merge_word_com.ps1**: 1 files | .ps1:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\merge_word_com_utf8.ps1**: 1 files | .ps1:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\perform_verification_stub.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\phase0_inventory.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\plan_text.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre000_compare_refs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre001_asset_integrity.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre001_fixed_final.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre002_ref_consistency.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre003_chapter_complete.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre004_sha_audit.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre005_no_mod.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre006_metadata.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre007_traceability.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre008_evidence.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre009_merge.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre010_env.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\pre_closure_report.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\process_batch_1.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\repair_glyphs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\results.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\run_qas.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\run_qqa.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\run_qqa_enhanced.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\shamela_local_engine.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\summary.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\summary_final.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task1_glyph_audit.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task2_part1.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task2_part2.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task2_part2b.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_08.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_09.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_10_protocol.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_10_schema.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_11.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_12.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_13.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_part1.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_part2.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_part2b.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\task_g5_part3.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\test_edit.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\test_footnotes.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\verify_ch7.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\verify_evidences.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\verify_g5_outputs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\verify_output.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\verify_outputs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\verify_phase0.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\work\chapter_structure.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\الباب الثاني الفصل السابع.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\الخطة والاطروحه كامله.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\خريطة_أوعية_الشاملة_المعتمدة.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\سجل_المصادر_والمراجع_المعتمدة_الشامل.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\سجل_النسخة_العاملة_المعتمدة.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\سجل_النسخة_العاملة_وحالة_الفصول.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\سجل_حصر_الشواهد_الشعرية_للأطروحة.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\النسق الديني.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\تقرير توثيق المراجع الشامل والموحد لأطروحة الدكتوراه.odt**: 1 files | .odt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\تقسيم الرسالة.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\حق_structure.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة الدكتوراه  المادة الأولية.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتور0ahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_09_FINAL_G2_REVIEW_DECISION.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_01_COPY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_02_COPY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_03_COPY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_04_COPY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_05_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_06_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_07_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_08_COPY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_09_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001R_10_COPY.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_01_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_02_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_03_COPY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_04_COPY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_05_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_06_COPY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_07_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_08_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_09_COPY.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_10_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_11_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_12_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_001_13_COPY.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_002_01_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\G2_002_02_COPY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_01_THESIS_RESEARCH_IDENTITY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_02_SEARCH_STRATEGY_AND_KEYWORDS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_03_PREVIOUS_STUDIES_MASTER_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_04_SOURCE_VERIFICATION_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_05_DIRECT_STUDIES_ANALYSIS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_06_COMPARATIVE_STUDIES_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_07_RESEARCH_GAP_ANALYSIS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_08_SCIENTIFIC_CONTRIBUTION_ASSESSMENT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_09_RESEARCH_EVIDENCE_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_10_THESIS_CHAPTER_IMPLICATIONS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_11_LIMITATIONS_AND_UNRESOLVED_QUESTIONS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_12_G2_INITIAL_GATE_DECISION.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\G2_001_13_EXECUTION_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\g2_001_01.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\01_G2_001_RESEARCH_DISCOVERY\g2_001_02.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_01_DELIVERABLES_INTEGRITY_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_02_STUDIES_VERIFICATION_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_03_RELEVANCE_AND_CLASSIFICATION_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_04_COMPARATIVE_MATRIX_VALIDATION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_05_RESEARCH_GAP_CRITICAL_REVIEW.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_06_SCIENTIFIC_CONTRIBUTION_REVIEW.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_07_CHAPTER_IMPLICATIONS_REVIEW.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_08_Corrections_and_Unresolved_Issues.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_09_Final_G2_Review_Decision.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\02_G2_001_REVIEW\G2_001R_10_EXECUTION_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\03_G2_002_DIRECT_STUDIES_ANALYSIS\G2_002_01_DIRECT_STUDIES_CRITICAL_ANALYSIS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\04_G2_COMPARATIVE_STUDIES\03_G2_002_DIRECT_STUDIES_ANALYSIS\G2_002_02_STUDIES_VERIFICATION_AND_COMPARISON.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\01_G3_001_EXECUTION\G3_001_01_REFERENCE_FILE_SHA256_VERIFICATION.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\01_G3_001_EXECUTION\G3_001_02_COMPARATIVE_STUDIES_MASTER_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\01_G3_001_EXECUTION\G3_001_03_CRITICAL_COMPARATIVE_ANALYSIS_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\01_G3_001_EXECUTION\G3_001_04_RESEARCH_GAP_AND_CONTRIBUTION_STATEMENT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\01_G3_001_EXECUTION\G3_001_05_THESIS_CHAPTERS_DEVELOPMENT_IMPACT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\05_G3_METHODOLOGY_DESIGN\01_G3_001_EXECUTION\G3_001_06_G3_GATE_COMPLETION_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\FILE_STATUS_REPORT.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\build_g3_execution.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\MASTER_RESEARCH_PROJECT\execute_g3_001.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\file_inventory_raw.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\g1_inventory.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\g2_inventory.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\g3_inventory.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\ref_thesis.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\verify_script.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\04_G1_CLOSEOUT\extract_content.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\رسالة دكتورahs\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\04_G1_CLOSEOUT\find_files.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\مراجع الفصل 8.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\مراجع الفصل السادس .docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\مسودة الفصل 8.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\مسوده الفصل 7.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\00_BACKUP_ORIGINAL_FULL\مسوده نهائيه للفصل 7.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\01_SOURCE_ORIGINAL\size.inf**: 1 files | .inf:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\01_SCAN_AND_INVENTORY.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\02_COMPARE_PARENT_FOLDERS.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\03_FIND_CONTENT_DUPLICATES.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\04_DELETE_EXACT_DUPLICATES.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\G5-02B_01_PROJECT_ARTIFACT_AUDIT.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\G5-02B_02_REFERENCE_AUTHORITY.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\G5-02B_03_PILOT_REEXTRACT.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\G5-02B_GLYPH_SHIFT_AUDIT.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\SHA256_AUDIT.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\analyze_g4.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\analyze_records.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_g2_corrective.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_g3_002_01.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_g3_002_02.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_g3_002_03.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_g3_002_04.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_g3_002_05.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_g3_002_06.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_g3_002_07.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_g3_execution.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_g4_001.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_g4_001_master.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_g4_006.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_g4_006_final.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_g4_006_full.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_g4_006_g5.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_g4_006_part1.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_g4_006_qc.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_inventory_data.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_master_acceptance_register.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_master_references.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_phase1.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_research_library.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\build_validation_core_artifacts.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\chapter_structure.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\check_ahs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\check_g4_cols.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\check_g4_dirs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\check_paths.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\check_qc.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\check_refs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\check_structure.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\check_val_dir.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\classify_sources.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\compare_ch7_variants.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\compare_ref_draft.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\convert_footnotes.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\convert_footnotes_part2.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\convert_footnotes_v2.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\create_g4_005.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\create_g4_dirs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\create_g4_qc.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\create_master_v2.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\debug_schema.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\debug_verses.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\deep_scan.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\execute_g3_001.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\expand_shamela_verification.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\explore_paths.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\export_thesis_refs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\extract_content.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\extract_plan.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\extract_real_refs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\extract_refs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\final_review.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\final_review_v2.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\find_abnormal.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\find_all_gate_files.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\find_files.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\find_g2_g3.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\find_inventory.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\find_manuscript_chapters.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\fix_pre001_duplicates.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\g2_001_01.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\g2_001_02.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\g4_001_part1.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\g4_001_part2.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\g4_001_part2a.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\g4_001_part2b.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\g4_001_part3.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\g4_001_part4.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\g4_001_part5.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\g4_001_part6a.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\g4_001_part6b.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\g4_002_analyze.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\generate_catalog.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\generate_final_report_and_log.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\generate_g2_docx.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\generate_g2_matrix_and_log.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\inspect2.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\inspect3.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\inspect4.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\inspect5.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\inspect_ch7.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\inspect_env.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\inspect_evidence_data.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\inspect_g1_g3_ref.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\inspect_g2_g3_content.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\inspect_individual_chapters.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\inspect_master.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\inspect_paths.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\inspect_records.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\inventory_scanner.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\investigate_dup_paths.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\investigate_duplicates.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\list_target_dir.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\map_shamela_books.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\map_shamela_core.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\merge_auto.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\merge_chapters.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\merge_chapters_debug.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\merge_chapters_no_pkg.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\merge_word_com.ps1**: 1 files | .ps1:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\merge_word_com_utf8.ps1**: 1 files | .ps1:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\perform_verification_stub.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\phase0_inventory.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\pre000_compare_refs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\pre001_asset_integrity.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\pre001_fixed_final.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\pre002_ref_consistency.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\pre003_chapter_complete.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\pre004_sha_audit.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\pre005_no_mod.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\pre006_metadata.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\pre007_traceability.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\pre008_evidence.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\pre009_merge.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\pre010_env.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\pre_closure_report.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\process_batch_1.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\process_g4.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\read_bad_zip.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\read_ch8_desktop.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\read_end_of_thesis.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\read_evidence_xlsx.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\read_fake_docx_xlsx.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\read_g1_r3.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\read_g3_ref.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\read_inventory.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\read_text_xlsx.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\repair_glyphs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\run_check.bat**: 1 files | .bat:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\run_qas.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\run_qqa.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\run_qqa_enhanced.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\sample_witnesses.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\shamela_local_engine.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\task1_glyph_audit.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\task2_part1.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\task2_part2.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\task2_part2b.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\task_g5_08.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\task_g5_09.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\task_g5_10_protocol.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\task_g5_10_schema.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\task_g5_11.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\task_g5_12.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\task_g5_13.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\task_g5_part1.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\task_g5_part2.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\task_g5_part2b.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\task_g5_part3.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\test_edit.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\test_footnotes.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\verify_all_generated_outputs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\verify_ch7.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\verify_evidences.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\verify_g3_002_outputs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\verify_g5_outputs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\verify_output.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\verify_outputs.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\verify_phase0.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\verify_script.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\03_SCRIPTS_TOOLS\حق_structure.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\AGENTS.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\ANOMALIES_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\APPROVAL_GATE_CHECKLIST.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\APPROVAL_GATE_FILE_MANIFEST.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\APPROVED_LIBRARY_CANDIDATES.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\ATTRIBUTION_EVIDENCE_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\BASELINE_VERIFICATION_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\BIBLIOGRAPHY_AUDIT_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\BIBLIOGRAPHY_MATCH_REPORT.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\CHANGE_HISTORY_LOG.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\CHAPTER_STATUS_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\CONTENT_DUPLICATES_DATA.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\CONTENT_DUPLICATES_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\CORE_RESEARCH_SOURCES.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\DELETE_DUPLICATES_DATA.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\DELETE_DUPLICATES_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\ENVIRONMENT_CHECK.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\EXECUTION_REPORT_G0-001.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\EXEC_SUMMARY_G0-001.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\FILE_INTEGRITY_REPORT.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\FILE_INVENTORY.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\FILE_INVENTORY.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\FILE_SHA256.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\FILE_SHA256.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\FILE_SHA256_DEDUPED.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\FILE_STATUS_REPORT.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\FINAL_LIBRARY_SELECTION_REVIEW.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\FINAL_THESIS_STRUCTURE_AND_CHAPTER_MAP.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\FULL_REFERENCES_AUDIT_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G0-002_ASSET01.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G0-002_ASSET02.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G0-002_ASSET03.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G0-002_ASSET04.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G0-002_ASSET05.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G0-002_ASSET06.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G0-002_ASSET07.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G0-002_ASSET08.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G0-002_ASSET09.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G0-002_EXEC_SUMMARY.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G0-002_HEADERS.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G0_ASSET_MANIFEST_V1.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G0_FINAL_CLOSURE_SUMMARY.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G0_GATE_CLOSURE_REPORT.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G0_GATE_STATUS.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1-001_ASSET_IDENTITY_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1-001_BASELINE_AND_STRUCTURE.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1-001_EXECUTION_LOG.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1-001_EXECUTION_REPORT.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1-001_EXEC_SUMMARY.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1-002_EXECUTION_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1_002R_01_REFERENCE_VERSION_VERIFICATION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1_002R_04_CHAPTER_CONSISTENCY_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1_002R_05_EVIDENCE_AND_CITATION_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1_002R_06_CORRECTED_SCIENTIFIC_GAPS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1_002R_08_EXECUTION_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1_002_03_RESEARCH_PLAN_EXECUTION_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1_002_05_POETRY_EVIDENCE_DIAGNOSTIC.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1_002_06_FOOTNOTES_BIBLIOGRAPHY_DIAGNOSTIC.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1_002_07_SCIENTIFIC_GAPS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1_002_08_CHAPTER_COMPLETENESS_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1_002_09_EXECUTION_AND_EVIDENCE_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1_004_FOOTNOTES_AND_EVIDENCE_SAMPLE_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1_005_SCIENTIFIC_GAPS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1_G2_G3_CROSS_GATE_TRACEABILITY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1_MISSING_EVIDENCE_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G1_POETRY_EVIDENCE_STRUCTURE_REPORT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G2_001R_01_COPY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G2_001R_02_COPY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G2_001R_03_COPY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G2_001R_04_COMPARATIVE_MATRIX_VALIDATION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G2_001R_08_COPY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G2_001R_10_COPY.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G2_001_03_COPY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G2_001_04_COPY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G2_001_06_COMPARATIVE_STUDIES_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G2_001_09_COPY.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G2_001_13_COPY.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G2_002_02_COPY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G2_FINAL_CORRECTED_COMPARATIVE_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G2_FINAL_EVIDENCE_AND_LIMITATIONS_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G3_001_01_REFERENCE_FILE_SHA256_VERIFICATION.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G3_001_02_COMPARATIVE_STUDIES_MASTER_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G3_001_06_G3_GATE_COMPLETION_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G3_002_02_OPERATIONAL_METHODOLOGY_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G3_002_03_STANDARD_EVIDENCE_ANALYSIS_TEMPLATE.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G3_002_05_METHOD_TO_CHAPTER_TRACEABILITY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G3_002_06_METHOD_DECISIONS_AND_LIMITATIONS_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4-QA01_SPOT_CHECK_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4-QA02_TECHNICAL_INTEGRITY_AUDIT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4-QA03_QUALITY_DATA_VERIFICATION.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_000_READINESS_AND_PREREQUISITES_AUDIT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_001_01_POETRY_EVIDENCE_MASTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_001_02_MANUSCRIPT_EVIDENCE_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_001_03_EVIDENCE_MATCHING_AND_DUPLICATION_REPORT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_001_04_CHAPTER_EVIDENCE_DISTRIBUTION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_001_05_G4_001_COMPLETION_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_001_VERIFICATION_REPORT.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_002_03_VARIANTS_AND_READINGS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_002_04_ATTRIBUTION_ASSESSMENT_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_005_COMPLETION_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_AUDIT_01_FILE_MANIFEST.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_AUDIT_01_FILE_MANIFEST.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_AUDIT_02_EVIDENCE_STATISTICS.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_AUDIT_02_RECORD_VALIDATION.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_AUDIT_03_UNRESOLVED_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_AUDIT_05_REFERENCES_VERIFICATION.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_AUDIT_06_CULTURAL_ANALYSIS.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_AUDIT_07_CHAPTER_EVIDENCE_PACKAGES.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_AUDIT_08_PRE_ISSUES.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_AUDIT_09_QA_RECONCILIATION.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_AUDIT_10_INVENTORY_SHA256.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_CLOSURE_AUDIT_FINAL_REPORT.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_DELIVERABLES_MANIFEST.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_QUALITY_CONTROL_AND_CORRECTION_LOG.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_R01_DECISION_REQUIRED.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_R01_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_R01_RECONCILIATION_REPORT.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_R01_SUMMARY.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_R02_SUMMARY.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_R02_TEXTUAL_HISTORICAL_MASTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_R02_UNRESOLVED_RECORDS.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_R02_VERIFICATION_REPORT.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_R03_REFERENCE_AUDIT.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_R03_REFERENCE_MASTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_R03_SUMMARY.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_R04_CULTURAL_ANALYSIS_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_R04_CULTURAL_ANALYSIS_REPORT.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_R04_DOCUMENTATION_GAPS.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_R04_RESEARCHER_DECISIONS.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_R04_SOURCE_TRACEABILITY.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_R04_SUMMARY.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_001_01_CLASSIFICATION_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_001_01_PARAGRAPH_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_001_01_PARAGRAPH_INVENTORY_CLASSIFIED.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_001_02_PARAGRAPH_DECISION_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_001_04_REBUILD_QUEUE.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_001_05_APPROVED_CONTENT_TO_RETAIN.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_001_06_REDUNDANCY_AND_CONFLICT_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_001_07_FINAL_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_02B_01_EXECUTION_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_02B_01_GLYPH_SHIFT_AUDIT_REPORT.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_02B_01_PROJECT_ARTIFACT_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_02B_02_REFERENCE_COMPARISON.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_02B_03_PARAGRAPH_CROSSWALK.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_02B_03_PILOT_SECTION_REEXTRACTION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_02B_04_EVIDENCE_SCIENTIFIC_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_02B_04_intermediate.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_02B_05_CULTURAL_CLAIMS_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_02B_05_intermediate.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_02B_06_VALIDATED_DECISION_MATRIX.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_02B_06_intermediate.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_02B_07_STATISTICS_RECONCILIATION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_02B_07_intermediate.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_02B_08_G4_DEPENDENCY_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_02B_10_DIAGNOSTIC_SCHEMA.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_02B_11_ISSUES_AND_BLOCKERS_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_02B_13_EXECUTION_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_02B_paras_intermediate.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\MANIFEST_SUMMARY.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\MARGINALIA_ANOMALIES.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\MARGINALIA_COMPLETENESS_SUMMARY.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\MARGINALIA_EXACT_MATCH_AUDIT.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\MARGINALIA_FINAL_STATISTICS.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\MARGINALIA_VALIDATION_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\METHODOLOGY_APPROVAL_RECOMMENDATION.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\METHODOLOGY_CLARIFICATION.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\METHODOLOGY_FINAL_APPROVAL_REQUEST.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\METHODOLOGY_GAPS_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\METHODOLOGY_V2_APPROVAL_DOSSIER.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\METHODOLOGY_V2_FINAL_APPROVAL_REQUEST.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\MISSING_ASSETS_REGISTER.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\MISSING_REFERENCES.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\NARRATIVE_VARIANTS_REGISTER_V2.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PARENT_FOLDERS_COMPARE_DATA.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PARENT_FOLDERS_COMPARE_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\POETRY_EVIDENCE_MASTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\POETRY_EVIDENCE_MASTER_V2.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\POETRY_EVIDENCE_METHODOLOGY.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\POETRY_EVIDENCE_PROGRESS_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PRE-001_ASSET_INTEGRITY.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PRE-001_ASSET_INTEGRITY_FIXED.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PRE-002_REF_CONSISTENCY.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PRE-003_CHAPTER_COMPLETE.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PRE-004_SHA_AUDIT.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PRE-005_NO_MODIFICATION.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PRE-006_METADATA.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PRE-007_TRACEABILITY.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PRE-008_EVIDENCE.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PRE-009_MERGE.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PRE-010_ENV.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PRE_CLOSURE_JSON.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PRE_CLOSURE_SUMMARY.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PRE_CLOSURE_TABLE.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PROJECT_ACTUAL_FILE_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PROJECT_BASELINE_SUMMARY.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PROJECT_DISCREPANCIES_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PROJECT_FINAL_ACCEPTANCE_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PROJECT_FINAL_VALIDATION_EXECUTION_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PROJECT_INVENTORY.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PROJECT_INVENTORY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\PROJECT_SHA256_MANIFEST.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\QA-01_SCIENTIFIC_REVIEW.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\QA-02_REFERENCES_AUDIT.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\QA-03_LANGUAGE_REVIEW.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\QA-04_TECHNICAL_FORMATTING.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\QA-05_FINAL_REPORT.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\README.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\REFERENCES_DETAILED.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\REFERENCES_EXTRACTED.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\REFERENCES_SUMMARY.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\REFERENCE_CANDIDATES.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\REVISED_METHODOLOGY_V2.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\SAMPLE_10_REAUDIT_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\SAMPLE_10_SCIENTIFIC_AUDIT.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\SCAN_INVENTORY_DATA.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\SCAN_INVENTORY_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\SHA256_AUDIT_BASELINE.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\SHA256_REFERENCE_CANDIDATES.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\SHAMELA_INVENTORY_SUMMARY.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\SHAMELA_MASTER_CATALOG.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\SOURCE_INDEPENDENCE_ANALYSIS.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\SOURCE_PRIORITY_CLASSIFICATION.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\STATISTICAL_CONSISTENCY_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\THESIS_LIBRARY_COMPLETION_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\THESIS_LIBRARY_COPY_LOG.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\THESIS_LIBRARY_SHA256_MANIFEST.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\THESIS_LIBRARY_STRUCTURE_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\THESIS_MARGINALIA_REFERENCES.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\UPDATED_MISSING_REGISTER_G0-002.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\VERIFY_PHASE0.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\WITNESS_2_FINAL_REVIEW.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\WITNESS_53_FINAL_REVIEW.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\WORK_SUMMARY.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\antigravity.yaml**: 1 files | .yaml:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\book_mapping.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\chapter_structure.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\docx_analysis.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\extraction_output.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\file_inventory_raw.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\g1_inventory.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\g2_inventory.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\g3_inventory.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\g4_001_data.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\g4_001_final_report.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\g4_cols_output.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\g4_prompt_extracted.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\inspect2_report.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\inspect3_report.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\inspect4_report.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\inspect5_report.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\inventory_raw.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\new-mcp-server-1.yaml**: 1 files | .yaml:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\new-rule.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\plan_text.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\ref_thesis.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\results.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\summary.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\summary_final.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\الباب الثاني - الفصل ٥ - نسخ_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\الباب الثاني - الفصل ٥_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\الباب الثاني الفصل السابع .xml**: 1 files | .xml:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\الباب الثاني الفصل السابع7  _DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\الباب الثاني الفصل السابع_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\الباب الثاني الفصل السادس_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\الفصل الاول_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\الفصل الثالث_النسق السياسي__DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\الفصل الثالث٣_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\الفصل الثاني٢٢٢٢_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\الفصل الرابع النسق الاقتصادي_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\الفصل الرابع ١_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\خريطة_أوعية_الشاملة_المعتمدة.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\سجل_المصادر_والمراجع_المعتمدة_الشامل.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\سجل_النسخة_العاملة_المعتمدة.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\سجل_النسخة_العاملة_وحالة_الفصول.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\سجل_حصر_الشواهد_الشعرية_للأطروحة.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\مراجع الفصل 8_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\مراجع الفصل السادس _DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\مسودة الفصل 8_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\مسوده الفصل 7_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\-خطة البحث عبدالرحمن سليمان - قابلة للتعديل-١.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\.~lock.الفصل الثامن نسخه نها~ئيه.docx#**: 1 files | .docx#:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\.~lock.مراجع الفصل 8.docx#**: 1 files | .docx#:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\.~lock.مسودة الفصل 8.docx#**: 1 files | .docx#:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\01_التمهيد_التوثيقي_والمنهجي.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\01_النسخة_المرجعية_المطهرة_لغوياً.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\02_الفصل_الأول_النسق_الديني.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\02_الفصل_السابع_بهوامش_سفلية_رسمية.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx.bak_phase2**: 1 files | .bak_phase2:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\04_الفصل_الثالث_النسق_السياسي.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\04_الفصل_الثالث_النسق_السياسي.docx.bak_phase2**: 1 files | .bak_phase2:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\05_الفصل_الرابع_النسق_الاقتصادي.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\05_الفصل_الرابع_النسق_الاقتصادي.docx.bak_phase2**: 1 files | .bak_phase2:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\06_الفصل_الخامس_النسق_القبلي_المضمر.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G1_002R_02_PREVIOUS_DIAGNOSIS_REVALIDATION.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G1_002R_03_CHAPTER_EIGHT_COMPLETENESS_AUDIT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G1_002R_07_RESEARHDR_DECISION_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G1_002_04_THESIS_LOGICAL_STRUCTURE_MAP.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G1_002_GENERAL_THESIS_DIAGNOSIS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G1_003_CHAPTER_EIGHT_DIAGNOSIS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G1_MANUSCRIPT_STRUCTURE_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G1_RESEARCH_PLAN_DIAGNOSTIC_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G2_001R_05_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G2_001R_06_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G2_001R_07_CHAPTER_IMPLICATIONS_REVIEW.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G2_001R_09_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G2_001_01_THESIS_RESEARCH_IDENTITY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G2_001_02_SEARCH_STRATEGY_AND_KEYWORDS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G2_001_05_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G2_001_07_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G2_001_08_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G2_001_10_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G2_001_11_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G2_001_12_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G2_002_01_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G2_FINAL_CORRECTED_DIRECT_STUDIES_ANALYSIS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G3_001_03_CRITICAL_COMPARATIVE_ANALYSIS_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G3_001_04_RESEARCH_GAP_AND_CONTRIBUTION_STATEMENT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G3_001_05_THESIS_CHAPTERS_DEVELOPMENT_IMPACT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G3_002_01_FINAL_METHODOLOGICAL_PROTOCOL.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G3_002_04_METHODOLOGY_PILOT_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G3_002_07_G3_GATE_FINAL_COMPLETION_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G4_005_CH00_PRELIMINARY_DOSSIER.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G4_005_CH01_RELIGIOUS_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G4_005_CH02_SOCIAL_ETHICAL_DOSSIER.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G4_005_CH03_POLITICAL_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G4_005_CH04_ECONOMIC_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G4_005_CH05_TRIBAL_PATTERN_DOSSIER.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G4_005_CH06_GENDER_POWER_DOSSIER.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G4_005_CH07_SYMBOLIC_IMAGINARY_DOSSIER.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G4_005_CH08_MARTIAL_DISCOURSE_DOSSIER.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G4_CLOSURE_AUDIT_FINAL_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G4_FINAL_COMPLETION_AND_ACCEPTANCE_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G5_001_00_READINESS_GATE_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G5_001_03_CHAPTER_DIAGNOSTIC_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G5_001_07_FINAL_DIAGNOSTIC_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G5_02B_02_REFERENCE_AUTHORITY_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G5_02B_09_METHODOLOGY_STRESS_TEST.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G5_02B_10_UNIFIED_DIAGNOSTIC_PROTOCOL.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\G5_02B_12_FINAL_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\MASTER_AUDIT_V1.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\MASTER_THESIS_COMPLETE_DRAFT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\Microsoft Word Document جديد.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\PROJECT_FINAL_VALIDATION_REPORT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\REFERENCE_VERSION_FINAL_VERIFICATION.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\files_list.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\الباب الثاني - الفصل ٥.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\الباب الثاني الفصل السابع.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\الباب الثاني الفصل السابع7  .docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\الخطة والاطروحه كامله.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\الفصل الثالث٣.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\الفصل الرابع النسق الاقتصادي.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\النسق الديني.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\تقرير توثيق المراجع الشامل والموحد لأطروحة الدكتوراه.odt**: 1 files | .odt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\تقسيم الرسالة.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\رسالة الدكتوراه  المادة الأولية.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\مراجع الفصل 8.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\مراجع الفصل السادس .docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\مسودة الفصل 8.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\05_DOCX_THESIS\مسوده الفصل 7.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\'import os**: 1 files | (none):1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\=**: 1 files | (none):1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\FILE_INVENTORY_DEDUPED.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\FOOTNOTES_AUDIT_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001R_01_DELIVERABLES_INTEGRITY_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001R_02_STUDIES_VERIFICATION_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001R_03_RELEVANCE_AND_CLASSIFICATION_AUDIT.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001R_04_COPY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001R_08_Corrections_and_Unresolved_Issues.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001R_10_EXECUTION_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001_03_PREVIOUS_STUDIES_MASTER_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001_04_SOURCE_VERIFICATION_REGISTER.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001_06_COPY.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001_09_RESEARCH_EVIDENCE_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_001_13_EXECUTION_LOG.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\G2_002_02_STUDIES_VERIFICATION_AND_COMPARISON.xlsx**: 1 files | .xlsx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\POETRY_EVIDENCE_AUDIT_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\SAMPLE_10_FINAL_VERIFICATION.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\list.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\new-mcp-server.yaml**: 1 files | .yaml:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001R_05_RESEARCH_GAP_CRITICAL_REVIEW.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001R_06_SCIENTIFIC_CONTRIBUTION_REVIEW.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001R_07_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001R_09_FINAL_G2_REVIEW_DECISION.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001_01_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001_02_COPY.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001_05_DIRECT_STUDIES_ANALYSIS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001_07_RESEARCH_GAP_ANALYSIS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001_08_SCIENTIFIC_CONTRIBUTION_ASSESSMENT.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001_10_THESIS_CHAPTER_IMPLICATIONS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001_11_LIMITATIONS_AND_UNRESOLVED_QUESTIONS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_001_12_G2_INITIAL_GATE_DECISION.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\G2_002_01_DIRECT_STUDIES_CRITICAL_ANALYSIS.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\الباب الثاني - الفصل ٥ - نسخ.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\الباب الثاني الفصل السادس.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\التمهيد(١)-1.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\الفصل الاول.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\الفصل الثالث_النسق السياسي_.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\الفصل الثاني٢٢٢٢.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\الفصل الرابع ١.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\06_ARCHIVE_DUPLICATES\content_duplicates_all\05_DOCX_THESIS\مسوده نهائيه للفصل 7.docx**: 1 files | .docx:1
+- **WORKSPACE_REORGANIZATION_BACKUP\07_CLEAN_ROOT_FOR_AGENT.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\07_CLEAN_ROOT_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\08_AGENT_WORKSPACE\AGENT_WORKSPACE_INDEX.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\08_AGENT_WORKSPACE\agent_config.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\08_ARCHIVE_EMPTY_FOLDERS.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\08_ARCHIVE_EMPTY_FOLDERS_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\09_EXECUTION_ARCHIVE\00_FULL_SCAN_DATA.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_BACKUP\09_EXECUTION_ARCHIVE\00_FULL_SCAN_PARENT.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\09_EXECUTION_ARCHIVE\00_FULL_SCAN_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\09_EXECUTION_ARCHIVE\01_REORGANIZE_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\09_EXECUTION_ARCHIVE\01_REORGANIZE_STRUCTURE.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\09_EXECUTION_ARCHIVE\02_MOVE_FILES_BY_TYPE.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\09_EXECUTION_ARCHIVE\02_MOVE_FILES_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\09_EXECUTION_ARCHIVE\03_DUPLICATE_FOLDERS_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\09_EXECUTION_ARCHIVE\03_HANDLE_DUPLICATE_FOLDERS.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\09_EXECUTION_ARCHIVE\04_DELETE_CONTENT_DUPLICATES.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\09_EXECUTION_ARCHIVE\04_DELETE_DUPLICATES_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\09_EXECUTION_ARCHIVE\05_AGENT_WORKSPACE_INDEX.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\09_EXECUTION_ARCHIVE\05_FINAL_ORGANIZATION_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\09_EXECUTION_ARCHIVE\06_DELETE_ALL_CONTENT_DUPLICATES.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\09_EXECUTION_ARCHIVE\06_DELETE_ALL_DUPLICATES_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\09_REMOVE_EMPTY_FOLDERS.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\09_REMOVE_EMPTY_FOLDERS_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\README.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_BACKUP\analyze_formatting.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\analyze_ref.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\apply_formatting.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\apply_v2.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\check_docx.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\run_inventory.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\النسخة العاملة المعتمدة - مرحلة الإقفال.code-workspace**: 1 files | .code-workspace:1
+- **WORKSPACE_REORGANIZATION_BACKUP\النسخة العاملة المعتمدة - مرحلة الإقفال\WORKSPACE_ORGANIZATION_INVENTORY.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\النسخة العاملة المعتمدة - مرحلة الإقفال\WORKSPACE_REORGANIZATION_BACKUP**: 1 files | (none):1
+- **WORKSPACE_REORGANIZATION_BACKUP\النسخة العاملة المعتمدة - مرحلة الإقفال\organize.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\النسخة العاملة المعتمدة - مرحلة الإقفال\output_apply.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_BACKUP\النسخة العاملة المعتمدة - مرحلة الإقفال\scan_files.py**: 1 files | .py:1
+- **WORKSPACE_REORGANIZATION_BACKUP\النسخة العاملة المعتمدة - مرحلة الإقفال\test.txt**: 1 files | .txt:1
+- **WORKSPACE_REORGANIZATION_STAGE_A\STAGE_A_BACKUP_VERIFICATION.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_STAGE_A\STAGE_A_DIRECTORY_STRUCTURE.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_STAGE_A\STAGE_A_DUPLICATE_ANALYSIS.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_STAGE_A\STAGE_A_FILE_INVENTORY.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_STAGE_A\STAGE_A_FILE_INVENTORY.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_STAGE_A\STAGE_A_FINAL_DIAGNOSTIC_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_STAGE_A\STAGE_A_REFERENCE_CANDIDATES.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_STAGE_A\STAGE_A_SCRIPT_REGISTER.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_STAGE_A\STAGE_A_SHA256_MANIFEST.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_STAGE_A\STAGE_A_UNRESOLVED_ISSUES.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_STAGE_B\STAGE_B_DIRECTORY_STRUCTURE_DIAGRAM.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_STAGE_B\STAGE_B_FILE_MIGRATION_MAP.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_STAGE_B\STAGE_B_FINAL_DESIGN_REPORT.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_STAGE_B\STAGE_B_NAMING_CONVENTION.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_STAGE_B\STAGE_B_PROPOSED_DIRECTORY_STRUCTURE.json**: 1 files | .json:1
+- **WORKSPACE_REORGANIZATION_STAGE_B\STAGE_B_RESEARCHER_DECISIONS.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_STAGE_B\STAGE_B_RISK_ASSESSMENT.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_STAGE_B\STAGE_B_VERSION_CONTROL_POLICY.md**: 1 files | .md:1
+- **WORKSPACE_REORGANIZATION_STAGE_C\MASTER_CHANGE_LOG.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_STAGE_C\STAGE_C_ACTUAL_MIGRATION_LOG.csv**: 1 files | .csv:1
+- **WORKSPACE_REORGANIZATION_STAGE_C\STAGE_C_EXECUTION_REPORT.md**: 1 files | .md:1
+- **[Content_Types].xml**: 1 files | .xml:1
+- **_rels\.rels**: 1 files | (none):1
+- **analyze_formatting.py**: 1 files | .py:1
+- **analyze_poetic_citations.py**: 1 files | .py:1
+- **analyze_ref.py**: 1 files | .py:1
+- **apply_formatting.py**: 1 files | .py:1
+- **apply_v2.py**: 1 files | .py:1
+- **c:**: 1 files | (none):1
+- **check_docx.py**: 1 files | .py:1
+- **classify_poetic_citations.py**: 1 files | .py:1
+- **create_docx.bat**: 1 files | .bat:1
+- **create_docx.py**: 1 files | .py:1
+- **create_docx_final.py**: 1 files | .py:1
+- **create_minimal_docx.py**: 1 files | .py:1
+- **create_thesis_docx.ps1**: 1 files | .ps1:1
+- **create_thesis_docx.py**: 1 files | .py:1
+- **create_thesis_simple.ps1**: 1 files | .ps1:1
+- **create_zip.bat**: 1 files | .bat:1
+- **docProps\core.xml**: 1 files | .xml:1
+- **execute_migration.py**: 1 files | .py:1
+- **link_citations.py**: 1 files | .py:1
+- **make_docx.py**: 1 files | .py:1
+- **organize_internal_files.py**: 1 files | .py:1
+- **run_inventory.py**: 1 files | .py:1
+- **run_stage_c.py**: 1 files | .py:1
+- **thesis_docx_temp\[Content_Types].xml**: 1 files | .xml:1
+- **thesis_docx_temp\_rels\.rels**: 1 files | (none):1
+- **thesis_docx_temp\docProps\core.xml**: 1 files | .xml:1
+- **thesis_docx_temp\word\_rels\document.xml.rels**: 1 files | .rels:1
+- **thesis_docx_temp\word\document.xml**: 1 files | .xml:1
+- **thesis_docx_temp\word\styles.xml**: 1 files | .xml:1
+- **thesis_minimal.xml**: 1 files | .xml:1
+- **thesis_structure.txt**: 1 files | .txt:1
+- **word\_rels\document.xml.rels**: 1 files | .rels:1
+- **word\document.xml**: 1 files | .xml:1
+- **word\styles.xml**: 1 files | .xml:1
+- **النسخة العاملة المعتمدة - مرحلة الإقفال.code-workspace**: 1 files | .code-workspace:1
+- **النسخة العاملة المعتمدة - مرحلة الإقفال\WORKSPACE_ORGANIZATION_INVENTORY.txt**: 1 files | .txt:1
+- **النسخة العاملة المعتمدة - مرحلة الإقفال\WORKSPACE_REORGANIZATION_BACKUP**: 1 files | (none):1
+- **النسخة العاملة المعتمدة - مرحلة الإقفال\organize.py**: 1 files | .py:1
+- **النسخة العاملة المعتمدة - مرحلة الإقفال\output_apply.txt**: 1 files | .txt:1
+- **النسخة العاملة المعتمدة - مرحلة الإقفال\scan_files.py**: 1 files | .py:1
+- **النسخة العاملة المعتمدة - مرحلة الإقفال\test.txt**: 1 files | .txt:1

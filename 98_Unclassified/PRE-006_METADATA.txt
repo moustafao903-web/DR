@@ -1,0 +1,5 @@
+PRE-006 Metadata Consistency Review
+=============================================
+Generated: 2026-11-16T06:00:38.937983
+
+Issues:

@@ -1,0 +1,11 @@
+PRE-002 Reference Version Consistency Review
+=============================================
+Generated: 2026-11-14T16:59:35.535739
+
+Candidate files checked:
+  MASTER_THESIS_COMPLETE_DRAFT.docx: expected 4509f76bf960b56a... actual 4509f76bf960b56a...
+  الخطة والاطروحه كامله.docx: expected feeae95d8ea977bf... actual feeae95d8ea977bf...
+
+Issues:
+
+Duplicate SHA-256 groups:

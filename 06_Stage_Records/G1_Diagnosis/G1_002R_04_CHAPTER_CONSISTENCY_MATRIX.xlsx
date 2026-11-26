@@ -1,0 +1,65 @@
+G1-002R_04_CHAPTER_CONSISTENCY_MATRIX
+=====================================
+
+GATE: G1-002-R — Chapter Consistency Matrix
+DATE: 2026-11-08
+AGENT: Cline — Workspace Execution Agent
+
+================================================================================
+CHAPTER CONSISTENCY MATRIX (8 CHAPTERS)
+=============================================
+
+| Chapter | Title | Words | Paragraphs | Thematic Domain | Classification | Internal Consistency | Inter-Chapter Links | Issues |
+|---------|-------|-------|------------|-----------------|----------------|----------------------|---------------------|---------|
+| Ch. 0 | التمهيد التوثيقي والمنهجي | 5,929 | 142 | Methodological framework | Thesis draft | HIGH | Sets framework for Ch.1-7 | None |
+| Ch. 1 | الفصل الأول: النسق الديني | 9,772 | 181 | Religious discourse | Thesis draft | HIGH | Builds on intro; leads to Ch.2 | None |
+| Ch. 2 | الفصل الثاني: النسق الاجتماعي والأخلاقي | 8,309 | 219 | Social and ethical | Thesis draft | HIGH | Follows Ch.1; leads to Ch.3 | None |
+| Ch. 3 | الفصل الثالث: النسق السياسي | 5,516 | 210 | Political authority | Thesis draft | HIGH | Follows Ch.2; leads to Ch.4 | None |
+| Ch. 4 | الفصل الرابع: النسق الاقتصادي | 7,158 | 186 | Economic/material | Thesis draft | HIGH | Follows Ch.3; leads to Ch.5 | None |
+| Ch. 5 | الفصل الخامس: النسق القبلي المضمر | 15,370 | 492 | Implicit pre-tribal | Thesis draft | HIGH | Follows Ch.4; leads to Ch.6 | Largest word count (Ch.1-6) |
+| Ch. 6 | الفصل السادس: النسق الذكوري وتمثلات السلطة | 10,559 | 257 | Masculine/power symbols | Thesis draft | HIGH | Follows Ch.5; leads to Ch.7 | None |
+| Ch. 7 | الفصل السابع: المخيال الرمزي واستدعاء النموذج الأعلى | 29,235 | 485 | Imaginary/synthesis | Thesis draft | HIGH | Synthesizes Ch.1-6; concluding | Critical gaps for full diagnosis |
+
+================================================================================
+CONSISTENCY ANALYSIS
+================================================================================
+
+CONSISTENT ELEMENTS:
+1. Thematic progression: Clear sequential development from Ch.1 to Ch.7
+2. Classification discipline: All 8 chapters classified as thesis draft (not heritage)
+3. File format: All 8 chapters in .docx format
+4. Word processing: Consistent Arabic language and formatting
+5. Evidence handling: All chapters reference poetic evidence (witness catalog present)
+
+INTER-CHAPTER LINKS:
+- Ch.0 → Ch.1: Introduction sets framework for religious discourse
+- Ch.1 → Ch.2: Religious → Social/ethical progression
+- Ch.2 → Ch.3: Social/ethical → Political authority progression
+- Ch.3 → Ch.4: Political → Economic/material progression
+- Ch.4 → Ch.5: Economic → Implicit pre-tribal progression
+- Ch.5 → Ch.6: Pre-tribal → Masculine/power progression
+- Ch.6 → Ch.7: Masculine/power → Imaginary/synthesis progression
+- Ch.7 → Conclusion: Synthesis of all previous axes
+
+MISSING LINKS:
+- Heritage manuscript original → Thesis draft: BROKEN (original absent)
+- Poetry evidence master → Chapter content: PARTIAL (catalog present, master absent)
+- Statistics reports → Chapter analysis: PARTIAL (partial content only)
+
+REPETITION ANALYSIS:
+- No obvious repetitions between chapters
+- Each chapter introduces distinct thematic axis
+- Thematic domains are sequential, not overlapping
+- Moderate overlap expected (poetic discourse themes naturally intersect)
+- Classification discipline (G1-001 §2) manages overlap through type separation
+
+GAPS IN LOGICAL FLOW:
+- Heritage manuscript evidence → Thesis analysis: GAP (original absent)
+- Poetry evidence master → Chapter witness verification: GAP (master absent)
+- Full statistics → Chapter analysis: PARTIAL GAP (partial content only)
+
+G1-002-R CONSISTENCY DECISION: CONSISTENT ✅
+- All 8 chapters form coherent thematic progression
+- No contradictions between chapters
+- Classification discipline consistently applied
+- Chapter 7 serves as logical conclusion to cumulative argument

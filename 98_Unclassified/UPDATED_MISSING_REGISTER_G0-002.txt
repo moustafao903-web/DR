@@ -1,0 +1,60 @@
+UPDATED MISSING ASSETS REGISTER — AFTER G0-002 INVESTIGATION
+=============================================================
+
+Registered: 2026-11-08
+Gate: G0 — Scientific Asset Recovery and Intake (G0-002)
+Previous Registration: 2026-11-08 (G0-001)
+
+ASSETS NOT RECEIVED/UPDATED STATUS:
+==================================
+
+| # | Priority | Asset Description | G0-001 Status | G0-002 Status | Action Required |
+|---|----------|-------------------|---------------|---------------|-----------------|
+| 1 | CRITICAL | Complete heritage manuscript | NOT YET RECEIVED | NOT FOUND AFTER SEARCH | Await user provision / contact primary researcher |
+| 2 | CRITICAL | Full research plan / thesis proposal | NOT YET RECEIVED | NOT FOUND AFTER SEARCH | Request from candidate / verify completeness |
+| 3 | CRITICAL | POETRY_EVIDENCE_MASTER.xlsx | NOT YET RECEIVED | NOT FOUND AFTER SEARCH | Check with data manager / verify master evidence file |
+| 4 | CRITICAL | Methodology V2 package / REVISION_02 integrity | BLOCK CHECK | LOCATED AND VERIFIED — ORIGINAL PRESERVED | SHA-256 documented; no new V2 created (prohibition obeyed) |
+| 5 | HIGH | APPROVED_LIBRARY_CANDIDATES.xlsx | NOT YET RECEIVED | NOT FOUND AFTER SEARCH | Search additional archives / request from user |
+| 6 | HIGH | Ten experimental witness files and proofs | NOT YET RECEIVED | NOT FOUND AFTER SEARCH | Collect from lab/field sources |
+| 7 | CRITICAL | Previous workspace backup — databases, tools, scripts | PENDING VERIFICATION | VERIFICATION PENDING — LOCATION CONFIRMED | Calculate SHA-256; confirm no corruption; locate backup |
+| 8 | HIGH | Previously used source files | NOT YET RECEIVED | NOT FOUND AFTER SEARCH | Catalog source files; link to evidence |
+| 9 | HIGH | Previous statistics reports and definitions | NOT YET RECEIVED | PARTIALLY AVAILABLE — some content in audit doc | Search for full reports; partial availability documented |
+
+PRIORITY SUMMARY after G0-002:
+---------------------------
+CRITICAL (4 assets): #1, #2, #3, #7 (backup verification)
+HIGH (4 assets): #5, #6, #8, #9 (partially available)
+AVAILABLE (1 asset): Not applicable — all tracked as pending or partially available
+
+G0 GATE DECISION after G0-002:
+==============================
+G0-001: OPEN with conditions ✓
+G0-002: STILL OPEN — assets recovery in progress
+Mandatory CRITICAL assets still pending: #1 (manuscript), #2 (research plan), #3 (poetry evidence)
+— G1 (Manuscript Diagnosis) cannot commence without these
+
+Gate may NOT be declared complete until:
+✓ All CRITICAL assets received and verified (4 items: manuscript, research plan, poetry evidence, 
+   backup integrity)
+✓ REVISION_02 integrity confirmed (completed in G0-002)
+✓ Missing Assets Register updated with all findings (in progress)
+
+UPDATED TRACKING:
+-----------------
+- Total assets tracked: 9
+- Assets located/verified: 2 (REVISION_02 original preserved; partial stats in audit doc)
+- Assets not found: 6 (manuscript, research plan, poetry evidence, library candidates, witness files, 
+  source files)
+- Partially available: 1 (statistical reports — some content in audit document)
+- Block checks completed: 1 (Methodology V2 — prohibition obeyed)
+
+NEXT REVIEW TRIGGER:
+-------------------
+- Any asset delivery (especially CRITICAL: manuscript, research plan, poetry evidence)
+- Upon SHA-256 calculation and backup verification
+- When G1 transition decision is due
+
+STATUS: IN PROGRESS — Asset recovery continuing. G0 gate remains OPEN but not complete until 
+all mandatory CRITICAL assets received and verified.
+
+Report generated: All actual operations only. No assumptions. No formative metadata.

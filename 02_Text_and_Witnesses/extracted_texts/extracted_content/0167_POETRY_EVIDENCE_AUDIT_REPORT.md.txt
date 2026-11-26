@@ -1,0 +1,5 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\06_ARCHIVE_DUPLICATES\content_duplicates\04_DATA_REGISTERS\POETRY_EVIDENCE_AUDIT_REPORT.md
+SIZE: 62 bytes
+MTIME: 2026-11-07T15:17:48.830050
+================================================================================
+# Report stub: needs content generation based on specific task

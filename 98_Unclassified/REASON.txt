@@ -1,0 +1,117 @@
+Unclassified from 04_DATA_REGISTERS on 2026-11-22T20:10:56.715931
+Reason: filename did not match any classification rule
+
+CHAPTER_STATUS_REPORT.md
+MANIFEST_SUMMARY.txt
+MARGINALIA_ANOMALIES.csv
+MARGINALIA_COMPLETENESS_SUMMARY.md
+MARGINALIA_EXACT_MATCH_AUDIT.csv
+MARGINALIA_FINAL_STATISTICS.csv
+MARGINALIA_VALIDATION_REPORT.md
+MISSING_ASSETS_REGISTER.txt
+MISSING_REFERENCES.csv
+NARRATIVE_VARIANTS_REGISTER_V2.xlsx
+PARENT_FOLDERS_COMPARE_DATA.json
+PARENT_FOLDERS_COMPARE_REPORT.md
+PHASE2_SEARCH_REPORT.md
+PHASE3_DOCUMENTATION_REPORT.md
+PHASE4_AUDIT_REPORT.md
+PHASE4_FINAL_REPORT.md
+PRE-001_ASSET_INTEGRITY.txt
+PRE-001_ASSET_INTEGRITY_FIXED.txt
+PRE-002_REF_CONSISTENCY.txt
+PRE-003_CHAPTER_COMPLETE.txt
+PRE-004_SHA_AUDIT.txt
+PRE-005_NO_MODIFICATION.txt
+PRE-006_METADATA.txt
+PRE-007_TRACEABILITY.txt
+PRE-008_EVIDENCE.txt
+PRE-009_MERGE.txt
+PRE-010_ENV.txt
+PRE_CLOSURE_JSON.json
+PRE_CLOSURE_SUMMARY.txt
+PRE_CLOSURE_TABLE.csv
+PROJECT_ACTUAL_FILE_INVENTORY.xlsx
+PROJECT_BASELINE_SUMMARY.md
+PROJECT_DISCREPANCIES_REPORT.md
+PROJECT_FINAL_ACCEPTANCE_REGISTER.xlsx
+PROJECT_FINAL_VALIDATION_EXECUTION_LOG.md
+PROJECT_INVENTORY.csv
+PROJECT_INVENTORY.xlsx
+PROJECT_SHA256_MANIFEST.csv
+QA-01_SCIENTIFIC_REVIEW.json
+QA-02_REFERENCES_AUDIT.json
+QA-03_LANGUAGE_REVIEW.json
+QA-04_TECHNICAL_FORMATTING.json
+QA-05_FINAL_REPORT.json
+README.txt
+REFERENCES_DETAILED.csv
+REFERENCES_EXTRACTED.csv
+REFERENCES_SUMMARY.txt
+REFERENCE_CANDIDATES.csv
+REVISED_METHODOLOGY_V2.md
+SAMPLE_10_REAUDIT_REPORT.md
+SAMPLE_10_SCIENTIFIC_AUDIT.csv
+SCAN_INVENTORY_DATA.json
+SCAN_INVENTORY_REPORT.md
+SHA256_AUDIT_BASELINE.csv
+SHA256_REFERENCE_CANDIDATES.csv
+SHAMELA_DISSERTATION_RELEVANT_BOOKS.md
+SHAMELA_INVENTORY_SUMMARY.md
+SHAMELA_MASTER_CATALOG.csv
+SOURCE_INDEPENDENCE_ANALYSIS.xlsx
+SOURCE_PRIORITY_CLASSIFICATION.xlsx
+STATISTICAL_CONSISTENCY_REPORT.md
+THESIS_LIBRARY_COMPLETION_REPORT.md
+THESIS_LIBRARY_COPY_LOG.csv
+THESIS_LIBRARY_SHA256_MANIFEST.csv
+THESIS_LIBRARY_STRUCTURE_REPORT.md
+THESIS_MARGINALIA_REFERENCES.csv
+UNBOUND_CITATIONS.md
+UPDATED_MISSING_REGISTER_G0-002.txt
+VERIFY_PHASE0.txt
+WORK_SUMMARY.md
+antigravity.yaml
+check_topic_books.py
+extract_relevant_books.py
+extraction_output.txt
+inspect2_report.txt
+inspect3_report.txt
+inspect4_report.txt
+inspect5_report.txt
+inventory_raw.json
+new-mcp-server-1.yaml
+new-rule.md
+plan_text.txt
+ref_thesis.csv
+results.txt
+summary.txt
+summary_final.txt
+verify_pages.py
+verify_shamela.py
+الباب الثاني - الفصل ٥ - نسخ_DIAGNOSTIC_REPORT.md
+الباب الثاني - الفصل ٥_DIAGNOSTIC_REPORT.md
+الباب الثاني الفصل السابع .xml
+الباب الثاني الفصل السابع7  _DIAGNOSTIC_REPORT.md
+الباب الثاني الفصل السابع_DIAGNOSTIC_REPORT.md
+الباب الثاني الفصل السادس_DIAGNOSTIC_REPORT.md
+الفصل الاول_DIAGNOSTIC_REPORT.md
+الفصل الثالث_النسق السياسي__DIAGNOSTIC_REPORT.md
+الفصل الثالث٣_DIAGNOSTIC_REPORT.md
+الفصل الثاني٢٢٢٢_DIAGNOSTIC_REPORT.md
+الفصل الرابع النسق الاقتصادي_DIAGNOSTIC_REPORT.md
+الفصل الرابع ١_DIAGNOSTIC_REPORT.md
+خريطة_أوعية_الشاملة_المعتمدة.json
+سجل_المصادر_والمراجع_المعتمدة_الشامل.md
+سجل_النسخة_العاملة_المعتمدة.json
+سجل_النسخة_العاملة_وحالة_الفصول.md
+سجل_حصر_الشواهد_الشعرية_للأطروحة.csv
+سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx
+مراجع الفصل 8_DIAGNOSTIC_REPORT.md
+مراجع الفصل السادس _DIAGNOSTIC_REPORT.md
+مسودة الفصل 8_DIAGNOSTIC_REPORT.md
+مسوده الفصل 7_DIAGNOSTIC_REPORT.md
+
+=== Root files with unknown extension (Task 10c) ===
+Files moved here because their extension is not in the safe-to-archive map.
+Review manually: rename to correct extension, then move to proper target.

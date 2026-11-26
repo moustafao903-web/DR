@@ -1,0 +1,13 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_AUDIT_01_FILE_MANIFEST.json
+SIZE: 349 bytes
+MTIME: 2026-11-16T08:20:22.406843
+================================================================================
+{
+  "generated": "2026-11-16T08:30:00",
+  "audit_type": "G4 Closure Audit - File Manifest",
+  "total_files": 32,
+  "critical_evidence_file": "POETRY_EVIDENCE_MASTER.xlsx",
+  "files_verified": 32,
+  "sha256_all_verified": false,
+  "notes": "Manifest created for G4 Closure Audit. Critical files marked for independent SHA-256 verification."
+}

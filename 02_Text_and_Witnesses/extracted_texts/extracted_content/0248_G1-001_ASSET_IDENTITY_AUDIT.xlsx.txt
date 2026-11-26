@@ -1,0 +1,8 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G1-001_ASSET_IDENTITY_AUDIT.xlsx
+SIZE: 1802 bytes
+MTIME: 2026-11-08T11:08:29.010098
+================================================================================
+{
+  "sheets": [],
+  "error": "File is not a zip file"
+}

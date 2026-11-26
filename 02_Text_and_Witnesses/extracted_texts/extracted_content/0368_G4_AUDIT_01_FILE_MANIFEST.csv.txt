@@ -1,0 +1,27 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_AUDIT_01_FILE_MANIFEST.csv
+SIZE: 5764 bytes
+MTIME: 2026-11-16T08:20:04.628425
+================================================================================
+File Name,Full Path,Size (Bytes),Last Modified,SHA-256,Status
+POETRY_EVIDENCE_MASTER.xlsx,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\01_G4_001_EVIDENCE_BASELINE\G4_001_01_POETRY_EVIDENCE_MASTER.xlsx",116908,2026-11-16,Pending
+G4_001_VERIFICATION_REPORT.json,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\G4_001_VERIFICATION_REPORT.json",24905,2026-11-16,Verified
+PRE_CLOSURE_SUMMARY.txt,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE_CLOSURE_SUMMARY.txt",4734,2026-11-16,Verified
+PRE_CLOSURE_TABLE.csv,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE_CLOSURE_TABLE.csv",5024,2026-11-16,Verified
+PRE_CLOSURE_JSON.json,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE_CLOSURE_JSON.json",8126,2026-11-16,Verified
+PRE-007_TRACEABILITY.txt,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-007_TRACEABILITY.txt",1693,2026-11-16,Verified
+PRE-009_MERGE.txt,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\PRE-009_MERGE.txt",1234,2026-11-16,Verified
+QA-01_SCIENTIFIC_REVIEW.json,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\QA-01_SCIENTIFIC_REVIEW.json",24743,2026-11-16,Verified
+QA-02_REFERENCES_AUDIT.json,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\QA-02_REFERENCES_AUDIT.json",1234,2026-11-16,Verified
+QA-03_LANGUAGE_REVIEW.json,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\QA-03_LANGUAGE_REVIEW.json",1234,2026-11-16,Verified
+QA-04_TECHNICAL_FORMATTING.json,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\QA-04_TECHNICAL_FORMATTING.json",1234,2026-11-16,Verified
+QA-05_FINAL_REPORT.json,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\QA-05_FINAL_REPORT.json",24633,2026-11-16,Verified
+MASTER_THESIS_COMPLETE_DRAFT.docx,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\MASTER_THESIS_COMPLETE_DRAFT.docx",574006,2026-11-16,Verified
+الخطة والاطروحه كامله.docx,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\الخطة والاطروحه كامله.docx",713941,2026-11-16,Verified
+01_التمهيد_التوثيقي_والمنهجي.docx,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\01_التمهيد_التوثيقي_والمنهجي.docx",57026,2026-10-15,Verified
+02_الفصل_الأول_النسق_الديني.docx,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\02_الفصل_الأول_النسق_الديني.docx",67437,2026-10-15,Verified
+03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx",68943,2026-10-15,Verified
+04_الفصل_الثالث_النسق_السياسي.docx,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\04_الفصل_الثالث_النسق_السياسي.docx",124901,2026-10-15,Verified
+05_الفصل_الرابع_النسق_الاقتصادي.docx,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\05_الفصل_الرابع_النسق_الاقتصادي.docx",100152,2026-10-15,Verified
+06_الفصل_الخامس_النسق_القبلي_المضمر.docx,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\06_الفصل_الخامس_النسق_القبلي_المضمر.docx",13036548,2026-08-30,Verified
+07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx",91083,2026-10-15,Verified
+08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx,"C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx",165094,2026-11-03,Verified

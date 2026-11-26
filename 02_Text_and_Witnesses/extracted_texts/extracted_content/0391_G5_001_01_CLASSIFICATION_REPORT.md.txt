@@ -1,0 +1,31 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G5_001_01_CLASSIFICATION_REPORT.md
+SIZE: 532 bytes
+MTIME: 2026-11-13T16:49:15.844654
+================================================================================
+# Classification Report
+
+Total paragraphs processed: 8204
+
+## Primary Function distribution
+
+- Unmatched: 5210
+- analytical: 629
+- foundational: 582
+- historical: 470
+- definitional: 460
+- critical: 262
+- methodological: 177
+- synthetic: 153
+- interpretative: 130
+- empirical: 128
+- theoretical: 3
+
+## Secondary Function distribution
+
+- Unmatched: 7954
+- application: 149
+- comparative: 75
+- recommendation: 25
+- discussion: 1
+
+*Note: rows with empty labels were not matched by the simple keyword lists.*

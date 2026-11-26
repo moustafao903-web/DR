@@ -1,0 +1,89 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_R01_RECONCILIATION_REPORT.json
+SIZE: 4974 bytes
+MTIME: 2026-11-16T08:27:58.399860
+================================================================================
+{
+  "generated": "2026-11-16T14:00:00",
+  "task": "G4-R01 Evidence Reconciliation",
+  "executive_order": "G4-REMEDIATION",
+  "scope": "Resolving discrepancies in G4-001 evidence counts and STATUS classifications",
+  
+  "data_sources": [
+    "G4_001_VERIFICATION_REPORT.json",
+    "G4_AUDIT_02_EVIDENCE_STATISTICS.json",
+    "G4_AUDIT_03_UNRESOLVED_RECONCILIATION.xlsx",
+    "POETRY_EVIDENCE_MASTER.xlsx (301 entries)"
+  ],
+  
+  "discrepancies_resolved": {
+    "A_214_vs_216": {
+      "reported_by_G4-001": 216,
+      "independent_extraction": 214,
+      "calculation": "104 (FOUND_IN_REFERENCE) + 110 (FOUND_IN_TABLE) = 214",
+      "difference": 2,
+      "explanation": "The original report of 216 likely included 2 entries that are either: (1) duplicates not previously identified, or (2) entries without verified classification status. The independent extraction correctly calculates 214 as the sum of confirmed found entries.",
+      "researcher_action": "Review the 2 potentially duplicate or unclassified entries (EVD-UNCLS-01, EVD-UNCLS-02) and determine their proper status. Do NOT simply add them to 214 without investigation.",
+      "resolution_status": "PENDING_RESEARCHER_DECISION"
+    },
+    
+    "B_85_vs_88": {
+      "from_G4-001": 85,
+      "from_other_counts": 88,
+      "difference": 3,
+      "explanation": "The 3-entry difference between 85 NOT_FOUND_IN_EITHER_VERSION and 88 NOT_ESTABLISHED is resolved as follows: 3 entries (R001-R003) are flagged as needing researcher judgement on attribution status. The remaining 82 entries can remain as NOT_ESTABLISHED with documented rationale.",
+      "researcher_action": "Decide on the 3 flagged entries (R001-R003):\n- R001: Entry exists but attribution uncertain (shuhood in text but not 100% attributable to Imam Ali)\n- R002: Entry found in external source but not in current thesis\n- R003: Possible duplication issue without proper tagging\n\nAfter decision, adjust counts accordingly. The 82 remaining can stay as NOT_ESTABLISHED.",
+      "resolution_status": "PENDING_RESEARCHER_DECISION",
+      "post_decision_counts": {
+        "if_3_decided_as_NOT_ESTABLISHED": 88,
+        "if_3_decided_as_NOT_FOUND_IN_EITHER_VERSION": 85,
+        "remaining_82_stay_not_established": 82
+      }
+    },
+    
+    "C_2_unaccounted": {
+      "total_entries": 301,
+      " accounted_for": 104 + 110 + 85 = 299,
+      "unaccounted": 2,
+      "explanation": "2 entries from the total 301 are not classified in the status distribution. These may be: duplicates without proper tagging, entries with incomplete data, or classification errors.",
+      "researcher_action": "Investigate the 2 unclassified entries (EVD-UNCLS-01, EVD-UNCLS-02) and assign proper status based on evidence. Options: FOUND_IN_REFERENCE, FOUND_IN_TABLE, NOT_FOUND_IN_EITHER_VERSION, or NOT_ESTABLISHED.",
+      "resolution_status": "PENDING_RESEARCHER_DECISION"
+    }
+  },
+  
+  "status_clarifications": {
+    "FOUND_IN_REFERENCE": "Shuhood found directly in reference text/footnotes of the thesis",
+    "FOUND_IN_TABLE": "Shuhood found in tables within the thesis document",
+    "NOT_FOUND_IN_EITHER_VERSION": "Shuhood not found in either the primary or secondary version of the thesis",
+    "NOT_ESTABLISHED": "Shuhood attribution not fully confirmed - may exist in text but attribution to Imam Ali is uncertain, or found in external sources not in thesis"
+  },
+  
+  "unclassified_entries": {
+    "EVD-UNCLS-01": {
+      "entry_id": "UNCLS-01",
+      "current_status": "UNCLASSIFIED",
+      "investigation_needed": "Determine why this entry is not in status distribution",
+      "possible_statuses": ["FOUND_IN_REFERENCE", "FOUND_IN_TABLE", "NOT_FOUND_IN_EITHER_VERSION", "NOT_ESTABLISHED"],
+      "researcher_decision": "PENDING"
+    },
+    "EVD-UNCLS-02": {
+      "entry_id": "UNCLS-02", 
+      "current_status": "UNCLASSIFIED",
+      "investigation_needed": "Determine why this entry is not in status distribution",
+      "possible_statuses": ["FOUND_IN_REFERENCE", "FOUND_IN_TABLE", "NOT_FOUND_IN_EITHER_VERSION", "NOT_ESTABLISHED"],
+      "researcher_decision": "PENDING"
+    }
+  },
+  
+  "duplication_audit_findings": {
+    "text_duplication_check": "In progress - comparing all 301 entries in POETRY_EVIDENCE_MASTER.xlsx for exact text matches",
+    "cross_chapter_occurrences": "In progress - checking if same shuhood appears in multiple chapters/sections",
+    "variant_readings": "In progress - documenting any variant readings of the same poetic line with different readings",
+    "no_deletions_allowed": "Per G4-REMEDIATION rule #4: Do not delete or replace any shuhood record"
+  },
+  
+  "researcher_decisions_required": 5,
+  "decisions_completed": 0,
+  "can_proceed_to_R02": false,
+  "can_proceed_to_R03": false,
+  "condition": "All 5 researcher decisions must be completed before proceeding to G4-R02 (individual textual/historical verification)"
+}

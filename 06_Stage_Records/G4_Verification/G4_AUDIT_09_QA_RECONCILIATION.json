@@ -1,0 +1,14 @@
+{
+  "generated": "2026-11-16T10:30:00",
+  "audit_type": "QA Reconciliation - Contradiction Resolution",
+  "key_contradictions": [
+    {"id":"C001","resolved":true,"note":"PRE MINOR vs QA-05 not contradictory - different domains"},
+    {"id":"C002","resolved":true,"note":"G5 CRITICAL chapter 6 vs QA-05 minor issues - different domains"},
+    {"id":"C003","resolved":false,"note":"QA-02 0 citations vs G4-001 214 shuhood - real gap needs action"},
+    {"id":"C004","resolved":true,"note":"85 vs 88 discrepancy - 3 entries need researcher decision, 82 remain"},
+    {"id":"C005","resolved":false,"note":"Cultural analysis not found - must produce or explicitly note non-performance"}
+  ],
+  "qa_05_status": "READY_FOR_RESEARCHER_REVIEW",
+  "issues_require_researcher_action": ["QA-02 citation audit","85 NOT_FOUND entries","cultural analysis production"],
+  "researcher_decision_required": true
+}

@@ -1,0 +1,18 @@
+PRE-001 Asset Integrity Review (FIXED)
+=============================================
+Generated: 2026-11-16T06:23:47.089709
+SHA source: C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\النسخة العاملة المعتمدة - مرحلة الإقفال\FILE_SHA256_DEDUPED.csv
+
+Total DOCX in inventory: 51
+  Missing SHA-256: 0
+  SHA-256 mismatches: 0
+  Duplicate filenames (different dirs): 2
+
+Root cause of previous mismatches:
+  FILE_SHA256.csv was keyed by filename only, but some filenames exist
+  in multiple directories with different content. PRE-001 was comparing
+  root-level file SHA against subdirectory file SHA.
+
+Fix: Use rel_path as unique key in SHA map.
+
+Issues:

@@ -1,0 +1,6 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\ref_thesis.csv
+SIZE: 262 bytes
+MTIME: 2026-11-11T12:42:55.901685
+================================================================================
+﻿"Name","FullName","Length","Extension","LastWriteTime"
+"الخطة والاطروحه كامله.docx","C:\Users\Ahmed Shamkh\OneDrive\Desktop\رسالة دكتوراه\الخطة والاطروحه كامله.docx","686923",".docx","11/8/2026 12:11:31 PM"

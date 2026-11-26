@@ -1,0 +1,23 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\الباب الثاني الفصل السابع7  _DIAGNOSTIC_REPORT.md
+SIZE: 370 bytes
+MTIME: 2026-11-13T19:04:14.866755
+================================================================================
+# تشخيص الفصل: الباب الثاني الفصل السابع7  
+
+## ملخص الوظائف
+
+- historical: 31
+- definitional: 18
+- foundational: 17
+- synthetic: 10
+- analytical: 8
+- critical: 7
+- methodological: 5
+- empirical: 4
+- interpretative: 1
+
+## قرارات التطوير المتوقعة
+
+- POLISH: 205
+- KEEP: 50
+- REASSESS: 11

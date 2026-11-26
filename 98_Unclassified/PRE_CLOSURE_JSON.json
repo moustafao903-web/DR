@@ -1,0 +1,252 @@
+{
+  "generated": "2026-11-16T06:03:44.635545",
+  "counts": {
+    "CRITICAL": 1,
+    "MAJOR": 0,
+    "MINOR": 3,
+    "INFORMATIONAL": 32
+  },
+  "can_proceed": false,
+  "tasks_reviewed": 10,
+  "total_issues": 36,
+  "critical_tasks": [
+    "PRE-001"
+  ],
+  "issues": [
+    {
+      "task": "PRE-001",
+      "severity": "CRITICAL",
+      "description": "4 SHA-256 mismatches found"
+    },
+    {
+      "task": "PRE-003",
+      "severity": "PRESENT",
+      "description": "01_التمهيد_التوثيقي_والمنهجي.docx"
+    },
+    {
+      "task": "PRE-003",
+      "severity": "PRESENT",
+      "description": "02_الفصل_الأول_النسق_الديني.docx"
+    },
+    {
+      "task": "PRE-003",
+      "severity": "PRESENT",
+      "description": "03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx"
+    },
+    {
+      "task": "PRE-003",
+      "severity": "PRESENT",
+      "description": "04_الفصل_الثالث_النسق_السياسي.docx"
+    },
+    {
+      "task": "PRE-003",
+      "severity": "PRESENT",
+      "description": "05_الفصل_الرابع_النسق_الاقتصادي.docx"
+    },
+    {
+      "task": "PRE-003",
+      "severity": "PRESENT",
+      "description": "06_الفصل_الخامس_النسق_القبلي_المضمر.docx"
+    },
+    {
+      "task": "PRE-003",
+      "severity": "PRESENT",
+      "description": "07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx"
+    },
+    {
+      "task": "PRE-003",
+      "severity": "PRESENT",
+      "description": "08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx"
+    },
+    {
+      "task": "PRE-003",
+      "severity": "INFORMATIONAL",
+      "description": "3 extra DOCX files found (not in expected chapter list)"
+    },
+    {
+      "task": "PRE-003",
+      "severity": "INFORMATIONAL",
+      "description": "Paragraph counts computed for 8 chapters"
+    },
+    {
+      "task": "PRE-003",
+      "severity": "INFORMATIONAL",
+      "description": "  01_التمهيد_التوثيقي_والمنهجي.docx: 130 paragraphs"
+    },
+    {
+      "task": "PRE-003",
+      "severity": "INFORMATIONAL",
+      "description": "  02_الفصل_الأول_النسق_الديني.docx: 164 paragraphs"
+    },
+    {
+      "task": "PRE-003",
+      "severity": "INFORMATIONAL",
+      "description": "  03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx: 193 paragraphs"
+    },
+    {
+      "task": "PRE-003",
+      "severity": "INFORMATIONAL",
+      "description": "  04_الفصل_الثالث_النسق_السياسي.docx: 195 paragraphs"
+    },
+    {
+      "task": "PRE-003",
+      "severity": "INFORMATIONAL",
+      "description": "  05_الفصل_الرابع_النسق_الاقتصادي.docx: 174 paragraphs"
+    },
+    {
+      "task": "PRE-003",
+      "severity": "INFORMATIONAL",
+      "description": "  06_الفصل_الخامس_النسق_القبلي_المضمر.docx: 418 paragraphs"
+    },
+    {
+      "task": "PRE-003",
+      "severity": "INFORMATIONAL",
+      "description": "  07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx: 256 paragraphs"
+    },
+    {
+      "task": "PRE-003",
+      "severity": "INFORMATIONAL",
+      "description": "  08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx: 458 paragraphs"
+    },
+    {
+      "task": "PRE-004",
+      "severity": "OK",
+      "description": "01_التمهيد_التوثيقي_والمنهجي.docx"
+    },
+    {
+      "task": "PRE-004",
+      "severity": "OK",
+      "description": "06_الفصل_الخامس_النسق_القبلي_المضمر.docx"
+    },
+    {
+      "task": "PRE-004",
+      "severity": "OK",
+      "description": "MASTER_THESIS_COMPLETE_DRAFT.docx"
+    },
+    {
+      "task": "PRE-005",
+      "severity": "INFORMATIONAL",
+      "description": "Checking DOCX mtimes against inventory generation"
+    },
+    {
+      "task": "PRE-005",
+      "severity": "INFORMATIONAL",
+      "description": "  01_التمهيد_التوثيقي_والمنهجي.docx: mtime=2026-10-15T13:07:57.064553"
+    },
+    {
+      "task": "PRE-005",
+      "severity": "INFORMATIONAL",
+      "description": "  02_الفصل_الأول_النسق_الديني.docx: mtime=2026-10-15T13:07:42.829735"
+    },
+    {
+      "task": "PRE-005",
+      "severity": "INFORMATIONAL",
+      "description": "  03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx: mtime=2026-10-15T13:08:21.175591"
+    },
+    {
+      "task": "PRE-005",
+      "severity": "INFORMATIONAL",
+      "description": "  04_الفصل_الثالث_النسق_السياسي.docx: mtime=2026-10-15T13:08:38.405239"
+    },
+    {
+      "task": "PRE-005",
+      "severity": "INFORMATIONAL",
+      "description": "  05_الفصل_الرابع_النسق_الاقتصادي.docx: mtime=2026-10-15T13:08:30.292081"
+    },
+    {
+      "task": "PRE-005",
+      "severity": "INFORMATIONAL",
+      "description": "  06_الفصل_الخامس_النسق_القبلي_المضمر.docx: mtime=2026-08-30T14:55:15.962815"
+    },
+    {
+      "task": "PRE-005",
+      "severity": "INFORMATIONAL",
+      "description": "  07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx: mtime=2026-10-15T12:29:55.170303"
+    },
+    {
+      "task": "PRE-005",
+      "severity": "INFORMATIONAL",
+      "description": "  08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx: mtime=2026-11-03T19:21:39.822919"
+    },
+    {
+      "task": "PRE-005",
+      "severity": "INFORMATIONAL",
+      "description": "  G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx: mtime=2026-11-08T17:02:46.987142"
+    },
+    {
+      "task": "PRE-005",
+      "severity": "INFORMATIONAL",
+      "description": "  G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx: mtime=2026-11-09T11:32:12.164613"
+    },
+    {
+      "task": "PRE-007",
+      "severity": "INFORMATIONAL",
+      "description": "G0_ASSET_MANIFEST_V1.txt: exists"
+    },
+    {
+      "task": "PRE-007",
+      "severity": "MINOR",
+      "description": "G1 decision log: not found"
+    },
+    {
+      "task": "PRE-007",
+      "severity": "MINOR",
+      "description": "G2 decision doc: not found"
+    },
+    {
+      "task": "PRE-007",
+      "severity": "INFORMATIONAL",
+      "description": "G4 readiness audit: exists"
+    },
+    {
+      "task": "PRE-008",
+      "severity": "INFORMATIONAL",
+      "description": "04_POETRY_EVIDENCE_VERIFICATION/02_MARGINALIA_AUDIT/MARGINALIA_COMPLETENESS_SUMMARY.md: exists"
+    },
+    {
+      "task": "PRE-008",
+      "severity": "INFORMATIONAL",
+      "description": "04_POETRY_EVIDENCE_VERIFICATION/02_MARGINALIA_AUDIT/MARGINALIA_VALIDATION_REPORT.md: exists"
+    },
+    {
+      "task": "PRE-009",
+      "severity": "MINOR",
+      "description": "merge_log.txt: not found — cannot verify merge consistency"
+    },
+    {
+      "task": "PRE-009",
+      "severity": "INFORMATIONAL",
+      "description": "MASTER_THESIS_COMPLETE_DRAFT.docx: 1988 paragraphs"
+    },
+    {
+      "task": "PRE-010",
+      "severity": "INFORMATIONAL",
+      "description": "Python 3.14.8 running"
+    },
+    {
+      "task": "PRE-010",
+      "severity": "INFORMATIONAL",
+      "description": "python-docx: available"
+    },
+    {
+      "task": "PRE-010",
+      "severity": "INFORMATIONAL",
+      "description": "hashlib: available (SHA-256)"
+    },
+    {
+      "task": "PRE-010",
+      "severity": "INFORMATIONAL",
+      "description": "stdlib: available"
+    },
+    {
+      "task": "PRE-010",
+      "severity": "INFORMATIONAL",
+      "description": "MASTER_RESEARCH_PROJECT: exists"
+    },
+    {
+      "task": "PRE-010",
+      "severity": "INFORMATIONAL",
+      "description": "00_PROJECT_BASELINE: exists"
+    }
+  ]
+}

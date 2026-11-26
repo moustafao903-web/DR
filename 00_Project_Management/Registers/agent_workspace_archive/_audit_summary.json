@@ -1,0 +1,272 @@
+{
+  "total_files": 6580,
+  "total_folders": 184,
+  "by_extension": {
+    ".py": 3467,
+    ".md": 465,
+    ".bat": 9,
+    ".ps1": 13,
+    "": 622,
+    ".xml": 32,
+    ".txt": 315,
+    ".code-workspace": 3,
+    ".docx": 529,
+    ".docx#": 15,
+    ".xlsx": 455,
+    ".json": 237,
+    ".odt": 7,
+    ".inf": 5,
+    ".yaml": 15,
+    ".csv": 236,
+    ".log": 3,
+    ".manifest": 3,
+    ".db-wal": 1,
+    ".bak_phase2": 9,
+    ".tex": 1,
+    ".js": 1,
+    ".inc": 1,
+    ".f90": 55,
+    ".fish": 1,
+    ".gz": 4,
+    ".f": 17,
+    ".pem": 1,
+    ".pyf": 8,
+    ".rels": 4,
+    ".f95": 1,
+    ".c": 5,
+    ".cpp": 1,
+    ".bz2": 4,
+    ".tpl": 8,
+    ".rng": 1,
+    ".tab": 4,
+    ".xsl": 7,
+    ".a99": 2,
+    ".b99": 2,
+    ".python": 1,
+    ".rst": 2,
+    ".apache": 1,
+    ".bsd": 1,
+    ".build": 1,
+    ".template": 1,
+    ".pc": 1,
+    ".typed": 1,
+    ".fits": 1,
+    ".zi": 1
+  },
+  "top_level": {
+    "00_BACKUP_ORIGINAL_FULL": {
+      "count": 624,
+      "size_mb": 64.7209882736206,
+      "extensions": {
+        ".py": 174,
+        ".docx": 117,
+        ".xlsx": 100,
+        ".md": 81,
+        ".txt": 58,
+        ".json": 44,
+        ".csv": 37,
+        ".docx#": 3,
+        ".odt": 2,
+        "": 2
+      }
+    },
+    "01_SOURCE_ORIGINAL": {
+      "count": 1,
+      "size_mb": 8.58306884765625e-06,
+      "extensions": {
+        ".inf": 1
+      }
+    },
+    "03_SCRIPTS_TOOLS": {
+      "count": 202,
+      "size_mb": 0.9467334747314453,
+      "extensions": {
+        ".py": 186,
+        ".txt": 3,
+        ".log": 3,
+        ".manifest": 3,
+        ".ps1": 2,
+        "": 2,
+        ".bat": 1,
+        ".json": 1,
+        ".db-wal": 1
+      }
+    },
+    "04_DATA_REGISTERS": {
+      "count": 298,
+      "size_mb": 13.263494491577148,
+      "extensions": {
+        ".md": 81,
+        ".xlsx": 76,
+        ".txt": 56,
+        ".json": 44,
+        ".csv": 34,
+        ".py": 4,
+        ".yaml": 2,
+        ".xml": 1
+      }
+    },
+    "05_DOCX_THESIS": {
+      "count": 85,
+      "size_mb": 28.717947959899902,
+      "extensions": {
+        ".docx": 77,
+        ".docx#": 3,
+        ".bak_phase2": 3,
+        ".txt": 1,
+        ".odt": 1
+      }
+    },
+    "06_ARCHIVE_DUPLICATES": {
+      "count": 41,
+      "size_mb": 13.256183624267578,
+      "extensions": {
+        ".docx": 21,
+        ".xlsx": 9,
+        ".md": 5,
+        "": 2,
+        ".csv": 2,
+        ".txt": 1,
+        ".yaml": 1
+      }
+    },
+    "08_AGENT_WORKSPACE": {
+      "count": 7,
+      "size_mb": 0.33687591552734375,
+      "extensions": {
+        ".json": 2,
+        ".txt": 2,
+        ".md": 1,
+        ".csv": 1,
+        ".tex": 1
+      }
+    },
+    "09_EXECUTION_ARCHIVE": {
+      "count": 15,
+      "size_mb": 0.27015018463134766,
+      "extensions": {
+        ".py": 7,
+        ".md": 7,
+        ".json": 1
+      }
+    },
+    "MASTER_RESEARCH_PROJECT": {
+      "count": 3991,
+      "size_mb": 101.93766689300537,
+      "extensions": {
+        ".py": 2711,
+        "": 607,
+        ".md": 112,
+        ".docx": 99,
+        ".xlsx": 85,
+        ".csv": 78,
+        ".txt": 71,
+        ".f90": 55,
+        ".json": 51,
+        ".xml": 19
+      }
+    },
+    "ROOT": {
+      "count": 33,
+      "size_mb": 0.16709613800048828,
+      "extensions": {
+        ".py": 20,
+        ".md": 5,
+        ".bat": 2,
+        ".ps1": 2,
+        ".xml": 2,
+        ".txt": 1,
+        ".code-workspace": 1
+      }
+    },
+    "WORKSPACE_REORGANIZATION_BACKUP": {
+      "count": 1244,
+      "size_mb": 120.55538749694824,
+      "extensions": {
+        ".py": 363,
+        ".docx": 215,
+        ".xlsx": 185,
+        ".md": 167,
+        ".txt": 119,
+        ".json": 90,
+        ".csv": 73,
+        ".docx#": 6,
+        "": 5,
+        ".yaml": 4
+      }
+    },
+    "WORKSPACE_REORGANIZATION_STAGE_A": {
+      "count": 10,
+      "size_mb": 17.034957885742188,
+      "extensions": {
+        ".csv": 6,
+        ".json": 3,
+        ".md": 1
+      }
+    },
+    "WORKSPACE_REORGANIZATION_STAGE_B": {
+      "count": 8,
+      "size_mb": 0.007293701171875,
+      "extensions": {
+        ".md": 4,
+        ".csv": 3,
+        ".json": 1
+      }
+    },
+    "WORKSPACE_REORGANIZATION_STAGE_C": {
+      "count": 3,
+      "size_mb": 2.672396659851074,
+      "extensions": {
+        ".csv": 2,
+        ".md": 1
+      }
+    },
+    "_rels": {
+      "count": 1,
+      "size_mb": 0.00042724609375,
+      "extensions": {
+        "": 1
+      }
+    },
+    "c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه": {
+      "count": 1,
+      "size_mb": 0.0,
+      "extensions": {
+        "": 1
+      }
+    },
+    "docProps": {
+      "count": 1,
+      "size_mb": 0.00030803680419921875,
+      "extensions": {
+        ".xml": 1
+      }
+    },
+    "thesis_docx_temp": {
+      "count": 6,
+      "size_mb": 0.0042572021484375,
+      "extensions": {
+        ".xml": 4,
+        ".rels": 1,
+        "": 1
+      }
+    },
+    "word": {
+      "count": 3,
+      "size_mb": 0.007966041564941406,
+      "extensions": {
+        ".xml": 2,
+        ".rels": 1
+      }
+    },
+    "النسخة العاملة المعتمدة - مرحلة الإقفال": {
+      "count": 6,
+      "size_mb": 0.010799407958984375,
+      "extensions": {
+        ".txt": 3,
+        ".py": 2,
+        "": 1
+      }
+    }
+  }
+}

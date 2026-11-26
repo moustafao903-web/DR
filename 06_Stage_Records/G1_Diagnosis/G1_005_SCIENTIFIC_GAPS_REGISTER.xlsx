@@ -1,0 +1,24 @@
+G1-005 SCIENTIFIC GAPS REGISTER
+==============================
+
+GATE: G1 | DATE: 2026-11-08 | STATUS: DOCUMENTED
+
+CRITICAL GAPS (2):
+1. HERITAGE MANUSCRIPT ORIGINAL — ABSENT from workspace
+   - Await user provision/researcher contact
+2. POETRY_EVIDENCE_MASTER_V2.XLSX — Not in current workspace
+   - Structure examined (G1-001 poetry evidence report); no verification
+
+REMAINING ASSETS (from G0-002):
+- 8 thesis draft chapters in 01_النسخة_العاملة/
+- Witness catalog .xlsx present
+- Sources list .md present
+- Working copy registry .md present
+- G0 closure docs present
+
+G1 GATE: PARTIALLY READY (B level)
+- Thesis draft diagnosable
+- Heritage original absent → full diagnosis deferred
+- Poetry evidence structure examined, master absent noted
+
+PROHIBITIONS: 7/7 verified obeyed

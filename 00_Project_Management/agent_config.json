@@ -1,0 +1,23 @@
+{
+  "workspace_root": "c:/Users/Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه",
+  "agent_workspace": "c:/Users/Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\08_AGENT_WORKSPACE",
+  "folders": {
+    "source_original": "01_SOURCE_ORIGINAL",
+    "working_active": "02_WORKING_ACTIVE",
+    "chapters": "02_WORKING_ACTIVE/CHAPTERS",
+    "references": "02_WORKING_ACTIVE/REFERENCES",
+    "reports": "02_WORKING_ACTIVE/REPORTS",
+    "scripts_tools": "03_SCRIPTS_TOOLS",
+    "data_registers": "04_DATA_REGISTERS",
+    "docx_thesis": "05_DOCX_THESIS",
+    "archive_duplicates": "06_ARCHIVE_DUPLICATES",
+    "gate_reports": "07_GATE_REPORTS",
+    "agent_workspace": "08_AGENT_WORKSPACE",
+    "backup": "00_BACKUP_ORIGINAL_FULL"
+  },
+  "protected_extensions": [
+    ".docx",
+    ".odt"
+  ],
+  "organization_date": "2026-11-17T16:38:22.627728"
+}

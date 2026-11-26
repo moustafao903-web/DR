@@ -1,0 +1,24 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\04_DATA_REGISTERS\مسوده الفصل 7_DIAGNOSTIC_REPORT.md
+SIZE: 361 bytes
+MTIME: 2026-11-13T19:04:14.961086
+================================================================================
+# تشخيص الفصل: مسوده الفصل 7
+
+## ملخص الوظائف
+
+- analytical: 35
+- historical: 24
+- methodological: 18
+- definitional: 15
+- interpretative: 9
+- synthetic: 8
+- foundational: 7
+- critical: 5
+- empirical: 4
+- theoretical: 1
+
+## قرارات التطوير المتوقعة
+
+- POLISH: 147
+- KEEP: 118
+- REASSESS: 6

@@ -1,0 +1,60 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_QUALITY_CONTROL_AND_CORRECTION_LOG.xlsx
+SIZE: 5438 bytes
+MTIME: 2026-11-12T19:17:51.700017
+================================================================================
+{
+  "sheets": [
+    {
+      "name": "Correction_Log",
+      "max_row": 4,
+      "max_column": 9,
+      "sample": [
+        [
+          "Problem_ID",
+          "Date",
+          "File",
+          "Location",
+          "Problem",
+          "Severity",
+          "Correction_Applied",
+          "Test_Result",
+          "Status"
+        ],
+        [
+          "QC-001",
+          "2026-11-12",
+          "G4_001_01_POETRY_EVIDENCE_MASTER.xlsx",
+          "Records EVD-0001 to EVD-0301",
+          "Empty Category_Rank",
+          "Maj",
+          "Assigned categories CAT-A through CAT-F",
+          "Verified",
+          "Closed"
+        ],
+        [
+          "QC-002",
+          "2026-11-12",
+          "G4_002_05_UNRESOLVED_EVIDENCE_REGISTER.xlsx",
+          "All unresolved records",
+          "Unverified classification",
+          "Maj",
+          "Marked 5 records [يحتاج مراجعة الباحث]",
+          "Verified",
+          "Closed"
+        ],
+        [
+          "QC-003",
+          "2026-11-12",
+          "G4_FINAL_COMPLETION_AND_ACCEPTANCE_REPORT.docx",
+          "Decision section",
+          "Decision formatting",
+          "Min",
+          "Updated decision [G4 APPROVED WITH MINOR CORRECTIONS]",
+          "Verified",
+          "Closed"
+        ]
+      ]
+    }
+  ],
+  "error": null
+}

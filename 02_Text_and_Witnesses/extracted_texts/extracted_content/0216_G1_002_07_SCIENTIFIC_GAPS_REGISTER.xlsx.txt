@@ -1,0 +1,8 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G1_002_07_SCIENTIFIC_GAPS_REGISTER.xlsx
+SIZE: 5198 bytes
+MTIME: 2026-11-09T16:28:39.349855
+================================================================================
+{
+  "sheets": [],
+  "error": "File is not a zip file"
+}

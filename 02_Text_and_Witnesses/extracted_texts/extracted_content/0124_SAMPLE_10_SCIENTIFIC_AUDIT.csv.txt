@@ -1,0 +1,15 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\04_DATA_REGISTERS\SAMPLE_10_SCIENTIFIC_AUDIT.csv
+SIZE: 601 bytes
+MTIME: 2026-11-07T16:08:59.880326
+================================================================================
+﻿ID,Status,Attribution_Verified,Gap_Identified
+1,Verified Snippet,False,Missing Attribution Evidence
+2,Verified Snippet,False,Missing Attribution Evidence
+3,Verified Snippet,False,Missing Attribution Evidence
+4,Verified Snippet,False,Missing Attribution Evidence
+5,Verified Snippet,False,Missing Attribution Evidence
+6,Verified Snippet,False,Missing Attribution Evidence
+7,Verified Snippet,False,Missing Attribution Evidence
+8,Verified Snippet,False,Missing Attribution Evidence
+9,Verified Snippet,False,Missing Attribution Evidence
+10,Verified Snippet,False,Missing Attribution Evidence

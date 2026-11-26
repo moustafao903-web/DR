@@ -1,0 +1,8 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G1_MISSING_EVIDENCE_REGISTER.xlsx
+SIZE: 808 bytes
+MTIME: 2026-11-08T11:09:40.694716
+================================================================================
+{
+  "sheets": [],
+  "error": "File is not a zip file"
+}

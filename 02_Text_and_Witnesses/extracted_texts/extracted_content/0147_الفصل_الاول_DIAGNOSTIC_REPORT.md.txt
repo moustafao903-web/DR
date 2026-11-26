@@ -1,0 +1,23 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\04_DATA_REGISTERS\الفصل الاول_DIAGNOSTIC_REPORT.md
+SIZE: 340 bytes
+MTIME: 2026-11-13T19:04:14.882973
+================================================================================
+# تشخيص الفصل: الفصل الاول
+
+## ملخص الوظائف
+
+- foundational: 45
+- definitional: 11
+- critical: 10
+- historical: 7
+- interpretative: 4
+- analytical: 4
+- empirical: 4
+- methodological: 3
+- synthetic: 1
+
+## قرارات التطوير المتوقعة
+
+- POLISH: 132
+- KEEP: 18
+- REASSESS: 14

@@ -1,0 +1,35 @@
+G1-001 ASSET IDENTITY AUDIT
+==========================
+
+GATE: G1 — Manuscript Diagnosis
+DATE: 2026-11-08
+
+HERITAGE MANUSCRIPT ORIGINAL: ABSENT
+- Not found in workspace or MASTER_RESEARCH_PROJECT
+- No original linear copy, digital file, or available original
+- CRITICAL GAP for full diagnosis
+
+THESIS DRAFT: PRESENT (8 chapters)
+- 01_التمهيد_التوثيقي_والمنهجي.docx — Introductory chapter
+- 02_الفصل_الأول_النسق_الديني.docx — Chapter 1
+- 03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx — Chapter 2
+- 04_الفصل_الثالث_النسق_السياسي.docx — Chapter 3
+- 05_الفصل_الرابع_النسق_الاقتصادي.docx — Chapter 4
+- 06_الفصل_الخامس_النسق_القبلي_المضمر.docx — Chapter 5
+- 07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx — Chapter 6
+- 08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx — Chapter 7
+- ALL CLASSIFIED as thesis draft, NOT heritage manuscript (per G1-001 §2)
+
+SUPPORTING FILES:
+- سجل_حصر_الشواهد_الشعرية_للأطروحة.xlsx — Witness catalog
+- سجل_المصادر_والمراجع_المعتمدة_الشامل.md — Sources list
+- سجل_النسخة_العاملة_وحالة_الفصول.md — Working copy registry
+- G0_FINAL_CLOSURE_SUMMARY.txt — G0 closure summary
+- G0_GATE_CLOSURE_REPORT.txt — Gate operations report
+
+G1 GATE DECISION: PARTIALLY READY
+- Thesis draft diagnosis possible on 8 chapters
+- Heritage original absence noted but does not block all diagnosis
+- Full manuscript diagnosis deferred until heritage original obtained
+
+PROHIBITIONS: 7/7 verified obeyed

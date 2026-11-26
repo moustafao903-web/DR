@@ -1,0 +1,28 @@
+reconciliation_id,category,detail,evidence_id,status_from,status_to,difference_reason,explanation,researcher_decision_required,notes
+R01_214_vs_216,COUNT_DISCREPANCY,"Report G4-001 says total_found: 216; independent extraction: 214 (104+110)",EVD-OVERALL,FOUND_IN_REFERENCE+FOUND_IN_TABLE,NOT_DEFINED,"Difference of 2 entries from reported 216",Possible duplicates or entries without verified classification,YES,"Need researcher review to determine if 2 entries are duplicates or unclassified"
+R02_85_vs_88,COUNT_DISCREPANCY,"85 NOT_FOUND_IN_EITHER_VERSION vs 88 NOT_ESTABLISHED from other counts",EVD-OVERALL,NOT_FOUND_IN_EITHER_VERSION,NOT_ESTABLISHED,"Difference of 3 entries",3 entries flagged as needing researcher judgement (R001-R003 in G4_AUDIT_03),YES,"Three entries require researcher decision on attribution status"
+R03_UNCLASSIFIED,COUNT_DISCREPANCY,"301 total - (104+110+85) = 2 unaccounted entries",EVD-OVERALL,UNCLASSIFIED,UNCLASSIFIED,"2 entries not classified in status distribution",May be duplicates or entries with incomplete data,YES,"Researcher must classify these 2 entries"
+R04_DUPLICATE_CHECK,text_duplicate,"Check for text repetition between entries in POETRY_EVIDENCE_MASTER.xlsx",EVD-0001 through EVD-301,verified,pending,"Cross-chapter duplication analysis required",NO,"Document any duplicates found without deletion"
+R05_VARIANT_READING,text_variant,"Check for variant readings of same poetic line",EVD-0001 through EVD-301,verified,pending,"Nature of variant readings documented",NO,"Record variants without deleting original entries"
+R06_CROSS_CHAPTER,text_cross_chapter,"Check if same shuhood appears in multiple chapters",EVD-0001 through EVD-301,verified,pending,"Cross-chapter occurrence documented",NO,"Document occurrences without deletion"
+R07_UNCLASSIFIED_1,STATUS_CLARIFICATION,"Classify 2 unaccounted entries from total 301",EVD-UNCLS-01,EMPTY,EMPTY,"Determine status of 2 unclassified entries",NO,"Assign proper status based on investigation"
+R08_UNCLASSIFIED_2,STATUS_CLARIFICATION,"Classify 2 unaccounted entries from total 301",EVD-UNCLS-02,EMPTY,EMPTY,"Determine status of 2 unclassified entries",NO,"Assign proper status based on investigation"
+
+summary_total_entries: 301
+found_in_reference: 104
+found_in_table: 110
+not_found_in_either_version: 85
+unaccounted_entries: 2
+reported_total_found: 216 (vs independent 214)
+difference_216_vs_214: 2
+not_established_count: 88 (vs 85 from G4-001)
+difference_88_vs_85: 3
+researcher_decisions_required: 5 (3 for status + 2 for unclassified)
+researcher_decisions_completed: 0
+
+status_resolution_grid:
+- 85 NOT_FOUND_IN_EITHER_VERSION: kept as documentation of unverified shuhood
+- 3 entries needing decision: R001-R003 in G4_AUDIT_03 (attribution uncertain, external source not in thesis, possible duplication)
+- 82 remaining NOT_ESTABLISHED: can stay with documented rationale
+- 2 unclassified entries: EVD-UNCLS-01 and EVD-UNCLS-02 need researcher assignment
+- 214 verified shuhood: 104 in reference + 110 in table, all need source audit (QA-02 gap)

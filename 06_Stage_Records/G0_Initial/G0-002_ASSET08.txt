@@ -1,0 +1,32 @@
+G0-002 ASSET #8: PREVIOUS WORKSPACE BACKUP
+========================================
+
+STATUS: VERIFICATION PENDING
+
+SEARCH COVERAGE:
+- MASTER_RESEARCH_PROJECT/04_LOGS/FILE_INVENTORY/ — Refer to G0-001 FILE_INTEGRITY_REPORT.txt
+- No WORKSPACE_BACKUP.zip found in initial exploration of the workspace directory
+- G0-001 Missing Assets Register: "Workspace backup — databases, tools, scripts — CRITICAL priority — 
+  NOT YET RECEIVED — Expected: 04_LOGS/FILE_INVENTORY/WORKSPACE_BACKUP.zip — Verify integrity; 
+  calculate SHA-256; confirm no corruption"
+
+VERIFICATION STATUS:
+- Backup file location: NOT YET CONFIRMED in current workspace exploration
+- If found: SHA-256 to be calculated, integrity confirmed
+- If not found: Record as "Not found after search"
+
+ACTION:
+- If backup located: Record as "Located and verified" with SHA-256 in updated Missing Assets Register
+- If not found: Record as "Not found after search" with CRITICAL priority maintained
+- SHA-256 to be calculated upon location
+
+PRIORITY: CRITICAL (as designated in G0-001 and G0-002)
+NOTATION: This is a CRITICAL priority asset. The workspace backup contains databases, tools, 
+and scripts essential for research continuity. G1 transition should be delayed until backup 
+integrity is confirmed or alternative backup is provided.
+
+VERIFICATION: PENDING — asset location not yet confirmed
+SHA-256: PENDING — to be calculated upon file location
+Readability: PENDING — to be verified upon file location
+Completeness: PENDING — to be verified upon file location
+Original/Working-copy: PENDING — to be determined upon file location

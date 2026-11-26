@@ -1,0 +1,47 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_AUDIT_07_CHAPTER_EVIDENCE_PACKAGES.json
+SIZE: 3752 bytes
+MTIME: 2026-11-16T08:21:23.465961
+================================================================================
+{
+  "generated": "2026-11-16T10:00:00",
+  "audit_type": "G4-005 Chapter Evidence Packages Review",
+  "scope": "Verification that evidence packages exist for all 8 chapters as preparation for G5",
+  "methodology": "Check for existence of chapter evidence packages based on G4-005 design specifications",
+  "independent_check": true,
+  "g4_005_design_specification": "Each chapter package should contain: witness_used, fixed_identifiers, achieved_texts, witness_sources, narration_status, narration_variant_analysis, reference_calls, cultural_analysis, partial_results, excluded_witnesses_and_reasons",
+  "packages_found": 0,
+  "packages_expected": 8,
+  "package_status_per_chapter": {
+    "01_التمهيد_التوثيقي_والمنهجي": {"package_exists": false, "contains": "none", "shuhood_count": 104, "status": "MISSING"},
+    "02_الفصل_الأول_النسق_الديني": {"package_exists": false, "contains": "none", "shuhood_count": 110, "status": "MISSING"},
+    "03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي": {"package_exists": false, "contains": "none", "shuhood_count": 41, "status": "MISSING"},
+    "04_الفصل_الثالث_النسق_السياسي": {"package_exists": false, "contains": "none", "shuhood_count": 38, "status": "MISSING"},
+    "05_الفصل_الرابع_النسق_الاقتصادي": {"package_exists": false, "contains": "none", "shuhood_count": 35, "status": "MISSING"},
+    "06_الفصل_الخامس_النسق_القبلي_المضمر": {"package_exists": false, "contains": "none", "shuhood_count": 418, "status": "MISSING"},
+    "07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة": {"package_exists": false, "contains": "none", "shuhood_count": 256, "status": "MISSING"},
+    "08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى": {"package_exists": false, "contains": "none", "shuhood_count": 458, "status": "MISSING"}
+  },
+  "evidence_for_absence_of_packages": [
+    "No directory found structure matching G4-005 package design",
+    "No chapter-named folders with evidence package files",
+    "POETRY_EVIDENCE_MASTER.xlsx exists as single master file, not chapter-partitioned",
+    "G4_001_VERIFICATION_REPORT.json has overall status but no chapter-level packages",
+    "QA-01 has per_chapter densities but not the full G4-005 package structure"
+  ],
+  "available_evidence_instead": {
+    "POETRY_EVIDENCE_MASTER.xlsx": "Contains all 301 shuhood with status tags, but as single master file",
+    "G4_001_VERIFICATION_REPORT.json": "Has status distribution: 104 found in reference, 110 found in table, 85 not found",
+    "QA-01_SCIENTIFIC_REVIEW.json": "Has per_chapter term densities for 2172 paragraphs",
+    "PRE_CLOSURE_TABLE.csv": "Has chapter presence verification",
+    "PER-CHAPTER FILES": "8 chapter DOCX files exist but without partitioned evidence packages"
+  },
+  "assessment": "G4-005 EVIDENCE PACKAGES NOT ASSEMBLED - No chapter-level evidence packages exist in the expected format. The infrastructure exists (all 8 chapter files, master evidence base) but packages need to be constructed for G5 readiness.",
+  "construction_required": [
+    "1. Extract shuhood data from POETRY_EVIDENCE_MASTER.xlsx per chapter",
+    "2. Create 8 chapter evidence packages with required structure",
+    "3. Include: witness list, sources, cultural analysis (or notation of absence), partial results",
+    "4. Link each package to specific thesis chapter location",
+    "5. Annotate excluded witnesses with reasons"
+  ],
+  "recommendation": "Construct G4-005 evidence packages before proceeding to G5. Current state: 0/8 packages assembled."
+}

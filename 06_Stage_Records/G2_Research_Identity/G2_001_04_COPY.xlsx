@@ -1,0 +1,10 @@
+G2-001: Source Verification Register
+Authoritative Reference: الخطة والاطروحه كامله.docx
+Date: 2026-11-10
+
+Source ID | Title | researcher | Year | Type | University/Institution | State | Access Level | DOI/ISBN | Original Link | Verification Status | Verification Date | Verifier | Notes
+--------|-------|-----------|------|------|----------------------|-------|-------------|--------|------------|-----------------|---------------|--------|------
+1 | [Source Title] | [Researcher] | [Year] | [Article/Book/Thesis] | [Institution] | [Available/Not Available] | [Full Text/Abstract/Metadata] | [Number] | [URL] | [FULL_TEXT_VERIFIED/ABSTRACT_VERIFIED/METADATA_VERIFIED/UNVERIFIED] | [Date] | [Name] | [Notes on reliability and any discrepancies]
+2 | [Source Title] | [Researcher] | [Year] | [Article/Book/Thesis] | [Institution] | [Available/Not Available] | [Full Text/Abstract/Metadata] | [Number] | [URL] | [FULL_TEXT_VERIFIED/ABSTRACT_VERIFIED/METADATA_VERIFIED/UNVERIFIED] | [Date] | [Name] | [Notes on reliability and any discrepancies]
+3 | [Source Title] | [Researcher] | [Year] | [Article/Book/Thesis] | [Institution] | [Available/Not Available] | [Full Text/Abstract/Metadata] | [Number] | [URL] | [FULL_TEXT_VERIFIED/ABSTRACT_VERIFIED/METADATA_VERIFIED/UNVERIFIED] | [Date] | [Name] | [Notes on reliability and any discrepancies]
+... (continue for all verified sources)

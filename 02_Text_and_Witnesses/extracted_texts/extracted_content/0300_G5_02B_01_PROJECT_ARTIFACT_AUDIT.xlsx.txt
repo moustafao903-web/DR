@@ -1,0 +1,81 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G5_02B_01_PROJECT_ARTIFACT_AUDIT.xlsx
+SIZE: 10403 bytes
+MTIME: 2026-11-13T20:35:55.484973
+================================================================================
+{
+  "sheets": [
+    {
+      "name": "Sheet1",
+      "max_row": 53,
+      "max_column": 11,
+      "sample": [
+        [
+          "RelativePath",
+          "FileName",
+          "Error",
+          "Extension",
+          "SizeBytes",
+          "ModifiedTime",
+          "SHA256",
+          "DocParagraphCount",
+          "DocTableCount",
+          "ExcelSheetCount",
+          "ExcelTotalRows"
+        ],
+        [
+          "00_CONTROL\\MASTER_AUDIT_V1.docx",
+          "MASTER_AUDIT_V1.docx",
+          "Package not found at 'C:\\Users\\Ahmed Shamkh\\OneDrive\\Desktop\\رسالة دكتوراه\\النسخة العاملة المعتمدة - مرحلة الإقفال\\MASTER_RESEARCH_PROJECT\\00_CONTROL\\MASTER_AUDIT_V1.docx'",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "00_CONTROL\\PROJECT_FINAL_VALIDATION\\FINAL_THESIS_STRUCTURE_AND_CHAPTER_MAP.xlsx",
+          "FINAL_THESIS_STRUCTURE_AND_CHAPTER_MAP.xlsx",
+          "",
+          ".xlsx",
+          "8078",
+          "2026-11-11T15:06:41.853976",
+          "7a42950fe84b4b78b9174c7b6773cb31ac4d7769677299035687f69f0dd1a6bd",
+          "",
+          "",
+          "1",
+          "13"
+        ],
+        [
+          "00_CONTROL\\PROJECT_FINAL_VALIDATION\\G1_G2_G3_CROSS_GATE_TRACEABILITY.xlsx",
+          "G1_G2_G3_CROSS_GATE_TRACEABILITY.xlsx",
+          "",
+          ".xlsx",
+          "8419",
+          "2026-11-11T15:06:41.894933",
+          "360af212947e9ec0e4cf80c2d6d821bb4153fdf8344c74396353e4e672b6c07c",
+          "",
+          "",
+          "1",
+          "9"
+        ],
+        [
+          "00_CONTROL\\PROJECT_FINAL_VALIDATION\\G2_FINAL_CORRECTED_COMPARATIVE_MATRIX.xlsx",
+          "G2_FINAL_CORRECTED_COMPARATIVE_MATRIX.xlsx",
+          "",
+          ".xlsx",
+          "9111",
+          "2026-11-11T15:05:16.507579",
+          "da4a00e8a7a802d78cf6a1943e68e5d994267699666c0a12cfe28beccf354c6a",
+          "",
+          "",
+          "1",
+          "9"
+        ]
+      ]
+    }
+  ],
+  "error": null
+}

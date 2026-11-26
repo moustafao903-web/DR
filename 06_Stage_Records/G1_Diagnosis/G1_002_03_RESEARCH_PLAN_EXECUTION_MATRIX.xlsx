@@ -1,0 +1,38 @@
+G1-002_03_RESEARCH_PLAN_EXECUTION_MATRIX
+=========================================
+
+GATE: G1-002 — Research Plan Execution Matrix
+DATE: 2026-11-08
+
+METHOD: Matrix compares research plan elements (implicit from file content)
+against actual thesis draft execution (8 chapters).
+
+ELEMENTS IN PLAN VS IMPLEMENTATION:
+
+| # | Plan Element | Status in Thesis Draft | Evidence Location | Verification Status | Notes |
+|---|-------------|----------------------|-------------------|---------------------|-------|
+| 1 | Title: «شعر الإمام علي بن أبي طالب: دراسة في الأنساق الثقافية» | PRESENT | All 8 chapters + intro | VERIFIED | File name and content match |
+| 2 | Classification discipline between heritage manuscript and thesis draft | PRESENT | G1-001 §2 rules | VERIFIED | Enforced in intro chapter |
+| 3 | Cultural architecture documentation of poetic heritage | PARTIAL | Chapters 1-7 thematic coverage | PARTIALLY VERIFIED | All 7 thematic axes present |
+| 4 | Governing rules for scholarly classification | PRESENT | Introduction chapter | VERIFIED | Classification rules established |
+| 5 | Heritage manuscript original vs. thesis draft separation | PRESENT | G1-001 §2 | VERIFIED | Boundary documented |
+| 6 | Heritage manuscript original analysis | ABSENT | Not in workspace | NOT VERIFIED | Original not found |
+| 7 | Poetry evidence master (301 witnesses) | ABSENT | POETRY_EVIDENCE_MASTER_V2.xlsx not found | NOT VERIFIED | File not in workspace |
+| 8 | Ten witness experimental files | ABSENT | Not in workspace | NOT VERIFIED | Not located |
+| 9 | Statistics reports | PARTIAL | Some content in audit doc | PARTIALLY VERIFIED | Full reports not located |
+| 10 | Source files catalog | PARTIAL | سجل_المصادر_والمراجع_المعتمدة_الشامل.md | PARTIALLY VERIFIED | Catalog present, not complete |
+
+MATRIX NOTES:
+- Elements 1-5: Present in thesis draft and classified
+- Element 6: Heritage manuscript original ABSENT — cannot verify
+- Element 7: POETRY_EVIDENCE_MASTER_V2.xlsx ABSENT — cannot verify
+- Element 8: Ten witness files ABSENT — cannot verify
+- Element 9: Statistics reports PARTIALLY available
+- Element 10: Source catalog present but completeness unverified
+
+G1-002 GATE DECISION: B — PARTIALLY READY
+
+TRANSFER RESTRICTION: Do NOT auto-transition to G2.
+
+================================================================================
+REPORT ONLY ACTUAL OPERATIONS. NO ASSUMPTIONS. NO FORMATIVE METADATA.

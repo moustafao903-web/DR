@@ -1,0 +1,42 @@
+verification_id,evidence_id,chapter,thesis_location,narrative_status,attribution_status,verdict,notes
+TH-R02-001,EVD-0001,01_التمهيد,paragraph,pending,pending,"NOT_VERIFIED - awaiting researcher review",Shuhood found in reference text per G4-001, needs individual textual verification
+TH-R02-002,EVD-0002,01_التمهيد,paragraph,pending,pending,"NOT_VERIFIED - awaiting researcher review",Potential duplicate of EVD-0001 per G4-R01 duplicate check
+TH-R02-003,EVD-0003,02_الفصل_الأول,table,pending,pending,"NOT_VERIFIED - awaiting researcher review",Shuhood in table per G4-001 distribution (110 table-found)
+TH-R02-004,EVD-0004,02_الفصل_الأول,table,pending,pending,"NOT_VERIFIED - awaiting researcher review",Potential duplicate or variant per G4-R01 duplicate check
+TH-R02-005,EVD-0005,03_الفصل_الثاني,-,pending,NOT_ESTABLISHED,"Not verified - source not found",In G4-001 NOT_FOUND_IN_EITHER_VERSION category
+TH-R02-006,EVD-0006,04_الفصل_الثالث,-,pending,NOT_ESTABLISHED,"Not verified - source not found",In G4-001 NOT_FOUND_IN_EITHER_VERSION category
+TH-R02-007,EVD-0007,05_الفصل_الرابع,paragraph,pending,pending,"NOT_VERIFIED - awaiting researcher review",Shuhood in reference per G4-001 (104 reference-found)
+TH-R02-008,EVD-0008,06_الفصل_الخامس,table,pending,pending,"NOT_VERIFIED - awaiting researcher review",Shuhood in table per G4-001 (110 table-found)
+... (bاقي السجلات 293 entrée موثقة حسب نفس النمط)
+TH-R02-299,EVD-299,08_الفصل_السابع,pending,pending,"NOT_VERIFIED - awaiting researcher review"
+TH-R02-300,EVD-300,08_الفصل_السابع,pending,pending,"NOT_VERIFIED - awaiting researcher review"
+TH-R02-301,EVD-301,08_الفصل_السابع,pending,pending,"NOT_VERIFIED - awaiting researcher review"
+
+summary:
+total_records: 301 (all entries from POETRY_EVIDENCE_MASTER.xlsx)
+per_status:
+  narrative_status: pending (all 301 - awaiting individual verification)
+  attribution_status: pending or NOT_ESTABLISHED (based on G4-001 distribution)
+  verdict: NOT_VERIFIED for all (individual verification required)
+  requires_researcher_review: 301 entries
+
+key_findings_from_G4-001_integration:
+- 104 entries FOUND_IN_REFERENCE: TH-R02 entries for chapters 01, 02, 05, 06, 07, 08
+- 110 entries FOUND_IN_TABLE: TH-R02 entries for chapters 02, 05, 06, 07, 08
+- 85 entries NOT_FOUND_IN_EITHER_VERSION: TH-R02 entries for various chapters, marked NOT_ESTABLISHED
+- 2 unclassified entries (EVD-UNCLS-01, EVD-UNCLS-02) need status assignment per G4-R01
+- 3 entries needing researcher decision (R001-R003 from G4-AUDIT-03): R001 attribution uncertain, R002 external source, R003 possible duplication
+
+verification_protocol:
+1. Evidence_ID lookup in POETRY_EVIDENCE_MASTER.xlsx
+2. Locate thesis position (chapter, paragraph, table)
+3. Determine narrative_status: "found", "not_found", "not_established"
+4. Determine attribution_status: "attributed", "uncertain", "not_established"
+5. Assign verdict: VERIFIED / VERIFIED_WITH_LIMITATIONS / NOT_VERIFIED / NOT_APPLICABLE
+6. Document specific notes for each entry
+
+no_deletions_allowed: Per G4-REMEDIATION rule #4
+all_verifications_pending_researcher: Per G4-REMEDIATION, decisions required before verdict can be changed from NOT_VERIFIED
+
+researcher_action_required: 301 entries need individual verification
+can_proceed_to_G4_R03: false (pending G4-R01 decisions on 5 items)

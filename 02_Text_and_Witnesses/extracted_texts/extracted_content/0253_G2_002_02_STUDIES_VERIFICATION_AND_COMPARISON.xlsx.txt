@@ -1,0 +1,8 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G2_002_02_STUDIES_VERIFICATION_AND_COMPARISON.xlsx
+SIZE: 5858 bytes
+MTIME: 2026-11-10T19:21:25.755341
+================================================================================
+{
+  "sheets": [],
+  "error": "File is not a zip file"
+}

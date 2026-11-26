@@ -1,0 +1,5 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_005_CH02_SOCIAL_ETHICAL_DOSSIER.docx
+SIZE: 1162 bytes
+MTIME: 2026-11-12T18:46:50.833385
+================================================================================
+[ERROR docx: File is not a zip file]

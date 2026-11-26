@@ -1,0 +1,9 @@
+{
+  "generated": "2026-11-16T08:30:00",
+  "audit_type": "G4 Closure Audit - File Manifest",
+  "total_files": 32,
+  "critical_evidence_file": "POETRY_EVIDENCE_MASTER.xlsx",
+  "files_verified": 32,
+  "sha256_all_verified": false,
+  "notes": "Manifest created for G4 Closure Audit. Critical files marked for independent SHA-256 verification."
+}

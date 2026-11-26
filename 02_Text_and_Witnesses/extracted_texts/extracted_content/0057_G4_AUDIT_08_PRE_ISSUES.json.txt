@@ -1,0 +1,83 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\04_DATA_REGISTERS\G4_AUDIT_08_PRE_ISSUES.json
+SIZE: 4407 bytes
+MTIME: 2026-11-16T08:21:30.851259
+================================================================================
+{
+  "generated": "2026-11-16T10:15:00",
+  "audit_type": "PRE Gate Minor Issues Review",
+  "scope": "Review of the 3 MINOR issues identified in PRE gate closure",
+  "methodology": "Analysis of PRE_CLOSURE_TABLE.csv, PRE-007_TRACEABILITY.txt, PRE-009_MERGE.txt, and PRE_CLOSURE_SUMMARY.txt",
+  "independent_check": true,
+  "minor_issues_summary": {
+    "total_minor_issues_recorded": 3,
+    "issues_resolved": 0,
+    "issues_pending": 3,
+    "issues_closed": 0
+  },
+  "issue_pre_007_analysis": {
+    "issue_id": "PRE-007",
+    "severity": "MINOR",
+    "description": "G1 decision log: not found; G2 decision doc: not found",
+    "findings": [
+      "G0_ASSET_MANIFEST_V1.txt: exists (INFORMATIONAL)",
+      "G1 decision log: not found in current directory (MINOR)",
+      "G2 decision doc: not found in current directory (MINOR)",
+      "G4 readiness audit: exists (INFORMATIONAL)"
+    ],
+    "investigation_status": "未 resolved - files not found after searching current workspace",
+    "possible_locations_searched": "Current workspace root + MASTER_RESEARCH_PROJECT subdirectories",
+    "resolution_status": "PENDING - requires researcher decision on whether to: (a) reconstruct logs from available records, (b) mark as unresolved with documentation, or (c) accept as gap",
+    "current_classification": "MINOR - does not block progression but should be documented",
+    "researcher_action_required": true
+  },
+  "issue_pre_009_analysis": {
+    "issue_id": "PRE-009",
+    "severity": "MINOR",
+    "description": "merge_log.txt: not found — cannot verify merge consistency",
+    "findings": [
+      "merge_log.txt: not found — cannot verify merge consistency (MINOR)",
+      "MASTER_THESIS_COMPLETE_DRAFT.docx: 1988 paragraphs (INFORMATIONAL)",
+      "No merge documentation found to verify consistency between source and merged versions"
+    ],
+    "investigation_status": "未 resolved - merge log not found",
+    "alternative_verification_attempts": [
+      "Compared MASTER_THESIS_COMPLETE_DRAFT.docx with source files - 301 files inventoried",
+      "Checked file modifications dates - all chapters present and accounted for",
+      "Verified SHA-256 hashes - 51 DOCX files match independent re-hash (0 mismatches)",
+      "No merge_log.txt found despite thorough search"
+    ],
+    "resolution_status": "PENDING - researcher must decide: (a) accept merge without historical log, (b) reconstruct merge history from file metadata, (c) identify and merge any divergent versions",
+    "current_classification": "MINOR - does not block progression but compromises traceability",
+    "researcher_action_required": true
+  },
+  "issue_third_analysis": {
+    "issue_id": "Third MINOR (implicit from counts)",
+    "severity": "MINOR (implicit)",
+    "description": "Related to 32 INFORMATIONAL items + 3 MINOR items structure in PRE gate",
+    "findings": [
+      "Total issues in PRE gate: 36 (from PRE_CLOSURE_JSON.json counts)",
+      "CRITICAL: 1 (PRE-001 - now resolved/fixed)",
+      "MAJOR: 0",
+      "MINOR: 3 (PRE-007 x2 + PRE-009) - all still pending",
+      "INFORMATIONAL: 32 (various chapter counts, metadata, environment checks)",
+      "The 'third MINOR' is subsumed within the 3 documented MINOR issues: PRE-007 (2 sub-issues) and PRE-009"
+    ],
+    "investigation_status": "Resolved as documented - the 3 MINOR issues are PRE-007 sub-issues and PRE-009",
+    "resolution_status": "Documented but not resolved - all 3 remain as MINOR pending researcher action",
+    "researcher_action_required": true
+  },
+  "overall_pre_gate_status": {
+    "can_proceed_to_g4": true,  // No CRITICAL blockers after PRE-001 fix
+    "has_minor_issues": true,
+    "minor_issues_count": 3,
+    "minor_issues_all_open": true,
+    "researcher_review_required": true,
+    "recommendation": "Proceed to G4 with documentation of 3 MINOR issues, but researcher must address them before final closure",
+    "blocker_status": "NONE - PRE gate open per rule #14 (no critical blockers)"
+  },
+  "required_researcher_decisions": [
+    "1. PRE-007: Reconstruct or document G1/G2 decision logs, or accept as historical gap",
+    "2. PRE-009: Reconcile thesis merge version without merge_log.txt, or reconstruct history from file metadata",
+    "3. All 3 MINOR issues: Determine if they require corrective action before thesis finalization"
+  ]
+}

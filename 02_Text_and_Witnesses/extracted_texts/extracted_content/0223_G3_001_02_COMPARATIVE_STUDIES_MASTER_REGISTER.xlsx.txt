@@ -1,0 +1,8 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G3_001_02_COMPARATIVE_STUDIES_MASTER_REGISTER.xlsx
+SIZE: 3768 bytes
+MTIME: 2026-11-10T22:12:20.225990
+================================================================================
+{
+  "sheets": [],
+  "error": "File is not a zip file"
+}

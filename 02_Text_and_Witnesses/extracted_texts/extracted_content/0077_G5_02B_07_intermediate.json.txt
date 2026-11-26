@@ -1,0 +1,28 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\04_DATA_REGISTERS\G5_02B_07_intermediate.json
+SIZE: 419 bytes
+MTIME: 2026-11-13T21:50:19.912035
+================================================================================
+{
+  "total": 38,
+  "func": {
+    "تحليل شاهد": 13,
+    "انتقالية": 14,
+    "استنتاجية": 2,
+    "تأسيسية نظرية": 7,
+    "سياقية": 2
+  },
+  "dec": {
+    "VERIFY": 17,
+    "HOLD": 14,
+    "REASSESS": 2,
+    "KEEP": 3,
+    "CITE": 2
+  },
+  "ev": {
+    "NOT_ESTABLISHED": 34,
+    "VERIFIED": 3,
+    "PARTIALLY_VERIFIED": 1
+  },
+  "verses": 4,
+  "ok": true
+}

@@ -1,0 +1,111 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G5_02B_04_EVIDENCE_SCIENTIFIC_AUDIT.xlsx
+SIZE: 18787 bytes
+MTIME: 2026-11-13T21:37:22.095642
+================================================================================
+{
+  "sheets": [
+    {
+      "name": "Evidence_Audit",
+      "max_row": 56,
+      "max_column": 17,
+      "sample": [
+        [
+          "Paragraph_Index",
+          "Paragraph_ID",
+          "Paragraph_Text",
+          "Footnote_IDs",
+          "Footnote_Texts",
+          "Poetic_Verse",
+          "Verse_Type",
+          "G4_Evidence_ID",
+          "G4_Matched_Text",
+          "TEXT_PRESENCE_STATUS",
+          "ATTRIBUTION_STATUS",
+          "TEXTUAL_VARIANT_STATUS",
+          "HISTORICAL_INFERENCE_STATUS",
+          "Shamela_Book_Check",
+          "Shattiwi_Diwan_Check",
+          "Verification_Notes",
+          "Data_Completeness"
+        ],
+        [
+          "184",
+          "PILOT_0184",
+          "ومن منظور النقد الثقافي، فإن هذا البيت يفكك \"الرغبة في الامتلاك\" بوصفها عائقاً أمام النسق التوحيدي الجديد. إنَّ استخدام مفردة (وَرِيث) هنا يحمل دلالة سيميائية عميقة؛ فالوراثة هي صلة الوصل المادية بين ",
+          "27",
+          "يُنظر في تحليل دلالة الوراثة والملك في الخطاب العلوي: ناصيف نصار، الفكر الواقعي عند الإمام علي، دار الطليعة، ص 122.",
+          "الرغبة في الامتلاك",
+          "POETRY",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "fn27:NO",
+          "NOT_ESTABLISHED",
+          "Not in G4 master; Text presence NOT_ESTABLISHED; Attribution NOT_ESTABLISHED",
+          "PARTIAL_NOT_ESTABLISHED"
+        ],
+        [
+          "185",
+          "PILOT_0185",
+          "إنَّ هذا النوع من الخصائص الموضوعية يمثل ما يمكن تسميته بـ (النزعة النقدية للوجود)؛ حيث يتحول الشعر إلى \"مرآة\" تري الثقافة عيوب تعلقها بالزائل. وبذلك، تكتسب الحكمة في هذا السياق صفتها كـ (آلية دفاعية)",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          " تري الثقافة عيوب تعلقها بالزائل. وبذلك، تكتسب الحكمة في هذا السياق صفتها كـ (آلية دفاعية) تحمي الفرد من السقوط في فخ ",
+          "POETRY",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "Not in G4 master; Text presence NOT_ESTABLISHED; Attribution NOT_ESTABLISHED",
+          "PARTIAL_NOT_ESTABLISHED"
+        ],
+        [
+          "185",
+          "PILOT_0185",
+          "إنَّ هذا النوع من الخصائص الموضوعية يمثل ما يمكن تسميته بـ (النزعة النقدية للوجود)؛ حيث يتحول الشعر إلى \"مرآة\" تري الثقافة عيوب تعلقها بالزائل. وبذلك، تكتسب الحكمة في هذا السياق صفتها كـ (آلية دفاعية)",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          " التي تتعارض مع جوهر الزهد الإسلامي، وهو ما يفسر لماذا اتسمت موضوعات الديوان بالتركيز على ",
+          "POETRY",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "Not in G4 master; Text presence NOT_ESTABLISHED; Attribution NOT_ESTABLISHED",
+          "PARTIAL_NOT_ESTABLISHED"
+        ],
+        [
+          "186",
+          "PILOT_0186",
+          "وفي السياق ذاته، تتخذ الحكمة موقعًا مركزيًا في هذه المدونة، لا باعتبارها خلاصة تجربة ذاتية، بل بوصفها أداة لإنتاج وعي جماعي جديد. فالحكمة في شعر الإمام علي لا تأتي في صيغة تأملات فلسفية مجردة، وإنما ت",
+          "28, 29",
+          "يُنظر في الخصائص الأسلوبية للحكمة العلوية وطابعها التقريري: محمد عمارة، الإمام علي بن أبي طالب: نموذج الثورة الإسلامية، ص 118. || حول دور اللغة التقريرية في تثبيت القيم داخل الذاكرة الجمعية في مراحل التحول الحضاري: يوسف عليمات، جماليات التحليل الثقافي، المؤسسة العربية للدراسات والنشر، ص 224.",
+          "NOT_ESTABLISHED",
+          "NO_POETRY",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "NOT_ESTABLISHED",
+          "No poetic evidence found in paragraph",
+          "INCOMPLETE_NO_POETRY"
+        ]
+      ]
+    }
+  ],
+  "error": null
+}

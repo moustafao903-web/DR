@@ -1,0 +1,20 @@
+G0-002 ASSET #3: POETRY_EVIDENCE_MASTER.xlsx
+===========================================
+
+STATUS: NOT FOUND IN CURRENT WORKSPACE
+
+SEARCH COVERAGE:
+- MASTER_RESEARCH_PROJECT/01_ORIGINAL_READ_ONLY/POETRY_DATABASE/ — EMPTY (placeholder only, per G0-001 spec)
+- Original downloads: G0_ASSET_MANIFEST_V1.xlsx in Downloads — this is the ASSET MANIFEST, NOT the poetry evidence master file
+- No poetry evidence master file found in any explored directory within the workspace
+- G0-001 Missing Assets Register: "POETRY_EVIDENCE_MASTER.xlsx — NOT YET RECEIVED — CRITICAL — Check with data manager; verify this is the master evidence file"
+
+ACTION: Asset not located. Record as "Not found after search" in updated Missing Assets Register.
+Next step: Await user provision or check with data manager.
+NOTATION: This is a CRITICAL priority asset. This is the master evidence file for all poetry analysis. G1 cannot commence without it.
+
+VERIFICATION: N/A — asset not found
+SHA-256: N/A
+Readability: N/A
+Completeness: N/A
+Original/Working-copy: N/A (not found)

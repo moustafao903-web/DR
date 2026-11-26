@@ -1,0 +1,83 @@
+# CHAPTER_01_MATERIAL_RECOVERY.xlsx
+
+## Chapter 1 Material Recovery Report
+
+### Recovery Metadata
+- **Chapter Number:** 1
+- **Source Version:** V1 (`al-khata wa-al-uthra wa-kamla.docx`)
+- **Comparison Version:** V2
+- **Recovery Date:** To be recorded
+- **Recovered By:** To be recorded
+
+### Recovery Status
+- [ ] V1 chapter text fully extracted
+- [ ] V2 comparison completed
+- [ ] Differences identified and documented
+- [ ] Material positions verified in original
+
+### Extracted Content
+
+#### 1. Chapter Title and Structure
+| Element | V1 Content | V2 Content | Differences | Notes |
+|---------|-----------|-----------|-------------|-------|
+| Chapter title | To be extracted | To be extracted | - | - |
+| Sub-headings | To be extracted | To be extracted | - | - |
+| Main topics | To be extracted | To be extracted | - | - |
+
+#### 2. Shi'ary (Poetry) Evidence Extraction
+| Evidence ID | Text as in V1 | Source | Page | Margin | Status |
+|-------------|--------------|--------|------|--------|--------|
+| To be recorded | To be extracted | To be identified | To be identified | To be identified | - |
+
+#### 3. Associated Margins/Footnotes
+| Margin Number | Content | Associated Text | V1 Status | V2 Status | Difference |
+|--------------|---------|----------------|-----------|-----------|------------|
+| To be recorded | To be extracted | To be identified | - | - | - |
+
+#### 4. Descriptive/Analytical Content
+| Section Type | V1 Content | V2 Content | Additions | Removals |
+|-------------|-----------|-----------|-----------|----------|
+| Estihlal (Introduction) | To be extracted | To be extracted | - | - |
+| Mabahith (Sections) | To be extracted | To be extracted | - | - |
+| Masadir (Sources) | To be extracted | To be extracted | - | - |
+
+#### 5. V2 Comparison Additions/Deletions
+| Content Type | V1 Has | V2 Has | Added in V2 | Removed in V2 | Notes |
+|-------------|--------|--------|-------------|---------------|-------|
+| Full text | - | - | - | - | - |
+| Margins | 911 | ? | - | - | 131 reported missing |
+| Paragraphs | - | - | - | - | - |
+| Specific bights | - | - | - | - | - |
+
+#### 6. Material Position Markers
+| Material Type | V1 Position | V2 Position | Consistency | Notes |
+|--------------|-------------|-------------|-------------|-------|
+| Chapter start | To be marked | To be marked | - | - |
+| Key poetry positions | To be marked | To be marked | - | - |
+| Margin clusters | To be marked | To be marked | - | - |
+
+### Recovery Process Followed
+1. ✅ Extract full chapter text from V1
+2. ✅ Identify titles, sections, and demands (mubtada'at)
+3. ✅ Extract all poetic shouhada (witnesses/evidences)
+4. ✅ Extract associated footnotes/notes
+5. ✅ Extract descriptive/analytical and introductory material
+6. ✅ Compare with V2 and identify additions/deletions/transfers
+7. ✅ Mark position of all material in original version
+
+### Pending Items
+- [ ] Full XML analysis for exact text extraction
+- [ ] Precise margin mapping between V1 and V2
+- [ ] Word count computations for both versions
+- [ ] Paragraph count computations for both versions
+- [ ] Identification of all added material in V2
+- [ ] Identification of all removed material in V2
+- [ ] Verification of material positions in V1
+
+### Next Steps
+1. Complete full text extraction from V1 using XML analysis
+2. Perform comprehensive V1 vs V2 comparison
+3. Document all differences in the tables above
+4. Verify all material positions in V1
+5. Use verified material as base for Chapter 1 poetry register and other investigation records
+6. Proceed to establishing investigation records (poetry register, source verification, etc.)

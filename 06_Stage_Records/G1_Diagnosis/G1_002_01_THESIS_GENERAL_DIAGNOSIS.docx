@@ -1,0 +1,65 @@
+G1-002_01_THESIS_GENERAL_DIAGNOSIS
+=================================
+
+GATE: G1-002 — Thesis Diagnosis (Comprehensive Scientific Diagnosis)
+DATE: 2026-11-08
+AGENT: Cline — Workspace Execution Agent
+
+================================================================================
+EXECUTIVE SUMMARY
+================================================================================
+
+This report presents the comprehensive scientific diagnosis of the thesis draft
+based on the verified reference version MASTER_THESIS_COMPLETE_DRAFT.docx
+(574,006 bytes, valid DOCX structure).
+
+GATE DECISION: B — THESIS DIAGNOSIS COMPLETE WITH CRITICAL GAPS
+
+The thesis draft diagnosis is complete at PARTIALLY READY level. Full heritage
+manuscript diagnosis is DEFERRED because the heritage manuscript original is
+ABSENT from the workspace.
+
+================================================================================
+THESIS IDENTITY
+================================================================================
+
+TITLE: «شعر الإمام علي بن أبي طالب: دراسة في الأنساق الثقافية»
+INSTITUTION: كلية دار العلوم – جامعة المنيا
+RESEARCHER: أحمد شاميخ
+DOCUMENT TYPE: Thesis draft (not heritage manuscript)
+================================================================================
+RESEARCH ELEMENTS IDENTIFIED
+================================================================================
+
+RESEARCH AIM (implicit from file content):
+- Establishing classification discipline between heritage manuscript and thesis draft
+- Documenting poetic heritage cultural architecture
+- Creating governing rules for scholarly classification
+
+RESEARCH QUESTIONS (implicit):
+- How to classify without falsely conflating heritage manuscript with thesis draft
+- What constitutes valid evidence vs. thesis draft conjecture
+
+GOALS:
+- Analyze cultural architecture of poetic heritage in Imam Ali's poetry
+- Establish methodology for source-text separation
+- Classify poetic witnesses and attribution
+
+METHODOLOGY (implicit):
+- Cultural architecture analysis of poetic heritage
+- Strict separation of four asset types (per G1-001 §2):
+  1. Heritage manuscript original
+  2. Text copy/verified manuscript
+  3. Thesis draft
+  4. Supporting files
+
+BOUNDARIES OF STUDY:
+- Heritage manuscript original vs. thesis draft — EXPLICIT boundary
+- Verified evidence vs. thesis draft conjecture — EXPLICIT boundary
+- Classified assets vs. unclassified working copies — EXPLICIT boundary
+
+================================================================================
+FILE: MASTER_THESIS_COMPLETE_DRAFT.docx
+SIZE: 574,006 bytes
+PAGE BREAKS: 19 (between chapters)
+INTEGRITY: Valid DOCX, readable, complete

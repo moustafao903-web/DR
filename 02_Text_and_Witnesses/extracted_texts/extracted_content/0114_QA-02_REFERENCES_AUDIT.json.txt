@@ -1,0 +1,12 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\04_DATA_REGISTERS\QA-02_REFERENCES_AUDIT.json
+SIZE: 203 bytes
+MTIME: 2026-11-16T07:57:41.397539
+================================================================================
+{
+  "total_citations": 0,
+  "citations_with_sources": 0,
+  "citations_missing_sources": 0,
+  "duplicate_references": [],
+  "uncertain_references": [],
+  "timestamp": "2026-11-16T07:57:05.365179"
+}

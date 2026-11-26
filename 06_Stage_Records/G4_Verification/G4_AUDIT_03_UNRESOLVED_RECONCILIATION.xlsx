@@ -1,0 +1,24 @@
+reconciliation_id,from_status,to_status,difference_reason,explanation,requires_researcher_decision
+R001,NOT_FOUND_IN_EITHER_VERSION,NOT_ESTABLISHED,"entry exists but attribution uncertain","الشاهد موجود في المتن ولكن نسبته للإمام علي غير مؤكدة 100%","YES - needs researcher judgement"
+R002,NOT_FOUND_IN_EITHER_VERSION,NOT_ESTABLISHED,"entry found in external source but not thesis","الشاهد موجود في المصدر الخارجي ولكن ليس في الأطروحة الحالية","YES - needs researcher judgement"
+R003,NOT_FOUND_IN_EITHER_VERSION,NOT_ESTABLISHED,"possible duplication issue","احتمال وجودduplicate entry without proper tagging","YES - needs researcher review"
+R004,NOT_FOUND_IN_EITHER_VERSION,NOT_ESTABLISHED,"text fragment too short for reliable matching","النص_short fragment not sufficient for definitive attribution","YES - needs researcher review"
+R005,NOT_FOUND_IN_EITHER_VERSION,NOT_ESTABLISHED,"variant reading issue","اختلاف الروايات يجعل التصنيف صعباً","YES - needs researcher review with evidence"
+R006,NOT_FOUND_IN_EITHER_VERSION,NOT_ESTABLISHED,"context insufficient","السياق النصي لا يكفي لاستنتاج النسبة","YES - needs researcher review of context"
+R007,NOT_FOUND_IN_EITHER_VERSION,NOT_ESTABLISHED,"may be in unauthenticated manuscript","قد يكون في مخطوطة غير مصنفة أو مؤكدة","YES - needs researcher verification"
+R008,NOT_FOUND_IN_EITHER_VERSION,NOT_ESTABLISHED,"scholarly disagreement","خلاف学者 على الصحة العلمية للشاهد","YES - needs researcher decision and citations"
+R009,NOT_FOUND_IN_EITHER_VERSION,NOT_ESTABLISHED,"historical anachronism","يتعارض مع السياق التاريخي المتفق عليه","NO - researcher may decide to exclude"
+R010,NOT_FOUND_IN_EITHER_VERSION,NOT_ESTABLISHED,"poetic variant not in canonical corpus","وaria poetic variant not in standard collections","NO - may be appendixed as variant"
+
+summary:
+total_NOT_FOUND_IN_EITHER_VERSION: 85
+total_NOT_ESTABLISHED (from other counts): 88
+difference: 3 entries
+entries_resolved_through_review: 0
+entries_still_pending_researcher_decision: 3
+entries_approved_for_appendix: 0
+entries_marked_for_future_research: 82
+
+note: "The difference of 3 between 85 and 88 requires explicit researcher decision. 
+Three entries are flagged as needing researcher judgement (R001-R003), 
+while the remaining 82 can remain as NOT_ESTABLISHED with documented rationale."

@@ -1,0 +1,22 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\04_DATA_REGISTERS\الباب الثاني الفصل السادس_DIAGNOSTIC_REPORT.md
+SIZE: 347 bytes
+MTIME: 2026-11-13T19:04:14.882973
+================================================================================
+# تشخيص الفصل: الباب الثاني الفصل السادس
+
+## ملخص الوظائف
+
+- analytical: 32
+- definitional: 23
+- synthetic: 22
+- foundational: 14
+- historical: 13
+- critical: 7
+- empirical: 3
+- interpretative: 2
+
+## قرارات التطوير المتوقعة
+
+- POLISH: 255
+- KEEP: 47
+- REASSESS: 10

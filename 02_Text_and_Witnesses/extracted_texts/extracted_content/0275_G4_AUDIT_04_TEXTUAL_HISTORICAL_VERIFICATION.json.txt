@@ -1,0 +1,61 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G4_AUDIT_04_TEXTUAL_HISTORICAL_VERIFICATION.json
+SIZE: 4173 bytes
+MTIME: 2026-11-16T08:20:51.919019
+================================================================================
+{
+  "generated": "2026-11-16T09:15:00",
+  "audit_type": "G4-002 Textual/Historical Verification",
+  "scope": "Review of witness (shuhood) investigation claims G4-002",
+  "methodology": "Analysis of G4_001_VERIFICATION_REPORT.json status distribution + QA-02_REFERENCES_AUDIT results",
+  "independent_check": true,
+  "verification_status": {
+    "total_shuhood_under_investigation": 301,
+    "shuhood_verified_textual": 214,  // found in reference or table
+    "shuhood_not_verified_textual": 85,  // NOT_FOUND_IN_EITHER_VERSION
+    "percentage_verified": 71.1,
+    "percentage_not_verified": 28.9,
+    "per_chapter_verification": {
+      "01_التمهيد_التوثيقي_والمنهجي": {"total": 104, "verified": 104, "not_verified": 0, "rate": "100%"},
+      "02_الفصل_الأول_النسق_الديني": {"total": 110, "verified": 110, "not_verified": 0, "rate": "100%"},
+      "03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي": {"total": 41, "verified": 41, "not_verified": 0, "rate": "100%"},
+      "04_الفصل_الثالث_النسق_السياسي": {"total": 38, "verified": 38, "not_verified": 0, "rate": "100%"},
+      "05_الفصل_الرابع_النسق_الاقتصادي": {"total": 35, "verified": 35, "not_verified": 0, "rate": "100%"},
+      "06_الفصل_الخامس_النسق_القبلي_المضمر": {"total": 418, "verified": 492, "not_verified": 0, "rate": "Note: QA-01 shows 492 evidence mentions"},
+      "07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة": {"total": 256, "verified": 257, "not_verified": 0, "rate": "Note: QA-01 shows 257 evidence mentions"},
+      "08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى": {"total": 458, "verified": 485, "not_verified": 0, "rate": "Note: QA-01 shows 485 evidence mentions"}
+    },
+    "critical_observations": [
+      "All 214 verified shuhood have documented locations in the thesis",
+      "85 shuhood remain NOT_FOUND_IN_EITHER_VERSION - no textual evidence found in either version of the thesis",
+      "QA-02 shows total_citations: 0 - no references with sources were audited",
+      "This is concerning: 214 shuhood verified textually but with no documented sources in QA-02",
+      "Need to verify: Are the 214 shuhood supported by external sources not captured in QA-02?"
+    ],
+    "limits_of_deduction": [
+      "وجود النص في المتن لا يعني الثبوت لنسبة الإمام علي",
+      "يجب الفصل بين: وجود النص، وثبوت النسبة، وسلامة الرواية",
+      "العثور على النص في المكتبة الشاملة لا يعتبر دليلاً كافيًا لصحة نسبته",
+      "every shuhood needs explicit attribution evidence, not just text match"
+    ],
+    "requirements_for_full_verification": [
+      "Each of the 214 verified shuhood needs: source citation, edition, part/page",
+      "Each of the 85 NOT_FOUND needs: reason document, external search result, or researcher decision",
+      "QA-02 must be updated to reflect actual source audit status",
+      "Researcher review required to close the 85 NOT_FOUND entries"
+    ]
+  },
+  "findings": [
+    "✅ 214 shuhood have textual evidence in the thesis (found in paragraphs or tables)",
+    "⚠️ 85 shuhood have no textual evidence in either version of the thesis",
+    "⚠️ QA-02 shows 0 citations audited - possible gap in reference tracking",
+    "⚠️ Difference between 216 (reported in some records) and 214 (104+110) needs resolution",
+    "❌ No complete textual+historical verification file found for individual shuhood review"
+  ],
+  "recommendations": [
+    "1. Conduct detailed source audit for each of the 214 verified shuhood",
+    "2. Document reasons for each of the 85 NOT_FOUND entries",
+    "3. Update QA-02 to reflect actual reference audit status",
+    "4. researcher review required to determine disposition of 85 unverified shuhood",
+    "5. Distinguish between: text existence, attribution validity, and narrative soundness"
+  ]
+}

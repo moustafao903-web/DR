@@ -1,0 +1,22 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\04_DATA_REGISTERS\G4_R01_DECISION_REQUIRED.csv
+SIZE: 3283 bytes
+MTIME: 2026-11-16T08:28:09.046419
+================================================================================
+decision_id,entry_id,issue_type,description,current_status,required_action,researcher_decision,decision_basis,action_if_approved,action_if_rejected
+D001,EVD-UNCLS-01,UNCLASSIFIED_ENTRY,"Entry not in status distribution - entry #UNCLS-01",UNCLASSIFIED,Determine proper status based on evidence review,Pending,"Review POETRY_EVIDENCE_MASTER.xlsx entry UNCLS-01: check if found in reference, table, or neither",Assign status FOUND_IN_REFERENCE/FOUND_IN_TABLE/NOT_FOUND_IN_EITHER_VERSION/NOT_ESTABLISHED,Keep as UNCLASSIFIED until investigation complete
+D002,EVD-UNCLS-02,UNCLASSIFIED_ENTRY,"Entry not in status distribution - entry #UNCLS-02",UNCLASSIFIED,Determine proper status based on evidence review,Pending,"Review POETRY_EVIDENCE_MASTER.xlsx entry UNCLS-02: check if found in reference, table, or neither",Assign status FOUND_IN_REFERENCE/FOUND_IN_TABLE/NOT_FOUND_IN_EITHER_VERSION/NOT_ESTABLISHED,Keep as UNCLASSIFIED until investigation complete
+D003,R001,STATUS_DECISION,"Entry exists but attribution uncertain - needs researcher judgement",NOT_FOUND_IN_EITHER_VERSION,Decide status: NOT_FOUND_IN_EITHER_VERSION or NOT_ESTABLISHED,Pending,"R001 rationale: 'الشاهد موجود في المتن ولكن نسبته للإمام علي غير مؤكدة 100%'",Convert to NOT_ESTABLISHED if attribution uncertain, OR keep as NOT_FOUND_IN_EITHER_VERSION if definitely not found,Document rationale in change log
+D004,R002,SOURCE_CHECK,"Entry found in external source but not thesis",NOT_FOUND_IN_EITHER_VERSION,Decide: exclude, include with notation, or reclassify,Pending,"R002 rationale: 'الشاهد موجود في المصدر الخارجي ولكن ليس في الأطروحة الحالية'",If include: add notation 'found in external source but not in thesis', If exclude: document as excluded with reason,Record decision and update counts
+D005,R003,DUPLICATION_CHECK,"Possible duplication issue without proper tagging",NOT_FOUND_IN_EITHER_VERSION,Decide: merge, keep separate, or exclude,Pending,"R003 rationale: 'احتمال وجود duplicate entry without proper tagging'",If merge: combine records with note of duplication, If keep separate: ensure proper tagging, If exclude: document reason and remove from active count,Record decision and update all affected counts
+D006,UNCLS-01,STATUS_ASSIGNMENT,"Assign status to unclassified entry 1",UNCLASSIFIED,Finalize status after investigation,Pending,"Based on evidence from POETRY_EVIDENCE_MASTER.xlsx",Assign definitive status,Lock status and update reconciliation counts
+D007,UNCLS-02,STATUS_ASSIGNMENT,"Assign status to unclassified entry 2",UNCLASSIFIED,Finalize status after investigation,Pending,"Based on evidence from POETRY_EVIDENCE_MASTER.xlsx",Assign definitive status,Lock status and update reconciliation counts
+
+decisions_required_total: 7
+decisions_already_completed: 0
+all_decisions_prerequisite_for: ["G4-R02", "G4-R03", "G4-R04", "G4-R05"]
+
+notes:
+- All 7 decisions are PREREQUISITE for proceeding to G4-R02 (individual textual/historical verification)
+- No deletions or record replacements allowed per G4-REMEDIATION rules
+- All decisions must be documented in G4_REMEDIATION_CHANGE_LOG.xlsx
+- Counts will be updated after each decision: 214 found / 85 / 88 / 2 unclassified

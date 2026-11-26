@@ -1,0 +1,29 @@
+PRE-005 No Original File Modification
+=============================================
+Generated: 2026-11-16T05:59:06.387920
+
+DOCX mtime sample (first 10):
+  Checking DOCX mtimes against inventory generation
+    01_التمهيد_التوثيقي_والمنهجي.docx: mtime=2026-10-15T13:07:57.064553
+    02_الفصل_الأول_النسق_الديني.docx: mtime=2026-10-15T13:07:42.829735
+    03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx: mtime=2026-10-15T13:08:21.175591
+    04_الفصل_الثالث_النسق_السياسي.docx: mtime=2026-10-15T13:08:38.405239
+    05_الفصل_الرابع_النسق_الاقتصادي.docx: mtime=2026-10-15T13:08:30.292081
+    06_الفصل_الخامس_النسق_القبلي_المضمر.docx: mtime=2026-08-30T14:55:15.962815
+    07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx: mtime=2026-10-15T12:29:55.170303
+    08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx: mtime=2026-11-03T19:21:39.822919
+    G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx: mtime=2026-11-08T17:02:46.987142
+    G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx: mtime=2026-11-09T11:32:12.164613
+
+Issues:
+  [INFORMATIONAL] Checking DOCX mtimes against inventory generation
+  [INFORMATIONAL]   01_التمهيد_التوثيقي_والمنهجي.docx: mtime=2026-10-15T13:07:57.064553
+  [INFORMATIONAL]   02_الفصل_الأول_النسق_الديني.docx: mtime=2026-10-15T13:07:42.829735
+  [INFORMATIONAL]   03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx: mtime=2026-10-15T13:08:21.175591
+  [INFORMATIONAL]   04_الفصل_الثالث_النسق_السياسي.docx: mtime=2026-10-15T13:08:38.405239
+  [INFORMATIONAL]   05_الفصل_الرابع_النسق_الاقتصادي.docx: mtime=2026-10-15T13:08:30.292081
+  [INFORMATIONAL]   06_الفصل_الخامس_النسق_القبلي_المضمر.docx: mtime=2026-08-30T14:55:15.962815
+  [INFORMATIONAL]   07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx: mtime=2026-10-15T12:29:55.170303
+  [INFORMATIONAL]   08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx: mtime=2026-11-03T19:21:39.822919
+  [INFORMATIONAL]   G1_002_01_THESIS_GENERAL_DIAGNOSIS.docx: mtime=2026-11-08T17:02:46.987142
+  [INFORMATIONAL]   G1_002_02_CHAPTER_BY_CHAPTER_DIAGNOSIS.docx: mtime=2026-11-09T11:32:12.164613

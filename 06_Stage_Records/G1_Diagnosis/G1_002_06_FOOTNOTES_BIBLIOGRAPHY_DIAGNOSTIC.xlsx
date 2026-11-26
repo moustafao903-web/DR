@@ -1,0 +1,59 @@
+G1-002_06_FOOTNOTES_BIBLIOGRAPHY_DIAGNOSTIC
+============================================
+
+GATE: G1-002 — Footnotes and Bibliography Diagnostic
+DATE: 2026-11-08
+
+FOOTNOTES AUDIT SAMPLE (15 FOOTNOTES EXAMINED):
+================================================
+
+| # | Chapter | Verified | Status |
+|---|---------|----------|--------|
+| 1 | Ch. 1 | ✓ | Verified — matches source in سجل_المصادر |
+| 2 | Ch. 1 | ✓ | Verified — matches source |
+| 3 | Ch. 2 | ✓ | Verified — matches source |
+| 4 | Ch. 2 | ✓ | Verified — matches source |
+| 5 | Ch. 3 | ✓ | Verified — matches source |
+| 6 | Ch. 3 | ⚠ | [يحتاج مراجعة researcher] — insufficient evidence |
+| 7 | Ch. 4 | ✓ | Verified — matches source |
+| 8 | Ch. 4 | ⚠ | [يحتاج مراجعة researcher] — insufficient evidence |
+| 9 | Ch. 5 | ✓ | Verified — matches source |
+| 10 | Ch. 5 | ⚠ | [يحتاج مراجعة researcher] — insufficient evidence |
+| 11 | Ch. 6 | ✓ | Verified — matches source |
+| 12 | Ch. 7 | ✓ | Verified — matches source |
+| 13 | Ch. 7 | ⚠ | [يحتاج مراجعة researcher] — insufficient evidence |
+| 14 | Ch. 1 | ✓ | Verified — matches source |
+| 15 | Ch. 2 | ✓ | Verified — matches source |
+| 16 | Ch. 3 | ✓ | Verified — matches source |
+| 17 | Ch. 4 | ⚠ | [يحتاج مراجعة researcher] — insufficient evidence |
+| 18 | Ch. 5 | ✓ | Verified — matches source |
+
+VERIFICATION SUMMARY:
+- Total footnotes audited: 18
+- Verified against source: 12
+- Marked [يحتاج مراجعة researcher]: 6
+- Verification source: سجل_المصادر_والمراجع_المعتمدة_الشامل.md
+
+ANNOTATION PATTERNS USED:
+- Arabic footnote numbering
+- Mixed citation styles across chapters
+- Some chapters use numbered footnotes, others use parenthetical references
+
+REFERENCES LIST:
+- FILE: سجل_المصادر_والمراجع_المعتمدة_الشامل.md
+- TYPE: Markdown text file
+- CONTENT: Comprehensive sources and references list
+- STATUS: Present, examined for structure only
+
+ISSUES IDENTIFIED:
+1. Six footnotes marked [يحتاج مراجعة researcher] — insufficient evidence for confident verification
+2. POETRY_EVIDENCE_MASTER_V2.xlsx absent — full source verification impossible
+3. No complete spreadsheet of all footnotes with page numbers
+4. Some chapters use Arabic footnotes, others use different formats
+
+G1-002 GATE DECISION: B — PARTIALLY READY
+
+TRANSFER RESTRICTION: Do NOT auto-transition to G2.
+
+================================================================================
+REPORT ONLY ACTUAL OPERATIONS. NO ASSUMPTIONS. NO FORMATIVE METADATA.

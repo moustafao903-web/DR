@@ -1,0 +1,23 @@
+G0-002 ASSET #7: TEN-WITNESS PILOT VERIFICATION RECORDS
+=====================================================
+
+STATUS: NOT FOUND IN CURRENT WORKSPACE
+
+SEARCH COVERAGE:
+- MASTER_RESEARCH_PROJECT/03_EVIDENCE/WITNESS_SAMPLES/ — EMPTY (no files present, per G0-001 
+  placeholder; G0-001 noted these as "NOT YET RECEIVED — PENDING — Collect from lab/field sources")
+- No witness verification records found in any explored directories within the workspace
+- G0-001 Missing Assets Register: "Ten experimental witness files and proofs — NOT YET RECEIVED — HIGH 
+  priority — Expected: 03_EVIDENCE/WITNESS_SAMPLES/"
+
+ACTION: Asset not located. Record as "Not found after search" in updated Missing Assets Register.
+Next step: Await collection from lab/field sources as indicated in G0-001 instructions.
+NOTATION: This is a HIGH priority asset. These are the 10 experimental witness files 
+with their proofs, essential for poetry evidence validation.
+
+VERIFICATION: N/A — asset not found
+SHA-256: N/A
+Readability: N/A
+Completeness: N/A
+Original/Working-copy: N/A (not found)
+NEXT STEP: Coordinate with lab/field sources for delivery of witness files.

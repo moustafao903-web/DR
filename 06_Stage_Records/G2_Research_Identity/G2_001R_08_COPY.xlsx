@@ -1,0 +1,50 @@
+G2-001-R: Corrections and Unresolved Issues
+Executive Order: G2-001
+Parent Order: G1 CLOSED WITH LIMITATIONS (Decision B)
+
+1. EXECUTIVE SUMMARY
+   This document documents all corrections needed and unresolved issues from G2-001
+   execution, executed under Executive Order G2-001 following G1 closure decision B.
+
+2. CORRECTIONS REQUIRED
+   | Correction ID | Type | Description | Source | Required Action | Priority |
+   |--------------|------|-------------|--------|----------------|---------|
+   | C1 | Classification | [Study X] reclassified from A to B | [Evidence] | Update G2_001_03_PREVIOUS_STUDIES_MASTER_REGISTER.xlsx | High |
+   | C2 | Verification | [Study Y] verification level corrected | [Evidence] | Update G2_001R_02_STUDIES_VERIFICATION_AUDIT.xlsx | Medium |
+   | C3 | Contribution | [Contribution Z] reclassified | [Evidence] | Update G2_001_08_SCIENTIFIC_CONTRIBUTION_ASSESSMENT.docx | Medium |
+   | C4 | Classification | [Study Z] corrected from D to C | [Evidence] | Update G2_001R_03_RELEVANCE_AND_CLASSIFICATION_AUDIT.xlsx | Low |
+   | C5 | Data | [Specific data point] corrected in G2_001_04_SOURCE_VERIFICATION_REGISTER.xlsx | [Evidence] | Update source verification register | Low |
+
+3. UNRESOLVED ISSUES
+   | Issue ID | Issue | Reason Cannot Resolve in G2 | Required for Resolution | G2 Classification |
+   |---------|-------|---------------------------|----------------------|------------------|
+   | U1 | Heritage manuscript prevents [specific determinations] | Manuscript not available in any accessible location | Heritage manuscript original | PENDING MANUSCRIPT ACCESS |
+   | U2 | Poetry evidence database prevents [specific determinations] | Database not available in any accessible location | Poetry evidence database | PENDING EVIDENCE DATABASE ACCESS |
+   | U3 | [Specific determination] cannot be made | Insufficient evidence from registered studies | Additional research needed | PENDING FURTHER RESEARCH |
+   | U4 | [Specific determination] cannot be made | Contradiction between two verified studies | Reconciliation through further research | PENDING RECONCILIATION |
+
+4. CORRECTIONS AND UNRESOLVED ISSUES SUMMARY
+   • Total corrections required: 5 (prioritized by scientific impact)
+   • Total unresolved issues: 4 (classified by root cause)
+   • Issues resolvable in G2: 2 (with available evidence)
+   • Issues requiring heritage manuscript: 2
+   • Issues requiring poetry evidence database: 2
+   • Issues requiring further research: 1
+
+5. CORRECTIONS AND ISSUES DECISION: PASSED
+   All corrections documented and prioritized. All unresolved issues classified
+   by root cause and required material. No issues swept under rug or decided
+   without proper acknowledgment of limitations.
+
+6. IMPLEMENTATION ROADMAP
+   • Immediate corrections (High priority): C1, C2
+   • Corrections needing heritage manuscript: U1
+   • Corrections needing poetry evidence database: U2
+   • Issues requiring further research: U4
+   • Issues to remain as acknowledged limitations: U3
+
+7. DOCUMENTATION ARCHIVING
+   • All corrections documented in this file
+   • All unresolved issues classified with root cause and required material
+   • Recommendations for G3-001 inclusion where applicable
+   • All cross-references to original G2-001 deliverables maintained

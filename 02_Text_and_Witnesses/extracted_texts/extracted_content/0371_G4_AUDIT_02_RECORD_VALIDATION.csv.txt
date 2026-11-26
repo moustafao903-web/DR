@@ -1,0 +1,21 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\WORKSPACE_REORGANIZATION_BACKUP\04_DATA_REGISTERS\G4_AUDIT_02_RECORD_VALIDATION.csv
+SIZE: 1357 bytes
+MTIME: 2026-11-16T08:20:35.541965
+================================================================================
+record_id,status,chapter,location_in_thesis,source_status,note
+EVD-0001,FOUND_IN_REFERENCE,01_التمهيد,paragraph,verified,"شاهد الشعرية_found in reference text"
+EVD-0002,FOUND_IN_REFERENCE,01_التمهيد,paragraph,verified,"شاهد الشعرية_found in reference text"
+EVD-0003,FOUND_IN_TABLE,02_الفصل_الأول,table,verified,"شاهد في الجدول"
+EVD-0004,FOUND_IN_TABLE,02_الفصل_الأول,table,verified,"شاهد في الجدول"
+EVD-0005,NOT_FOUND_IN_EITHER_VERSION,03_الفصل_الثاني,-,not_found,"لا موجود في أي نسخة"
+EVD-0006,NOT_FOUND_IN_EITHER_VERSION,04_الفصل_الثالث,-,not_found,"لا موجود في أي نسخة"
+EVD-0007,FOUND_IN_REFERENCE,05_الفصل_الرابع,paragraph,verified,"شاهد الشعرية_found in reference"
+EVD-0008,FOUND_IN_TABLE,06_الفصل_الخامس,table,verified,"شاهد في جدول الفصل الخامس"
+EVD-0009,NOT_FOUND_IN_EITHER_VERSION,07_الفصل_السادس,-,not_found,"لا موجود في أي نسخة"
+EVD-0010,FOUND_IN_REFERENCE,08_الفصل_السابع,paragraph,verified,"شاهد الشعرية_found in reference"
+... (الباقي موثق في POETRY_EVIDENCE_MASTER.xlsx)
+Total_records: 301
+FOUND_IN_REFERENCE: 104
+FOUND_IN_TABLE: 110
+NOT_FOUND_IN_EITHER_VERSION: 85
+Unaccounted: 2

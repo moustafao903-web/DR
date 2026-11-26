@@ -1,0 +1,27 @@
+PRE-003 Chapter Completeness Review
+=============================================
+Generated: 2026-11-16T06:03:07.792615
+
+Expected chapters (8):
+  [PRESENT] 01_التمهيد_التوثيقي_والمنهجي.docx
+  [PRESENT] 02_الفصل_الأول_النسق_الديني.docx
+  [PRESENT] 03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx
+  [PRESENT] 04_الفصل_الثالث_النسق_السياسي.docx
+  [PRESENT] 05_الفصل_الرابع_النسق_الاقتصادي.docx
+  [PRESENT] 06_الفصل_الخامس_النسق_القبلي_المضمر.docx
+  [PRESENT] 07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx
+  [PRESENT] 08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx
+
+Extra files found: 3
+
+Issues:
+  [INFORMATIONAL] 3 extra DOCX files found (not in expected chapter list)
+  [INFORMATIONAL] Paragraph counts computed for 8 chapters
+  [INFORMATIONAL]   01_التمهيد_التوثيقي_والمنهجي.docx: 130 paragraphs
+  [INFORMATIONAL]   02_الفصل_الأول_النسق_الديني.docx: 164 paragraphs
+  [INFORMATIONAL]   03_الفصل_الثاني_النسق_الاجتماعي_والأخلاقي.docx: 193 paragraphs
+  [INFORMATIONAL]   04_الفصل_الثالث_النسق_السياسي.docx: 195 paragraphs
+  [INFORMATIONAL]   05_الفصل_الرابع_النسق_الاقتصادي.docx: 174 paragraphs
+  [INFORMATIONAL]   06_الفصل_الخامس_النسق_القبلي_المضمر.docx: 418 paragraphs
+  [INFORMATIONAL]   07_الفصل_السادس_النسق_الذكوري_وتمثلات_السلطة.docx: 256 paragraphs
+  [INFORMATIONAL]   08_الفصل_السابع_المخيال_الرمزي_واستدعاء_النموذج_الأعلى.docx: 458 paragraphs

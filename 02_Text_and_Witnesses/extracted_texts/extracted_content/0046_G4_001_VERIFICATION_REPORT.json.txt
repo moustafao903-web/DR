@@ -1,0 +1,21 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\04_DATA_REGISTERS\G4_001_VERIFICATION_REPORT.json
+SIZE: 740 bytes
+MTIME: 2026-11-16T06:33:21.472114
+================================================================================
+{
+  "generated": "2026-11-16T06:33:21.470979",
+  "reference_file_used": "الخطة والاطروحه كامله.docx (primary) + MASTER_THESIS_COMPLETE_DRAFT.docx (secondary)",
+  "total_registry_entries": 301,
+  "status_distribution": {
+    "FOUND_IN_REFERENCE": 104,
+    "FOUND_IN_TABLE": 110,
+    "NOT_FOUND_IN_EITHER_VERSION": 85
+  },
+  "total_found": 214,
+  "still_missing": 85,
+  "files_created": [
+    "POETRY_EVIDENCE_MASTER.xlsx",
+    "G4_001_VERIFICATION_REPORT.json"
+  ],
+  "notes": "85 سجلاً لم يُعثر على نصها في أي من النسختين المرجعتين - يحتاج مراجعة الباحث. 110 وجدت في جداول المستند، 104 وجدت مباشرة في فقرات."
+}

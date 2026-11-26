@@ -1,0 +1,8 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\07_G4_RESEARCH_VERIFICATION\G1_002R_01_REFERENCE_VERSION_VERIFICATION.xlsx
+SIZE: 4056 bytes
+MTIME: 2026-11-10T14:20:46.398544
+================================================================================
+{
+  "sheets": [],
+  "error": "File is not a zip file"
+}

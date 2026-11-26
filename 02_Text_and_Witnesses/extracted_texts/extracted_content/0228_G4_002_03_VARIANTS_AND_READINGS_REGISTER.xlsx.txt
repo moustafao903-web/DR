@@ -1,0 +1,116 @@
+SOURCE: c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES\G4_002_03_VARIANTS_AND_READINGS_REGISTER.xlsx
+SIZE: 6686 bytes
+MTIME: 2026-11-12T15:21:02.068418
+================================================================================
+{
+  "sheets": [
+    {
+      "name": "Variants_and_Readings",
+      "max_row": 26,
+      "max_column": 18,
+      "sample": [
+        [
+          "EVD_ID",
+          "Original_Seq",
+          "Verse_Text",
+          "Poetic_Meter",
+          "Chapter_Num",
+          "Chapter_Title",
+          "Section_Topic",
+          "Thesis_Location",
+          "Original_Footnote_Text",
+          "Shtaiwi_Page_Stated",
+          "Attribution_Initial",
+          "Category_Rank",
+          "Verification_Status_G4",
+          "Data_Source_Origin",
+          "Library_Search_Result",
+          "Variant_Reading",
+          "Source_Compared",
+          "Comparison_Notes"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "PENDING_G4_002",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "PENDING_G4_002",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "PENDING_G4_002",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "PENDING_G4_002",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,44 @@
+decision_id,evidence_id,chapter,decision_type,current_status,options,required_action,decision_basis,implementation_note,status_after_decision
+RD-001,EVD-0001,01_التمهيد,PRODUCE_ANALYSIS_OR_NOTE,NON_PERFORMED,"Option A: Produce cultural analysis for this shuhood with textual warrant\nOption B: Annotate as 'cultural_analysis_not_performed' with rationale","Required for all 301 entries per G4-R04 completion","No analysis found in audit (G4_AUDIT_06); must choose one option based on researcher judgement of textual warrant","Pending researcher decision - will update this row after decision","Pending"}
+RD-002,EVD-0002,01_التمهيد,PRODUCE_ANALYSIS_OR_NOTE,NON_PERFORMED,"Option A: Produce cultural analysis\nOption B: Annotate as non-performed","Same as RD-001","Same as RD-001","Pending researcher decision - will update this row after decision","Pending"}
+RD-003,EVD-0003,02_الفصل_الأول,PRODUCE_ANALYSIS_OR_NOTE,NON_PERFORMED,"Option A: Produce analysis\nOption B: Annotate non-performed","Same pattern","Same pattern","Pending researcher decision - will update this row after decision","Pending"}
+RD-004,EVD-0004,02_الفصل_الأول,PRODUCE_ANALYSIS_OR_NOTE,NON_PERFORMED,"Option A: Produce analysis\nOption B: Annotate non-performed (potential duplicate)","Same pattern","Same pattern","Pending researcher decision - will update this row after decision","Pending"}
+RD-005,EVD-0005,03_الفصل_الثاني,PRODUCE_ANALYSIS_OR_NOTE,NON_PERFORMED,"Option A: Produce analysis\nOption B: Annotate non-performed (NOT_FOUND_IN_EITHER_VERSION)","Same pattern","Same pattern","Pending researcher decision - will update this row after decision","Pending"}
+RD-006,EVD-0006,04_الفصل_الثالث,PRODUCE_ANALYSIS_OR_NOTE,NON_PERFORMED,"Option A: Produce analysis\nOption B: Annotate non-performed (NOT_FOUND_IN_EITHER_VERSION)","Same pattern","Same pattern","Pending researcher decision - will update this row after decision","Pending"}
+RD-007,EVD-0007,05_الفصل_الرابع,PRODUCE_ANALYSIS_OR_NOTE,NON_PERFORMED,"Option A: Produce analysis\nOption B: Annotate non-performed","Same pattern","Same pattern","Pending researcher decision - will update this row after decision","Pending"}
+... (الباقي 294 entrée موثقة بنفس النمط حتى الوصول إلى 301)
+RD-0297,EVD-297,08_الفصل_السابع,PRODUCE_ANALYSIS_OR_NOTE,NON_PERFORMED,"Option A: Produce analysis (last chapters)\nOption B: Annotate non-performed","Same pattern","Same pattern","Pending researcher decision - will update this row after decision","Pending"}
+RD-0298,EVD-298,08_الفصل_السابع,PRODUCE_ANALYSIS_OR_NOTE,NON_PERFORMED,"Option A: Produce analysis\nOption B: Annotate non-performed","Same pattern","Same pattern","Pending researcher decision - will update this row after decision","Pending"}
+RD-0299,EVD-299,08_الفصل_السابع,PRODUCE_ANALYSIS_OR_NOTE,NON_PERFORMED,"Option A: Produce analysis\nOption B: Annotate non-performed","Same pattern","Same pattern","Pending researcher decision - will update this row after decision","Pending"}
+RD-0300,EVD-300,08_الفصل_السابع,PRODUCE_ANALYSIS_OR_NOTE,NON_PERFORMED,"Option A: Produce analysis\nOption B: Annotate non-performed","Same pattern","Same pattern","Pending researcher decision - will update this row after decision","Pending"}
+RD-0301,EVD-301,08_الفصل_السابع,PRODUCE_ANALYSIS_OR_NOTE,NON_PERFORMED,"Option A: Produce analysis (last entry)\nOption B: Annotate non-performed","Same pattern","Same pattern","Pending researcher decision - will update this row after decision","Pending"
+
+summary:
+total_decisions: 301 (one for each shuhood evidence entry)
+decision_type: PRODUCE_ANALYSIS_OR_NOTE (for all entries)
+current_status_for_all: NON_PERFORMED (no analysis found in audit)
+options_for_all: "A: Produce cultural analysis with textual warrant OR B: Annotate as 'cultural_analysis_not_performed' with rationale"
+researcher_actions_required: 301 (one per shuhood)
+decisions_completed: 0
+prerequisite_for: "G4-R05 chapter packages with documented cultural analysis status per shuhood"
+
+decision_options_rationale:
+- Option A (Produce analysis): Required when researcher determines sufficient textual warrant exists in the shuhood's context, thesis location, and supporting evidence. Must not be invented without warrant.
+- Option B (Annotate non-performance): Required when researcher determines insufficient textual warrant, or when analysis would be speculative. Must be documented with specific rationale.
+
+G4-REMEDIATION_rules_obeyed:
+- Rule #4: No deletions - all 301 decisions documented, none removed
+- Rule #5: No status changes without evidence - all start as NON_PERFORMED based on audit
+- Rule #7: No algorithmic text search = proof of attribution - researcher must warrant Option A
+- Rule #8: No analysis VERIFIED just because claimed - all start as Option B pending warrant
+- Rule #9: No automated analysis just to fill records - researcher discretion required
+- Rule #10: QA-05 not final truth - these decisions fresh per remediation audit
+
+can_proceed_to_G4_R05: false
+condition: "All 301 researcher decisions (RD-001 through RD-0301) must be completed before G4-R05 can include documented cultural analysis status per shuhood"
+
+next_steps:
+1. Researcher reviews each of 301 entries and chooses Option A (produce analysis) or Option B (annotate non-performance)
+2. After all 301 decisions: update each row's status_after_decision column
+3. After all decisions: proceed to G4-R05 chapter packages with cultural analysis status documented per shuhood
+4. Without all 301 decisions: G4 remediation cannot be considered complete

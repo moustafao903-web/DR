@@ -1,0 +1,86 @@
+Total files: 6580
+Total folders: 2
+Folder structure report written to c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\08_AGENT_WORKSPACE\_folder_structure_report.md
+# تحليل هيكلي لمجلدات مساحة العمل
+
+إجمالي الملفات: 6580 | إجمالي المجلدات: 2
+
+## التوزيع على المجلدات الرئيسية (المستوى الأول)
+
+- **ROOT_FILES**: 6579 ملف | الحجم: 363.91 ميغابايت | الامتدادات: .py:3467, (لا امتداد):621, .docx:529, .md:465, .xlsx:455, .txt:315, .json:237, .csv:236, .f90:55, .xml:32
+- **c:**: 1 ملف | الحجم: 0.00 ميغابايت | الامتدادات: (لا امتداد):1
+
+## تفاصيل المجلدات الفرعية للمجلدات الرئيسية
+
+Folder-file mapping saved.
+Total files: 6580
+Total folders: 184
+Folder structure report written to c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\08_AGENT_WORKSPACE\_folder_structure_report.md
+# تحليل هيكلي لمجلدات مساحة العمل
+
+إجمالي الملفات: 6580 | إجمالي المجلدات: 184
+
+## التوزيع على المجلدات الرئيسية (المستوى الأول)
+
+- **00_BACKUP_ORIGINAL_FULL**: 88 ملف | الحجم: 27.43 ميغابايت | الامتدادات: .py:53, .docx:25, .docx#:3, .xlsx:3, .txt:1, .json:1, .xml:1, .odt:1
+- **00_BACKUP_ORIGINAL_FULL\G3_002_FINAL_METHODOLOGY**: 7 ملف | الحجم: 0.18 ميغابايت | الامتدادات: .docx:3, .xlsx:3, .md:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT**: 1 ملف | الحجم: 0.00 ميغابايت | الامتدادات: .py:1
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC**: 8 ملف | الحجم: 8.01 ميغابايت | الامتدادات: .xlsx:6, .md:2
+- **00_BACKUP_ORIGINAL_FULL\MASTER_RESEARCH_PROJECT\06_G4_EVIDENCE_VERIFICATION_AND_ANALYSIS\G5_001_DEVELOPMENTAL_DIAGNOSTIC\chapter_reports**: 15 ملف | الحجم: 0.00 ميغابايت | الامتدادات: .md:15
+- **00_BACKUP_ORIGINAL_FULL\data**: 1 ملف | الحجم: 0.00 ميغابايت | الامتدادات: .inf:1
+- **00_BACKUP_ORIGINAL_FULL\النس Craig العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\06_G4_FIELD_VERIFICATION\06_G4_FINAL_QUALITY_CONTROL**: 5 ملف | الحجم: 0.02 ميغابايت | الامتدادات: .md:2, .xlsx:2, .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النس.channels العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT**: 1 ملف | الحجم: 0.00 ميغابايت | الامتدادات: .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسCraig العاملة المعتمدة - مرحلة الإقفال**: 1 ملف | الحجم: 0.68 ميغابايت | الامتدادات: .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسCraig العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT**: 1 ملف | الحجم: 0.00 ميغابايت | الامتدادات: .py:1
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال**: 1 ملف | الحجم: 0.68 ميغابايت | الامتدادات: .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE**: 6 ملف | الحجم: 0.01 ميغابايت | الامتدادات: .md:6
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\03_G1_002_RECONCILIATION**: 8 ملف | الحجم: 0.04 ميغابايت | الامتدادات: .xlsx:4, .docx:3, .md:1
+- **00_BACKUP_ORIGINAL_FULL\النساخة العاملة المعتمدة - مرحلة الإقفال\MASTER_RESEARCH_PROJECT\03_G1_DIAGNOSIS\04_G1_CLOSEOUT**: 1 ملف | الحجم: 0.00 ميغابايت | الامتدادات: .py:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفal**: 2 ملف | الحجم: 0.69 ميغابايت | الامتدادات: .txt:1, .docx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال**: 217 ملف | الحجم: 16.18 ميغابايت | الامتدادات: .py:94, .txt:45, .json:28, .docx:18, .csv:11, .xlsx:9, .md:8, .ps1:2, (لا امتداد):1, .yaml:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_PROJECT_BASELINE**: 9 ملف | الحجم: 0.03 ميغابايت | الامتدادات: .md:5, .csv:2, .json:1, .xlsx:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\00_مراجع_ووثائق_تأطيرية_مساندة**: 4 ملف | الحجم: 0.22 ميغابايت | الامتدادات: .docx:3, .odt:1
+- **00_BACKUP_ORIGINAL_FULL\النسخة العاملة المعتمدة - مرحلة الإقفال\01_SHAMELA
+Folder-file mapping saved.
+Total files: 6580
+Total folders: 184
+Folder structure report written to c:/Users/Ahmed Shamkh/OneDrive/Desktop/رسالة دكتوراه\08_AGENT_WORKSPACE\_folder_structure_report.md
+# تحليل هيكلي لمجلدات مساحة العمل
+
+إجمالي الملفات: 6580 | إجمالي المجلدات: 184
+
+## التوزيع على المجلدات الرئيسية (المستوى الأول)
+
+- **00_BACKUP_ORIGINAL_FULL**: 624 ملف | الحجم: 64.72 ميغابايت | الامتدادات: .py:174, .docx:117, .xlsx:100, .md:81, .txt:58, .json:44, .csv:37, .docx#:3, .odt:2, (لا امتداد):2
+- **01_SOURCE_ORIGINAL**: 1 ملف | الحجم: 0.00 ميغابايت | الامتدادات: .inf:1
+- **03_SCRIPTS_TOOLS**: 202 ملف | الحجم: 0.95 ميغابايت | الامتدادات: .py:186, .txt:3, .log:3, .manifest:3, .ps1:2, (لا امتداد):2, .bat:1, .json:1, .db-wal:1
+- **04_DATA_REGISTERS**: 298 ملف | الحجم: 13.26 ميغابايت | الامتدادات: .md:81, .xlsx:76, .txt:56, .json:44, .csv:34, .py:4, .yaml:2, .xml:1
+- **05_DOCX_THESIS**: 85 ملف | الحجم: 28.72 ميغابايت | الامتدادات: .docx:77, .docx#:3, .bak_phase2:3, .txt:1, .odt:1
+- **06_ARCHIVE_DUPLICATES**: 41 ملف | الحجم: 13.26 ميغابايت | الامتدادات: .docx:21, .xlsx:9, .md:5, (لا امتداد):2, .csv:2, .txt:1, .yaml:1
+- **08_AGENT_WORKSPACE**: 7 ملف | الحجم: 0.34 ميغابايت | الامتدادات: .json:2, .txt:2, .md:1, .csv:1, .tex:1
+- **09_EXECUTION_ARCHIVE**: 15 ملف | الحجم: 0.27 ميغابايت | الامتدادات: .py:7, .md:7, .json:1
+- **MASTER_RESEARCH_PROJECT**: 3991 ملف | الحجم: 101.94 ميغابايت | الامتدادات: .py:2711, (لا امتداد):607, .md:112, .docx:99, .xlsx:85, .csv:78, .txt:71, .f90:55, .json:51, .xml:19
+- **ROOT_FILES**: 33 ملف | الحجم: 0.17 ميغابايت | الامتدادات: .py:20, .md:5, .bat:2, .ps1:2, .xml:2, .txt:1, .code-workspace:1
+- **WORKSPACE_REORGANIZATION_BACKUP**: 1244 ملف | الحجم: 120.56 ميغابايت | الامتدادات: .py:363, .docx:215, .xlsx:185, .md:167, .txt:119, .json:90, .csv:73, .docx#:6, (لا امتداد):5, .yaml:4
+- **WORKSPACE_REORGANIZATION_STAGE_A**: 10 ملف | الحجم: 17.03 ميغابايت | الامتدادات: .csv:6, .json:3, .md:1
+- **WORKSPACE_REORGANIZATION_STAGE_B**: 8 ملف | الحجم: 0.01 ميغابايت | الامتدادات: .md:4, .csv:3, .json:1
+- **WORKSPACE_REORGANIZATION_STAGE_C**: 3 ملف | الحجم: 2.67 ميغابايت | الامتدادات: .csv:2, .md:1
+- **_rels**: 1 ملف | الحجم: 0.00 ميغابايت | الامتدادات: (لا امتداد):1
+- **c:**: 1 ملف | الحجم: 0.00 ميغابايت | الامتدادات: (لا امتداد):1
+- **docProps**: 1 ملف | الحجم: 0.00 ميغابايت | الامتدادات: .xml:1
+- **thesis_docx_temp**: 6 ملف | الحجم: 0.00 ميغابايت | الامتدادات: .xml:4, .rels:1, (لا امتداد):1
+- **word**: 3 ملف | الحجم: 0.01 ميغابايت | الامتدادات: .xml:2, .rels:1
+- **النسخة العاملة المعتمدة - مرحلة الإقفال**: 6 ملف | الحجم: 0.01 ميغابايت | الامتدادات: .txt:3, .py:2, (لا امتداد):1
+
+## تفاصيل المجلدات الفرعية للمجلدات الرئيسية
+
+
+### MASTER_RESEARCH_PROJECT (20 مجلد فرعي)
+
+- `MASTER_RESEARCH_PROJECT/`: 2 ملف | .md:1, .json:1
+- `MASTER_RESEARCH_PROJECT\00_PROJECT_GOVERNANCE/`: 2 ملف | .md:1, .csv:1
+- `MASTER_RESEARCH_PROJECT\01_PROJECT_ADMINISTRATION/`: 2722 ملف | .py:2711, .bat:3, .ps1:3, .js:1, .docx:1
+- `MASTER_RESEARCH_PROJECT\02_SOURCE_MATERIALS/`: 5 ملف | .xlsx:3, .md:1, .csv:1
+- `MASTER_RESEARCH_PROJECT\03_THESIS_MASTER_FILES/`: 39 ملف | .docx:37, .md:1, .csv:1
+- `MASTER_RESEARCH_PROJECT\04_RESEARCH_DATABASES/`: 30 ملف | .xlsx:27, 
+Folder-file mapping saved.
