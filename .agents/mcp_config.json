@@ -2,6 +2,12 @@
   "mcpServers": {
     "shamela": {
       "serverUrl": "https://mcp.shamela.ws"
+    },
+    "khizanat-almaarif": {
+      "serverUrl": "https://mcp.khizanat-almaarif.com/mcp"
+    },
+    "quran-gallery": {
+      "serverUrl": "https://qurangallery.com/mcp/shamela"
     }
   }
 }
