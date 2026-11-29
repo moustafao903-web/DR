@@ -3,11 +3,26 @@
     "shamela": {
       "serverUrl": "https://mcp.shamela.ws"
     },
+    "shamela-link": {
+      "serverUrl": "https://shamela.link/mcp"
+    },
     "khizanat-almaarif": {
       "serverUrl": "https://mcp.khizanat-almaarif.com/mcp"
     },
+    "aljam3": {
+      "serverUrl": "https://aljam3.com/mcp"
+    },
+    "qaf": {
+      "serverUrl": "https://api.qaf.ai/mcp"
+    },
+    "turath": {
+      "serverUrl": "https://mcp.turath.io/mcp/"
+    },
     "quran-gallery": {
       "serverUrl": "https://qurangallery.com/mcp/shamela"
+    },
+    "bayan": {
+      "serverUrl": "https://bayan.alwa7i.com/mcp"
     }
   }
 }
