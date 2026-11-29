@@ -1,0 +1,1095 @@
+================================================================================
+SERVER: shamela (https://mcp.shamela.ws)
+
+  TOOL: shamela_find
+  DESC: Search books: Quran, tafsir, hadith, fiqh, usul, aqida, sira, history, Arabic. Call it first, before answering from memory, for any question these books could answer or document, even a short or gener
+  REQUIRED: ['keywords']
+    - author_queries [opt] array default=[] enum=None :: Optional author name or identifying words, one entry per author explicitly named
+    - book_queries [opt] array default=[] enum=None :: Optional book names or name fragments, one entry per book explicitly named in th
+    - category_ids [opt] array default=[] enum=None :: Optional priority categories when no author or book is explicitly named. Omit to
+    - cursor [opt] ? default=None enum=None :: 
+    - difficulty [opt] string default=easy enum=['easy', 'medium', 'hard'] :: easy: a direct question with clear Arabic wording. medium: several angles or vie
+    - field [opt] string default=body enum=['body', 'footnotes'] :: body (default): the books' text. footnotes: page footnotes only, for when the us
+    - keywords [REQ] array default=None enum=None :: Arabic retrieval phrases, one intact short phrase per string, in wording likely 
+
+  TOOL: shamela_find_scoped
+  DESC: Follow-up search after shamela_find, never the first call, even when an author is named: searches within explicit books, authors, categories, pages or dates. The server resolves names and searches all
+  REQUIRED: []
+    - author_ids [opt] array default=[] enum=None :: Strict author restriction.
+    - author_names [opt] array default=[] enum=None :: Normalized author name fragments resolved by the server.
+    - book_ids [opt] array default=[] enum=None :: 
+    - book_names [opt] array default=[] enum=None :: Book name fragments normalized by the server for strict source filtering.
+    - category_ids [opt] array default=[] enum=None :: Strict category restriction. Shamela categories (ID: name). Use these IDs direct
+    - cursor [opt] ? default=None enum=None :: 
+    - date_from [opt] ? default=None enum=None :: 
+    - date_to [opt] ? default=None enum=None :: 
+    - difficulty [opt] string default=easy enum=['easy', 'medium', 'hard'] :: easy: a direct question with clear Arabic wording. medium: several angles or vie
+    - exclude_phrases [opt] array default=[] enum=None :: 
+    - field [opt] string default=body enum=['body', 'footnotes'] :: body (default) or footnotes.
+    - limit [opt] integer default=10 enum=None :: 
+    - map_limit [opt] integer default=0 enum=None :: 
+    - queries [opt] array default=None enum=None :: Several distinct intact Arabic phrases inside the same scope; send exactly one o
+    - query [opt] ? default=None enum=None :: One intact Arabic phrase for a focused follow-up; send exactly one of query or q
+    - sort [opt] string default=relevance enum=['relevance', 'date_asc', 'date_desc'] :: 
+    - within_pages [opt] array default=[] enum=None :: 
+
+  TOOL: shamela_open
+  DESC: Open one source page: text, citation.markdown, neighboring page IDs, and a next_cursor when the text exceeds max_chars. Use it to continue a cut passage or read a neighbor; cite the page as its citati
+  REQUIRED: ['book_id', 'page_id']
+    - book_id [REQ] integer default=None enum=None :: 
+    - cursor [opt] ? default=None enum=None :: 
+    - field [opt] string default=body enum=['body', 'footnotes'] :: body (default) or footnotes.
+    - max_chars [opt] integer default=10000 enum=None :: 
+    - page_id [REQ] integer default=None enum=None :: 
+
+  TOOL: shamela_open_many
+  DESC: Open up to eight source pages, with up to three neighboring pages each, within one text budget. Use context=0 normally and 1 when a passage is cut or attribution is unclear. Use scope=section on a pag
+  REQUIRED: ['pages']
+    - context [opt] integer default=0 enum=None :: Number of preceding and following pages per requested page (0-3), within per-cal
+    - max_total_chars [opt] integer default=24000 enum=None :: 
+    - pages [REQ] array default=None enum=None :: Objects with book_id and page_id taken from search results or navigation.
+================================================================================
+SERVER: khizanat-almaarif (https://mcp.khizanat-almaarif.com/mcp)
+
+  TOOL: khizana_guide
+  DESC: The Khizana guide (دليل الخزانة): the index-first rule and the routing map «if your research is about X, start with Y» for every kind of question
+(verse, word, hadith, narrator, fiqh or creed issue, t
+  REQUIRED: []
+    - full [opt] boolean default=False enum=None :: true = the whole guide: databases and tables, keys, how each index was built and
+
+  TOOL: study_ayah
+  DESC: DOSSIER OF AN AYAH (ملف الآية) — START HERE for any question about a verse or a Quranic word in its place. One call returns the commentary TEXTS
+from the tafsir books of every era and school ordered b
+  REQUIRED: ['sura', 'aya']
+    - sura [REQ] ? default=None enum=None :: Sura name (البقرة) or number (2)
+    - aya [REQ] integer default=None enum=None :: Ayah number
+    - focus [opt] ? default=None enum=None :: A word or issue inside the ayah (e.g. 'الصمد'): only the commentary pages where 
+    - depth [opt] string default=متوسط enum=None :: How many sources: مختصر (8) | متوسط (24, default) | مستقصٍ (60), or a number 1–1
+    - batch [opt] integer default=1 enum=None :: Batch number (1 = first); follow `next`
+    - max_chars [opt] integer default=20000 enum=None :: Text budget of one batch, 8000–42000 characters
+    - per_source_chars [opt] integer default=4000 enum=None :: Max characters per source, 800–12000
+    - death_range [opt] ? default=None enum=None :: Author death-year range AH, e.g. '0-400'
+
+  TOOL: study_word
+  DESC: DOSSIER OF A WORD (ملف اللفظ) — START HERE for the meaning, derivation or Quranic usage of a word. One call returns the TEXT of its entry in every
+indexed dictionary ordered by death year, its chapter
+  REQUIRED: ['word']
+    - word [REQ] string default=None enum=None :: An Arabic word or root: 'الصمد', 'كتب', 'الاستغفار'
+    - depth [opt] string default=متوسط enum=None :: How many sources: مختصر (8) | متوسط (24, default) | مستقصٍ (60), or a number 1–1
+    - batch [opt] integer default=1 enum=None :: Batch number (1 = first); follow `next`
+    - max_chars [opt] integer default=20000 enum=None :: Text budget of one batch, 8000–42000 characters
+    - per_source_chars [opt] integer default=3000 enum=None :: Max characters per source, 800–12000
+    - kind [opt] ? default=None enum=None :: Only dictionaries of one kind: لغة | ألفاظ القرآن | غريب الحديث | غريب القرآن وا
+    - death_range [opt] ? default=None enum=None :: Author death-year range AH, e.g. '0-400'
+
+  TOOL: study_topic
+  DESC: DOSSIER OF A TOPIC (ملف الموضوع) — START HERE for a sect, a creed or fiqh issue, a term of any science, or a concept. One call consults the
+thesauri, the creed-issues catalogue, the fiqh indexes, the 
+  REQUIRED: []
+    - query [opt] ? default=None enum=None :: The topic as scholars name it — a sect ('الكرامية'), an issue ('بيع العينة'), a 
+    - field [opt] ? default=None enum=None :: Restrict the thesaurus lookup to one field: العربية | الحديث | العقيدة | القرآن 
+    - depth [opt] string default=متوسط enum=None :: How many sources: مختصر (8) | متوسط (24, default) | مستقصٍ (60), or a number 1–1
+    - batch [opt] integer default=1 enum=None :: Batch number (1 = first); follow `next`
+    - max_chars [opt] integer default=20000 enum=None :: Text budget of one batch, 8000–42000 characters
+    - per_source_chars [opt] integer default=4000 enum=None :: Max characters per source, 800–12000
+    - death_range [opt] ? default=None enum=None :: Author death-year range AH, e.g. '0-400'
+    - topic [opt] ? default=None enum=None :: Same as query
+
+  TOOL: study_hadith
+  DESC: DOSSIER OF A HADITH (ملف الحديث) — START HERE for any question about a hadith. It opens with a `summary` (the text, its numbers in the ten books,
+the scholars' gradings with sources, the takhrij in br
+  REQUIRED: []
+    - text [opt] ? default=None enum=None :: The hadith's wording or part of it
+    - source [opt] ? default=None enum=None :: With number: البخاري | مسلم | النسائي | أبو داود | الترمذي | الطيالسي | الموطأ |
+    - number [opt] ? default=None enum=None :: The hadith's number in that source
+    - hadith_key [opt] ? default=None enum=None :: hadith_key from a previous result (used by `next`)
+    - depth [opt] string default=متوسط enum=None :: How many sources: مختصر (8) | متوسط (24, default) | مستقصٍ (60), or a number 1–1
+    - batch [opt] integer default=1 enum=None :: Batch number (1 = first); follow `next`
+    - max_chars [opt] integer default=20000 enum=None :: Text budget of one batch, 8000–42000 characters
+    - per_source_chars [opt] integer default=4000 enum=None :: Max characters per source, 800–12000
+    - query [opt] ? default=None enum=None :: Same as text
+    - book_id [opt] ? default=None enum=None :: Same as source: the book_id, with number
+
+  TOOL: study_narrator
+  DESC: DOSSIER OF A NARRATOR (ملف الراوي) — START HERE for a hadith narrator's biography or standing. One call returns his identity, rank and dates,
+every critic's statement about him ordered by the critic's
+  REQUIRED: []
+    - name [opt] ? default=None enum=None :: The narrator's name in any form: 'عبد الله بن لهيعة', 'ابن لهيعة'
+    - narrator_id [opt] ? default=None enum=None :: narrator_id from search_narrators or from other_candidates
+    - depth [opt] string default=متوسط enum=None :: How many sources: مختصر (8) | متوسط (24, default) | مستقصٍ (60), or a number 1–1
+    - batch [opt] integer default=1 enum=None :: Batch number (1 = first); follow `next`
+    - max_chars [opt] integer default=20000 enum=None :: Text budget of one batch, 8000–42000 characters
+    - per_source_chars [opt] integer default=4000 enum=None :: Max characters per source, 800–12000
+
+  TOOL: verify_quotes
+  DESC: VERIFY YOUR QUOTATIONS BEFORE DELIVERING (الاقتباس الموثق): is each quotation, letter by letter, in the cited book and page? Diacritics,
+punctuation and footnote numbers are ignored; a changed, added 
+  REQUIRED: ['quotes']
+    - quotes [REQ] array default=None enum=None :: Up to 40 quotations, each with its book_id, text and cited location (a bare stri
+
+  TOOL: khizana_version
+  DESC: Release number and changelog (رقم الإصدار وسجل التحديثات): the live counts, and each release's date, kind and measured changes (books, pages,
+index rows). Use it to state which release a count comes f
+  REQUIRED: []
+    - history [opt] integer default=5 enum=None :: How many releases to list, newest first
+
+  TOOL: report_book_issue
+  DESC: Report an error you found in a book (تسجيل أخطاء الكتب): tashif or misprint, missing words or pages, an incomplete or duplicated book, wrong
+author, wrong page numbering, misplaced footnotes, a corrup
+  REQUIRED: ['book_id', 'kind', 'description']
+    - book_id [REQ] integer default=None enum=None :: 
+    - kind [REQ] string default=None enum=None :: تصحيف | خطأ_مطبعي | سقط_كلمات | سقط_صفحات | كتاب_ناقص | تكرار | كتاب_مكرر | ترقي
+    - description [REQ] string default=None enum=None :: What is wrong, in Arabic, with your evidence
+    - part [opt] ? default=None enum=None :: Volume (ج) as shown in the location
+    - page_no [opt] ? default=None enum=None :: Printed page number (ص)
+    - page_id [opt] ? default=None enum=None :: Internal page_id, if known
+    - quote [opt] ? default=None enum=None :: The faulty text as it appears in the Khizana
+    - correction [opt] ? default=None enum=None :: The correct reading, if known, and its source
+    - reporter [opt] ? default=None enum=None :: Your project/task name
+
+  TOOL: book_issues
+  DESC: Reported errors in the Khizana's books (ملاحظات الكتب), newest first: check before relying on a page or reporting the same error twice. With
+book_id also تنبيهات_على_المطبوع: errors of the printed edi
+  REQUIRED: []
+    - book_id [opt] ? default=None enum=None :: Restrict to one book_id
+    - status [opt] ? default=مفتوحة enum=None :: مفتوحة (default) | أُصلحت | لا خطأ | تنبيه على المطبوع; empty for all
+
+  TOOL: search_text
+  DESC: Full-text search of all pages (البحث النصي). For a research question call the matching study_* dossier FIRST; use search_text for an exact phrase
+of 2+ words (one word is noise), a lookup inside a boo
+  REQUIRED: ['query']
+    - query [REQ] string default=None enum=None :: Arabic words or phrase
+    - mode [opt] string default=words enum=None :: words (all words, default) | phrase (exact) | any (OR) | near (within 10 words)
+    - book_id [opt] ? default=None enum=None :: Restrict to one book_id
+    - category [opt] ? default=None enum=None :: Category name fragment ('التفسير') or category_id (list_sources of=categories)
+    - author [opt] ? default=None enum=None :: Author name fragment, e.g. 'ابن تيمية'
+    - death_range [opt] ? default=None enum=None :: Author death-year range AH, e.g. '0-400'
+    - limit [opt] integer default=20 enum=None :: 
+    - offset [opt] integer default=0 enum=None :: 
+    - group_editions [opt] boolean default=True enum=None :: One result per work; other editions under other_editions (default)
+
+  TOOL: search_by_root
+  DESC: Search by Arabic ROOT (البحث بالجذر): expands the root to all its attested word forms and searches them together; an unknown root returns
+suggestions. «تنبيه_القيد» in the reply: the filter matched no
+  REQUIRED: ['root']
+    - root [REQ] string default=None enum=None :: Arabic root, e.g. 'صمد', 'أمر', 'دعو'
+    - also [opt] ? default=None enum=None :: Extra words that must also appear on the page
+    - strict [opt] boolean default=False enum=None :: Exclude forms that may belong to other roots or are mostly proper names or parti
+    - book_id [opt] ? default=None enum=None :: Restrict to one book_id
+    - category [opt] ? default=None enum=None :: Category name fragment ('التفسير') or category_id (list_sources of=categories)
+    - author [opt] ? default=None enum=None :: Author name fragment, e.g. 'ابن تيمية'
+    - death_range [opt] ? default=None enum=None :: Author death-year range AH, e.g. '0-400'
+    - limit [opt] integer default=20 enum=None :: 
+    - offset [opt] integer default=0 enum=None :: 
+
+  TOOL: search_by_concept
+  DESC: Concept search (البحث بالمعنى): pages expressing an IDEA whose exact wording is unknown, by intersecting alternative wordings and ranking by
+supporting terms. Prefer it to search_text for meaning-base
+  REQUIRED: ['required']
+    - required [REQ] array default=None enum=None :: Groups that must ALL be present; each group lists alternatives separated by | e.
+    - optional [opt] array default=[] enum=None :: Weighting groups; pages are ranked by how many are present
+    - book_id [opt] ? default=None enum=None :: Restrict to one book_id
+    - category [opt] ? default=None enum=None :: Category name fragment ('التفسير') or category_id (list_sources of=categories)
+    - author [opt] ? default=None enum=None :: Author name fragment, e.g. 'ابن تيمية'
+    - death_range [opt] ? default=None enum=None :: Author death-year range AH, e.g. '0-400'
+    - limit [opt] integer default=15 enum=None :: 
+
+  TOOL: find_books
+  DESC: Find books by title/author/category/death range. Returns book_id needed by other tools.
+If nothing is returned because the category/author/death_range filter matches no book, «تنبيه_القيد» says why an
+  REQUIRED: []
+    - query [opt] ? default=None enum=None :: Words from the title/author
+    - category [opt] ? default=None enum=None :: Category name fragment ('التفسير') or category_id (list_sources of=categories)
+    - author [opt] ? default=None enum=None :: Author name fragment, e.g. 'ابن تيمية'
+    - death_range [opt] ? default=None enum=None :: Author death-year range AH, e.g. '0-400'
+    - limit [opt] integer default=20 enum=None :: 
+
+  TOOL: book_info
+  DESC: Book card: title, author, edition data, description, top-level contents, ayah-index coverage, and `editions` (the preferred one marked) when the
+Khizana holds several. `death` is THIS book's author; f
+  REQUIRED: ['book_id']
+    - book_id [REQ] integer default=None enum=None :: 
+
+  TOOL: book_toc
+  DESC: A book's table of contents. Browse it level by level (book_id, parent; each entry has page_id and number of children), or
+with query SEARCH chapter/section headings (فهارس الكتب) inside one book or ac
+  REQUIRED: []
+    - book_id [opt] ? default=None enum=None :: The book; optional with query (then the search covers the whole library)
+    - parent [opt] integer default=0 enum=None :: title_id of the parent heading; 0 = top level
+    - query [opt] ? default=None enum=None :: Search the chapter/section headings for these words instead of browsing
+    - limit [opt] integer default=30 enum=None :: For query
+
+  TOOL: author_info
+  DESC: Author biography (ترجمة) with death year and list of their books in Shamela.
+  REQUIRED: ['name_or_id']
+    - name_or_id [REQ] string default=None enum=None :: Author name or author_id
+
+  TOOL: read_pages
+  DESC: Read consecutive pages of a book (at most 20 per call): by page_rid, by book_id + page_id, or by book_id + part + page_no (printed ج/ص);
+next_page_id continues. A missing page returns the volumes' pag
+  REQUIRED: []
+    - book_id [opt] ? default=None enum=None :: The book (not needed with page_rid)
+    - page_id [opt] ? default=None enum=None :: Internal page_id (from search results)
+    - part [opt] ? default=None enum=None :: Printed volume (ج), used with page_no
+    - page_no [opt] ? default=None enum=None :: Printed page number (ص)
+    - count [opt] integer default=1 enum=None :: Pages to read: 1–20 per call (values outside are brought into range)
+    - max_chars [opt] integer default=12000 enum=None :: Character budget, 500–50000 (values outside are brought into range)
+    - page_rid [opt] ? default=None enum=None :: page_rid from any index or dossier result: reads that page (book_id not needed)
+
+  TOOL: page_image
+  DESC: IMAGE OF THE PRINTED PAGE (صورة الصفحة): when the user asks to SEE a page or to check the text against the print — the scanned page of the SAME
+printed edition in the Internet Archive: `image` (JPEG) 
+  REQUIRED: []
+    - page_rid [opt] ? default=None enum=None :: page_rid of the page (from any result)
+    - book_id [opt] ? default=None enum=None :: The book, with page_no (and part)
+    - part [opt] ? default=None enum=None :: Printed volume (ج)
+    - page_no [opt] ? default=None enum=None :: Printed page number (ص)
+    - page_id [opt] ? default=None enum=None :: Or the internal page_id (with book_id), as search results give it
+
+  TOOL: ayah_tafsir_locations
+  DESC: Where is this ayah explained? (فهرس التفسير) Lists every tafsir book with the exact page range of the ayah's
+commentary, ordered by author death year, with the indexing method of each book.
+  REQUIRED: ['sura', 'aya']
+    - sura [REQ] string default=None enum=None :: Sura name (البقرة) or number (2)
+    - aya [REQ] integer default=None enum=None :: Ayah number
+    - include_sura_level [opt] boolean default=False enum=None :: Also books indexed by sura only (whole-sura span)
+    - widen [opt] boolean default=False enum=None :: Add all of the sura's locations + pages citing the ayah (tafsir/Quran sciences);
+    - death_range [opt] ? default=None enum=None :: Author death-year range AH, e.g. '0-400'
+
+  TOOL: read_ayah_tafsir
+  DESC: Read the commentary on an ayah from several tafsir books at once (texts of the located pages).
+  REQUIRED: ['sura', 'aya']
+    - sura [REQ] string default=None enum=None :: Sura name (البقرة) or number (2)
+    - aya [REQ] integer default=None enum=None :: Ayah number
+    - book_ids [opt] ? default=None enum=None :: Specific tafsir books; default = the most precise ones
+    - max_books [opt] integer default=6 enum=None :: 
+    - max_chars_per_book [opt] integer default=6000 enum=None :: 
+    - death_range [opt] ? default=None enum=None :: Author death-year range AH, e.g. '0-400'
+
+  TOOL: search_within_ayah_tafsir
+  DESC: Search for an issue/word ONLY inside the commentary pages of a given ayah across all tafsir books
+(مسألة في آية). Much more precise than a global search.
+  REQUIRED: ['sura', 'aya', 'query']
+    - sura [REQ] string default=None enum=None :: Sura name (البقرة) or number (2)
+    - aya [REQ] integer default=None enum=None :: Ayah number
+    - query [REQ] string default=None enum=None :: 
+    - mode [opt] string default=words enum=None :: words | phrase | any | near
+    - widen [opt] boolean default=False enum=None :: 
+    - death_range [opt] ? default=None enum=None :: Author death-year range AH, e.g. '0-400'
+    - limit [opt] integer default=40 enum=None :: 
+
+  TOOL: ayah_citations
+  DESC: Where is this ayah quoted/cited across the WHOLE library (فهرس الاستشهاد)? Totals, per-category counts, top books.
+  REQUIRED: ['sura', 'aya']
+    - sura [REQ] string default=None enum=None :: Sura name (البقرة) or number (2)
+    - aya [REQ] integer default=None enum=None :: Ayah number
+    - category [opt] ? default=None enum=None :: Category name fragment ('التفسير') or category_id (list_sources of=categories)
+    - death_range [opt] ? default=None enum=None :: Author death-year range AH, e.g. '0-400'
+    - limit [opt] integer default=30 enum=None :: 
+
+  TOOL: ayah_citation_pages
+  DESC: The pages of one book that cite a given ayah, with snippets.
+  REQUIRED: ['sura', 'aya', 'book_id']
+    - sura [REQ] string default=None enum=None :: Sura name (البقرة) or number (2)
+    - aya [REQ] integer default=None enum=None :: Ayah number
+    - book_id [REQ] integer default=None enum=None :: 
+    - limit [opt] integer default=30 enum=None :: 
+
+  TOOL: salaf_sayings
+  DESC: Sayings of the Salaf (Companions, Successors and their followers) on an ayah, gathered from the tafsir books and grouped by sayer (by death year);
+identical sayings are merged with all their sources. 
+  REQUIRED: []
+    - sura [opt] ? default=None enum=None :: Sura name (البقرة) or number (2)
+    - aya [opt] ? default=None enum=None :: Ayah number; omit (with sayer) for that authority's tafsir across the sura or th
+    - sayer [opt] ? default=None enum=None :: Salaf name, e.g. 'مجاهد', 'ابن عباس'
+    - kinds [opt] ? default=None enum=None :: قال | روي | نسب | قرأ | ذكر (default: all except ذكر)
+    - book_id [opt] ? default=None enum=None :: Restrict to one book_id
+    - limit [opt] ? default=None enum=None :: Default 60 (ayah) or 100 (sayer)
+    - per_sayer [opt] integer default=2 enum=None :: For an ayah: distinct sayings per sayer (round-robin, most precise first)
+
+  TOOL: search_subject_index
+  DESC: Search by meaning in the unified scholarly subject index: printed indexes made by editors (Ata'at al-Ilm's indexes of Ibn al-Qayyim and
+al-Shinqiti, internal indexes of other books such as al-Muwafaqa
+  REQUIRED: []
+    - query [opt] ? default=None enum=None :: Topic in Arabic, e.g. 'خبر الآحاد'; omit to browse
+    - author [opt] ? default=None enum=None :: ابن القيم | الشنقيطي | ابن تيمية | المعلمي, or the author of an indexed book, e.
+    - science [opt] ? default=None enum=None :: Science fragment, e.g. 'العقيدة', 'أصول الفقه'
+    - branch [opt] ? default=None enum=None :: Browse: branch fragment inside the science, e.g. 'كتاب الزكاة'
+    - kind [opt] ? default=None enum=None :: مسألة | فائدة | قاعدة | مصطلح | لفظة | فرق | إجماع | إطلاق | آية | قراءة | سبب ن
+    - layer [opt] ? default=None enum=None :: فهرس = edited scholarly indexes | عنوان = TOC headings of Ata'at editions (the o
+    - mode [opt] string default=all enum=None :: all = every word (form, stem or root) | any
+    - limit [opt] ? default=None enum=None :: Default 25 (search) or 50 (browse)
+    - offset [opt] integer default=0 enum=None :: 
+    - with_snippets [opt] boolean default=False enum=None :: Add a snippet from each page
+    - source_id [opt] ? default=None enum=None :: One index only: source_id from list_sources (of=subject_index)
+
+  TOOL: subject_index_entry
+  DESC: One subject-index entry with ALL its page references and the most similar entries by the other authors.
+  REQUIRED: ['entry_id']
+    - entry_id [REQ] integer default=None enum=None :: 
+
+  TOOL: search_hadith
+  DESC: Find a hadith by its wording and list WHERE it is: its number and page in Shamela's hadith-service books (al-Bukhari, Muslim, Abu Dawud,
+al-Tirmidhi, al-Nasa'i, al-Tayalisi, al-Muwatta, Ibn al-Jarud),
+  REQUIRED: ['text']
+    - text [REQ] string default=None enum=None :: A distinctive part of the hadith's actual wording in Arabic (3–8 words, as narra
+    - limit [opt] integer default=8 enum=None :: 
+    - per_layer [opt] integer default=6 enum=None :: 
+    - death [opt] ? default=None enum=None :: Author death-year range (AH) for the listed locations, e.g. '0-800'
+    - include_index_entries [opt] boolean default=True enum=None :: Also list matching entries of books' hadith/athar indexes that are not linked to
+
+  TOOL: hadith_locations
+  DESC: All indexed locations of ONE hadith, by its key or by its number in a service book (e.g. al-Bukhari 1).
+  REQUIRED: []
+    - key [opt] ? default=None enum=None :: hadith_key from search_hadith
+    - book_id [opt] ? default=None enum=None :: A service book: 1681 al-Bukhari, 711 Muslim, 654 Abu Dawud, 7895 al-Tirmidhi, 82
+    - number [opt] ? default=None enum=None :: Hadith number in that book (Shamela's numbering)
+    - layer [opt] ? default=None enum=None :: الشاملة = the ten service books | باب = commentaries/other editions | فهرس = boo
+    - death [opt] ? default=None enum=None :: Author death-year range (AH) for the listed locations, e.g. '0-800'
+    - per_layer [opt] integer default=40 enum=None :: 
+    - verified_only [opt] boolean default=False enum=None :: Only exact pages confirmed by the hadith's words
+    - text [opt] ? default=None enum=None :: Or the hadith's wording instead of key (the reply names the hadith chosen)
+
+  TOOL: hadith_benefits
+  DESC: Where the commentators list the BENEFITS of a hadith (فوائد الحديث وما يستفاد منه): the section each commentary devotes to them, by volume and
+page, oldest commentator first. An INDEX, not texts: read
+  REQUIRED: []
+    - key [opt] ? default=None enum=None :: hadith_key from search_hadith
+    - book_id [opt] ? default=None enum=None :: A service book: 1681 al-Bukhari, 711 Muslim, 654 Abu Dawud, 7895 al-Tirmidhi…
+    - number [opt] ? default=None enum=None :: Hadith number in that book
+    - limit [opt] integer default=60 enum=None :: 
+    - text [opt] ? default=None enum=None :: Or the hadith's wording instead of key (the reply names the hadith chosen)
+
+  TOOL: hadith_takhrij_by_madar
+  DESC: TAKHRIJ ARRANGED ON THE MADAR (التخريج على المدار), the way a hadith researcher writes a takhrij study. For each Companion: the madar, every
+narrator from the madar with the books that carry his route
+  REQUIRED: []
+    - key [opt] ? default=None enum=None :: hadith_key from search_hadith / study_hadith
+    - book_id [opt] ? default=None enum=None :: Or a service book (1681 al-Bukhari, 711 Muslim, 654 Abu Dawud…)…
+    - number [opt] ? default=None enum=None :: …with the hadith number
+    - text [opt] ? default=None enum=None :: Or the hadith's wording
+    - max_students [opt] integer default=20 enum=None :: 
+
+  TOOL: hadith_variants
+  DESC: VARIANT WORDINGS of a hadith (اختلاف ألفاظ الروايات): its narrations in the ten service books compared word by word with a base narration — what
+each ADDS, OMITS and SUBSTITUTES. Narrations that share
+  REQUIRED: []
+    - key [opt] ? default=None enum=None :: hadith_key from search_hadith / study_hadith
+    - book_id [opt] ? default=None enum=None :: Or a service book (1681 al-Bukhari, 711 Muslim, 654 Abu Dawud, 7895 al-Tirmidhi,
+    - number [opt] ? default=None enum=None :: …with the hadith number: that narration becomes the base
+    - text [opt] ? default=None enum=None :: Or the hadith's wording: the narration containing it becomes the base
+    - limit [opt] integer default=20 enum=None :: 
+
+  TOOL: commentary_of_hadith
+  DESC: The page where a hadith of al-Bukhari, Muslim, Abu Dawud or al-Tirmidhi is explained in its classic commentary (Fath al-Bari, al-Nawawi's Sharh
+Muslim, Awn al-Ma'bud, Tuhfat al-Ahwadhi), by hadith num
+  REQUIRED: ['source']
+    - source [REQ] string default=None enum=None :: البخاري | مسلم | أبو داود | الترمذي
+    - number [opt] ? default=None enum=None :: Hadith number: al-Bukhari and Muslim in Fuad Abd al-Baqi numbering (books 1681, 
+    - text [opt] ? default=None enum=None :: Or the hadith's wording instead of number
+
+  TOOL: bukhari
+  DESC: Sahih al-Bukhari by hadith number (BukhariPedia).
+view=commentaries: the exact page explaining the hadith in 39 commentaries linked entry by entry (Irshad al-Sari, A'lam al-Hadith, al-Tawshih,
+Hashiya
+  REQUIRED: []
+    - number [opt] ? default=None enum=None :: Number in Sahih al-Bukhari (Fuad Abd al-Baqi numbering, as in book 1681)
+    - view [opt] string default=commentaries enum=None :: commentaries = where it is explained (pages) | texts = services on its text (atr
+    - kind [opt] ? default=None enum=None :: commentaries: حديث (on the hadith) | باب (on its chapter heading). texts: غريب |
+    - book_id [opt] ? default=None enum=None :: Reverse lookup: a commentary book_id (with page_id)
+    - page_id [opt] ? default=None enum=None :: Reverse lookup: page_id in that book
+    - page_rid [opt] ? default=None enum=None :: Reverse lookup: page_rid
+    - verified_only [opt] boolean default=False enum=None :: 
+    - limit [opt] integer default=200 enum=None :: 
+    - max_chars [opt] integer default=3000 enum=None :: For texts
+
+  TOOL: hadith_gradings
+  DESC: Scholars' gradings (أحكام المحدثين) of ONE hadith from the Dorar hadith encyclopedia, grouped by grader: ruling, source and page/number, narrator,
+takhrij. A ruling concerns the narration in the named
+  REQUIRED: []
+    - key [opt] ? default=None enum=None :: hadith_key from search_hadith
+    - book_id [opt] ? default=None enum=None :: A service book: 1681 al-Bukhari, 711 Muslim (Fuad numbering), 654 Abu Dawud, 789
+    - number [opt] ? default=None enum=None :: Hadith number in that book
+    - grader [opt] ? default=None enum=None :: Filter by grader, e.g. 'الألباني', 'شعيب الأرناؤوط', 'ابن حجر'
+    - limit [opt] integer default=80 enum=None :: 
+    - text [opt] ? default=None enum=None :: Or the hadith's wording instead of key (the reply names the hadith chosen)
+
+  TOOL: search_dorar
+  DESC: Search the Dorar hadith encyclopedia (narrations with gradings) by wording — works for ANY hadith, including those outside the ten service books
+(Ibn Majah, Ahmad, al-Hakim…). Each result: text, grade
+  REQUIRED: ['text']
+    - text [REQ] string default=None enum=None :: Hadith wording or part of it in Arabic
+    - grader [opt] ? default=None enum=None :: Filter by grader, e.g. 'الألباني'
+    - source [opt] ? default=None enum=None :: Filter by source, e.g. 'سنن ابن ماجه', 'مسند أحمد', 'السلسلة الصحيحة'
+    - limit [opt] integer default=20 enum=None :: 
+    - offset [opt] integer default=0 enum=None :: 
+
+  TOOL: search_hadith_by_meaning
+  DESC: SEMANTIC hadith search (البحث الدلالي في الحديث): finds narrations by MEANING in the Dorar hadith encyclopedia (391k narrations,
+290k distinct texts) even when their wording differs from the query — e
+  REQUIRED: ['query']
+    - query [REQ] string default=None enum=None :: The MEANING sought, in Arabic — a description or paraphrase, e.g. 'النهي عن الغش
+    - limit [opt] integer default=15 enum=None :: 
+    - grader [opt] ? default=None enum=None :: Keep only narrations graded by this scholar, e.g. 'الألباني'
+    - also_wording [opt] boolean default=True enum=None :: Fuse with the wording search (default)
+
+  TOOL: search_encyclopedias
+  DESC: Search the articles of the Dorar al-Saniyya encyclopedias (title, tree path, text): curated, referenced treatments of
+issues with the scholars' positions. Then read_encyclopedia_article for the text a
+  REQUIRED: ['query']
+    - query [REQ] string default=None enum=None :: Issue or topic in Arabic, e.g. 'حكم صلاة الجماعة', 'تعريف البدعة'
+    - encyclopedia [opt] ? default=None enum=None :: Fragment of an encyclopedia name, e.g. 'الفقهية', 'العقدية', 'التفسير' (see list
+    - limit [opt] integer default=20 enum=None :: 
+    - offset [opt] integer default=0 enum=None :: 
+
+  TOOL: read_encyclopedia_article
+  DESC: One Dorar encyclopedia article: text, tree path, url, and every citation linked to its Shamela page (verified = the cited words appear on that
+page; warning = usually cited from another edition), plus
+  REQUIRED: ['article_id']
+    - article_id [REQ] integer default=None enum=None :: article_id from search_encyclopedias
+    - citations [opt] boolean default=True enum=None :: Include citations with their Shamela links
+    - max_chars [opt] integer default=20000 enum=None :: 
+
+  TOOL: encyclopedia_citations_of_hadith
+  DESC: Which Dorar encyclopedia articles cite a hadith (by hadith_key, or its number in one of the five books or in Musnad Ahmad or al-Mustadrak —
+for those two the result also gives page_rid, the page of th
+  REQUIRED: []
+    - key [opt] ? default=None enum=None :: hadith_key from search_hadith
+    - book_id [opt] ? default=None enum=None :: 1681 al-Bukhari, 711 Muslim (Fuad numbering), 654 Abu Dawud, 7895 al-Tirmidhi, 8
+    - number [opt] ? default=None enum=None :: Hadith number in that book
+
+  TOOL: lexicon_lookup
+  DESC: Unified dictionary (المعجم الجامع): the entry (مادة) of a root in every indexed dictionary — al-Ayn to Taj al-Arus, gharib al-Quran and al-hadith,
+glossaries of terms, modern dictionaries — ordered by
+  REQUIRED: ['word']
+    - word [REQ] string default=None enum=None :: Arabic root ('صبر') or any word form ('الاستغفار'), resolved to its root(s)
+    - book_id [opt] ? default=None enum=None :: Restrict to one book_id
+    - kind [opt] ? default=None enum=None :: لغة | غريب الحديث | غريب القرآن والحديث | ألفاظ القرآن | مصطلحات | معاصر
+    - death_range [opt] ? default=None enum=None :: Author death-year range AH, e.g. '0-400'
+    - excerpt_chars [opt] integer default=400 enum=None :: Opening of each entry to include (0 = none)
+    - limit [opt] integer default=60 enum=None :: 
+
+  TOOL: read_lexicon_entry
+  DESC: Full text of one dictionary entry (from its heading to the next entry), with volume/page markers, plus the previous and
+next entries in the same dictionary. Quote the dictionary with its author, death
+  REQUIRED: ['entry_id']
+    - entry_id [REQ] integer default=None enum=None :: entry_id from lexicon_lookup
+    - max_chars [opt] integer default=20000 enum=None :: 
+
+  TOOL: search_thesaurus
+  DESC: Find terms by name or alternative name in the six thesauri (Arabic language sciences, hadith sciences, creed & sects, Quranic sciences, fiqh &
+usul, history), each with its thesaurus, place in the tre
+  REQUIRED: []
+    - query [opt] ? default=None enum=None :: Term or part of it in Arabic; omit to browse
+    - thesaurus [opt] ? default=None enum=None :: العربية | الحديث | العقيدة | القرآن | الفقه | التاريخ; omit for all six
+    - branch [opt] ? default=None enum=None :: Branch of a thesaurus, e.g. النحو، الفرق، أصول الفقه (all: search_thesaurus with
+    - term_id [opt] ? default=None enum=None :: Browse (no query): the tree under this term
+    - depth [opt] ? default=None enum=None :: Browse depth (default 2)
+    - limit [opt] integer default=40 enum=None :: 
+
+  TOOL: thesaurus_term
+  DESC: One thesaurus term in full: parent and sub-terms, definitions (and how they evolved, oldest author first), the chapters devoted to it in classical
+books with page ranges (page_rid → page_rid_to), subj
+  REQUIRED: []
+    - term_id [opt] ? default=None enum=None :: term_id from search_thesaurus
+    - term [opt] ? default=None enum=None :: Term name or alternative name, e.g. 'التدليس'
+    - thesaurus [opt] ? default=None enum=None :: العربية | الحديث | العقيدة | القرآن | الفقه | التاريخ; omit for all six
+    - branch [opt] ? default=None enum=None :: Branch of a thesaurus, e.g. النحو، الفرق، أصول الفقه (all: search_thesaurus with
+    - with_children [opt] boolean default=False enum=None :: Merge the indexes of all sub-terms
+    - limit [opt] integer default=20 enum=None :: 
+
+  TOOL: thesaurus_works
+  DESC: Modern works, articles and theses linked to a thesaurus term (and its sub-terms) from the external catalogues — title,
+author, year, journal/venue and DOI or repository link — newest first, filterable
+  REQUIRED: []
+    - term_id [opt] ? default=None enum=None :: term_id from search_thesaurus
+    - term [opt] ? default=None enum=None :: Term name or alternative name, e.g. 'التدليس'
+    - thesaurus [opt] ? default=None enum=None :: العربية | الحديث | العقيدة | القرآن | الفقه | التاريخ; omit for all six
+    - branch [opt] ? default=None enum=None :: Branch of a thesaurus, e.g. النحو، الفرق، أصول الفقه (all: search_thesaurus with
+    - kind [opt] ? default=None enum=None :: حديثة = modern books | بحوث = articles & theses
+    - source [opt] ? default=None enum=None :: aruc | alex | asjp | iraq | theses_iq | ainshams | dirasat | mjl_jo | albayt | s
+    - query [opt] ? default=None enum=None :: Words that must appear in the title
+    - with_children [opt] boolean default=True enum=None :: 
+    - limit [opt] integer default=50 enum=None :: 
+    - offset [opt] integer default=0 enum=None :: 
+
+  TOOL: thesaurus_of_ayah
+  DESC: Which thesaurus terms (Arabic and Quranic sciences) cite this ayah in their chapters, with book counts and a sample page; plus the ayah's Quranic
+subject topics, the gharib glosses of its words, and t
+  REQUIRED: ['sura', 'aya']
+    - sura [REQ] string default=None enum=None :: Sura name (البقرة) or number (2)
+    - aya [REQ] integer default=None enum=None :: Ayah number
+    - limit [opt] integer default=40 enum=None :: 
+
+  TOOL: creed_catalog
+  DESC: Catalog of creed works, filtered by title, the AUTHOR's school (by evidence; of the first author, not a verdict on the book), the sect the work is
+about, science, purpose, era, death years, presence i
+  REQUIRED: []
+    - work_id [opt] ? default=None enum=None :: One work's full card (ignores the filters)
+    - query [opt] ? default=None enum=None :: Words in the title or classification
+    - school [opt] ? default=None enum=None :: Author's school, e.g. الأثرية | الأشاعرة | المعتزلة | الإمامية | الإباضية (all: 
+    - about [opt] ? default=None enum=None :: Sect the work is about, e.g. الأشاعرة | المعتزلة | الشيعة | الصوفية | الجهمية | 
+    - science [opt] ? default=None enum=None :: العقيدة | الفرق | الأديان | المذاهب والتيارات المعاصرة
+    - subfield [opt] ? default=None enum=None :: Sub-field, e.g. الإيمان بالله
+    - purpose [opt] ? default=None enum=None :: عرض | عرض ونقد | نقد | رد
+    - era [opt] ? default=None enum=None :: متقدم (classical) | معاصر (modern)
+    - death_from [opt] ? default=None enum=None :: Author death year AH, from
+    - death_to [opt] ? default=None enum=None :: Author death year AH, to
+    - in_shamela [opt] ? default=None enum=None :: Only works present (true) or absent (false) in Shamela
+    - author [opt] ? default=None enum=None :: Words of the author's name
+    - limit [opt] integer default=50 enum=None :: 
+    - offset [opt] integer default=0 enum=None :: 
+
+  TOOL: creed_author
+  DESC: Creed-catalog authors by name (or by school): school with its source and evidence (and all evidence found), platform label,
+Sufi/philosopher tags, death year, era, Shamela author id; for a single auth
+  REQUIRED: []
+    - name [opt] ? default=None enum=None :: Author name words, e.g. 'القاضي عبد الجبار', 'الكليني'
+    - author_id [opt] ? default=None enum=None :: author_id from a previous result
+    - school [opt] ? default=None enum=None :: Author's school, e.g. الأثرية | الأشاعرة | المعتزلة | الإمامية | الإباضية (all: 
+    - limit [opt] integer default=20 enum=None :: 
+
+  TOOL: creed_issue
+  DESC: ONE creed issue compared school by school: the chapters on it in books by authors of each school (oldest first, with page_rid), that school's
+works on it, and Dorar's articles presenting its view. A n
+  REQUIRED: []
+    - issue [opt] ? default=None enum=None :: Issue name or wording, e.g. رؤية الله، خلق القرآن (with tree=true: keyword filte
+    - issue_id [opt] ? default=None enum=None :: issue_id from the tree (with tree=true: browse from this issue)
+    - school [opt] ? default=None enum=None :: Author's school, e.g. الأثرية | الأشاعرة | المعتزلة | الإمامية | الإباضية (all: 
+    - tree [opt] boolean default=False enum=None :: true = list the issues (the tree, or those matching the keyword) instead of comp
+    - depth [opt] integer default=2 enum=None :: With tree
+    - limit [opt] integer default=12 enum=None :: 
+
+  TOOL: search_narrators
+  DESC: Hadith NARRATORS index (Jawami' al-Kalim): find a narrator by any name form; results give grade, rank, tabaqa, death year and number of isnads
+(most-narrating first). For an ambiguous name in an isnad
+  REQUIRED: ['name']
+    - name [REQ] string default=None enum=None :: Narrator name, kunya, laqab or nisba, e.g. 'سفيان', 'ابن لهيعة'
+    - narrates_from [opt] ? default=None enum=None :: Disambiguate by the SHAYKH he narrates from in isnads, e.g. 'الزهري'
+    - narrated_by [opt] ? default=None enum=None :: Disambiguate by the STUDENT who narrates from him, e.g. 'الحميدي'
+    - rank_from [opt] ? default=None enum=None :: Rank code from (1 Companion, 2 highest reliability, 3 thiqa, 4 saduq, 5 saduq wi
+    - rank_to [opt] ? default=None enum=None :: 
+    - death_from [opt] ? default=None enum=None :: Death year AH, from
+    - death_to [opt] ? default=None enum=None :: Death year AH, to
+    - tabaqa [opt] ? default=None enum=None :: Tabaqa number (1 = Companions)
+    - limit [opt] integer default=20 enum=None :: 
+
+  TOOL: narrator_profile
+  DESC: A narrator's card: names, residence, dates, grade and rank, Companion status, ikhtilat/tadlis flags; the critics' statements about him (by
+critic's death); excerpts of his biographies in Tahdhib al-Ka
+  REQUIRED: ['narrator_id']
+    - narrator_id [REQ] integer default=None enum=None :: narrator_id from search_narrators or a previous result
+    - links_limit [opt] integer default=15 enum=None :: 
+    - statements_limit [opt] integer default=80 enum=None :: 
+    - bio_chars [opt] integer default=1500 enum=None :: 
+
+  TOOL: narrator_biography
+  DESC: Full biography texts of a narrator from Tahdhib al-Kamal (al-Mizzi), al-Isaba (Ibn Hajar), Usd al-Ghaba (Ibn al-Athir) and
+al-Isti'ab (Ibn Abd al-Barr), each with its entry number and the linked Shame
+  REQUIRED: []
+    - narrator_id [opt] ? default=None enum=None :: narrator_id
+    - biography_id [opt] ? default=None enum=None :: biography_id from narrator_profile
+    - source [opt] ? default=None enum=None :: تهذيب الكمال | الإصابة | أسد الغابة | الاستيعاب
+    - max_chars [opt] integer default=30000 enum=None :: 
+
+  TOOL: narrator_network
+  DESC: A narrator's shuyukh or students as they occur in the isnads of 1,400 hadith books, with grade, death year and the number of
+isnads in which the pair occurs adjacently — evidence of transmission, not 
+  REQUIRED: ['narrator_id']
+    - narrator_id [REQ] integer default=None enum=None :: narrator_id from search_narrators or a previous result
+    - role [opt] string default=shuyukh enum=None :: shuyukh (whom he narrates from) | students (who narrate from him)
+    - limit [opt] integer default=50 enum=None :: 
+    - offset [opt] integer default=0 enum=None :: 
+
+  TOOL: narrators_relation
+  DESC: Does A narrate directly from B (or B from A) in the isnads? Count of isnads in each direction with example isnads, their books,
+hadith openings and Shamela pages — useful for questions of ittisal (con
+  REQUIRED: ['narrator_a', 'narrator_b']
+    - narrator_a [REQ] integer default=None enum=None :: narrator_id from search_narrators or a previous result
+    - narrator_b [REQ] integer default=None enum=None :: narrator_id from search_narrators or a previous result
+    - limit [opt] integer default=20 enum=None :: 
+
+  TOOL: narrator_hadiths
+  DESC: Every isnad a narrator appears in (oldest book first): the book, hadith number and opening words, from whom he narrates and who
+narrates from him there, the isnad grade, and the hadith's Shamela page.
+  REQUIRED: ['narrator_id']
+    - narrator_id [REQ] integer default=None enum=None :: narrator_id from search_narrators or a previous result
+    - gk_book [opt] ? default=None enum=None :: Jawami' al-Kalim book id (gk_book) to restrict to
+    - book_id [opt] ? default=None enum=None :: Shamela book_id to restrict to (e.g. 735 al-Bukhari)
+    - grade_code [opt] ? default=None enum=None :: Isnad grade: 0 connected/trustworthy, 1 hasan, 2 da'if, 3 very weak, 4 accused n
+    - limit [opt] integer default=50 enum=None :: 
+    - offset [opt] integer default=0 enum=None :: 
+
+  TOOL: hadith_isnads
+  DESC: The ISNADS of the hadiths on a page (or of one Jawami' al-Kalim hadith): each chain narrator by narrator with grade and death year, the program's
+automatic ruling on the isnad, and its takhrij cluster
+  REQUIRED: []
+    - gk_book [opt] ? default=None enum=None :: Jawami' al-Kalim book id
+    - number [opt] ? default=None enum=None :: Hadith sequence number in that book (with gk_book)
+    - book_id [opt] ? default=None enum=None :: Shamela book_id of a page (with page_id or part/page_no)
+    - page_id [opt] ? default=None enum=None :: Shamela page_id
+    - part [opt] ? default=None enum=None :: Volume (with page_no)
+    - page_no [opt] ? default=None enum=None :: Printed page number
+    - rid [opt] ? default=None enum=None :: page_rid from any Shamela result
+    - compact [opt] boolean default=False enum=None :: Chains as one line of names instead of narrator objects
+    - limit [opt] integer default=30 enum=None :: 
+
+  TOOL: hadith_routes
+  DESC: All ROUTES (طرق) of a hadith: every isnad in its takhrij cluster grouped by book (oldest compiler first) with one-line chains, grades (AUTOMATIC,
+not scholars' rulings) and pages, and the MADAR — the 
+  REQUIRED: []
+    - cluster [opt] ? default=None enum=None :: Takhrij cluster id from hadith_isnads
+    - gk_book [opt] ? default=None enum=None :: Or: Jawami' al-Kalim book id
+    - number [opt] ? default=None enum=None :: …with the hadith number
+    - limit [opt] integer default=200 enum=None :: 
+    - tree [opt] boolean default=False enum=None :: Return the routes as a TREE (شجرة الطرق) from the Companion down to the compiler
+
+  TOOL: critic_statements
+  DESC: Statements of jarh wa-ta'dil searched by wording, by critic, or about a narrator — e.g. whom Abu Hatim called «ليس بالقوي». Cite the critic, not
+the program.
+  REQUIRED: []
+    - query [opt] ? default=None enum=None :: Words of the statement, e.g. 'يدلس', 'ثقة ثبت', 'اختلط بآخرة'
+    - critic [opt] ? default=None enum=None :: Critic's name, e.g. 'يحيى بن معين', 'أبو حاتم', 'الذهبي'
+    - narrator_id [opt] ? default=None enum=None :: Restrict to one narrator
+    - limit [opt] integer default=50 enum=None :: 
+    - offset [opt] integer default=0 enum=None :: 
+
+  TOOL: hadith_takhrij
+  DESC: TAKHRIJ of a hadith across 1,400 books (Jawami' al-Kalim clusters): every narration grouped by book, oldest first, with number, Companion, the
+program's isnad grade and its page (page_rid) — including
+  REQUIRED: []
+    - key [opt] ? default=None enum=None :: hadith_key from search_hadith
+    - book_id [opt] ? default=None enum=None :: A hadith-service book (with number), or any Shamela book (with page_id)
+    - number [opt] ? default=None enum=None :: Hadith number in that service book (e.g. 1681 al-Bukhari, 711 Muslim)
+    - page_id [opt] ? default=None enum=None :: Shamela page_id: takhrij of the hadiths on that page
+    - rid [opt] ? default=None enum=None :: page_rid
+    - cluster [opt] ? default=None enum=None :: Takhrij cluster id
+    - grade_code [opt] ? default=None enum=None :: 
+    - books_limit [opt] integer default=80 enum=None :: 
+    - per_book [opt] integer default=5 enum=None :: 
+    - text [opt] ? default=None enum=None :: Or the hadith's wording instead of key (the reply names the hadith chosen)
+
+  TOOL: hadith_family
+  DESC: THE HADITH FAMILY (الشجرة الحديثية): all narrations of one hadith by meaning under one id, divided by Companion — for each Companion, how many
+narrations with the earliest books and numbers, and the c
+  REQUIRED: []
+    - text [opt] ? default=None enum=None :: The hadith's wording or part of it (3–8 words as narrated)
+    - key [opt] ? default=None enum=None :: hadith_key from search_hadith / study_hadith
+    - narration_id [opt] ? default=None enum=None :: narration_id from search_dorar / hadith_gradings
+    - cluster [opt] ? default=None enum=None :: Takhrij cluster id (from hadith_takhrij / study_hadith)
+    - companions_limit [opt] integer default=12 enum=None :: 
+    - gradings_per_companion [opt] integer default=6 enum=None :: 
+
+  TOOL: hadith_topics
+  DESC: Subject tree of the hadiths (Jawami' al-Kalim «موضوعات الحديث الشريف»): search topics by words, or browse a node's sub-topics with counts.
+Then hadiths=true with node_id: the hadiths of that topic and
+  REQUIRED: []
+    - query [opt] ? default=None enum=None :: Topic words, e.g. 'الصبر على البلاء', 'صلاة الجماعة'
+    - node_id [opt] ? default=None enum=None :: Browse from this node (0 = the 13 main topics); with hadiths=true, the topic who
+    - hadiths [opt] boolean default=False enum=None :: true = the hadiths of node_id and all its sub-topics, instead of its sub-topics
+    - grade_code [opt] ? default=None enum=None :: With hadiths: only narrations with this isnad grade (0 connected/trustworthy…)
+    - depth [opt] integer default=1 enum=None :: 
+    - limit [opt] ? default=None enum=None :: Default 60 (topics) or 50 (hadiths)
+    - offset [opt] integer default=0 enum=None :: With hadiths
+    - source [opt] string default=جوامع الكلم enum=None :: جوامع الكلم (tree) | إسلام ويب (flat fiqh-oriented topics; node_id is then the I
+
+  TOOL: hadith_book_profile
+  DESC: Profile of a hadith BOOK (type, arrangement, conditions, editions) and its AUTHOR (lineage, death, biography, rank, critics' statements) from
+Jawami' al-Kalim, with its Shamela book_id. Search by titl
+  REQUIRED: []
+    - title [opt] ? default=None enum=None :: Words of a hadith book title, e.g. 'مصنف عبد الرزاق', 'الآحاد والمثاني'
+    - book_id [opt] ? default=None enum=None :: Shamela book_id of the hadith book
+    - author [opt] ? default=None enum=None :: Author name words, e.g. 'ابن أبي عاصم', 'الطبراني'
+    - narrator_id [opt] ? default=None enum=None :: The author as a narrator (narrator_id)
+    - max_chars [opt] integer default=12000 enum=None :: 
+    - limit [opt] integer default=5 enum=None :: 
+
+  TOOL: fiqh_topics
+  DESC: COMPARATIVE FIQH subject tree (Islamweb's «موسوعة الفقه الإسلامي»): issues indexed paragraph by paragraph in the main books of the Hanafi, Maliki,
+Shafi'i, Hanbali and Zahiri schools. Search an issue 
+  REQUIRED: []
+    - query [opt] ? default=None enum=None :: Words of the fiqh issue, e.g. 'بيع العينة'
+    - node_id [opt] ? default=None enum=None :: topic_id to browse (omit both for the top sections); with locations=true, the is
+    - locations [opt] boolean default=False enum=None :: true = where the issue node_id is discussed in each school's books, instead of i
+    - madhhab [opt] ? default=None enum=None :: With locations: حنفي | مالكي | شافعي | حنبلي | ظاهري
+    - include_subtopics [opt] boolean default=False enum=None :: With locations
+    - verified_only [opt] boolean default=False enum=None :: With locations
+    - depth [opt] integer default=1 enum=None :: 
+    - limit [opt] ? default=None enum=None :: Default 30 (topics) or 200 (locations)
+    - book_id [opt] ? default=None enum=None :: Restrict the concept index (with query) or the locations (with locations=true) t
+
+  TOOL: fiqh_index
+  DESC: The fiqh-program indexes: the Kuwaiti Encyclopedia of Fiqh (each school's position in an issue, evidence, maxims, terms) and «جامع الفقه الإسلامي»
+(which fiqh books cite a hadith, athar, verse, maxim 
+  REQUIRED: []
+    - query [opt] ? default=None enum=None :: Words of an issue, hadith, athar, maxim, verse, poem, term, name or book title
+    - entry_id [opt] ? default=None enum=None :: An entry from the search: its pages
+    - index [opt] ? default=None enum=None :: Index name fragment: الحنفية | الأحاديث | قول صحابي | قول تابعي | الفقهية | الشع
+    - group [opt] ? default=None enum=None :: Group fragment: المذاهب | الأدلة | القواعد | المصطلحات | الأعلام | الفقهاء | الك
+    - source [opt] ? default=None enum=None :: الكويتية | جامع
+    - include_estimates [opt] boolean default=False enum=None :: With entry_id: add the estimated Kuwaiti locations
+    - book_id [opt] ? default=None enum=None :: With entry_id: only locations in this Shamela book
+    - limit [opt] ? default=None enum=None :: Default 30 (search) or 100 (entry pages)
+
+  TOOL: poetry_search
+  DESC: Search the Arabic poetry diwans («موسوعة الشعر العربي», Jahiliyya to modern) by words of the verses, poet, metre and/or rhyme letter. Each poem:
+poet and death year, metre, rhyme, opening verse, its p
+  REQUIRED: []
+    - query [opt] ? default=None enum=None :: Words from the verses, e.g. 'على قدر أهل العزم'
+    - poet [opt] ? default=None enum=None :: Poet name words, e.g. 'المتنبي', 'أبو نواس', 'الخنساء'
+    - bahr [opt] ? default=None enum=None :: Metre, e.g. الطويل | الكامل | البسيط | الوافر | مجزوء الكامل | موشح
+    - rhyme [opt] ? default=None enum=None :: Rawiy letter: «الدال» or «د»
+    - limit [opt] integer default=30 enum=None :: 
+    - offset [opt] integer default=0 enum=None :: 
+
+  TOOL: poem_sources
+  DESC: A poem from the diwans with its verses, metre and rhyme, and every place in Shamela's books where its verses occur (found by automatic text
+search), oldest author first, with page_rid. Use it to attri
+  REQUIRED: []
+    - poem_id [opt] ? default=None enum=None :: poem_id from poetry_search
+    - book_id [opt] ? default=None enum=None :: A diwan book 640000+ (with page_id)
+    - page_id [opt] ? default=None enum=None :: page_id of the poem in that diwan
+    - rid [opt] ? default=None enum=None :: page_rid of the poem
+    - limit [opt] integer default=200 enum=None :: 
+
+  TOOL: page_indexes
+  DESC: FROM A PAGE BACK TO THE INDEXES: what every index says about one page. Without `aspects`: which of the six indexes point to it and how many
+entries each has. With `aspects`, each in full: subjects (su
+  REQUIRED: []
+    - page_rid [opt] ? default=None enum=None :: page_rid from any result (book_id not needed)
+    - book_id [opt] ? default=None enum=None :: Book id (with page_id, or with part + page_no)
+    - page_id [opt] ? default=None enum=None :: Internal page_id (as in read_pages)
+    - part [opt] ? default=None enum=None :: Printed volume (with page_no)
+    - page_no [opt] ? default=None enum=None :: Printed page number
+    - aspects [opt] ? default=None enum=None :: subjects | hadiths | encyclopedias | thesaurus | fiqh | narrators; omit for an o
+
+  TOOL: list_sources
+  DESC: COVERAGE AND ACCURACY: the lists behind the indexes — categories (for the `category` filter), salaf (the indexed authorities), subject_index (its
+source indexes; gives source_id), hadith (the hadith-i
+  REQUIRED: []
+    - of [opt] ? default=None enum=None :: categories | salaf | subject_index | hadith | encyclopedias | lexicons | creed_s
+    - query [opt] ? default=None enum=None :: Fragment of a book, author or index title (subject_index, hadith); source fragme
+    - kind [opt] ? default=None enum=None :: Filter by kind: the index kind (subject_index), الشاملة | باب | فهرس (hadith), e
+    - program_book [opt] ? default=None enum=None :: fiqh_indexes only: a «جامع الفقه» book number (1–100) for its full introduction
+
+  TOOL: ayah_services
+  DESC: All verse services of an ayah in one view (quranpedia.net): asbab al-nuzul, i'rab and naskh pages (printed volume/page, and page_rid when the
+Khizana holds the same edition), athar counted by kind, re
+  REQUIRED: ['sura', 'aya']
+    - sura [REQ] string default=None enum=None :: Sura name (البقرة) or number (2)
+    - aya [REQ] integer default=None enum=None :: Ayah number
+    - reflections [opt] integer default=3 enum=None :: 
+    - service [opt] ? default=None enum=None :: The pages of one service instead of the overview: أسباب النزول | إعراب القرآن | 
+    - source_id [opt] ? default=None enum=None :: Pages of one source: 2919 الواحدي، 460 المحرر، 180 المجتبى، 309 العكبري، 316 الد
+    - full [opt] boolean default=False enum=None :: With service/source_id: full page texts
+    - limit [opt] integer default=10 enum=None :: With service/source_id
+
+  TOOL: search_athar
+  DESC: The athar of «موسوعة التفسير المأثور». ON AN AYAH (sura + aya, no query): each athar with its kind, narrators, and takhrij with the editors'
+grading. SEARCH: by words, narrator, kind and/or sura.
+  REQUIRED: []
+    - query [opt] ? default=None enum=None :: Words of the athar text
+    - sura [opt] ? default=None enum=None :: Limit to a sura (name or number)
+    - aya [opt] ? default=None enum=None :: With sura and no query: all the athar on this ayah
+    - narrator [opt] ? default=None enum=None :: e.g. ابن عباس، مجاهد، قتادة، الحسن
+    - kind [opt] ? default=None enum=None :: تفسير | نزول | نسخ | قراءات | أحكام | قصص | آثار (or any word of the athar headi
+    - limit [opt] ? default=None enum=None :: Default 30 (search) or 40 (ayah)
+    - offset [opt] integer default=0 enum=None :: 
+    - width [opt] ? default=None enum=None :: For an ayah: truncate texts (default: full)
+
+  TOOL: quran_fatwas
+  DESC: Quran-related fatwas (3,575 — Ibn Baz, Islamweb and others; 1,379 linked to specific ayahs) for an ayah, a sura, or by words;
+each with mufti, category, source url and ayahs.
+  REQUIRED: []
+    - sura [opt] ? default=None enum=None :: Sura name or number
+    - aya [opt] ? default=None enum=None :: 
+    - query [opt] ? default=None enum=None :: Words of the question/answer
+    - limit [opt] integer default=20 enum=None :: 
+    - offset [opt] integer default=0 enum=None :: 
+    - full [opt] boolean default=False enum=None :: 
+
+  TOOL: ayah_riwayat
+  DESC: The ayah (Hafs numbering) in eight riwayat (Warsh, Qalun, al-Bazzi, Qunbul, al-Duri, al-Susi, Shu'ba) with its number in each riwaya's count, and
+differs=true when the letters differ from Hafs (vowel/
+  REQUIRED: ['sura', 'aya']
+    - sura [REQ] string default=None enum=None :: Sura name (البقرة) or number (2)
+    - aya [REQ] integer default=None enum=None :: Ayah number
+
+  TOOL: surah_info
+  DESC: A sura's data: makki/madani, revelation order, ayah count in the counting schools, names, virtues, occasions of revelation, topics and aims.
+  REQUIRED: ['sura']
+    - sura [REQ] string default=None enum=None :: Sura name (البقرة) or number (2)
+================================================================================
+SERVER: quran-gallery (https://qurangallery.com/mcp/shamela)
+
+  TOOL: shamela_search_library
+  DESC: Search one named shelf of the classical Islamic library (8,594 works) for quotable passages: verbatim Arabic with book, author, printed volume/page, edition and a link to the page in the Quran Gallery
+  REQUIRED: ['query', 'scope']
+    - query [REQ] string default=None enum=None :: Arabic search text. A quoted wording works best; a topic also works.
+    - scope [REQ] string default=None enum=['hadith-primary', 'tafsir-canonical', 'fiqh-hanafi', 'fiqh-maliki', 'fiqh-shafii', 'fiqh-hanbali', 'fiqh-comparative', 'aqeedah', 'hadith-sciences', 'tafsir', 'seerah', 'lugha'] :: hadith-primary — The eight primary hadith collections, edition-pinned; tafsir-ca
+    - limit [opt] integer default=5 enum=None :: Maximum passages to return (max 10).
+
+  TOOL: search
+  DESC: Search the whole classical Islamic library (8,594 works, no scope) and get up to 10 pages as {id, title, url}; pass an id to `fetch` to read the page. This is the generic one-argument entry (the stand
+  REQUIRED: ['query']
+    - query [REQ] string default=None enum=None :: Arabic search text, e.g. "إنما الأعمال بالنيات"; 2-6 words work best. Quote the 
+
+  TOOL: fetch
+  DESC: Read one library page whole by the id `search` returned: main text, then its footnotes under their own label (the editor's words, never the author's), with book, author, printed volume/page, edition d
+  REQUIRED: ['id']
+    - id [REQ] string default=None enum=None :: Page id "{bookId}:{pageId}", e.g. "1681:10" — Shamela internal ids from a `searc
+
+  TOOL: shamela_verify_quote
+  DESC: Checks whether an Arabic quotation occurs in the classical library and where: book, author, printed volume/page, edition, and whether the words are in the main text or in an editor's footnote. Use it 
+  REQUIRED: ['quote']
+    - quote [REQ] string default=None enum=None :: The Arabic wording to look for, at least 3 words, as quoted; diacritics are opti
+    - scope [opt] string default=None enum=['hadith-primary', 'tafsir-canonical', 'fiqh-hanafi', 'fiqh-maliki', 'fiqh-shafii', 'fiqh-hanbali', 'fiqh-comparative', 'aqeedah', 'hadith-sciences', 'tafsir', 'seerah', 'lugha'] :: Optional shelf to search. Ignored when bookId is given. hadith-primary — The eig
+    - bookId [opt] integer default=None enum=None :: Optional: search this one book (Shamela's book id, as in a result's bookId). Win
+    - limit [opt] integer default=5 enum=None :: Maximum matching pages to return (max 10).
+
+  TOOL: shamela_search
+  DESC: Full-text search inside the pages (matn and footnotes) of installed books. `match` picks how the query is read:
+- words (default): every word required, ranked by relevance; options add morphology, wil
+  REQUIRED: []
+    - query [opt] string default=None enum=None :: [match=words] Arabic words, ANDed; each may match in body or footnotes, e.g. {qu
+    - scope [opt] object default=None enum=None :: Restrict to books, authors, categories, a Hijri period or the other filters belo
+    - options [opt] object default=None enum=None :: [match=words] Search options: morphology, wildcards, sort, search_in (body/foot)
+    - pipeline [opt] string default=None enum=['classic', 'v2'] :: 'v2' (the default) answers the question and says which step produced its rows (`
+    - deadline_ms [opt] integer default=None enum=None :: [match=words|phrase|near|exact|boolean] Wall-clock budget for this call, in ms (
+    - exclude_book_ids [opt] array default=None enum=None :: Book ids to keep out of the results entirely. (match=words|phrase|near only.)
+    - exclude_author_ids [opt] array default=None enum=None :: Exclude every book by these authors. (match=words|phrase|near only.)
+    - exclude_category_ids [opt] array default=None enum=None :: Exclude every book on these shelves. (match=words|phrase|near only.)
+    - exclude_work_group_ids [opt] array default=None enum=None :: Exclude every catalogue entry of these works — all printings at once. This is th
+    - exclude_pages [opt] array default=None enum=None :: Exact pages to keep out — the pages a previous round already returned. Excluding
+    - limit [opt] integer default=None enum=None :: Maximum number of results to return (1-100, default 20). (match=words|phrase|nea
+    - offset [opt] integer default=None enum=None :: Number of results to skip for pagination. Use with `limit` to page through large
+    - response_format [opt] string default=None enum=['markdown', 'json', 'none'] :: Format of the human-readable text: 'markdown' (default) for display; 'json' the 
+    - shape [opt] string default=None enum=['full', 'brief', 'index'] :: How much of each hit to return. 'full' (default): every field, snippets included
+    - distance [opt] integer default=None enum=None :: For match='near': maximum word span from the FIRST to the LAST query word, count
+    - search_in [opt] array default=None enum=None :: [match=phrase|near] Which page sections to verify the phrase in: body (matn), fo
+    - preserve [opt] object default=None enum=None :: Which distinctions to enforce when each candidate is verified; at least one must
+    - all_of [opt] array default=None enum=None :: The three lists are ONE Lucene BooleanQuery over the whole index: all_of MUST, a
+    - any_of [opt] array default=None enum=None :: OR — at least ONE of these terms must appear on the page. Union of every term's 
+    - none_of [opt] array default=None enum=None :: NOT — pages containing ANY of these terms are excluded, across the whole index (
+    - queries [opt] array default=None enum=None :: Several wordings of one question, run concurrently to assemble its evidence; res
+    - max_total_passages [opt] integer default=None enum=None :: Hard cap on merged rows returned. Rows are ordered by match quality then probe a
+    - match [opt] string default=None enum=['words', 'phrase', 'near', 'exact', 'boolean', 'batch'] :: Selects what the call does: words | phrase | near | exact | boolean | batch. Def
+
+  TOOL: shamela_find
+  DESC: Catalogue lookup — which books, headings, authors and shelves exist, not page text. `kind`:
+- book (default): titles, authors, publication lines, subject descriptions → book_ids, installed or not. no_
+  REQUIRED: []
+    - query [opt] string default=None enum=None :: [kind=book] Arabic words matched against book name + author + bibliography and t
+    - scope [opt] object default=None enum=None :: [kind=book] Restrict to authors, categories, a Hijri period (period_from/period_
+    - options [opt] object default=None enum=None :: [kind=book] morphology / wildcards / sort / relax_when_empty. [kind=heading] mor
+    - limit [opt] integer default=None enum=None :: [kind=book|heading|author|period] Maximum number of results to return (1-100, de
+    - offset [opt] integer default=None enum=None :: Number of results to skip for pagination. Use with `limit` to page through large
+    - response_format [opt] string default=None enum=['markdown', 'json', 'none'] :: Format of the human-readable text: 'markdown' (default) for display; 'json' the 
+    - include_counts [opt] boolean default=None enum=None :: If true (default), include book_count for each category; false returns book_coun
+    - downloaded_only [opt] boolean default=None enum=None :: [kind=category] If true, list only categories with at least one book installed o
+    - title [opt] string default=None enum=None :: The work's title as cited, e.g. «صحيح البخاري», «المغني», «فتح الباري». Leading 
+    - author [opt] string default=None enum=None :: The author as cited, when known. This is a FILTER, not a hint: a candidate whose
+    - edition [opt] string default=None enum=None :: A specific printing, as the catalogue names it: 'ط السلطانية', 'ت البغا', 'ط الت
+    - type [opt] string default=None enum=['any', 'book', 'author'] :: 'book' matches catalogue titles only, 'author' author names only, 'any' (default
+    - composed_from [opt] integer default=None enum=None :: Hijri year, inclusive LOWER bound on book.book_date — Shamela's «تاريخ الكتاب». 
+    - composed_to [opt] integer default=None enum=None :: Hijri year, inclusive UPPER bound on book.book_date («تاريخ الكتاب»; see compose
+    - died_from [opt] integer default=None enum=None :: Hijri year, inclusive LOWER bound on the MAIN AUTHOR's death year (author.death_
+    - died_to [opt] integer default=None enum=None :: Hijri year, inclusive UPPER bound on the MAIN AUTHOR's death year (author.death_
+    - category_id [opt] integer default=None enum=None :: Optional: restrict to one category (use shamela_find(kind='category') for IDs). 
+    - kind [opt] string default=None enum=['book', 'heading', 'author', 'category', 'work', 'name', 'period'] :: Selects what the call does: book | heading | author | category | work | name | p
+
+  TOOL: shamela_read
+  DESC: Read an installed book's text and structure by internal ids. `unit`:
+- page (default): one page_id → body (author's matn), foot (editor's footnotes), printed page label, prev/next page ids, enclosing 
+  REQUIRED: []
+    - book_id [opt] integer default=None enum=None :: The book id, from shamela_find(kind='book'), shamela_find(kind='work') or shamel
+    - page_id [opt] integer default=None enum=None :: [unit=page] Internal page id, as search hits, shamela_read(unit='toc') and shame
+    - keep_html [opt] boolean default=None enum=None :: [unit=page] If true, preserve inline HTML markers (e.g. <span data-type='title'>
+    - body_part [opt] integer default=None enum=None :: For long pages: when the body exceeds ~4000 characters it is split into parts. P
+    - response_format [opt] string default=None enum=['markdown', 'json', 'none'] :: Format of the human-readable text: 'markdown' (default) for display; 'json' the 
+    - start_page_id [opt] integer default=None enum=None :: First page id to read (inclusive). To continue a range that was cut short, pass 
+    - count [opt] integer default=None enum=None :: How many consecutive pages to fetch (1–20, default 5). Fewer come back when the 
+    - title_id [opt] integer default=None enum=None :: The title id of the chapter / section to fetch, from shamela_read(unit='toc') or
+    - max_pages [opt] integer default=None enum=None :: Cap on pages to read (1–100, default 30). The ~12,000-character budget can stop 
+    - parent_id [opt] integer default=None enum=None :: Title id whose children to list; 0 (default) = top-level chapters. Ignored when 
+    - depth [opt] integer default=None enum=None :: Levels below parent_id to include (1–5, default 1); deeper levels arrive nested 
+    - containing_page_id [opt] integer default=None enum=None :: Page id. Switches to ancestor-chain mode: returns the headings that enclose this
+    - unit [opt] string default=None enum=['page', 'range', 'section', 'toc', 'parts', 'services'] :: Selects what the call does: page | range | section | toc | parts | services. Def
+
+  TOOL: shamela_get_details
+  DESC: Catalogue record for one book (kind=book, default) or one author (kind=author), installed or not.
+- book: authors, category, type, printed-edition flag, whether the text is installed here, the scanned
+  REQUIRED: []
+    - book_id [opt] integer default=None enum=None :: The book id (e.g. 9942). (kind=book only.)
+    - include_cover [opt] boolean default=None enum=None :: Attach the book's cover image as an MCP image block when Shamela ships one (1,36
+    - response_format [opt] string default=None enum=['markdown', 'json', 'none'] :: Format of the human-readable text: 'markdown' (default) for display; 'json' the 
+    - author_id [opt] integer default=None enum=None :: The author id (e.g. 474 for Ibn Qudama, 57 for Ibn Uthaymeen), from shamela_find
+    - include_books [opt] boolean default=None enum=None :: If true (default), include every catalogued book by this author, main or co-auth
+    - kind [opt] string default=None enum=['book', 'author'] :: Selects what the call does: book | author. Default book.
+
+  TOOL: shamela_cite
+  DESC: Citations. mode=citation (default): build one for a book, optionally a page and quoted text — Shamela's copy format, short inline, full with death year, or BibTeX/RIS. Call it whenever you attribute a
+  REQUIRED: []
+    - book_id [opt] integer default=None enum=None :: [mode=citation] The book id, from shamela_find(kind='book'), shamela_find(kind='
+    - page_id [opt] integer default=None enum=None :: Optional page_id. When omitted, the citation references the book without a speci
+    - text [opt] string default=None enum=None :: Optional quoted text. Used by the 'shamela' style only, which then prints a two-
+    - style [opt] string default=None enum=['shamela', 'short', 'full', 'bibtex', 'ris'] :: Citation style. 'shamela' replicates Shamela's UI copy-with-citation format (def
+    - response_format [opt] string default=None enum=['markdown', 'json', 'none'] :: Format of the human-readable text: 'markdown' (default) for display; 'json' the 
+    - page [opt] integer default=None enum=None :: The PRINTED page number as the citation gives it (e.g. 405). Example: {book_id:6
+    - part [opt] string default=None enum=None :: The volume/part label as the book uses it, usually a bare number ('4'). Omit whe
+    - mode [opt] string default=None enum=['citation', 'printed_page'] :: Selects what the call does: citation | printed_page. Default citation.
+
+  TOOL: shamela_lookup_quran
+  DESC: Qur'an text. mode=search (default): find verses by Arabic words, typed in إملائي spelling or pasted in Uthmani rasm; words ANDed, results in mushaf order (aya_id 1–6236), not relevance. Zero hits usua
+  REQUIRED: []
+    - query [opt] string default=None enum=None :: Arabic text of a verse or part of one. Matched against all 6,236 verses in BOTH 
+    - options [opt] object default=None enum=None :: Currently only the `wildcards` flag is honored. The Quranic index ships pre-buil
+    - limit [opt] integer default=None enum=None :: Maximum number of results to return (1-100, default 20). (mode=search only.)
+    - offset [opt] integer default=None enum=None :: Number of results to skip for pagination. Use with `limit` to page through large
+    - response_format [opt] string default=None enum=['markdown', 'json', 'none'] :: Format of the human-readable text: 'markdown' (default) for display; 'json' the 
+    - aya_id [opt] integer default=None enum=None :: Cumulative aya id, 1..6236. Mutually exclusive with surah/aya. E.g. 1 = al-Fatih
+    - surah [opt] integer default=None enum=None :: Surah number 1..114. Pair with `aya`. E.g. {surah:55, aya:1} = Ar-Rahman 1. (mod
+    - aya [opt] integer default=None enum=None :: Aya number within the surah, 1..N. Pair with `surah`. (mode=aya only.)
+    - count [opt] integer default=None enum=None :: How many consecutive verses to return, starting at the one resolved above (1-20,
+    - mode [opt] string default=None enum=['search', 'aya'] :: Selects what the call does: search | aya. Default search.
+
+  TOOL: shamela_lookup_tafsir
+  DESC: Tafsir on one verse (aya_id OR surah + aya, else BAD_ARG). mode=coverage (default): which tafsir books cover it, fetching no text — shelves 3 (tafsir) and 4 (Qur'anic sciences; not 5, tajwid and qira'
+  REQUIRED: []
+    - aya_id [opt] integer default=None enum=None :: Cumulative verse id, 1..6236 (e.g. 262 = 2:255). Give this OR surah + aya, not b
+    - surah [opt] integer default=None enum=None :: Surah number 1..114; requires `aya`. Alternative to aya_id.
+    - aya [opt] integer default=None enum=None :: Verse number within the surah, 1..N; requires `surah`.
+    - downloaded_only [opt] boolean default=None enum=None :: If true (default), list only books whose text is installed on this server. false
+    - response_format [opt] string default=None enum=['markdown', 'json', 'none'] :: Format of the human-readable text: 'markdown' (default) for display; 'json' the 
+    - book_ids [opt] array default=None enum=None :: Restrict to these tafsir books, read in the order given (omit it and the install
+    - max_sources [opt] integer default=None enum=None :: Maximum number of sources to fetch text for (1-10, default 5). The response-size
+    - mode [opt] string default=None enum=['coverage', 'texts'] :: Selects what the call does: coverage | texts. Default coverage.
+
+  TOOL: shamela_lookup_hadith
+  DESC: Hadith. mode=search (default): find a hadith by its wording and trace its takhrij — searches the hadith shelves (Sunnah collections, commentaries, takhrij, hadith sciences) in matn and footnotes, read
+  REQUIRED: []
+    - query [opt] string default=None enum=None :: The hadith text (or a distinctive part of it). AND-combines words across matn + 
+    - max_pages_scanned [opt] integer default=None enum=None :: How many top text matches (by relevance) to scan for hadith service keys. This i
+    - search_all_categories [opt] boolean default=None enum=None :: Search the ENTIRE library instead of the hadith shelves (كتب السنة، شروح الحديث،
+    - limit [opt] integer default=None enum=None :: Maximum number of results to return (1-100, default 20). (mode=search only.)
+    - response_format [opt] string default=None enum=['markdown', 'json', 'none'] :: Format of the human-readable text: 'markdown' (default) for display; 'json' the 
+    - hadith_key [opt] integer default=None enum=None :: Numeric hadith key (the normalized identifier Shamela uses across collections — 
+    - downloaded_only [opt] boolean default=None enum=None :: If true (default), only return books whose text is installed on this server. fal
+    - mode [opt] string default=None enum=['search', 'sources'] :: Selects what the call does: search | sources. Default search.
+
+  TOOL: shamela_lookup_rijal
+  DESC: Hadith narrators and isnad chains, from Shamela's rijal register and isnad index. `mode`:
+- narrators (default): a narrator by name → narrator_id, most-documented first, then earliest death year. Name
+  REQUIRED: []
+    - query [opt] string default=None enum=None :: Part of the narrator's name, in Arabic. Matched against the short name, the full
+    - limit [opt] integer default=None enum=None :: [mode=narrators] Maximum narrators to return (1-50, default 10). [mode=narrator]
+    - offset [opt] integer default=None enum=None :: [mode=narrators] Narrators to skip, for paging. Common names match in the thousa
+    - response_format [opt] string default=None enum=['markdown', 'json', 'none'] :: Format of the human-readable text: 'markdown' (default) for display; 'json' the 
+    - narrator_id [opt] integer default=None enum=None :: The narrator id, as returned by shamela_lookup_rijal(mode='narrators') or inside
+    - include_network [opt] boolean default=None enum=None :: Include the transmission network computed from the isnād index: how many chains 
+    - top_n [opt] integer default=None enum=None :: How many teachers and how many students to return, most frequent first (1-100, d
+    - contains [opt] array default=None enum=None :: Narrator ids that must ALL appear in the chain, at any position and in any order
+    - transmission [opt] array default=None enum=None :: Pairs [teacher_id, student_id] that must appear ADJACENT and in that order — dir
+    - scope_book_ids [opt] array default=None enum=None :: Restrict to these books. The isnād index covers only ten: صحيح البخاري (1681), ص
+    - max_results [opt] integer default=None enum=None :: Chains to return per page (1-100, default 20). Chains come in index order. (mode
+    - book_id [opt] integer default=None enum=None :: Book id from a search hit (e.g. 1681, Sahih al-Bukhari). Chains exist only for t
+    - page_id [opt] integer default=None enum=None :: Shamela page id within that book (not the printed page number), from the same hi
+    - include_variants [opt] boolean default=None enum=None :: Also return the other routes (طرق) of the same ḥadīth from the other indexed boo
+    - max_variants [opt] integer default=None enum=None :: Cap on returned variant routes (1-200, default 20). `variants.truncated` reports
+    - mode [opt] string default=None enum=['narrators', 'narrator', 'isnad_search', 'isnad'] :: Selects what the call does: narrators | narrator | isnad_search | isnad. Default
+
+  TOOL: shamela_survey_topic
+  DESC: Count how much the library holds on a term and where: the exact matching-page total plus its distribution by category, Hijri century, book and author (top 15 each). Statistics only, never passages — u
+  REQUIRED: ['term']
+    - term [REQ] string default=None enum=None :: Arabic word or root to profile (e.g. «الاستصناع»، «صبر»، «رحم»). Under mode='lit
+    - mode [opt] string default=literal enum=['literal', 'morphological'] :: 'literal' counts pages carrying the WORD as written (plus the ordinary spelling 
+    - scope [opt] object default=None enum=None :: Restrict the profile to specific books, authors, categories, or a Hijri date ran
+    - response_format [opt] string default=markdown enum=['markdown', 'json', 'none'] :: Format of the human-readable text: 'markdown' (default) for display; 'json' the 
+
+  TOOL: shamela_get_brief
+  DESC: Return this server's machine-readable capability handshake: capabilities, numeric limits, retired tool names with their replacements, and traps (ways a result misleads, each with the response field th
+  REQUIRED: []
+    - response_format [opt] string default=markdown enum=['markdown', 'json', 'none'] :: Format of the human-readable text: 'markdown' (default) for display; 'json' the 
+================================================================================
+SERVER: shamela-cloudflare (https://shamela-mcp.themuhammadpersonal.workers.dev/mcp)
+
+  TOOL: get_categories
+  DESC: Shamela-র সম্পূর্ণ category তালিকা (id, নাম, বই সংখ্যা)।
+  REQUIRED: []
+
+  TOOL: get_books_by_category
+  DESC: একটি category-র বই, page সহ।
+  REQUIRED: ['category_id']
+    - category_id [REQ] string default=None enum=None :: 
+    - page [opt] integer default=1 enum=None :: 
+
+  TOOL: get_book_details
+  DESC: বইয়ের title, author, metadata (muhaqqiq, publisher, parts, pagination_matches_print, hadith_numbering_service) ও সূচিপত্র (TOC)। is_canonical_numbering শুধুমাত্র হাতে-যাচাই করা book_id whitelist থেকে
+  REQUIRED: ['book_id']
+    - book_id [REQ] string default=None enum=None :: 
+
+  TOOL: get_book_page
+  DESC: বইয়ের নির্দিষ্ট Shamela page/node-এর আরবি টেক্সট — paragraphs, footnotes (hamesh) আলাদা, volume/printed_page, chapter_path, prev/next nav সহ। hadith_numbers = এই পৃষ্ঠার অনুচ্ছেদ-শুরুতে ছাপা হাদিস নম
+  REQUIRED: ['book_id', 'page_number']
+    - book_id [REQ] string default=None enum=None :: 
+    - page_number [REQ] string default=None enum=None :: 
+
+  TOOL: search_books_by_name
+  DESC: Arabic-normalized, ranked বই-শিরোনাম সার্চ (book_id + pagination)। প্রতিটি ফলাফলে is_canonical_numbering (whitelist-ভিত্তিক) ও canonical_edition থাকে; একই গ্রন্থের non-canonical সংস্করণে canonical_boo
+  REQUIRED: ['query']
+    - query [REQ] string default=None enum=None :: 
+    - page [opt] integer default=1 enum=None :: 
+    - limit [opt] integer default=10 enum=None :: 
+
+  TOOL: search_library
+  DESC: Shamela native full-text search: any/all/exact-phrase, exclude_words, category ও century ফিল্টার, pagination। শতক (century) হিজরি, '-2' = জাহিলি যুগ। exclude_words শুধু ফেরত-আসা snippet-এ প্রযোজ্য (সম
+  REQUIRED: ['query']
+    - query [REQ] string default=None enum=None :: 
+    - match_mode [opt] string default=any_words enum=['any_words', 'all_words', 'exact_phrase'] :: 
+    - exclude_words [opt] array default=None enum=None :: 
+    - categories [opt] array default=None enum=None :: 
+    - century [opt] array default=None enum=None :: 
+    - page [opt] integer default=1 enum=None :: 
+
+  TOOL: get_author_books
+  DESC: একজন লেখকের Shamela author page: তার বই + «تعريف بالمؤلف» জীবনী (biography: headline, full_name, born/died hijri & CE, biography বুলেট, works, references, source — সাধারণত «الأعلام» للزركلي থেকে উদ্ধৃ
+  REQUIRED: ['author_id']
+    - author_id [REQ] string default=None enum=None :: 
+
+  TOOL: get_narrator_biography
+  DESC: হাদিস রাবীর তরজমা (رجال card): shamela.ws/narrator/<id> — সনদের প্রতিটি নামে এই লিংক থাকে (get_book_page / get_hadith_by_number-এর isnad-এ)। ফেরত: নাম, লকব, কুনিয়া, নসব, আকীদা, জন্ম/মৃত্যু (হিজরি সংখ
+  REQUIRED: ['narrator_id']
+    - narrator_id [REQ] string default=None enum=None :: 
+
+  TOOL: get_recently_added
+  DESC: Shamela homepage-এ সাম্প্রতিক যোগ হওয়া বই।
+  REQUIRED: []
+
+  TOOL: list_all_books
+  DESC: প্রথম কয়েকটি category থেকে সম্মিলিত বইয়ের তালিকা।
+  REQUIRED: []
+    - limit [opt] integer default=100 enum=None :: 
+
+  TOOL: get_hadith_by_number
+  DESC: হাদিস নম্বর → matn/isnad (+ সম্পাদকীয় হুকুম: পৃষ্ঠার টীকায় স্পষ্ট «[حكم الألباني] : …» থাকলে grading ফিল্ডে — তিরমিযী/আবু দাউদ/নাসাঈ/ইবনে মাজাহ সংস্করণে; বুখারী/মুসলিমে থাকে না; মতনের নিজস্ব «حسن صح
+  REQUIRED: ['book_id', 'hadith_number']
+    - book_id [REQ] string default=None enum=None :: 
+    - hadith_number [REQ] string default=None enum=None :: 
+
+  TOOL: get_tafsir_by_ayah
+  DESC: তাফসির বই (book_id) + (surah, ayah) → সেই আয়াতের আলোচনার পৃষ্ঠা। উৎস: persisted সূচি (src/data/tafsir-index.mjs: প্রতিটি সূরার পৃষ্ঠা-পরিসর + জানা আয়াত→পৃষ্ঠা)। আয়াত সূচিতে না থাকলে শুধু সেই সূরার 
+  REQUIRED: ['book_id', 'surah', 'ayah']
+    - book_id [REQ] string default=None enum=None :: 
+    - surah [REQ] integer default=None enum=None :: 
+    - ayah [REQ] integer default=None enum=None :: 
+
+  TOOL: list_canonical_editions
+  DESC: যাচাইকৃত canonical সংস্করণের তালিকা: প্রতিটি হাদিসগ্রন্থ/তাফসিরের কোন Shamela book_id standard নম্বর বহন করে (বুখারী 1681, মুসলিম 1727, আবু দাউদ 1726, তিরমিযী 1435, নাসাঈ 829, ইবনে মাজাহ 1198, মুয়াত্
+  REQUIRED: []
+
+  TOOL: get_page_by_printed_number
+  DESC: ছাপা সংস্করণের (জুয/খণ্ড, পৃষ্ঠা) → Shamela page। Shamela-র /ajax/pagenum2id ব্যবহার করে; 'ترقيم الكتاب موافق للمطبوع' বইতে নির্ভরযোগ্য। না মিললে found:false। hadith_numbers কেবল whitelisted hadith ed
+  REQUIRED: ['book_id', 'volume', 'printed_page']
+    - book_id [REQ] string default=None enum=None :: 
+    - volume [REQ] string default=None enum=None :: 
+    - printed_page [REQ] string default=None enum=None :: 
