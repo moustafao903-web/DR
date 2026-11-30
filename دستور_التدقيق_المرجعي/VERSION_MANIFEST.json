@@ -1,0 +1,94 @@
+{
+  "package_name": "DR Thesis Reference Audit Constitution",
+  "version": "1.0.0",
+  "created_at": "2026-11-30",
+  "status": "PROPOSED_PENDING_RESEARCHER_WRITTEN_APPROVAL",
+  "repository": "moustafao903-web/DR",
+  "repository_ref": "7867531b4b745d09861d62b2f8406ab5c440d93e",
+  "remote_mcp_status_snapshot_date": "2026-11-29",
+  "source_materials_reviewed": [
+    "قسم · تقييم مرحلة الرسالة.txt",
+    "صياغة رسالة للوكيل.txt",
+    "خطة التقدم الفعلي (3).txt",
+    "Focused MCP infrastructure, inventory, configuration, tool schemas and test-result files in the repository at repository_ref"
+  ],
+  "qa_checks": {
+    "docx_rendered_page_count": 23,
+    "docx_visual_inspection": "All 23 pages inspected; final render passed with no clipping or overlap observed.",
+    "baseline_script_smoke_test": "Passed on a test workbook with visible and hidden worksheets; output files excluded from their own inventory.",
+    "json_schema": "Draft 2020-12 meta-validation and representative complete MCP run validation passed; unsupported top-level fields rejected.",
+    "legacy_evd_id": "EVD-001 accepted by the entity ID schema pattern."
+  },
+  "scope_limitations": [
+    "No claim that all thesis witnesses, footnotes, citations or bibliography entries have been audited by this package; this is the governing protocol for that work.",
+    "Repository review focused on the three supplied project documents and directly relevant MCP infrastructure files. It was not a manual reading of every vendor/dependency file.",
+    "Cloud MCP status is a dated repository snapshot; B1 must re-test from the actual Cline execution environment."
+  ],
+  "files": [
+    {
+      "path": "دستور_التدقيق_المرجعي_v1.0.md",
+      "size_bytes": 70203,
+      "sha256": "c26c8c47378803b15b1947a73b7ed164d80d52cd5b724d2c4fa1c6f596f97190"
+    },
+    {
+      "path": "دستور_التدقيق_المرجعي_v1.0.docx",
+      "size_bytes": 71464,
+      "sha256": "24a481865f8275697167965f63a344815c6e8311a589f57e0d4e2dc021a17453"
+    },
+    {
+      "path": "README_تشغيل_الحزمة.md",
+      "size_bytes": 2514,
+      "sha256": "81fc2c8f0032bec50c55564a6606c3501ddc0ef8bad9a39180a9461539df1a47"
+    },
+    {
+      "path": "ملخص_التطوير_ومواضع_التصحيح.md",
+      "size_bytes": 5126,
+      "sha256": "27b4799b72e174a21ba2473737ecf29f2ac0ce30967d09c0020d06e1dc7cc0b3"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size_bytes": 922,
+      "sha256": "4d8ed1ccc54debe11759abbe25ac88015ee7f193760e2ad2e5ed7eed5e79c695"
+    },
+    {
+      "path": "protocols/ID_SCHEME.md",
+      "size_bytes": 6394,
+      "sha256": "c63b55bdea37968a2c4b9dc0e2412e0e000a5e7a76cfb18f42f58de36f011f69"
+    },
+    {
+      "path": "protocols/ADMISSIBILITY_CRITERIA.md",
+      "size_bytes": 8583,
+      "sha256": "1e7a84963534ee757a9f1f01e910db392d00a2eb6ddcdd2682c4b8b583b514fc"
+    },
+    {
+      "path": "protocols/B2_SAMPLING_PLAN.md",
+      "size_bytes": 6105,
+      "sha256": "427e417184491ae3e46c3e7cce836436588dc749e8127c8f86ba520183da2044"
+    },
+    {
+      "path": "protocols/SOURCE_DEPENDENCY_METHOD.md",
+      "size_bytes": 5818,
+      "sha256": "136f7c044f80c2572a2d8ede7663a80addf96a0787193c52c216845a36ee44af"
+    },
+    {
+      "path": "schemas/mcp_result.schema.json",
+      "size_bytes": 8149,
+      "sha256": "8d2bab71fe30ab5ca422c48748656a5401b0f001317986a6d5dc10c6371f44a6"
+    },
+    {
+      "path": "scripts/00_baseline_audit.py",
+      "size_bytes": 15559,
+      "sha256": "4bc1742c844bce872899549bf229209fc51c638a3f1974b3d2335fa731d44106"
+    },
+    {
+      "path": "templates/AUDIT_LOG_TEMPLATE.md",
+      "size_bytes": 1371,
+      "sha256": "d920d90fb4b6913e863207fc51e8c14c68d80c4d5bae89029804d9d63f4eed9d"
+    },
+    {
+      "path": "templates/DECISIONS_REGISTER_TEMPLATE.md",
+      "size_bytes": 1620,
+      "sha256": "c7d0588e5943311e85043232e74033996a2deb4c68b9095845c970d8668bf085"
+    }
+  ]
+}
