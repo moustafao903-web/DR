@@ -1,0 +1,35 @@
+{
+  "scope": "One additional article was reviewed against the witness register; matches are article attestations, not proof of historical authorship.",
+  "attestations": [
+    {
+      "attestation_id": "AS01-W266",
+      "source_id": "AS01",
+      "register_witness_id": 266,
+      "source_witness_number": 27,
+      "register_text": "أَيُّ يَوْمَيَّ مِنَ المَوْتِ أَفِرّ ... أَيَوْمَ لَمْ يُقْدَرْ أَمْ يَوْمَ قُدِرْ",
+      "source_text": "أي يومي من الموت أفر ... أي يوم لم يقدر أم يوم قدر",
+      "source_printed_page": 25,
+      "pdf_page": 17,
+      "attestation_type": "ورود نصي مع رواية قريبة",
+      "source_page_url": "https://eduj.uowasit.edu.iq/index.php/eduj/en/article/download/302/270#page=17",
+      "visual_review": true,
+      "variant_or_context": "في ص 26 تنقل المقالة عن نهج البلاغة صيغة «أي يوم من الموت أفر ... أي يوم لم يقدر أم يوم قدر»، مع حذف ياء التثنية من «يومي».",
+      "attribution_caveat": "المقالة تعرض نسبًا مختلفة، منها عدم نسبة البيت في مواضع من المصادر ونقله منسوبًا إلى علي في مواضع أخرى؛ الورود لا يحسم النسبة التاريخية."
+    },
+    {
+      "attestation_id": "AS01-W267",
+      "source_id": "AS01",
+      "register_witness_id": 267,
+      "source_witness_number": "27 - رواية تابعة",
+      "register_text": "يَوْمَ لا يُقْدَرُ لا أَرْهَبُهُ ... وَإِذَا قُدِرَ لا يُنْجِي الحَذَر",
+      "source_text": "فيوم لا يقدر لا أرهبه ... ويوم قد قدر لا يغني الحذر",
+      "source_printed_page": 26,
+      "pdf_page": 18,
+      "attestation_type": "رواية مختلفة عن السجل",
+      "source_page_url": "https://eduj.uowasit.edu.iq/index.php/eduj/en/article/download/302/270#page=18",
+      "visual_review": true,
+      "variant_or_context": "الفروق الظاهرة: «وإذا/ويوم»، و«لا ينجي/لا يغني». تصف المقالة النص بأنه رواية في نهج البلاغة بتغيير يسير؛ لم تُقابل هنا طبعة نهج البلاغة نفسها.",
+      "attribution_caveat": "لا تُدمج الرواية مع نص السجل ولا يُستنتج منها ثبوت النسبة التاريخية."
+    }
+  ]
+}

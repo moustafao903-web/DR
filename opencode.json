@@ -1,0 +1,53 @@
+{
+  "$schema": "https://opencode.ai",
+  "mcp": {
+    "turath_server": {
+      "type": "local",
+      "command": [
+        "F:/DR/.venv/Scripts/python.exe",
+        "F:/DR/.opencode/mcp_servers/turath.py"
+      ],
+      "enabled": true
+    },
+    "shamelah_server": {
+      "type": "local",
+      "command": [
+        "F:/DR/.venv/Scripts/python.exe",
+        "F:/DR/.opencode/mcp_servers/shamelah.py"
+      ],
+      "enabled": true
+    },
+    "diwan_editions_server": {
+      "type": "local",
+      "command": [
+        "F:/DR/.venv/Scripts/python.exe",
+        "F:/DR/.opencode/mcp_servers/editions.py"
+      ],
+      "enabled": true
+    },
+    "arabic_nlp_server": {
+      "type": "local",
+      "command": [
+        "F:/DR/.venv/Scripts/python.exe",
+        "F:/DR/.opencode/mcp_servers/nlp.py"
+      ],
+      "enabled": true
+    },
+    "evidence_registry_server": {
+      "type": "local",
+      "command": [
+        "F:/DR/.venv/Scripts/python.exe",
+        "F:/DR/.opencode/mcp_servers/registry.py"
+      ],
+      "enabled": true
+    },
+    "office_docx_server": {
+      "type": "local",
+      "command": [
+        "F:/DR/.venv/Scripts/python.exe",
+        "F:/DR/.opencode/mcp_servers/docx_tool.py"
+      ],
+      "enabled": true
+    }
+  }
+}
